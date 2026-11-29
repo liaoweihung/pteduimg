@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-v8b68c1d4866213da501983b2';
+const CACHE_NAME = 'pwa-cache-vc6935848479db97c2fa49386';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -509,6 +509,7 @@ const urlsToCache = [
   "./img/sore_throat_causes.webp",
   "./img/sore_throat_otc_choice.webp",
   "./img/sore_throat_red_flags.webp",
+  "./img/spiz_01.webp",
   "./img/sports_sprain_1.webp",
   "./img/sports_sprain_2.webp",
   "./img/sports_sprain_3.webp",
@@ -809,6 +810,7 @@ const urlsToCache = [
   "./cards/ped_asthma_meptin_liquid.html",
   "./cards/ped_cold_peace_syrup.html",
   "./cards/ped_cold_triprolidine_pse.html",
+  "./cards/spiz_01.html",
   "./cards/ped_cold_guaphen_syrup.html",
   "./cards/ped_cold_exdila_liquid.html",
   "./cards/ped_cold_mintapp_syrup.html",

@@ -1060,6 +1060,76 @@
       ]
     },
     {
+      "id": "spiz_01",
+      "name": "舒鼻適複方糖漿",
+      "aliases": [
+        "Spiz",
+        "Spiz Syrup",
+        "信東舒鼻適",
+        "Pseudoephedrine",
+        "Triprolidine"
+      ],
+      "ingredient": "Pseudoephedrine HCl 6 mg、Triprolidine HCl 0.25 mg（每 mL）",
+      "group": "鼻塞流鼻水",
+      "rx": true,
+      "form": "糖漿",
+      "uses": [
+        "鼻塞",
+        "流鼻水",
+        "打噴嚏",
+        "鼻炎",
+        "感冒"
+      ],
+      "image": "img/spiz_01.webp",
+      "frequency": "成人及 12 歲以上每日 3 次；較小年齡組的次數依醫師處方。",
+      "age": {
+        "source": "仿單",
+        "rows": [
+          {
+            "from": 144,
+            "dose": "每次 10 mL",
+            "label": "12 歲以上"
+          },
+          {
+            "from": 72,
+            "to": 144,
+            "dose": "每次 5 mL",
+            "label": "6 至未滿 12 歲"
+          },
+          {
+            "from": 24,
+            "to": 72,
+            "dose": "每次 2.5 mL",
+            "label": "2 至未滿 6 歲",
+            "caution": "6 歲以下不可由家長自行依表給藥，應先由醫師評估。"
+          },
+          {
+            "from": 6,
+            "to": 24,
+            "dose": "每次 1.25 mL",
+            "label": "6 個月至未滿 2 歲",
+            "caution": "6 歲以下不可由家長自行依表給藥，應先由醫師評估。"
+          },
+          {
+            "from": 0,
+            "to": 6,
+            "dose": "仿單沒有列 6 個月以下用量",
+            "label": "未滿 6 個月",
+            "stop": true
+          }
+        ]
+      },
+      "notes": [
+        "嚴重高血壓、末期腎病或透析患者及使用 MAOI（或停藥兩週內）禁用；有高血壓、心臟病或腎功能異常先告知醫師。不要和其他含 Pseudoephedrine 或抗組織胺的感冒藥重複。"
+      ],
+      "refs": [
+        {
+          "title": "衛福部食藥署藥品仿單查詢平台：信東舒鼻適複方糖漿（衛署藥製字第042267號）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC042267%E8%99%9F"
+        }
+      ]
+    },
+    {
       "id": "ped_cold_cypromin",
       "name": "希普利敏液",
       "aliases": [
