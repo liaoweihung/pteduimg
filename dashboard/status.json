@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T12:54:55+08:00",
-  "baseline": "9210817bf5c9c7f81d5343f17c8cc13ea5bbff68",
-  "scope": "網站來源快照；版本 9210817b",
+  "generatedAt": "2026-11-29T12:27:11+08:00",
+  "baseline": "a6b871e554bb6a2346362c2e8c342482ed06593e",
+  "scope": "網站來源快照；版本 a6b871e5",
   "counts": {
-    "cards": 499,
+    "cards": 500,
     "series": 106,
     "allSeries": 110,
     "hidden": 4,
@@ -591,7 +591,7 @@
     {
       "id": "pediatric_cold_syrup",
       "title": "兒科感冒藥水",
-      "count": 19,
+      "count": 20,
       "hidden": false,
       "areas": [],
       "departments": [
@@ -3481,29 +3481,29 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 391,
+      "machine_pass": 392,
       "missing": 108
     },
     "reference_status": {
       "missing": 187,
-      "machine_pass": 312
+      "machine_pass": 313
     },
     "date_status": {
       "missing": 186,
-      "machine_pass": 292,
+      "machine_pass": 293,
       "partial": 21
     },
     "footer_status": {
       "missing": 200,
-      "machine_pass": 299
+      "machine_pass": 300
     },
     "jsonld_status": {
-      "machine_pass": 499
+      "machine_pass": 500
     }
   },
   "sync": {
-    "pages": 503,
-    "fields": 1034,
+    "pages": 504,
+    "fields": 1016,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -6178,133 +6178,114 @@
       {
         "page": "ped_asthma_meptin_liquid",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_butamirate",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cetirizine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cough_mixture",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cypromin",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_exdila_liquid",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_guaphen_syrup",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_koko_sou_syrup",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_levocetirizine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_loratadine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_mintapp_syrup",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_muco",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_musco_solution",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_nocough_syrup",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_peace_syrup",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_secorine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_soltan",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_sortuss",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_triprolidine_pse",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6680,6 +6661,12 @@
         "page": "sore_throat_red_flags",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "spiz_01",
+        "fields": [
           "rules_sha256"
         ]
       },
