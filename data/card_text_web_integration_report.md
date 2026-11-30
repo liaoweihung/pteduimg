@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：408
+- 成功加入文字頁數：411
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -413,3 +413,6 @@
 | ped_myopia_atropine | 孩子的近視眼藥水怎麼點？ | https://liaoweihung.github.io/pteduimg/cards/ped_myopia_atropine_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | ped_myopia_atropine | 開封後還能用多久？ | https://liaoweihung.github.io/pteduimg/cards/ped_myopia_atropine_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | ped_myopia_atropine | 點完怕光、看不清楚，要就醫嗎？ | https://liaoweihung.github.io/pteduimg/cards/ped_myopia_atropine_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| probiotic_powder | 妙利散 BM 怎麼吃？成人與兒童用量、停藥時機與注意事項 | https://liaoweihung.github.io/pteduimg/cards/miyarisan_bm_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| probiotic_powder | 表飛鳴－樂散 Biofermin-R 怎麼吃？飯後用法、療程與併用提醒 | https://liaoweihung.github.io/pteduimg/cards/biofermin_r_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| probiotic_powder | 整腸粉包怎麼吃？配水、水溫、拌食與併用提醒 | https://liaoweihung.github.io/pteduimg/cards/intestinal_powder_03.html | 是 | 是 | 是 | 是 | 是 | 無 |

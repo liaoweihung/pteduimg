@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-v567059999453c8da40776114';
+const CACHE_NAME = 'pwa-cache-vd6b74864aa06432ed6db8adb';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -187,6 +187,7 @@ const urlsToCache = [
   "./img/baby_nasal_aspirator_6.webp",
   "./img/baby_nasal_aspirator_7.webp",
   "./img/balanced_nutrition_supplement.webp",
+  "./img/biofermin_r_02.webp",
   "./img/boyBMI.webp",
   "./img/boy_height2.webp",
   "./img/breastfeeding_minor_constipation.webp",
@@ -361,6 +362,7 @@ const urlsToCache = [
   "./img/insomnia_card12.webp",
   "./img/insomnia_card13.webp",
   "./img/insomnia_card14.webp",
+  "./img/intestinal_powder_03.webp",
   "./img/japan_otc_drug_classification.webp",
   "./img/jin_huang_san.webp",
   "./img/jinchuang_ointment.webp",
@@ -396,6 +398,7 @@ const urlsToCache = [
   "./img/liquid_medicine_storage_02.webp",
   "./img/macsafe_suspension.webp",
   "./img/methodology_of_exam_Hp.webp",
+  "./img/miyarisan_bm_01.webp",
   "./img/motion_sickness_meds_1.webp",
   "./img/motion_sickness_meds_2.webp",
   "./img/mpff_use.webp",
@@ -1099,6 +1102,9 @@ const urlsToCache = [
   "./cards/ped_myopia_atropine_02.html",
   "./cards/ped_myopia_atropine_03.html",
   "./cards/ped_myopia_atropine_04.html",
+  "./cards/miyarisan_bm_01.html",
+  "./cards/biofermin_r_02.html",
+  "./cards/intestinal_powder_03.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",

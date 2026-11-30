@@ -4901,5 +4901,38 @@
       "img/ped_myopia_atropine_03.webp",
       "img/ped_myopia_atropine_04.webp"
     ]
+  },
+  "probiotic_powder": {
+    "title": "妙利散 BM・表飛鳴－樂散",
+    "category": "pharmacist_product",
+    "departments": [
+      "pediatrics",
+      "pharmacy_general"
+    ],
+    "order": 17.65,
+    "hidden": false,
+    "icon": "💊",
+    "tags": [
+      "妙利散",
+      "妙利散 BM",
+      "Miyarisan",
+      "宮入菌",
+      "表飛鳴",
+      "表飛鳴樂散",
+      "Biofermin-R",
+      "耐性乳酸菌",
+      "益生菌",
+      "整腸",
+      "整腸粉包",
+      "腹瀉",
+      "抗生素腹瀉",
+      "便秘"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/miyarisan_bm_01.webp",
+      "img/biofermin_r_02.webp",
+      "img/intestinal_powder_03.webp"
+    ]
   }
 }
