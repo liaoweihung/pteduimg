@@ -398,4 +398,4 @@
 | flu_oseltamivir | 克流感居家泡製：整瓶配至 50 mL、每次喝 5 mL | https://liaoweihung.github.io/pteduimg/cards/flu_oseltamivir_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_cold_syrup | 舒鼻適複方糖漿（Spiz Syrup）｜功效、兒童劑量、副作用與注意事項 | https://liaoweihung.github.io/pteduimg/cards/spiz_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_gi_syrup | 痢克停液怎麼喝？Loperamide 兒童仿單劑量、禁忌與注意事項 | https://liaoweihung.github.io/pteduimg/cards/lecotin_solution.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| constipation_medicines | 腹樂疏 & 腹樂輕怎麼吃？Forlax 便秘藥使用指南 | https://liaoweihung.github.io/pteduimg/cards/forlax_macrogol.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| forlax_macrogol | 腹樂疏 & 腹樂輕怎麼吃？Forlax 便秘藥使用指南 | https://liaoweihung.github.io/pteduimg/cards/forlax_macrogol.html | 是 | 是 | 是 | 是 | 是 | 無 |

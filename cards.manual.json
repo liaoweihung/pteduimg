@@ -3917,7 +3917,47 @@
       "乳果糖",
       "洋車前子",
       "四大類瀉劑",
-      "便祕藥吃多久",
+      "便祕藥吃多久"
+    ],
+    "steps": [
+      "img/constipation_types.webp",
+      "img/laxative_stimulant.webp",
+      "img/laxative_saline.webp",
+      "img/laxative_bulk.webp",
+      "img/laxative_osmotic.webp",
+      "img/laxative_duration.webp",
+      "img/laxative_comparison.webp"
+    ],
+    "favorite_keys": [
+      "constipation_medicines-0",
+      "constipation_medicines-1",
+      "constipation_medicines-2",
+      "constipation_medicines-3",
+      "constipation_medicines-4",
+      "constipation_medicines-5",
+      "constipation_medicines-6"
+    ],
+    "related_series": [
+      "stomach_medicine",
+      "enema_use",
+      "pediatric_gi_syrup",
+      "pregnancy_minor_ailments",
+      "hemorr_sitbath",
+      "rectal",
+      "forlax_macrogol"
+    ]
+  },
+  "forlax_macrogol": {
+    "title": "腹樂疏與腹樂輕（Forlax）",
+    "category": "public_education",
+    "topics": [
+      "gastrointestinal",
+      "elimination_care"
+    ],
+    "order": 0.06,
+    "hidden": false,
+    "icon": "🚽",
+    "tags": [
       "腹樂疏",
       "腹樂輕",
       "Forlax",
@@ -3931,33 +3971,15 @@
       "便秘藥 孕婦",
       "兒童便秘藥"
     ],
+    "showFooter": true,
     "steps": [
-      "img/constipation_types.webp",
-      "img/laxative_stimulant.webp",
-      "img/laxative_saline.webp",
-      "img/laxative_bulk.webp",
-      "img/laxative_osmotic.webp",
-      "img/forlax_macrogol.webp",
-      "img/laxative_duration.webp",
-      "img/laxative_comparison.webp"
+      "img/forlax_macrogol.webp"
     ],
     "favorite_keys": [
-      "constipation_medicines-0",
-      "constipation_medicines-1",
-      "constipation_medicines-2",
-      "constipation_medicines-3",
-      "constipation_medicines-4",
-      "constipation_medicines-forlax_macrogol",
-      "constipation_medicines-5",
-      "constipation_medicines-6"
+      "constipation_medicines-forlax_macrogol"
     ],
     "related_series": [
-      "stomach_medicine",
-      "enema_use",
-      "pediatric_gi_syrup",
-      "pregnancy_minor_ailments",
-      "hemorr_sitbath",
-      "rectal"
+      "constipation_medicines"
     ]
   },
   "diarrhea_care": {

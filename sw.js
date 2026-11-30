@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-vc898ccceda188b6f524879f4';
+const CACHE_NAME = 'pwa-cache-v0073068fc25a22a1e2978364';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -987,9 +987,9 @@ const urlsToCache = [
   "./cards/laxative_saline.html",
   "./cards/laxative_bulk.html",
   "./cards/laxative_osmotic.html",
-  "./cards/forlax_macrogol.html",
   "./cards/laxative_duration.html",
   "./cards/laxative_comparison.html",
+  "./cards/forlax_macrogol.html",
   "./cards/diarrhea_care_1.html",
   "./cards/diarrhea_care_2.html",
   "./cards/diarrhea_care_3.html",
