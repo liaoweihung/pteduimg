@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-vafc5f6dd2eea6cbe9dff3db9';
+const CACHE_NAME = 'pwa-cache-vcd0b93eaf551d117e07a62be';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -465,6 +465,10 @@ const urlsToCache = [
   "./img/ped_diarrhea_hidrasec.webp",
   "./img/ped_gi_domperidone.webp",
   "./img/ped_gi_pecolin_suspension.webp",
+  "./img/ped_myopia_atropine_01.webp",
+  "./img/ped_myopia_atropine_02.webp",
+  "./img/ped_myopia_atropine_03.webp",
+  "./img/ped_myopia_atropine_04.webp",
   "./img/postoperative_wound.webp",
   "./img/pregnancy_minor_constipation.webp",
   "./img/pregnancy_minor_cough.webp",
@@ -1091,6 +1095,10 @@ const urlsToCache = [
   "./cards/smoking_cessation_meds_08.html",
   "./cards/smoking_cessation_meds_09.html",
   "./cards/smoking_cessation_meds_10.html",
+  "./cards/ped_myopia_atropine_01.html",
+  "./cards/ped_myopia_atropine_02.html",
+  "./cards/ped_myopia_atropine_03.html",
+  "./cards/ped_myopia_atropine_04.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",

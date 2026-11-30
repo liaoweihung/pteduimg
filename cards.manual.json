@@ -1978,6 +1978,9 @@
       "img/otc_eye_fatigue_drops.webp",
       "img/otc_cooling_eye_drops.webp",
       "img/chomolyn_cromolyn_eye_drops.webp"
+    ],
+    "related_series": [
+      "ped_myopia_atropine"
     ]
   },
   "contact_lens_eye_drops": {
@@ -4848,6 +4851,55 @@
       "img/smoking_cessation_meds_08.webp",
       "img/smoking_cessation_meds_09.webp",
       "img/smoking_cessation_meds_10.webp"
+    ]
+  },
+  "ped_myopia_atropine": {
+    "title": "兒童近視阿托平眼藥水：濃度、點法、保存與警訊",
+    "category": "public_education",
+    "topics": [
+      "eyes"
+    ],
+    "order": 18.5,
+    "hidden": false,
+    "icon": "👁️",
+    "tags": [
+      "阿托平",
+      "Atropine",
+      "長效散瞳劑",
+      "散瞳劑",
+      "兒童近視",
+      "近視控制",
+      "近視眼藥水",
+      "亞妥明",
+      "樂托品",
+      "安妥",
+      "善瞳",
+      "雅托平",
+      "舒視平",
+      "目欣",
+      "杏輝阿托品",
+      "五福硫酸阿托品",
+      "0.01%",
+      "0.025%",
+      "0.05%",
+      "0.125%",
+      "0.25%",
+      "單支裝",
+      "鼻淚管",
+      "畏光",
+      "看近模糊",
+      "眼藥水保存",
+      "急性青光眼"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "artificial_tears"
+    ],
+    "steps": [
+      "img/ped_myopia_atropine_01.webp",
+      "img/ped_myopia_atropine_02.webp",
+      "img/ped_myopia_atropine_03.webp",
+      "img/ped_myopia_atropine_04.webp"
     ]
   }
 }

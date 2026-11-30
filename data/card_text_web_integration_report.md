@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：404
+- 成功加入文字頁數：408
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -409,3 +409,7 @@
 | smoking_cessation_meds | 口服戒菸藥 Varenicline 用法與警語 | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_08.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | smoking_cessation_meds | 口服戒菸藥 Bupropion SR 用法與禁忌 | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_09.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | smoking_cessation_meds | 戒菸用藥常見迷思與免費補助資源 | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_10.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| ped_myopia_atropine | 阿托平眼藥水有哪些？濃度差在哪？ | https://liaoweihung.github.io/pteduimg/cards/ped_myopia_atropine_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| ped_myopia_atropine | 孩子的近視眼藥水怎麼點？ | https://liaoweihung.github.io/pteduimg/cards/ped_myopia_atropine_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| ped_myopia_atropine | 開封後還能用多久？ | https://liaoweihung.github.io/pteduimg/cards/ped_myopia_atropine_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| ped_myopia_atropine | 點完怕光、看不清楚，要就醫嗎？ | https://liaoweihung.github.io/pteduimg/cards/ped_myopia_atropine_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
