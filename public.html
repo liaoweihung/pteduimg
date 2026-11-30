@@ -293,6 +293,48 @@ body.public-page .series-directory summary { font-size: .95rem; }
 body.public-page .matching-links small { font-size: .9rem; }
 body.public-page .related-navigation-title { font-size: .95rem; }
 body.public-page .site-footer { font-size: .95rem; }
+
+/* === 民眾頁 2026-12 版面：仿藥師版格子，主題收合 === */
+body.public-page main { max-width: 900px; margin: 0 auto; padding: 0 16px 24px; }
+body.public-page .card-search-wrap { max-width: none; margin: 0; padding: 0; }
+.block-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin: 22px 0 10px; color: #203b48; font-size: 1.05rem; font-weight: 800; }
+.block-title small { color: #607d8b; font-size: .9rem; font-weight: 500; }
+body.public-page .topic-filter-section { max-width: none; margin: 0; padding: 0; }
+body.public-page .topic-filter-btn { border-color: #bfdbfe; background: #fff; color: #1e3a8a; }
+body.public-page .menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding: 10px 2px 14px; }
+@media (min-width: 720px) { body.public-page .menu-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.series-tile { display: block; color: #203b48; text-decoration: none; }
+.series-tile .icon { font-size: 2.1rem; margin-bottom: 6px; line-height: 1.2; }
+.series-tile img.icon { width: 48px; height: 64px; object-fit: cover; border-radius: 6px; margin: 0 auto 6px; }
+.series-tile strong { display: block; font-size: 1.02rem; line-height: 1.35; }
+.series-tile small { display: block; margin-top: 4px; color: #607d8b; font-size: .9rem; }
+.fav-empty { color: #9f4a57; }
+details.topic-section { background: #fff; border: 1px solid #e3ebee; border-radius: 14px; margin: 10px 0; scroll-margin-top: 12px; }
+details.topic-section > summary { list-style: none; display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 14px 16px; cursor: pointer; }
+details.topic-section > summary::-webkit-details-marker { display: none; }
+details.topic-section[open] > summary { border-bottom: 1px solid #e3ebee; }
+details.topic-section > .menu-grid { padding: 12px; }
+.topic-section-icon { flex: none; width: 36px; font-size: 1.6rem; text-align: center; }
+.topic-section-text { flex: 1; min-width: 0; }
+.topic-section-text strong { display: block; color: #203b48; font-size: 1.08rem; }
+.topic-section-text small { display: block; overflow: hidden; color: #607d8b; font-size: .9rem; white-space: nowrap; text-overflow: ellipsis; }
+.topic-section-chev { flex: none; color: #537e8b; font-size: .95rem; transition: transform .2s; }
+details.topic-section[open] .topic-section-chev { transform: rotate(90deg); }
+@media (prefers-reduced-motion: reduce) { .topic-section-chev { transition: none; } }
+.recent-list { display: flex; flex-direction: column; padding: 6px 16px 12px; }
+.recent-item { display: flex; align-items: baseline; gap: 10px; width: 100%; padding: 11px 0; border: 0; border-bottom: 1px solid #eef2f4; background: none; color: #203b48; font-size: 1rem; text-align: left; cursor: pointer; }
+.recent-item:last-child { border-bottom: 0; }
+.recent-item time { flex: none; color: #607d8b; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.recent-item em { flex: none; border-radius: 6px; padding: 1px 6px; background: #eff6ff; color: #1d4ed8; font-size: .8rem; font-style: normal; }
+.minor-links { margin: 14px 0 0; text-align: center; font-size: .9rem; }
+.minor-links a { color: #607d8b; }
+#public-content { max-width: 900px; }
+#fav-section { margin: 0; border: 0; background: none; }
+#fav-section .menu-grid { padding: 10px 2px 14px; gap: 14px; }
+body.public-page .card-search-wrap h1.block-title { margin: 22px 0 10px; font-size: 1.05rem; line-height: 1.4; }
+body.public-page .card-search-input { min-height: 48px; border: 1px solid #b8cbd1; border-radius: 12px; }
+#category-sections { display: block; margin-top: 14px; }
+body.public-page .results-toolbar { margin: 16px 0 0; }
 </style>
 
     <link rel="stylesheet" href="./css/brand-header.css">
@@ -311,67 +353,33 @@ body.public-page .site-footer { font-size: .95rem; }
 <div class="page-note" id="page-note"></div>
 
 <main id="public-content">
+<section id="fav-section" class="home-block" aria-labelledby="fav-title" hidden>
+    <h2 class="block-title" id="fav-title">⭐ 我的最愛 <small id="fav-count"></small></h2>
+    <div class="menu-grid" id="fav-grid"></div>
+</section>
 <div class="card-search-wrap">
-    <h1>想找哪方面的照護資訊？</h1>
+    <h1 class="block-title">搜尋圖卡</h1>
     <label for="card-search" class="sr-only">搜尋所有民眾圖卡</label>
     <input id="card-search" class="card-search-input" type="search" placeholder="輸入關鍵字，例如：傷口、睡眠、出國" autocomplete="off" enterkeyhint="search" aria-controls="category-sections">
-    <p class="search-hint">搜尋標題與關鍵字，或從下方選擇主題。</p>
 </div>
-<section class="topic-filter-section" aria-labelledby="topic-filter-title">
-    <h2 class="topic-filter-title" id="topic-filter-title">依主題瀏覽</h2>
+<section class="topic-filter-section" id="topic-filter-section" aria-labelledby="topic-filter-title">
+    <h2 class="block-title" id="topic-filter-title">依主題瀏覽 <small>點主題直接展開</small></h2>
     <div class="topic-filter-scroll">
-        <div class="topic-filter-list" id="topic-filter-list" role="group" aria-label="圖卡主題篩選"></div>
+        <div class="topic-filter-list" id="topic-filter-list" role="group" aria-label="圖卡主題"></div>
     </div>
 </section>
-<details id="fav-section" style="display:none;">
-    <summary>⭐ 我的收藏 <span id="fav-count"></span></summary>
-    <div class="menu-grid" id="fav-grid"></div>
-</details>
-<div class="results-toolbar">
+<div class="results-toolbar" id="results-toolbar" hidden>
     <p id="result-count" role="status" aria-live="polite"></p>
-    <button type="button" id="clear-filters" onclick="clearPublicFilters()" hidden>清除篩選</button>
+    <button type="button" id="clear-filters" onclick="clearPublicFilters()" hidden>清除搜尋</button>
 </div>
-<p id="ranking-note" class="search-hint">依民眾近一年搜尋熱度排序 · 2026/09 更新</p>
 <div id="home-loading" class="home-loading" role="status" aria-live="polite">正在載入圖卡...</div>
-<section id="acne-hub-entry" class="acne-hub-entry" aria-label="青春痘完整主題" hidden>
-    <article class="series-card">
-        <a class="series-link" href="./topics/acne.html">
-            <img class="acne-hub-thumb" src="./img/topics/acne-identify.webp" width="56" height="56" alt="" loading="lazy">
-            <span><strong>青春痘</strong><small>查看完整主題與相關圖卡</small></span>
-            <span class="series-arrow" aria-hidden="true">›</span>
-        </a>
-    </article>
-</section>
-<section id="mom-hub-entry" class="acne-hub-entry" aria-label="媽媽專屬" hidden>
-    <article class="series-card">
-        <a class="series-link" href="./topics/mom.html">
-            <img class="acne-hub-thumb" src="./img/topics/mom.webp" width="56" height="56" alt="" loading="lazy">
-            <span><strong>媽媽專屬</strong><small>懷孕、哺乳用藥與媽媽常見問題</small></span>
-            <span class="series-arrow" aria-hidden="true">›</span>
-        </a>
-    </article>
-</section>
-<section id="pediatric-hub-entry" class="acne-hub-entry" aria-label="兒科用藥總整理" hidden>
-    <article class="series-card">
-        <a class="series-link" href="./topics/pediatric-medicine.html">
-            <img class="acne-hub-thumb" src="./img/ped_cold_secorine.webp" width="56" height="56" alt="" loading="lazy" style="object-fit:cover;object-position:top;">
-            <span><strong>兒科用藥總整理</strong><small>餵藥照護、常用兒科藥水、預防與成長</small></span>
-            <span class="series-arrow" aria-hidden="true">›</span>
-        </a>
-    </article>
-</section>
 <div id="category-sections"></div>
-<button id="show-more" class="show-more" type="button" onclick="showMoreCards()" hidden>顯示更多主題</button>
-<section class="featured-section" aria-labelledby="featured-title">
-    <h2 class="section-title" id="featured-title">最近新增</h2>
-    <div class="featured-carousel" id="featured-carousel"></div>
+<section id="site-guide-section" class="home-block" aria-labelledby="site-guide-title">
+    <h2 class="block-title" id="site-guide-title">🧭 網站使用說明</h2>
+    <div class="menu-grid" id="site-guide-grid"></div>
 </section>
 <a class="tool-link-btn" href="./calc.html"><span aria-hidden="true">🧮</span>醫藥計算器</a>
-<details class="professional-tools" id="professional-tools">
-    <summary>藥品使用說明與其他工具</summary>
-    <section class="related-navigation" id="related-pharmacist-navigation" aria-live="polite"></section>
-    <a href="./retired-cards.html">退出圖卡紀錄</a>
-</details>
+<p class="minor-links"><a href="./retired-cards.html">退出圖卡紀錄</a></p>
 <noscript><p>請前往<a href="./all-cards.html">完整圖卡目錄</a>瀏覽所有圖卡。</p></noscript>
 </main>
 
@@ -437,28 +445,54 @@ body.public-page .site-footer { font-size: .95rem; }
     const SEO_DATA_CACHE_KEY = 'pteduimg:seoData:v1';
     let cardSearchTerm = '';
     let activePublicTopic = 'all';
-    let visibleSeriesLimit = 12;
+    let openTopicSections = new Set();
 
     const publicTopicMeta = [
-        { id: 'all', title: '全部圖卡' },
-        { id: 'sports_injury', title: '運動傷害' },
-        { id: 'skin_wound', title: '皮膚與傷口' },
-        { id: 'acne', title: '痘痘／粉刺' },
-        { id: 'eyes', title: '眼睛' },
-        { id: 'oral_health', title: '口腔' },
-        { id: 'throat', title: '喉嚨' },
-        { id: 'infectious_diseases', title: '傳染病' },
-        { id: 'heat_illness', title: '中暑' },
-        { id: 'insect_repellent', title: '防蚊液' },
-        { id: 'gastrointestinal', title: '胃腸相關' },
-        { id: 'elimination_care', title: '排泄與照護' },
-        { id: 'infant_care', title: '嬰幼兒照護' },
-        { id: 'growth', title: '成長' },
-        { id: 'chronic_conditions', title: '慢性病' },
-        { id: 'sleep', title: '睡眠' },
-        { id: 'pregnancy', title: '懷孕' },
-        { id: 'travel_medication', title: '旅遊與用藥常識' }
+        { id: 'sports_injury', title: '運動傷害', icon: '🏃' },
+        { id: 'skin_wound', title: '皮膚與傷口', icon: '🩹' },
+        { id: 'acne', title: '痘痘／粉刺', icon: '🧴' },
+        { id: 'eyes', title: '眼睛', icon: '👁️' },
+        { id: 'oral_health', title: '口腔', icon: '🦷' },
+        { id: 'throat', title: '喉嚨', icon: '🗣️' },
+        { id: 'infectious_diseases', title: '傳染病', icon: '🦠' },
+        { id: 'heat_illness', title: '中暑', icon: '☀️' },
+        { id: 'insect_repellent', title: '防蚊液', icon: '🦟' },
+        { id: 'gastrointestinal', title: '胃腸相關', icon: '🍽️' },
+        { id: 'elimination_care', title: '排泄與照護', icon: '🚽' },
+        { id: 'infant_care', title: '嬰幼兒照護', icon: '👶' },
+        { id: 'growth', title: '成長', icon: '📏' },
+        { id: 'chronic_conditions', title: '慢性病', icon: '❤️' },
+        { id: 'sleep', title: '睡眠', icon: '🌙' },
+        { id: 'pregnancy', title: '懷孕', icon: '🤰' },
+        { id: 'travel_medication', title: '旅遊與用藥常識', icon: '✈️' }
     ];
+
+    // 固定在主題列表最前面的兩區：最近新增、主題專區
+    const RECENT_SECTION_ID = 'recent';
+    const HUB_SECTION_ID = 'hubs';
+    const RECENT_LIMIT = 5;
+    const topicHubs = [
+        { title: '青春痘', icon: '😊', href: './topics/acne.html' },
+        { title: '媽媽專屬', icon: '🤱', href: './topics/mom.html' },
+        { title: '兒科用藥總整理', icon: '🧸', href: './topics/pediatric-medicine.html' }
+    ];
+
+    // 主題順序每次進站隨機；從圖卡頁返回時沿用原本順序
+    let topicOrder = shuffleTopicIds(publicTopicMeta.map(topic => topic.id));
+    function shuffleTopicIds(ids) {
+        const list = [...ids];
+        for (let i = list.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [list[i], list[j]] = [list[j], list[i]];
+        }
+        return list;
+    }
+    function getOrderedTopics() {
+        const byId = Object.fromEntries(publicTopicMeta.map(topic => [topic.id, topic]));
+        const ordered = topicOrder.map(id => byId[id]).filter(Boolean);
+        publicTopicMeta.forEach(topic => { if (!ordered.includes(topic)) ordered.push(topic); });
+        return ordered;
+    }
 
     const publicTopicRelatedDepartments = {
         eyes: ['ophthalmology'],
@@ -799,36 +833,41 @@ body.public-page .site-footer { font-size: .95rem; }
     favoriteImages.splice(insertIndex, 0, moved);
 }
 
-    function renderFeaturedCards() {
-        const carousel = document.getElementById('featured-carousel');
-        if (!carousel) return;
-
-        const latestChanges = (Array.isArray(recentChanges) ? recentChanges : []).slice(0, 4);
-
-        if (!latestChanges.length) {
-            carousel.innerHTML = '<div class="featured-empty">目前尚無更新項目</div>';
-            return;
-        }
-
-        carousel.innerHTML = latestChanges.map(change => {
+    function renderRecentSection() {
+        const latestChanges = (Array.isArray(recentChanges) ? recentChanges : [])
+            .filter(change => educationData[change.series_id] && !educationData[change.series_id].hidden)
+            .slice(0, RECENT_LIMIT);
+        if (!latestChanges.length) return '';
+        const rows = latestChanges.map(change => {
             const seriesId = change.series_id;
             const item = educationData[seriesId];
             const stepIndex = typeof change.first_step_index === 'number' ? change.first_step_index : 0;
-            const step = (item && item.steps && item.steps[stepIndex]) || change.first_image || '';
             const isAppend = change.request_type === '系列追加圖卡';
             const seriesTitle = (item && item.title) || change.series_title || '';
             const displayTitle = isAppend ? `${seriesTitle} ＋${change.card_count} 張` : seriesTitle;
-            const escapedTitle = escapeCardText(displayTitle);
-
-            return `
-            <button type="button"
-                    class="featured-card"
-                    onclick="openFeaturedTopic('${seriesId}', ${stepIndex})"
-                    aria-label="開啟圖卡：${escapedTitle}">
-                <img class="featured-card-img" loading="lazy" src="${step}" alt="${escapedTitle}">
-                <div class="featured-card-title">${escapedTitle}</div>
-            </button>`;
+            const date = String(change.completed_at || '').slice(5).replace('-', '/');
+            return `<button type="button" class="recent-item" data-series="${escapeCardText(seriesId)}" data-step="${stepIndex}">
+                <time>${escapeCardText(date)}</time><span>${escapeCardText(displayTitle)}</span><em>${isAppend ? '追加' : '新增'}</em></button>`;
         }).join('');
+        return renderTopicSection(RECENT_SECTION_ID, '🆕', '最近新增',
+            `${escapeCardText(latestChanges[0].completed_at || '')} 更新 · ${latestChanges.length} 筆`,
+            `<div class="recent-list">${rows}</div>`);
+    }
+
+    function renderHubSection() {
+        const tiles = topicHubs.map(hub => `<a class="menu-item series-tile" href="${hub.href}">
+            <span class="icon" aria-hidden="true">${hub.icon}</span><strong>${escapeCardText(hub.title)}</strong><small>主題頁</small></a>`).join('');
+        return renderTopicSection(HUB_SECTION_ID, '📚', '主題專區',
+            `${topicHubs.length} 個主題 · ${topicHubs.map(hub => hub.title).join('、')}`,
+            `<div class="menu-grid">${tiles}</div>`);
+    }
+
+    function renderTopicSection(id, icon, title, summaryText, bodyHtml, forceOpen = false) {
+        const open = forceOpen || openTopicSections.has(id);
+        return `<details class="topic-section" id="topic-${id}" data-topic="${id}"${open ? ' open' : ''}>
+            <summary><span class="topic-section-icon" aria-hidden="true">${icon}</span>
+            <span class="topic-section-text"><strong>${escapeCardText(title)}</strong><small>${summaryText}</small></span>
+            <span class="topic-section-chev" aria-hidden="true">▶</span></summary>${bodyHtml}</details>`;
     }
 
     function openFeaturedTopic(cardId, stepIndex) {
@@ -891,19 +930,14 @@ body.public-page .site-footer { font-size: .95rem; }
     function renderTopicFilters() {
         const filterRoot = document.getElementById('topic-filter-list');
         if (!filterRoot) return;
-
-        filterRoot.innerHTML = publicTopicMeta.map(topic => `
-            <button class="topic-filter-btn"
-                    type="button"
-                    data-topic="${topic.id}"
-                    aria-pressed="${topic.id === activePublicTopic}">
-                ${topic.title}
-            </button>`).join('');
-        // 讓目前選取的主題出現在可視範圍內（只水平捲動，不影響頁面上下位置）
-        const active = filterRoot.querySelector('[aria-pressed="true"]');
-        if (active && activePublicTopic !== 'all') {
-            filterRoot.scrollLeft = Math.max(0, active.offsetLeft - (filterRoot.clientWidth - active.offsetWidth) / 2);
-        }
+        const available = getOrderedTopics().filter(topic => Object.values(educationData).some(item =>
+            !item.hidden && isVisibleOnPage(item) && Array.isArray(item.topics) && item.topics.includes(topic.id)));
+        const hasRecent = Array.isArray(recentChanges) && recentChanges.length > 0;
+        filterRoot.innerHTML = [
+            ...(hasRecent ? [{ id: RECENT_SECTION_ID, title: '最近新增' }] : []),
+            ...available
+        ].map(topic => `
+            <button class="topic-filter-btn" type="button" data-topic="${topic.id}">${topic.title}</button>`).join('');
     }
 
     function syncUrlParams() {
@@ -931,13 +965,15 @@ body.public-page .site-footer { font-size: .95rem; }
             const state = {
                 url: window.location.href,
                 scrollY: currentScroll,
-                visibleSeriesLimit: visibleSeriesLimit
+                openSections: [...openTopicSections],
+                topicOrder: topicOrder
             };
             sessionStorage.setItem('pteduimgReturnState', JSON.stringify(state));
         } catch (err) {}
     }
 
     let pendingScrollRestore = null;
+    let pendingSectionFocus = null;
     function readReturnStateOnLoad() {
         try {
             const isRestorePending = sessionStorage.getItem('pteduimgRestorePending') === '1';
@@ -953,8 +989,11 @@ body.public-page .site-footer { font-size: .95rem; }
                     const savedUrl = new URL(state.url, window.location.href);
                     const currentUrl = new URL(window.location.href);
                     if (savedUrl.pathname === currentUrl.pathname && savedUrl.search === currentUrl.search) {
-                        if (typeof state.visibleSeriesLimit === 'number' && state.visibleSeriesLimit > visibleSeriesLimit) {
-                            visibleSeriesLimit = state.visibleSeriesLimit;
+                        if (Array.isArray(state.openSections)) {
+                            openTopicSections = new Set(state.openSections);
+                        }
+                        if (Array.isArray(state.topicOrder) && state.topicOrder.length) {
+                            topicOrder = state.topicOrder;
                         }
                         if (typeof state.scrollY === 'number' && state.scrollY > 0) {
                             pendingScrollRestore = state.scrollY;
@@ -989,21 +1028,33 @@ body.public-page .site-footer { font-size: .95rem; }
         }
     }
 
+    function isKnownSectionId(topicId) {
+        return topicId === RECENT_SECTION_ID || topicId === HUB_SECTION_ID || publicTopicMeta.some(topic => topic.id === topicId);
+    }
+
+    function openAndScrollToSection(topicId, smooth = true) {
+        const section = document.getElementById(`topic-${topicId}`);
+        if (!section) return;
+        section.open = true;
+        openTopicSections.add(topicId);
+        const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        section.scrollIntoView({ behavior: smooth && !reduceMotion ? 'smooth' : 'auto', block: 'start' });
+        section.querySelector('summary')?.focus({ preventScroll: true });
+    }
+
     function selectPublicTopic(topicId) {
-        if (!publicTopicMeta.some(topic => topic.id === topicId)) return;
+        if (!isKnownSectionId(topicId)) return;
         activePublicTopic = topicId;
-        visibleSeriesLimit = 12;
         syncUrlParams();
-        renderHome();
-        // 重新繪製後把焦點還給目前選取的主題，鍵盤與螢幕報讀使用者不會迷路
-        document.querySelector(`.topic-filter-btn[data-topic="${topicId}"]`)?.focus({ preventScroll: true });
+        openAndScrollToSection(topicId);
     }
 
     function applyPublicFiltersFromUrl() {
         const params = new URLSearchParams(window.location.search);
         const topicId = params.get('topic');
-        if (publicTopicMeta.some(topic => topic.id === topicId)) {
+        if (isKnownSectionId(topicId)) {
             activePublicTopic = topicId;
+            openTopicSections.add(topicId);
         }
         const q = params.get('q');
         if (q) {
@@ -1016,41 +1067,12 @@ body.public-page .site-footer { font-size: .95rem; }
         }
     }
 
-    function renderRelatedPharmacistNavigation() {
-        const root = document.getElementById('related-pharmacist-navigation');
-        const departments = publicTopicRelatedDepartments[activePublicTopic]
-            || Object.keys(pharmacistDepartmentTitles);
-        root.innerHTML = `<h2 class="related-navigation-title">💊 藥品使用說明（依科別）</h2><div class="related-navigation-list">${departments.map(departmentId =>
-            `<a class="related-navigation-link" href="./index.html?department=${encodeURIComponent(departmentId)}">${pharmacistDepartmentTitles[departmentId]}</a>`
-        ).join('')}</div>`;
-    }
-
-    function focusRelatedNavigation() {
-        if (new URLSearchParams(window.location.search).get('focus') !== 'related-pharmacist') return;
-
-        const target = document.getElementById('related-pharmacist-navigation');
-        if (!target) return;
-
-        document.getElementById('professional-tools').open = true;
-        const scrollToTarget = () => {
-            document.body.scrollTo({ top: target.getBoundingClientRect().top + document.body.scrollTop, behavior: 'auto' });
-        };
-
-        scrollToTarget();
-        requestAnimationFrame(scrollToTarget);
-        const params = new URLSearchParams(window.location.search);
-        params.delete('focus');
-        const qs = params.toString();
-        history.replaceState(null, '', qs ? `${window.location.pathname}?${qs}` : window.location.pathname);
-    }
-
     function getActivePublicTopicTitle() {
         return publicTopicMeta.find(topic => topic.id === activePublicTopic)?.title || '全部圖卡';
     }
 
     function updateCardSearch(value) {
         cardSearchTerm = (value || '').trim().toLocaleLowerCase();
-        visibleSeriesLimit = 12;
         syncUrlParams();
         renderHome();
     }
@@ -1060,85 +1082,79 @@ body.public-page .site-footer { font-size: .95rem; }
         const searchInput = document.getElementById('card-search');
         if (searchInput) searchInput.value = '';
         cardSearchTerm = '';
-        visibleSeriesLimit = 12;
         syncUrlParams();
         renderHome();
         if (searchInput) searchInput.focus();
-    }
-
-    function showMoreCards() {
-        const previousCount = document.querySelectorAll('#category-sections .series-card').length;
-        visibleSeriesLimit += 12;
-        renderHome();
-        document.querySelectorAll('#category-sections .series-link')[previousCount]?.focus();
     }
 
     function escapeCardText(value) {
         return String(value).replace(/[&<>"']/g, character => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[character]));
     }
 
+    function getSeriesTileHtml(key, item) {
+        const steps = item.steps || [];
+        let stepIndex = 0;
+        if (cardSearchTerm) {
+            const terms = cardSearchTerm.split(/\s+/);
+            const match = steps.findIndex((_, index) => terms.every(term => getStepTitle(item, index).toLocaleLowerCase().includes(term)));
+            if (match >= 0) stepIndex = match;
+        }
+        const icon = item.thumbnail
+            ? `<img class="icon" src="${item.thumbnail}" width="48" height="64" alt="" loading="lazy">`
+            : `<span class="icon" aria-hidden="true">${item.icon || '📌'}</span>`;
+        const note = stepIndex > 0 ? `符合：${escapeCardText(getStepTitle(item, stepIndex))}` : `${steps.length} 張圖卡`;
+        return `<a class="menu-item series-tile" href="${getCardPagePath(steps[stepIndex])}">${icon}<strong>${escapeCardText(item.title)}</strong><small>${note}</small></a>`;
+    }
+
     function renderHome() {
         const sectionRoot = document.getElementById('category-sections');
         const favGrid = document.getElementById('fav-grid');
-        sectionRoot.innerHTML = '';
         favGrid.innerHTML = '';
-        renderFeaturedCards();
         renderTopicFilters();
-        renderRelatedPharmacistNavigation();
 
-        const categories = {};
-        Object.keys(educationData).forEach(key => {
-            const item = educationData[key];
-            if (item.hidden) return;   // 👈 加這一行（關鍵！）
-            if (!isVisibleOnPage(item)) return;
-            if (!matchesCardSearch(item)) return;
-            if (!matchesPublicTopic(item)) return;
-            const cat = item.category || 'uncategorized';
-            if (!categories[cat]) categories[cat] = [];
-            categories[cat].push({ key, item });
-        });
+        const visibleSeries = Object.keys(educationData)
+            .map(key => ({ key, item: educationData[key] }))
+            .filter(({ item }) => !item.hidden && isVisibleOnPage(item) && matchesCardSearch(item));
+        const sortByOrder = list => getDefaultSortedItems(list);
 
-        document.getElementById('ranking-note').hidden = !!cardSearchTerm;
-        document.getElementById('acne-hub-entry').hidden = !!cardSearchTerm || !['all', 'acne'].includes(activePublicTopic);
-        document.getElementById('mom-hub-entry').hidden = !!cardSearchTerm || !['all', 'pregnancy'].includes(activePublicTopic);
-        document.getElementById('pediatric-hub-entry').hidden = !!cardSearchTerm || !['all', 'infant_care', 'growth', 'infectious_diseases'].includes(activePublicTopic);
-        const total = Object.values(categories).reduce((count, items) => count + items.length, 0);
-        document.getElementById('result-count').textContent = `${getActivePublicTopicTitle()} · ${total} 個系列${cardSearchTerm ? '符合搜尋' : ''}`;
-        document.getElementById('clear-filters').hidden = !cardSearchTerm && activePublicTopic === 'all';
-        document.querySelector('.featured-section').hidden = !!cardSearchTerm || activePublicTopic !== 'all';
-        document.getElementById('show-more').hidden = total <= visibleSeriesLimit;
-        document.getElementById('show-more').textContent = `顯示更多（還有 ${Math.max(0, total - visibleSeriesLimit)} 個系列）`;
-        const orderedItems = Object.keys(categories)
-            .sort((a, b) => (categoryMeta[a]?.order || 99) - (categoryMeta[b]?.order || 99))
-            .flatMap(cat => {
-                const ordered = getOrderedCategoryItems(cat, categories[cat]);
-                if (cardSearchTerm) ordered.sort((a, b) => Number(b.item.title.toLocaleLowerCase().includes(cardSearchTerm)) - Number(a.item.title.toLocaleLowerCase().includes(cardSearchTerm)));
-                return ordered;
-            })
-            .sort((a, b) => Number(isAcneRelatedSeries(a)) - Number(isAcneRelatedSeries(b)));
-        sectionRoot.innerHTML = orderedItems.slice(0, visibleSeriesLimit).map(({ key, item }) => {
-                    const steps = item.steps || [];
-                    const matchingLinks = cardSearchTerm ? steps.map((step, index) => ({step, index, title: getStepTitle(item, index)})).filter(entry => cardSearchTerm.split(/\s+/).every(term => entry.title.toLocaleLowerCase().includes(term))).slice(0, 3).map(entry => `<a href="${getCardPagePath(entry.step)}">${escapeCardText(entry.title)}</a>`).join('') : '';
-                    const links = steps.map((step, index) => `<a href="${getCardPagePath(step)}">${index + 1}. ${escapeCardText(getStepTitle(item, index))}</a>`).join('');
-                    return `<article class="series-card">
-                        <a class="series-link" href="${getCardPagePath(steps[0])}">
-                            ${item.thumbnail
-                                ? `<img class="series-icon" src="${item.thumbnail}" width="48" height="64" alt="" loading="lazy" style="width:48px;height:64px;object-fit:cover;border-radius:6px;">`
-                                : `<span class="series-icon" aria-hidden="true">${item.icon || '📌'}</span>`}
-                            <span><strong>${escapeCardText(item.title)}</strong><small>${steps.length} 張圖卡</small></span>
-                            <span class="series-arrow" aria-hidden="true">›</span>
-                        </a>
-                        ${matchingLinks && steps.length > 1 ? `<div class="matching-links"><small>符合的圖卡</small>${matchingLinks}</div>` : ''}
-                        ${steps.length > 1 ? `<details class="series-directory"><summary>展開圖卡目錄</summary><div>${links}</div></details>` : ''}
-                    </article>`;
-        }).join('');
+        const guideSeries = sortByOrder(visibleSeries.filter(({ item }) => item.category === 'site_guide'));
+        const topicSeries = visibleSeries.filter(({ item }) => item.category !== 'site_guide');
 
-        if (!Object.keys(categories).length) {
-            const emptyMessage = cardSearchTerm
-                ? '找不到符合的圖卡，請換個關鍵字試試。'
-                : `${getActivePublicTopicTitle()}目前尚無圖卡，敬請期待。`;
-            sectionRoot.innerHTML = `<div class="search-empty">${emptyMessage}</div>`;
+        const sections = [];
+        if (!cardSearchTerm) {
+            sections.push(renderRecentSection());
+            sections.push(renderHubSection());
         }
+        getOrderedTopics().forEach(topic => {
+            const list = sortByOrder(topicSeries.filter(({ item }) => Array.isArray(item.topics) && item.topics.includes(topic.id)));
+            if (!list.length) return;
+            const peek = list.slice(0, 3).map(({ item }) => item.title.replace(/[？?：:（(].*$/, '')).join('、');
+            sections.push(renderTopicSection(topic.id, topic.icon, topic.title,
+                `${list.length} 個系列 · ${escapeCardText(peek)}${list.length > 3 ? '…' : ''}`,
+                `<div class="menu-grid">${list.map(({ key, item }) => getSeriesTileHtml(key, item)).join('')}</div>`,
+                !!cardSearchTerm));
+        });
+        const untagged = sortByOrder(topicSeries.filter(({ item }) => !Array.isArray(item.topics) || !item.topics.length));
+        if (untagged.length) {
+            sections.push(renderTopicSection('other', '📦', '其他', `${untagged.length} 個系列`,
+                `<div class="menu-grid">${untagged.map(({ key, item }) => getSeriesTileHtml(key, item)).join('')}</div>`, !!cardSearchTerm));
+        }
+        if (cardSearchTerm && guideSeries.length) {
+            sections.push(renderTopicSection('site_guide', '🧭', '網站使用說明', `${guideSeries.length} 個系列`,
+                `<div class="menu-grid">${guideSeries.map(({ key, item }) => getSeriesTileHtml(key, item)).join('')}</div>`, true));
+        }
+        sectionRoot.innerHTML = sections.join('') || '<div class="search-empty">找不到符合的圖卡，請換個關鍵字試試。</div>';
+
+        const guideSection = document.getElementById('site-guide-section');
+        guideSection.hidden = !!cardSearchTerm || !guideSeries.length;
+        document.getElementById('site-guide-grid').innerHTML = guideSeries.map(({ key, item }) => getSeriesTileHtml(key, item)).join('');
+
+        const matchedCount = visibleSeries.length;
+        document.getElementById('topic-filter-section').hidden = !!cardSearchTerm;
+        document.getElementById('result-count').textContent = cardSearchTerm ? `找到 ${matchedCount} 個系列（同一系列可能出現在多個主題）` : '';
+        document.getElementById('result-count').hidden = !cardSearchTerm;
+        document.getElementById('clear-filters').hidden = !cardSearchTerm;
+        document.getElementById('results-toolbar').hidden = !cardSearchTerm;
 
         let visibleFavCount = 0;
         const topicHubFavorites = {
@@ -1177,11 +1193,16 @@ body.public-page .site-footer { font-size: .95rem; }
                     </div>`;
             }
         });
-        document.getElementById('fav-section').style.display = visibleFavCount > 0 ? 'block' : 'none';
-        document.getElementById('fav-count').textContent = `（${visibleFavCount} 張）`;
+        document.getElementById('fav-section').hidden = visibleFavCount === 0 || !!cardSearchTerm;
+        document.getElementById('fav-count').textContent = `${visibleFavCount} 項 · 長按可拖曳排序`;
         initFavoriteSorting();
-        focusRelatedNavigation();
-        tryRestoreScroll();
+        if (pendingScrollRestore !== null) {
+            tryRestoreScroll();
+        } else if (pendingSectionFocus) {
+            const target = pendingSectionFocus;
+            pendingSectionFocus = null;
+            requestAnimationFrame(() => openAndScrollToSection(target, false));
+        }
     }
 
     function openViewer(type, startIndex = 0) {
@@ -1472,12 +1493,26 @@ function updateContent() {
         setupPageHeader();
         readReturnStateOnLoad();
         applyPublicFiltersFromUrl();
+        if (pendingScrollRestore === null && activePublicTopic !== 'all' && !cardSearchTerm) {
+            pendingSectionFocus = activePublicTopic;
+        }
         document.getElementById('card-search').addEventListener('input', function(event) {
             updateCardSearch(event.target.value);
         });
         document.getElementById('topic-filter-list').addEventListener('click', function(event) {
             const button = event.target.closest('.topic-filter-btn');
             if (button) selectPublicTopic(button.dataset.topic);
+        });
+        const sectionRoot = document.getElementById('category-sections');
+        sectionRoot.addEventListener('toggle', function(event) {
+            const section = event.target.closest && event.target.closest('details.topic-section');
+            if (!section || cardSearchTerm) return;
+            if (section.open) openTopicSections.add(section.dataset.topic);
+            else openTopicSections.delete(section.dataset.topic);
+        }, true);
+        sectionRoot.addEventListener('click', function(event) {
+            const recent = event.target.closest('.recent-item');
+            if (recent) openFeaturedTopic(recent.dataset.series, parseInt(recent.dataset.step, 10) || 0);
         });
         document.addEventListener('click', function(event) {
             const link = event.target.closest('a');
