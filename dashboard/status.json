@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T16:07:11+08:00",
-  "baseline": "d45d0a34abd4119d9e933a822713150a61d2353b",
-  "scope": "網站來源快照；版本 d45d0a34",
+  "generatedAt": "2026-11-30T18:57:46+08:00",
+  "baseline": "580b525002a60afb95a2ef56a848b7c71047995b",
+  "scope": "網站來源快照；版本 580b5250",
   "counts": {
     "cards": 512,
     "series": 108,
@@ -3525,7 +3525,7 @@
   },
   "sync": {
     "pages": 516,
-    "fields": 1010,
+    "fields": 1008,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4278,7 +4278,6 @@
       {
         "page": "antiphen",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5485,7 +5484,6 @@
       {
         "page": "ibuprofen_sol",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
