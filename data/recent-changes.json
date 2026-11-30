@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-132",
+    "completed_at": "2026-11-30",
+    "request_type": "系列追加圖卡",
+    "series_id": "constipation_medicines",
+    "series_title": "排便不順，可以怎麼做？",
+    "card_count": 1,
+    "first_page_id": "forlax_macrogol",
+    "first_step_index": 5,
+    "first_image": "img/forlax_macrogol.webp"
+  },
+  {
     "request_id": "CR-2026-121",
     "completed_at": "2026-11-24",
     "request_type": "新增系列",

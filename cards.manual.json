@@ -3917,7 +3917,19 @@
       "乳果糖",
       "洋車前子",
       "四大類瀉劑",
-      "便祕藥吃多久"
+      "便祕藥吃多久",
+      "腹樂疏",
+      "腹樂輕",
+      "Forlax",
+      "Forlax 10g",
+      "聚乙二醇 4000",
+      "Macrogol 4000",
+      "PEG 4000 便秘",
+      "腹樂疏 怎麼吃",
+      "腹樂輕 怎麼泡",
+      "腹樂疏 腹樂輕 差別",
+      "便秘藥 孕婦",
+      "兒童便秘藥"
     ],
     "steps": [
       "img/constipation_types.webp",
@@ -3925,6 +3937,7 @@
       "img/laxative_saline.webp",
       "img/laxative_bulk.webp",
       "img/laxative_osmotic.webp",
+      "img/forlax_macrogol.webp",
       "img/laxative_duration.webp",
       "img/laxative_comparison.webp"
     ],
@@ -3934,6 +3947,7 @@
       "constipation_medicines-2",
       "constipation_medicines-3",
       "constipation_medicines-4",
+      "constipation_medicines-forlax_macrogol",
       "constipation_medicines-5",
       "constipation_medicines-6"
     ],

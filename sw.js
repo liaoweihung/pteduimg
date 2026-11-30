@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-v1b92ecceb575d2d358167fe5';
+const CACHE_NAME = 'pwa-cache-vc898ccceda188b6f524879f4';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -314,6 +314,7 @@ const urlsToCache = [
   "./img/flu_oseltamivir_01.webp",
   "./img/flu_oseltamivir_02.webp",
   "./img/flu_oseltamivir_03.webp",
+  "./img/forlax_macrogol.webp",
   "./img/fungal_nail.webp",
   "./img/girlBMI.webp",
   "./img/girl_height2.webp",
@@ -986,6 +987,7 @@ const urlsToCache = [
   "./cards/laxative_saline.html",
   "./cards/laxative_bulk.html",
   "./cards/laxative_osmotic.html",
+  "./cards/forlax_macrogol.html",
   "./cards/laxative_duration.html",
   "./cards/laxative_comparison.html",
   "./cards/diarrhea_care_1.html",
