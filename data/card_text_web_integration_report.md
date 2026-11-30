@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：394
+- 成功加入文字頁數：404
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -399,3 +399,13 @@
 | pediatric_cold_syrup | 舒鼻適複方糖漿（Spiz Syrup）｜功效、兒童劑量、副作用與注意事項 | https://liaoweihung.github.io/pteduimg/cards/spiz_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_gi_syrup | 痢克停液怎麼喝？Loperamide 兒童仿單劑量、禁忌與注意事項 | https://liaoweihung.github.io/pteduimg/cards/lecotin_solution.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | forlax_macrogol | 腹樂疏 & 腹樂輕怎麼吃？Forlax 便秘藥使用指南 | https://liaoweihung.github.io/pteduimg/cards/forlax_macrogol.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| smoking_cessation_meds | 戒菸藥品四大類怎麼選？ | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| smoking_cessation_meds | 尼古丁口香糖：選對劑量、嚼對方法 | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| smoking_cessation_meds | 尼古丁口香糖：減量停藥與安全警語 | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| smoking_cessation_meds | 尼古丁口腔噴霧：正確使用 4 步驟 | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| smoking_cessation_meds | 尼古丁口腔噴霧：上限、減量與警語 | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_05.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| smoking_cessation_meds | 尼古丁貼片：16 小時和 24 小時怎麼挑？ | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_06.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| smoking_cessation_meds | 尼古丁貼片：正確貼法與安全提醒 | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_07.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| smoking_cessation_meds | 口服戒菸藥 Varenicline 用法與警語 | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_08.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| smoking_cessation_meds | 口服戒菸藥 Bupropion SR 用法與禁忌 | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_09.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| smoking_cessation_meds | 戒菸用藥常見迷思與免費補助資源 | https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_10.html | 是 | 是 | 是 | 是 | 是 | 無 |

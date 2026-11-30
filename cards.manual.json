@@ -4531,6 +4531,9 @@
       "img/drug_weight_gain_3.webp",
       "img/drug_weight_gain_4.webp",
       "img/drug_weight_gain_5.webp"
+    ],
+    "related_series": [
+      "smoking_cessation_meds"
     ]
   },
   "diaper_rash": {
@@ -4799,6 +4802,52 @@
       "img/flu_oseltamivir_01.webp",
       "img/flu_oseltamivir_02.webp",
       "img/flu_oseltamivir_03.webp"
+    ]
+  },
+  "smoking_cessation_meds": {
+    "title": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥",
+    "category": "public_education",
+    "topics": [
+      "chronic_conditions",
+      "travel_medication"
+    ],
+    "order": 10.3,
+    "hidden": false,
+    "icon": "🚭",
+    "tags": [
+      "戒菸",
+      "戒菸藥",
+      "戒菸藥品",
+      "戒菸輔助",
+      "尼古丁替代療法",
+      "尼古丁口香糖",
+      "尼古丁咀嚼錠",
+      "尼古丁口腔噴霧",
+      "尼古丁貼片",
+      "戒菸貼片",
+      "尼古清",
+      "克菸",
+      "Varenicline",
+      "Bupropion",
+      "戒菸門診",
+      "戒菸補助",
+      "戒菸專線"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "drug_weight_gain"
+    ],
+    "steps": [
+      "img/smoking_cessation_meds_01.webp",
+      "img/smoking_cessation_meds_02.webp",
+      "img/smoking_cessation_meds_03.webp",
+      "img/smoking_cessation_meds_04.webp",
+      "img/smoking_cessation_meds_05.webp",
+      "img/smoking_cessation_meds_06.webp",
+      "img/smoking_cessation_meds_07.webp",
+      "img/smoking_cessation_meds_08.webp",
+      "img/smoking_cessation_meds_09.webp",
+      "img/smoking_cessation_meds_10.webp"
     ]
   }
 }

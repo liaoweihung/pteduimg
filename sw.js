@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-v0073068fc25a22a1e2978364';
+const CACHE_NAME = 'pwa-cache-v71a862ce18430fb4a24c752f';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -508,6 +508,16 @@ const urlsToCache = [
   "./img/smecta_1.webp",
   "./img/smecta_2.webp",
   "./img/smecta_3.webp",
+  "./img/smoking_cessation_meds_01.webp",
+  "./img/smoking_cessation_meds_02.webp",
+  "./img/smoking_cessation_meds_03.webp",
+  "./img/smoking_cessation_meds_04.webp",
+  "./img/smoking_cessation_meds_05.webp",
+  "./img/smoking_cessation_meds_06.webp",
+  "./img/smoking_cessation_meds_07.webp",
+  "./img/smoking_cessation_meds_08.webp",
+  "./img/smoking_cessation_meds_09.webp",
+  "./img/smoking_cessation_meds_10.webp",
   "./img/sore_throat_causes.webp",
   "./img/sore_throat_otc_choice.webp",
   "./img/sore_throat_red_flags.webp",
@@ -1071,6 +1081,16 @@ const urlsToCache = [
   "./cards/flu_oseltamivir_01.html",
   "./cards/flu_oseltamivir_02.html",
   "./cards/flu_oseltamivir_03.html",
+  "./cards/smoking_cessation_meds_01.html",
+  "./cards/smoking_cessation_meds_02.html",
+  "./cards/smoking_cessation_meds_03.html",
+  "./cards/smoking_cessation_meds_04.html",
+  "./cards/smoking_cessation_meds_05.html",
+  "./cards/smoking_cessation_meds_06.html",
+  "./cards/smoking_cessation_meds_07.html",
+  "./cards/smoking_cessation_meds_08.html",
+  "./cards/smoking_cessation_meds_09.html",
+  "./cards/smoking_cessation_meds_10.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",

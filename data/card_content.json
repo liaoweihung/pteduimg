@@ -16822,10 +16822,14 @@
       {
         "title": "吃藥會讓我變胖嗎？情緒、精神與神經用藥",
         "url": "../cards/drug_weight_gain_1.html"
+      },
+      {
+        "title": "戒菸藥品四大類怎麼選？",
+        "url": "../cards/smoking_cessation_meds_01.html"
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "revisionCredit": "依藥師確認文字稿（v7）整理網頁文字"
   },
   {
@@ -22386,5 +22390,737 @@
     ],
     "matchConfidence": "high",
     "needsMedicalReview": false
+  },
+  {
+    "cardId": "smoking_cessation_meds",
+    "image": "img/smoking_cessation_meds_01.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_01.html",
+    "title": "戒菸藥品四大類怎麼選？",
+    "seoTitle": "戒菸藥品有哪些？貼片、口香糖、噴霧與口服戒菸藥怎麼選｜藥師整理",
+    "metaDescription": "戒菸藥分兩大類：含尼古丁的藥局指示藥（貼片、口香糖、口腔噴霧），以及不含尼古丁、須醫師處方的口服藥（Varenicline、Bupropion SR）。藥師整理各自適合誰、怎麼挑。",
+    "summary": "戒菸藥品先分兩類：含尼古丁的「尼古丁替代療法」是藥局指示藥，不用處方但要諮詢藥師；不含尼古丁的口服戒菸藥（Varenicline、Bupropion SR）要由醫師處方。選哪一種，看每天菸量、作息、慢性病史與過敏史。",
+    "sections": [
+      {
+        "heading": "尼古丁替代療法（藥局指示藥）",
+        "text": "免處方，但須諮詢藥師。戒菸貼片屬長效穩定型，每天貼 1 片、穩定釋放整天尼古丁，適合規律抽菸者；口香糖／咀嚼錠屬中短效彈性型，想抽時嚼 1 顆，適合習慣嘴巴咬東西、想控制菸癮者；口腔噴霧屬速效急救型，經口腔黏膜快速吸收，適合突發強烈菸癮。"
+      },
+      {
+        "heading": "口服戒菸藥（不含尼古丁，須醫師處方）",
+        "text": "Varenicline 卡住尼古丁受體，減輕菸癮並降低抽菸快感；Bupropion SR 調節腦部神經傳導物質，舒緩戒斷時的焦躁與低落。"
+      },
+      {
+        "heading": "怎麼選、誰要先問",
+        "text": "依每天菸量、作息、慢性病史與過敏史挑選。未滿 18 歲、懷孕哺乳或有心血管疾病者，使用前務必先問醫師或藥師。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "戒菸藥有哪幾種？",
+        "answer": "常見有四大類：尼古丁貼片、尼古丁口香糖（咀嚼錠）、尼古丁口腔噴霧，以及不含尼古丁的口服處方藥（Varenicline、Bupropion SR）。前三種是藥局指示藥，口服藥要醫師處方。"
+      },
+      {
+        "question": "戒菸藥要看醫師才買得到嗎？",
+        "answer": "尼古丁貼片、口香糖、口腔噴霧不需處方，可在藥局諮詢藥師後購買；口服戒菸藥須由醫師處方。"
+      },
+      {
+        "question": "哪些人用戒菸藥前要先問醫師？",
+        "answer": "未滿 18 歲、懷孕或哺乳、有心血管疾病的人，使用前務必先問醫師或藥師。"
+      }
+    ],
+    "keywords": "戒菸藥、戒菸藥品有哪些、戒菸藥怎麼選、尼古丁替代療法、戒菸貼片、尼古丁口香糖、尼古丁口腔噴霧、口服戒菸藥、Varenicline、Bupropion、戒菸藥要處方嗎",
+    "altText": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥衛教圖卡第 1 張：尼古丁貼片、口香糖、口腔噴霧與兩種口服戒菸藥的比較",
+    "updatedAt": "2026-11-30",
+    "sourceCheckedAt": "2026-11-30",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
+    "references": [
+      {
+        "title": "衛生福利部食品藥物管理署 藥品仿單查詢平台",
+        "url": "https://mcp.fda.gov.tw/"
+      },
+      {
+        "title": "衛生福利部國民健康署",
+        "url": "https://www.hpa.gov.tw/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "戒菸後會變胖嗎？戒菸藥會讓人變胖嗎？",
+        "url": "../cards/drug_weight_gain_5.html"
+      },
+      {
+        "title": "戒菸用藥常見迷思與免費補助資源",
+        "url": "../cards/smoking_cessation_meds_10.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "smoking_cessation_meds",
+    "image": "img/smoking_cessation_meds_02.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_02.html",
+    "title": "尼古丁口香糖：選對劑量、嚼對方法",
+    "seoTitle": "尼古丁口香糖怎麼嚼？2 mg 與 4 mg 怎麼選、嚼停含正確方法",
+    "metaDescription": "尼古丁口香糖不是一般口香糖。以尼古清薄荷咀嚼錠為例：每天少於 20 支用 2 mg；20 支以上或 2 mg 戒菸未成功請藥師評估 4 mg。慢慢嚼、停著含、變淡再嚼，每天最多 24 片。",
+    "summary": "以尼古清薄荷咀嚼錠為例：每天抽菸少於 20 支用 2 mg；20 支以上，或曾用 2 mg 戒菸未成功，請藥師評估是否用 4 mg。正確用法是「慢慢嚼、停著含、變淡再嚼」，一次 1 片、一般每天 8～12 片，最多 24 片。",
+    "sections": [
+      {
+        "heading": "2 mg 還是 4 mg？",
+        "text": "每天抽菸少於 20 支用 2 mg；每天 20 支以上，或曾用 2 mg 戒菸未成功，請藥師評估。"
+      },
+      {
+        "heading": "正確嚼法 3 步驟",
+        "text": "① 慢慢嚼 10～15 下，味道變濃就停；② 停著含，放在臉頰與牙齦之間約 1～2 分鐘，讓口腔黏膜吸收；③ 味道變淡再嚼，反覆嚼與含，共約 30～60 分鐘。用完包好丟棄，勿吞服。"
+      },
+      {
+        "heading": "用量與注意事項",
+        "text": "一次 1 片，一般每天 8～12 片，最多 24 片。使用前 15 分鐘避免咖啡、汽水或果汁；咀嚼時勿飲食，使用時勿抽菸。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "尼古丁口香糖可以像一般口香糖一直嚼嗎？",
+        "answer": "不行。要慢慢嚼到味道變濃就停，放在臉頰與牙齦之間含 1～2 分鐘，味道變淡再嚼，讓口腔黏膜吸收。"
+      },
+      {
+        "question": "尼古丁口香糖一天最多幾片？",
+        "answer": "一次 1 片，一般每天 8～12 片，最多 24 片。"
+      },
+      {
+        "question": "嚼尼古丁口香糖前可以喝咖啡嗎？",
+        "answer": "使用前 15 分鐘避免咖啡、汽水或果汁，咀嚼時也不要吃東西或喝飲料。"
+      }
+    ],
+    "keywords": "尼古丁口香糖、尼古丁咀嚼錠、尼古清咀嚼錠、尼古丁口香糖怎麼嚼、尼古丁口香糖 2mg 4mg、尼古丁口香糖一天幾片、嚼停含",
+    "altText": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥衛教圖卡第 2 張：尼古丁口香糖 2 mg 與 4 mg 選擇、慢慢嚼停著含的 3 步驟與每日用量",
+    "updatedAt": "2026-11-30",
+    "sourceCheckedAt": "2026-11-30",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
+    "references": [
+      {
+        "title": "食藥署仿單：尼古清薄荷咀嚼錠 2 毫克（衛署藥輸字第024740號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024740%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：尼古清薄荷咀嚼錠 4 毫克（衛署藥輸字第024741號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024741%E8%99%9F"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "尼古丁口香糖：減量停藥與安全警語",
+        "url": "../cards/smoking_cessation_meds_03.html"
+      },
+      {
+        "title": "戒菸藥品四大類怎麼選？",
+        "url": "../cards/smoking_cessation_meds_01.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "smoking_cessation_meds",
+    "image": "img/smoking_cessation_meds_03.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_03.html",
+    "title": "尼古丁口香糖：減量停藥與安全警語",
+    "seoTitle": "尼古丁口香糖打嗝、下顎痛怎麼辦？減量停藥方法與安全警語",
+    "metaDescription": "嚼尼古丁口香糖打嗝、胃不適，多是嚼太快；下顎痠痛可左右輪流含。菸癮穩定後逐漸減少片數，用約 3 個月仍未戒菸請醫師或藥師評估。假牙、孕哺、心血管疾病者先詢問。",
+    "summary": "嚼尼古丁口香糖打嗝、胃不適或噁心，先放慢速度、嚼幾下就含在臉頰內側；口腔微辣或下顎疼痛可放慢嚼、左右輪流含。菸癮穩定後逐漸減少每日片數；使用約 3 個月仍未戒菸，請醫師或藥師評估後續療程。",
+    "sections": [
+      {
+        "heading": "常見不適",
+        "text": "打嗝、胃不適或噁心：放慢速度，嚼幾下就含在臉頰內側。口腔微辣或下顎疼痛：放慢嚼、左右臉頰輪流含；持續不適請問藥師。"
+      },
+      {
+        "heading": "如何減量停藥",
+        "text": "菸癮穩定後，逐漸減少每日使用片數。使用約 3 個月仍未戒菸，請向醫師或藥師評估後續療程。"
+      },
+      {
+        "heading": "這些情況先詢問",
+        "text": "戴假牙或有牙齒修復者，咀嚼錠可能黏附，請問藥師是否換劑型。未滿 18 歲、懷孕、哺乳、近期心血管疾病、糖尿病或胃潰瘍者，使用前先問醫師。"
+      },
+      {
+        "heading": "安全警語",
+        "text": "存放於 25°C 以下，遠離兒童，用完包好丟棄。孩童誤食，或出現胸痛、心悸、臉唇喉腫、劇烈嘔吐冒冷汗，立即就醫。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "嚼尼古丁口香糖會打嗝、胃不舒服怎麼辦？",
+        "answer": "通常是嚼太快。放慢速度，嚼幾下就停下來含在臉頰內側。"
+      },
+      {
+        "question": "尼古丁口香糖要用多久？",
+        "answer": "菸癮穩定後逐漸減少每天的片數。使用約 3 個月仍未戒菸，請醫師或藥師評估後續療程。"
+      },
+      {
+        "question": "戴假牙可以用尼古丁口香糖嗎？",
+        "answer": "咀嚼錠可能黏在假牙或牙齒修復物上，請先問藥師是否改用其他劑型。"
+      }
+    ],
+    "keywords": "尼古丁口香糖副作用、尼古丁口香糖打嗝、尼古丁口香糖下顎痛、尼古丁口香糖要用多久、尼古丁口香糖假牙、尼古丁口香糖停藥",
+    "altText": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥衛教圖卡第 3 張：尼古丁口香糖常見不適處理、逐步減量、需先詢問的族群與安全警語",
+    "updatedAt": "2026-11-30",
+    "sourceCheckedAt": "2026-11-30",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
+    "references": [
+      {
+        "title": "食藥署仿單：尼古清薄荷咀嚼錠 2 毫克（衛署藥輸字第024740號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024740%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：尼古清薄荷咀嚼錠 4 毫克（衛署藥輸字第024741號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024741%E8%99%9F"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "尼古丁口香糖：選對劑量、嚼對方法",
+        "url": "../cards/smoking_cessation_meds_02.html"
+      },
+      {
+        "title": "戒菸後會變胖嗎？戒菸藥會讓人變胖嗎？",
+        "url": "../cards/drug_weight_gain_5.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "smoking_cessation_meds",
+    "image": "img/smoking_cessation_meds_04.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_04.html",
+    "title": "尼古丁口腔噴霧：正確使用 4 步驟",
+    "seoTitle": "尼古丁口腔噴霧怎麼噴？解鎖、預噴、噴灑、上鎖 4 步驟｜尼古清戒菸噴霧",
+    "metaDescription": "以尼古清戒菸噴霧為例：解鎖噴嘴、初次使用或停用滿 2 天先對空預噴 3 下、朝口腔兩側黏膜或舌下噴 1 下（不吸氣、數秒內不吞嚥）、用後上鎖。使用前 15 分鐘避開咖啡、汽水、果汁。",
+    "summary": "以尼古清戒菸噴霧為例，正確用法 4 步驟：解鎖噴嘴 → 初次使用或停用滿 2 天先對空預噴 3 下 → 噴嘴靠近嘴邊，朝口腔兩側黏膜或舌下噴 1 下，噴時不吸氣、噴後數秒內不吞嚥 → 用後上鎖。使用時勿飲食，使用前 15 分鐘避開酸性飲料。",
+    "sections": [
+      {
+        "heading": "1. 解鎖噴嘴",
+        "text": "拇指向下滑動側邊按鈕，輕按向內，再把噴口向上推。"
+      },
+      {
+        "heading": "2. 對空預噴",
+        "text": "初次使用或停用滿 2 天，遠離人與寵物，對空按壓 3 下直到噴出細霧。"
+      },
+      {
+        "heading": "3. 正確噴灑",
+        "text": "噴嘴靠近嘴邊，朝口腔兩側黏膜或舌下噴 1 下，避開嘴唇與喉嚨。噴時不要吸氣，噴後數秒內不要吞嚥。"
+      },
+      {
+        "heading": "4. 用後上鎖",
+        "text": "向下滑動按鈕，壓回噴嘴鎖好，防止兒童誤按。"
+      },
+      {
+        "heading": "使用提醒",
+        "text": "使用時勿飲食；使用前 15 分鐘避開咖啡、汽水、果汁等酸性飲料。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "尼古丁口腔噴霧要噴哪裡？",
+        "answer": "噴嘴靠近嘴邊，朝口腔兩側黏膜或舌下噴 1 下，避開嘴唇與喉嚨。"
+      },
+      {
+        "question": "噴尼古丁噴霧會嗆、會打嗝怎麼辦？",
+        "answer": "噴的時候不要吸氣，噴完數秒內不要吞嚥，讓口腔黏膜吸收。"
+      },
+      {
+        "question": "尼古丁噴霧什麼時候要先預噴？",
+        "answer": "初次使用或停用滿 2 天時，遠離人與寵物，對空按壓 3 下直到噴出細霧。"
+      }
+    ],
+    "keywords": "尼古丁口腔噴霧、尼古丁噴霧怎麼用、尼古清戒菸噴霧、戒菸噴霧、尼古丁噴霧預噴、尼古丁噴霧噴哪裡",
+    "altText": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥衛教圖卡第 4 張：尼古丁口腔噴霧解鎖、對空預噴、正確噴灑與用後上鎖 4 步驟",
+    "updatedAt": "2026-11-30",
+    "sourceCheckedAt": "2026-11-30",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
+    "references": [
+      {
+        "title": "食藥署仿單：尼古清戒菸噴霧（衛部藥輸字第027835號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC027835%E8%99%9F"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "尼古丁口腔噴霧：上限、減量與警語",
+        "url": "../cards/smoking_cessation_meds_05.html"
+      },
+      {
+        "title": "戒菸藥品四大類怎麼選？",
+        "url": "../cards/smoking_cessation_meds_01.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "smoking_cessation_meds",
+    "image": "img/smoking_cessation_meds_05.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_05.html",
+    "title": "尼古丁口腔噴霧：上限、減量與警語",
+    "seoTitle": "尼古丁口腔噴霧一天最多噴幾下？2／4／64 上限與 12 週減量",
+    "metaDescription": "尼古丁口腔噴霧每噴 1 mg：單次最多 2 噴、每小時最多 4 噴、每日最多 64 噴。12 週分三階段減量，減至每日 2～4 噴即可停用，總療程不超過 6 個月。兒童誤用可致命。",
+    "summary": "尼古丁口腔噴霧每噴 1 mg，想抽時先噴 1 下，數分鐘後仍想抽再補第 2 下。上限是單次 2 噴、每小時 4 噴、每日 64 噴。12 週分三階段減量，減至每日 2～4 噴即可停用，總療程不超過 6 個月。",
+    "sections": [
+      {
+        "heading": "三大劑量紅線（每噴 1 mg）",
+        "text": "想抽時先噴 1 下；數分鐘後仍想抽再補第 2 下。單次最多 2 噴、每小時最多 4 噴、每日最多 64 噴。"
+      },
+      {
+        "heading": "12 週三階段減量停藥",
+        "text": "第 1～6 週（替代期）依原本每日菸量等量替代使用；第 7～9 週（減半期）逐步減量，第 9 週結束時減為原本的一半；第 10～12 週（收尾期）減至每日 2～4 噴即可停用（總療程不超過 6 個月）。"
+      },
+      {
+        "heading": "常見副作用與安全警語",
+        "text": "打嗝、喉嚨微辣、頭痛、噁心初期常見，減少噴後立刻吞嚥可改善打嗝與胃不適。禁用族群：未滿 18 歲、從未吸菸者、對成分過敏者。心血管疾病與孕婦須經醫師評估；哺乳期間建議避免，若經醫師建議使用，哺乳前 2 小時內勿用。"
+      },
+      {
+        "heading": "兒童誤用可致命",
+        "text": "用完務必鎖好，放 25°C 以下兒童拿不到處；若臉唇喉腫、胸痛心悸或過量症狀，立即停藥就醫。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "尼古丁口腔噴霧一天最多可以噴幾下？",
+        "answer": "單次最多 2 噴、每小時最多 4 噴、每日最多 64 噴（每噴 1 mg）。"
+      },
+      {
+        "question": "尼古丁噴霧要用多久？怎麼停？",
+        "answer": "分 12 週三階段減量：前 6 週等量替代、第 7～9 週減為一半、第 10～12 週減至每日 2～4 噴即可停用，總療程不超過 6 個月。"
+      },
+      {
+        "question": "哺乳可以用尼古丁噴霧嗎？",
+        "answer": "哺乳期間建議避免；若經醫師建議使用，哺乳前 2 小時內不要使用。"
+      }
+    ],
+    "keywords": "尼古丁噴霧上限、尼古丁噴霧一天幾下、尼古丁噴霧減量、尼古丁噴霧副作用、尼古丁噴霧哺乳、戒菸噴霧停藥",
+    "altText": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥衛教圖卡第 5 張：尼古丁口腔噴霧單次 2 噴、每小時 4 噴、每日 64 噴上限，12 週三階段減量與安全警語",
+    "updatedAt": "2026-11-30",
+    "sourceCheckedAt": "2026-11-30",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
+    "references": [
+      {
+        "title": "食藥署仿單：尼古清戒菸噴霧（衛部藥輸字第027835號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC027835%E8%99%9F"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "尼古丁口腔噴霧：正確使用 4 步驟",
+        "url": "../cards/smoking_cessation_meds_04.html"
+      },
+      {
+        "title": "戒菸用藥常見迷思與免費補助資源",
+        "url": "../cards/smoking_cessation_meds_10.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "smoking_cessation_meds",
+    "image": "img/smoking_cessation_meds_06.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_06.html",
+    "title": "尼古丁貼片：16 小時和 24 小時怎麼挑？",
+    "seoTitle": "戒菸貼片 16 小時和 24 小時差在哪？尼古清、克菸依菸量選劑量",
+    "metaDescription": "16 小時型（尼古清）早上貼、睡前撕；24 小時型（克菸）每 24 小時換貼。依每日菸量選起始劑量，12 週逐步降階。貼片號數和毫克不能直接換算，使用時勿抽菸。",
+    "summary": "以準備立即戒菸的成人為例：16 小時型（尼古清）早上貼、睡前撕除；24 小時型（克菸）每天 1 片、每 24 小時換貼。依每日吸菸支數選起始劑量，12 週內逐步降階。貼片號數和毫克不能直接換算；使用時勿抽菸。",
+    "sections": [
+      {
+        "heading": "16 小時型（尼古清）",
+        "text": "早上貼，睡前撕除，每天 1 片。每日吸菸 15 支以上：第 1～8 週 25 mg → 第 9～10 週 15 mg → 第 11～12 週 10 mg。每日吸菸少於 15 支：第 1～8 週 15 mg → 第 9～12 週 10 mg。"
+      },
+      {
+        "heading": "24 小時型（克菸）",
+        "text": "每天 1 片，每 24 小時換貼。每日吸菸 20 支以上：第 1～4 週 30 號 → 第 5～8 週 20 號 → 第 9～12 週 10 號。每日吸菸少於 20 支：可從 20 號開始，由醫師或藥師評估降到 10 號的時機。"
+      },
+      {
+        "heading": "提醒",
+        "text": "貼片號數和毫克不能直接換算。使用時勿抽菸；若失眠或多夢，請與醫師或藥師討論。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "戒菸貼片 16 小時和 24 小時差在哪？",
+        "answer": "16 小時型早上貼、睡前撕除；24 小時型每天 1 片、貼滿 24 小時再換新的。"
+      },
+      {
+        "question": "克菸貼片的「30 號」是 30 毫克嗎？",
+        "answer": "不是。貼片號數和毫克不能直接換算，請依包裝與藥師說明使用。"
+      },
+      {
+        "question": "貼戒菸貼片睡不好、多夢怎麼辦？",
+        "answer": "請與醫師或藥師討論調整方式。"
+      }
+    ],
+    "keywords": "戒菸貼片、尼古丁貼片、16 小時貼片、24 小時貼片、尼古清貼片、克菸貼片、戒菸貼片劑量、戒菸貼片怎麼選、戒菸貼片多夢",
+    "altText": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥衛教圖卡第 6 張：16 小時型與 24 小時型尼古丁貼片依每日菸量的 12 週減量表",
+    "updatedAt": "2026-11-30",
+    "sourceCheckedAt": "2026-11-30",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
+    "references": [
+      {
+        "title": "食藥署仿單：尼古清戒菸貼片 25 毫克（衛部藥輸字第028678號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028678%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：尼古清戒菸貼片 15 毫克（衛部藥輸字第028583號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028583%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：尼古清戒菸貼片 10 毫克（衛部藥輸字第028584號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028584%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：克菸貼片 30（衛署藥輸字第022090號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC022090%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：克菸貼片 20（衛署藥輸字第022089號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC022089%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：克菸貼片 10（衛署藥輸字第022088號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC022088%E8%99%9F"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "尼古丁貼片：正確貼法與安全提醒",
+        "url": "../cards/smoking_cessation_meds_07.html"
+      },
+      {
+        "title": "戒菸後會變胖嗎？戒菸藥會讓人變胖嗎？",
+        "url": "../cards/drug_weight_gain_5.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "smoking_cessation_meds",
+    "image": "img/smoking_cessation_meds_07.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_07.html",
+    "title": "尼古丁貼片：正確貼法與安全提醒",
+    "seoTitle": "戒菸貼片怎麼貼？貼法、按壓方式與不可剪裁等安全提醒",
+    "metaDescription": "選乾淨、乾燥、無毛、無傷口的皮膚，勿塗乳液；尼古清貼好後按壓四周，克菸用手掌輕壓 10～20 秒。貼好洗手、每天換部位。勿剪裁；疑似過量撕除貼片、用清水沖洗並就醫。",
+    "summary": "貼尼古丁貼片前，選乾淨、乾燥、無毛、無傷口的皮膚（例如上臂外側），不要塗乳液。尼古清貼好後按壓四周；克菸用手掌輕壓 10～20 秒。貼好後洗手、每天換部位。不可剪裁；疑似過量立即撕除、用清水沖洗皮膚（勿用肥皂）並就醫。",
+    "sections": [
+      {
+        "heading": "貼前準備",
+        "text": "選乾淨、乾燥、無毛、無傷口的皮膚，例如上臂外側，勿塗乳液。拆開外袋，撕護膜時避免碰黏面。"
+      },
+      {
+        "heading": "按壓方式看品項",
+        "text": "16 小時尼古清貼好後按壓四周，確認服貼；24 小時克菸用手掌輕壓 10～20 秒，確認邊緣密合。貼好後洗手，每天換部位。"
+      },
+      {
+        "heading": "安全提醒",
+        "text": "勿剪裁貼片。貼片含金屬層，做 MRI 前先告知醫事人員，依指示取下。用過的貼片黏面對折，妥善丟棄，遠離兒童和寵物。若疑似過量，立即撕除所有貼片，用清水沖洗皮膚，勿用肥皂，並立即就醫。"
+      },
+      {
+        "heading": "特殊族群",
+        "text": "未滿 18 歲勿自行使用；懷孕、哺乳或近期心血管疾病者，使用前請先問醫師。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "戒菸貼片可以剪一半用嗎？",
+        "answer": "不可以，勿剪裁貼片。"
+      },
+      {
+        "question": "貼戒菸貼片可以做 MRI 嗎？",
+        "answer": "做 MRI 前先告知醫事人員，依指示取下貼片。"
+      },
+      {
+        "question": "戒菸貼片貼哪裡？要換位置嗎？",
+        "answer": "貼在乾淨、乾燥、無毛、無傷口的皮膚，例如上臂外側，每天換部位。"
+      }
+    ],
+    "keywords": "戒菸貼片怎麼貼、尼古丁貼片貼哪裡、戒菸貼片剪一半、戒菸貼片 MRI、戒菸貼片過量、戒菸貼片丟棄",
+    "altText": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥衛教圖卡第 7 張：尼古丁貼片貼前準備、尼古清與克菸的按壓方式及安全提醒",
+    "updatedAt": "2026-11-30",
+    "sourceCheckedAt": "2026-11-30",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
+    "references": [
+      {
+        "title": "食藥署仿單：尼古清戒菸貼片 25 毫克（衛部藥輸字第028678號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028678%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：尼古清戒菸貼片 15 毫克（衛部藥輸字第028583號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028583%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：尼古清戒菸貼片 10 毫克（衛部藥輸字第028584號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028584%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：克菸貼片 30（衛署藥輸字第022090號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC022090%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：克菸貼片 20（衛署藥輸字第022089號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC022089%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：克菸貼片 10（衛署藥輸字第022088號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC022088%E8%99%9F"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "尼古丁貼片：16 小時和 24 小時怎麼挑？",
+        "url": "../cards/smoking_cessation_meds_06.html"
+      },
+      {
+        "title": "戒菸藥品四大類怎麼選？",
+        "url": "../cards/smoking_cessation_meds_01.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "smoking_cessation_meds",
+    "image": "img/smoking_cessation_meds_08.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_08.html",
+    "title": "口服戒菸藥 Varenicline 用法與警語",
+    "seoTitle": "Varenicline 戒菸藥怎麼吃？12 週劑量時程、減少噁心與安全警語",
+    "metaDescription": "Varenicline 不含尼古丁，須醫師處方。第 1～3 天 0.5 mg 每天 1 次、第 4～7 天每天 2 次、第 8 天起 1 mg 每天 2 次，通常服藥 1 週後停菸。飯後配一整杯開水減輕噁心。",
+    "summary": "Varenicline 是不含尼古丁的口服戒菸藥，須由醫師處方，作用於尼古丁受體，減輕菸癮、降低抽菸快感。標準療程 12 週，劑量從 0.5 mg 每天 1 次逐步增加到 1 mg 每天 2 次；通常服藥 1 週後開始停菸。飯後服藥、配一整杯開水，有助減輕噁心。",
+    "sections": [
+      {
+        "heading": "怎麼幫助戒菸？",
+        "text": "作用於尼古丁受體，減輕菸癮，也降低抽菸的快感。"
+      },
+      {
+        "heading": "漸進服藥時程（標準療程 12 週）",
+        "text": "第 1～3 天 0.5 mg，每天 1 次；第 4～7 天 0.5 mg，每天 2 次（早晚）；第 8 天起 1 mg，每天 2 次（早晚，每日上限 2 mg）。戒菸日通常在服藥 1 週後開始停菸，也可和醫師約定日期。"
+      },
+      {
+        "heading": "減少不適",
+        "text": "飯後服藥，配一整杯開水，有助減輕噁心。若有失眠或多夢，請與醫師討論服藥時間。"
+      },
+      {
+        "heading": "安全警語",
+        "text": "重度腎功能不全或洗腎者，由醫師調降劑量。服藥期間減少飲酒；確認耐受度前，小心駕駛或操作機械。留意情緒低落、躁動、異常行為或夢遊；若出現臉唇喉腫、嚴重皮疹、胸痛或自傷念頭，立即停藥就醫。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Varenicline 戒菸藥怎麼吃？",
+        "answer": "第 1～3 天 0.5 mg 每天 1 次，第 4～7 天 0.5 mg 每天 2 次，第 8 天起 1 mg 每天 2 次，標準療程 12 週。"
+      },
+      {
+        "question": "吃 Varenicline 會噁心怎麼辦？",
+        "answer": "飯後服藥，並配一整杯開水，有助減輕噁心。"
+      },
+      {
+        "question": "吃 Varenicline 什麼時候開始停菸？",
+        "answer": "通常在服藥 1 週後開始停菸，也可以和醫師約定停菸日期。"
+      }
+    ],
+    "keywords": "Varenicline、口服戒菸藥、戒菸藥處方、戒必適、Varenicline 怎麼吃、Varenicline 噁心、Varenicline 副作用、戒菸日",
+    "altText": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥衛教圖卡第 8 張：口服戒菸藥 Varenicline 12 週漸進服藥時程、減少噁心方法與安全警語",
+    "updatedAt": "2026-11-30",
+    "sourceCheckedAt": "2026-11-30",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
+    "references": [
+      {
+        "title": "食藥署仿單：戒必適膜衣錠 0.5 毫克（衛署藥輸字第024649號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024649%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：戒必適膜衣錠 1 毫克（衛署藥輸字第024648號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024648%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：戒衛清膜衣錠 0.5 毫克（衛部藥輸字第029009號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC029009%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：戒衛清膜衣錠 1 毫克（衛部藥輸字第029010號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC029010%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：快戒士膜衣錠 0.5 毫克（衛部藥製字第062414號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC062414%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：快戒士膜衣錠 1 毫克（衛部藥製字第062415號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC062415%E8%99%9F"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "戒必適 Champix",
+        "url": "../cards/Champix.html"
+      },
+      {
+        "title": "口服戒菸藥 Bupropion SR 用法與禁忌",
+        "url": "../cards/smoking_cessation_meds_09.html"
+      },
+      {
+        "title": "戒菸後會變胖嗎？戒菸藥會讓人變胖嗎？",
+        "url": "../cards/drug_weight_gain_5.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "smoking_cessation_meds",
+    "image": "img/smoking_cessation_meds_09.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_09.html",
+    "title": "口服戒菸藥 Bupropion SR 用法與禁忌",
+    "seoTitle": "Bupropion SR 戒菸藥怎麼吃？不可剝半、間隔 8 小時與禁用族群",
+    "metaDescription": "Bupropion SR 不含尼古丁，須醫師處方。第 1～3 天 150 mg 每天 1 次，第 4 天起每天 2 次、間隔至少 8 小時、避免睡前吃。整粒吞服，勿剝半磨粉；癲癇、暴食或厭食症病史者禁用。",
+    "summary": "Bupropion SR 是不含尼古丁的口服戒菸藥，須由醫師處方，作用於多巴胺與正腎上腺素系統，有助緩解戒斷症狀。第 1～3 天 150 mg 每天 1 次，第 4 天起每天 2 次，兩次至少間隔 8 小時、避免睡前吃，在開始用藥後第 2 週內選一天停菸。必須整粒吞服。",
+    "sections": [
+      {
+        "heading": "怎麼幫助戒菸？",
+        "text": "作用於多巴胺與正腎上腺素系統，有助緩解戒斷症狀。"
+      },
+      {
+        "heading": "服藥時程（療程 7～12 週）",
+        "text": "第 1～3 天 150 mg，每天 1 次（早上）；第 4 天起 150 mg，每天 2 次（早、傍晚），每日最多 300 mg。兩次至少間隔 8 小時，避免睡前吃。在開始用藥後第 2 週內選一天停菸。"
+      },
+      {
+        "heading": "重要用藥提醒",
+        "text": "整粒吞服，勿剝半、磨粉、壓碎或嚼碎，以免增加癲癇發作風險。忘記吃就跳過，下一次照原時間服用；單次最多 150 mg。"
+      },
+      {
+        "heading": "看診務必告知醫師",
+        "text": "癲癇病史、暴食症或厭食症病史、正在使用 MAOI 或停藥未滿 14 天、突然戒酒或停用鎮靜劑者，禁用。勿與其他含 Bupropion 的藥品併用。哺乳期間先由醫師評估。若出現抽搐、嚴重過敏皮疹或情緒劇變，立即停藥就醫。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bupropion SR 可以剝半吃嗎？",
+        "answer": "不可以。要整粒吞服，勿剝半、磨粉、壓碎或嚼碎，以免增加癲癇發作風險。"
+      },
+      {
+        "question": "Bupropion SR 第二顆什麼時候吃？",
+        "answer": "和第一顆至少間隔 8 小時，例如早上與傍晚，避免睡前吃。"
+      },
+      {
+        "question": "Bupropion SR 忘記吃怎麼辦？",
+        "answer": "忘記吃就跳過，下一次照原時間服用，單次最多 150 mg。"
+      }
+    ],
+    "keywords": "Bupropion、Bupropion SR、口服戒菸藥、必博寧、Bupropion 戒菸、Bupropion 剝半、Bupropion 忘記吃、Bupropion 禁忌、Bupropion 癲癇",
+    "altText": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥衛教圖卡第 9 張：口服戒菸藥 Bupropion SR 服藥時程、整粒吞服提醒與禁用族群",
+    "updatedAt": "2026-11-30",
+    "sourceCheckedAt": "2026-11-30",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
+    "references": [
+      {
+        "title": "食藥署仿單：必博寧持續性藥效錠 150 毫克（衛署藥製字第054977號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC054977%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：\"瑪科隆\"復維樂持續性藥效錠 150 毫克（衛署藥製字第055005號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC055005%E8%99%9F"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "口服戒菸藥 Varenicline 用法與警語",
+        "url": "../cards/smoking_cessation_meds_08.html"
+      },
+      {
+        "title": "戒菸後會變胖嗎？戒菸藥會讓人變胖嗎？",
+        "url": "../cards/drug_weight_gain_5.html"
+      },
+      {
+        "title": "吃藥會讓我變胖嗎？抗憂鬱藥、精神科用藥、神經痛藥要注意",
+        "url": "../cards/drug_weight_gain_1.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "smoking_cessation_meds",
+    "image": "img/smoking_cessation_meds_10.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_10.html",
+    "title": "戒菸用藥常見迷思與免費補助資源",
+    "seoTitle": "戒菸藥會上癮嗎？戒菸常見迷思、國健署戒菸補助與免費專線",
+    "metaDescription": "尼古丁貼片、口香糖依指示使用，風險遠低於持續抽菸。國健署補助年滿 18 歲健保對象，每年最多 2 個療程、每療程最多 8 週藥品，免收戒菸輔助用藥部分負擔。免費戒菸專線 0800-63-63-63。",
+    "summary": "用尼古丁貼片或口香糖依指示使用，風險遠低於持續抽菸；沒菸癮了也別自己提早停藥，請和醫師或藥師討論。國健署戒菸服務補助年滿 18 歲的健保對象，每年最多 2 個療程，免收戒菸輔助用藥部分負擔。免費戒菸專線 0800-63-63-63。",
+    "sections": [
+      {
+        "heading": "Q1：用尼古丁貼片或口香糖，會更上癮嗎？",
+        "text": "依指示使用，風險遠低於持續抽菸。菸癮穩定後，可和醫師或藥師討論減量。"
+      },
+      {
+        "heading": "Q2：沒菸癮了，可以提早停藥嗎？",
+        "text": "提早停藥可能復抽。請和醫師或藥師討論停藥時機。"
+      },
+      {
+        "heading": "Q3：貼片可以搭配口香糖或口服藥嗎？",
+        "text": "是否適合併用，由醫師或藥師依藥品與個人狀況評估。"
+      },
+      {
+        "heading": "台灣國健署戒菸服務補助",
+        "text": "年滿 18 歲的健保對象，尼古丁成癮度達 4 分，或每日平均吸菸達 10 支。每年最多補助 2 個療程，每療程最多 8 週藥品，免收戒菸輔助用藥部分負擔。可到合約戒菸門診或特約藥局諮詢。"
+      },
+      {
+        "heading": "免費戒菸專線",
+        "text": "0800-63-63-63，週一至週六 09:00–21:00。本頁更新於 2026 年 11 月，實際補助規定以國健署最新公告為準。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "用尼古丁貼片或口香糖會更上癮嗎？",
+        "answer": "依指示使用，風險遠低於持續抽菸。菸癮穩定後，可和醫師或藥師討論減量。"
+      },
+      {
+        "question": "戒菸補助誰可以申請？",
+        "answer": "年滿 18 歲的健保對象，尼古丁成癮度達 4 分，或每日平均吸菸達 10 支。實際規定以國健署最新公告為準。"
+      },
+      {
+        "question": "戒菸專線電話是多少？",
+        "answer": "免費戒菸專線 0800-63-63-63，服務時間週一至週六 09:00–21:00。"
+      },
+      {
+        "question": "戒菸貼片可以和口香糖一起用嗎？",
+        "answer": "是否適合併用，由醫師或藥師依藥品與個人狀況評估，不要自己合併使用。"
+      }
+    ],
+    "keywords": "戒菸藥會上癮嗎、戒菸補助、國健署戒菸補助、戒菸門診、戒菸專線、0800-63-63-63、戒菸藥提早停藥、戒菸貼片口香糖併用",
+    "altText": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥衛教圖卡第 10 張：戒菸用藥 3 個常見迷思、國健署戒菸服務補助與免費戒菸專線 0800-63-63-63",
+    "updatedAt": "2026-11-30",
+    "sourceCheckedAt": "2026-11-30",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
+    "references": [
+      {
+        "title": "衛生福利部國民健康署（查詢日期 2026-11-30）",
+        "url": "https://www.hpa.gov.tw/"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署 藥品仿單查詢平台",
+        "url": "https://mcp.fda.gov.tw/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "戒菸後會變胖嗎？戒菸藥會讓人變胖嗎？",
+        "url": "../cards/drug_weight_gain_5.html"
+      },
+      {
+        "title": "吃藥變胖怎麼辦？藥師整理 5 個生活調整",
+        "url": "../cards/drug_weight_gain_4.html"
+      },
+      {
+        "title": "戒菸藥品四大類怎麼選？",
+        "url": "../cards/smoking_cessation_meds_01.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
   }
 ]
