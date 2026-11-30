@@ -13243,6 +13243,10 @@
       {
         "title": "拉肚子何時要看醫生？成人腹瀉警訊",
         "url": "../cards/diarrhea_care_2.html"
+      },
+      {
+        "title": "兒童劑型：痢克停液（Loperamide 0.2 mg/mL）仿單劑量與禁忌",
+        "url": "../cards/lecotin_solution.html"
       }
     ]
   },
@@ -22122,6 +22126,97 @@
       {
         "title": "衛福部食藥署藥品仿單查詢平台：信東舒鼻適複方糖漿（衛署藥製字第042267號）",
         "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC042267%E8%99%9F"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "pediatric_gi_syrup",
+    "image": "img/lecotin_solution.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/lecotin_solution.html",
+    "title": "痢克停液怎麼喝？Loperamide 兒童仿單劑量、禁忌與注意事項",
+    "summary": "痢克停液（Lecotin Solution，主成分 Loperamide HCl 0.2 mg/mL）是醫師處方止瀉藥水，可減緩腸道蠕動、緩解急慢性腹瀉。台灣原廠仿單雖列有兒童劑量，但國際安全資料明確指出未滿 2 歲禁用，且不建議用於兒童感染性腹瀉。兒童須依醫師處方服用，不可自行計算給藥；高燒（超過 38.3°C）、血便或黏液便時不可使用，且補水與電解質始終比急著止瀉更重要。",
+    "sections": [
+      {
+        "heading": "痢克停液是什麼藥？和一般止瀉藥有什麼不同？",
+        "text": "痢克停液每毫升含 Loperamide HCl 0.2 mg，屬於醫師處方藥。它的作用機轉是直接抑制腸道肌肉蠕動，讓腸道排空變慢，減少排便體積、增加糞便稠度，藉此緩解急、慢性腹瀉。它只負責減緩症狀，沒有殺菌作用，也不能取代水分與電解質補充。"
+      },
+      {
+        "heading": "小朋友的仿單用量是多少？可以自己算體重來餵嗎？",
+        "text": "不可以自行計算給藥，兒童必須經醫師診斷並依處方藥袋服用。台灣原廠仿單（版本 CTRA-033 20150716）記載之兒童用量供核對參考：急性腹瀉初次劑量 0.08 mg/kg（換算 0.4 mL/kg），如再腹瀉加服 0.04 mg/kg（換算 0.2 mL/kg），仿單記載每天 2～3 次；慢性腹瀉每天 2 mg 分兩次服用（換算每次 5 mL，一天兩次），依症狀及醫囑調整。原廠仿單未另外列出兒童每日最高劑量，也未明寫初次劑量是否計入每天 2～3 次，切勿自行加量或推算。"
+      },
+      {
+        "heading": "為什麼台灣仿單有寫兒童劑量，卻標示「未滿 2 歲禁用」與「兒童感染性腹瀉不建議使用」？",
+        "text": "台灣這份 2015 年版原廠仿單僅寫「6 歲以下孩童應由醫師指示下才能使用」，未單獨將未滿 2 歲列為禁忌。但依據美國 FDA 仿單，Loperamide 明確列為未滿 2 歲禁忌（嬰幼兒使用可能引發嚴重中樞神經抑制、呼吸抑制或麻痺性腸阻塞），且兒童慢性腹瀉之安全與療效尚未確立；美國感染症醫學會（IDSA）2017 年感染性腹瀉指引亦不建議未滿 18 歲兒童使用腸道蠕動抑制劑。因此本頁在呈現台灣仿單劑量的同時，一併補充國際安全提醒。"
+      },
+      {
+        "heading": "哪些情況絕對不要喝痢克停液？",
+        "text": "未滿 2 歲嬰幼兒禁用；高燒（超過 38.3°C）、血便或大便有黏液（仿單原文：黏膜）時不應使用，避免病菌或毒素滯留腸道、延誤治療；正在使用抗生素或有肝臟疾病者，使用前應詢問醫師；苯酮尿症（PKU）患者不宜使用（本品含阿斯巴甜賦形劑）。"
+      },
+      {
+        "heading": "可以連續喝幾天？沒改善怎麼辦？",
+        "text": "除非有醫師特別指示，否則不可連續使用超過 2 天（48 小時）。若 2 天內腹瀉未改善，或症狀惡化，請立即回診由醫師重新評估。"
+      },
+      {
+        "heading": "常見副作用與必須立即停藥就醫的警訊？",
+        "text": "仿單記載副作用以長期使用較常發生，包括腹痛、腹脹或不適、便祕、口乾、噁心、嘔吐、疲倦、嗜睡、暈眩及過敏反應（包括皮疹）。【臨床安全警訊補充】兒童對中樞神經作用較敏感，若服藥後出現異常嗜睡或叫不太醒、呼吸異常、明顯腹脹或劇烈腹痛，以及脫水徵象（尿量明顯減少、哭無眼淚、嘴唇乾裂），請立即停藥並就醫。"
+      },
+      {
+        "heading": "賦形劑與保存方式要注意什麼？",
+        "text": "本品賦形劑含阿斯巴甜（Aspartame，苯酮尿症患者不宜）、蔗糖（Sucrose）、山梨醇（D-Sorbitol）及少量酒精（Alcohol）等。請置於兒童拿不到的地方，密封儲存於 25°C 以下，無須冰存，並避免陽光直射。"
+      },
+      {
+        "heading": "藥品資訊",
+        "text": "品名：痢克停液 0.2 毫克／毫升（Lecotin Solution 0.2 mg/mL）；主成分：Loperamide HCl；許可證字號：衛署藥製字第043661號；藥品類別：本藥須由醫師處方使用；廠商：晟德大藥廠股份有限公司。"
+      }
+    ],
+    "altText": "痢克停液衛教圖卡：醫師處方藥 Loperamide HCl 0.2 mg/mL，急性腹瀉仿單初次劑量 0.4 mL/kg、再腹瀉 0.2 mL/kg（每天 2～3 次），慢性腹瀉每次 5 mL 一天兩次；未滿 2 歲禁用、6 歲以下須醫師指示、高燒超過 38.3°C 或血便黏液便不可使用，補充水分與電解質比止瀉更重要",
+    "updatedAt": "2026-11-30",
+    "sourceCheckedAt": "2026-11-30",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "衛福部食藥署藥品仿單查詢平台：「晟德」痢克停液完整仿單（衛署藥製字第043661號，版本 CTRA-033 20150716）",
+        "url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_c975f908-3f7f-4cdb-9d4e-efd0dae8b341"
+      },
+      {
+        "title": "衛福部食藥署藥品仿單查詢平台：「晟德」痢克停液（衛署藥製字第043661號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC043661%E8%99%9F"
+      },
+      {
+        "title": "IDSA 2017 Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+        "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/"
+      },
+      {
+        "title": "MedlinePlus：Loperamide 用法與用藥安全",
+        "url": "https://medlineplus.gov/druginfo/meds/a682280.html"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "Loperamide：減少跑廁所，但要用對情況（成人用法與注意事項）",
+        "url": "../cards/diarrhea_drugs_5.html"
+      },
+      {
+        "title": "兒童腹瀉補水與飲食原則：ORS 使用時機",
+        "url": "../cards/diarrhea_care_3.html"
+      },
+      {
+        "title": "常見止瀉藥怎麼選？正露丸、暮帝納斯、高克痢、Loperamide 比較",
+        "url": "../cards/diarrhea_drugs_1.html"
+      },
+      {
+        "title": "瀉必寧 Hidrasec 怎麼吃？兒童劑量與用法",
+        "url": "../cards/ped_diarrhea_hidrasec.html"
+      },
+      {
+        "title": "高克痢懸乳液怎麼喝？兒童劑量與間隔",
+        "url": "../cards/ped_gi_pecolin_suspension.html"
+      },
+      {
+        "title": "舒腹達是什麼？用途與兒童劑量",
+        "url": "../cards/smecta_1.html"
       }
     ],
     "matchConfidence": "high",

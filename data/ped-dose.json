@@ -1,6 +1,6 @@
 {
   "_readme": "兒科藥水劑量查詢（ped-dose-calculator.html）的資料檔。劑量文字只取自站上已定稿的圖卡頁（card_content.json），不另找來源。年齡以「月」表示，from 含、to 不含。weight 規則 audience：public＝仿單換算，doctor＝醫師／醫院分享的仿單外劑量（兩種民眾版都顯示），pharmacist＝只在藥師版顯示。refs 取自圖卡頁的參考資料。needsMedicalReview 為 true 表示尚待藥師核對本檔數字。",
-  "updated": "2026-11-24",
+  "updated": "2026-11-30",
   "needsMedicalReview": true,
   "drugs": [
     {
@@ -1725,6 +1725,94 @@
         {
           "title": "WHO：Diarrhoeal disease",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
+        }
+      ]
+    },
+    {
+      "id": "lecotin_solution",
+      "name": "痢克停液",
+      "aliases": [
+        "Lecotin",
+        "Lecotin Solution",
+        "Loperamide",
+        "鹽酸樂必寧"
+      ],
+      "ingredient": "Loperamide HCl 0.2 mg/mL",
+      "mgPerMl": 0.2,
+      "group": "腸胃",
+      "rx": true,
+      "form": "口服液",
+      "uses": [
+        "腹瀉",
+        "拉肚子",
+        "止瀉"
+      ],
+      "image": "img/lecotin_solution.webp",
+      "frequency": "急性腹瀉仿單記載每天 2～3 次；慢性腹瀉每次 5 mL 一天兩次（依症狀及醫囑調整）。未經醫師指示不可連續使用超過 2 天。",
+      "age": {
+        "source": "台灣仿單＋國際安全警訊",
+        "rows": [
+          {
+            "from": 72,
+            "dose": "依體重試算（慢性腹瀉每次 5 mL，一天兩次）",
+            "label": "6 歲以上孩童",
+            "caution": "醫師處方藥，須依醫師處方服用；IDSA 感染性腹瀉指引不建議未滿 18 歲使用。"
+          },
+          {
+            "from": 24,
+            "to": 72,
+            "dose": "依體重試算（須經醫師指示使用）",
+            "label": "2 歲以上、未滿 6 歲",
+            "caution": "台灣仿單警語：6 歲以下孩童應由醫師指示下才能使用；國際指引不建議用於兒童感染性腹瀉。"
+          },
+          {
+            "from": 0,
+            "to": 24,
+            "dose": "未滿 2 歲禁用，請立即就醫",
+            "label": "未滿 2 歲",
+            "stop": true
+          }
+        ]
+      },
+      "weight": [
+        {
+          "audience": "public",
+          "source": "台灣核准仿單（CTRA-033 20150716）",
+          "per": "dose",
+          "mgPerKg": [
+            0.08,
+            0.08
+          ],
+          "label": "急性腹瀉初次劑量：0.08 mg/kg（0.4 mL/kg）"
+        },
+        {
+          "audience": "public",
+          "source": "台灣核准仿單（CTRA-033 20150716）",
+          "per": "dose",
+          "mgPerKg": [
+            0.04,
+            0.04
+          ],
+          "label": "急性腹瀉如再腹瀉：加服 0.04 mg/kg（0.2 mL/kg）"
+        }
+      ],
+      "notes": [
+        "原廠仿單未列兒童每日最高劑量，也未明寫初量是否計入每天 2～3 次，兒童須依醫師處方與藥袋服用，不可自行計算給藥。",
+        "高燒（超過 38.3°C）、血便或黏液便不應使用；補水與電解質比急著止瀉更重要。",
+        "本品含阿斯巴甜（苯酮尿症患者不宜）及少量酒精；若出現異常嗜睡、呼吸異常或明顯腹脹，請立即停藥就醫。"
+      ],
+      "refs": [
+        {
+          "title": "衛福部食藥署藥品仿單查詢平台：「晟德」痢克停液完整仿單（衛署藥製字第043661號，版本 CTRA-033 20150716）",
+          "url": "https://mcp.fda.gov.tw/insert/pdfcasefile/i_c975f908-3f7f-4cdb-9d4e-efd0dae8b341"
+        },
+        {
+          "title": "IDSA 2017 Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+          "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/"
+        },
+        {
+          "title": "MedlinePlus：Loperamide 用法與用藥安全",
+          "url": "https://medlineplus.gov/druginfo/meds/a682280.html"
         }
       ]
     },

@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：392
+- 成功加入文字頁數：393
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -397,3 +397,4 @@
 | flu_oseltamivir | 孩子得流感，克流感吃多少？ | https://liaoweihung.github.io/pteduimg/cards/flu_oseltamivir_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | flu_oseltamivir | 克流感居家泡製：整瓶配至 50 mL、每次喝 5 mL | https://liaoweihung.github.io/pteduimg/cards/flu_oseltamivir_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_cold_syrup | 舒鼻適複方糖漿（Spiz Syrup）｜功效、兒童劑量、副作用與注意事項 | https://liaoweihung.github.io/pteduimg/cards/spiz_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_gi_syrup | 痢克停液怎麼喝？Loperamide 兒童仿單劑量、禁忌與注意事項 | https://liaoweihung.github.io/pteduimg/cards/lecotin_solution.html | 是 | 是 | 是 | 是 | 是 | 無 |

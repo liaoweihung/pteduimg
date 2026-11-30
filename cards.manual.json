@@ -1622,7 +1622,8 @@
       "pages": [
         "wempty_suspension",
         "ped_diarrhea_hidrasec",
-        "ped_gi_pecolin_suspension"
+        "ped_gi_pecolin_suspension",
+        "lecotin_solution"
       ]
     },
     "departments": [
@@ -1686,20 +1687,32 @@
       "小孩拉肚子 止瀉藥水",
       "高嶺土 果膠",
       "Kaolin",
-      "Pectin"
+      "Pectin",
+      "痢克停液",
+      "痢克停",
+      "Lecotin",
+      "Lecotin Solution",
+      "Loperamide",
+      "Loperamide 藥水",
+      "兒童止瀉藥水",
+      "痢克停液劑量",
+      "痢克停 幾歲",
+      "鹽酸樂必寧"
     ],
     "texts": [
       "胃利空懸液劑：兒童劑量、用途與注意事項",
       "乳果糖藥水怎麼吃？杜化液、樂多差異與便祕用藥指南",
       "瀉必寧 Hidrasec 怎麼吃？兒童劑量、服用方法與注意事項",
-      "高克痢懸乳液怎麼喝？兒童劑量、間隔與停藥時機"
+      "高克痢懸乳液怎麼喝？兒童劑量、間隔與停藥時機",
+      "痢克停液怎麼喝？Loperamide 兒童仿單劑量、禁忌與注意事項"
     ],
     "steps": [
       "img/wempty_suspension.webp",
       "img/ped_gi_domperidone.webp",
       "img/lactulose_constipation.webp",
       "img/ped_diarrhea_hidrasec.webp",
-      "img/ped_gi_pecolin_suspension.webp"
+      "img/ped_gi_pecolin_suspension.webp",
+      "img/lecotin_solution.webp"
     ],
     "related_series": [
       "diarrhea_drugs"
@@ -1709,7 +1722,8 @@
       "pediatric_gi_syrup-ped_gi_domperidone",
       "pediatric_gi_syrup-1",
       "pediatric_gi_syrup-2",
-      "pediatric_gi_syrup-ped_gi_pecolin_suspension"
+      "pediatric_gi_syrup-ped_gi_pecolin_suspension",
+      "pediatric_gi_syrup-lecotin_solution"
     ],
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",

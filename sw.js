@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-vc6935848479db97c2fa49386';
+const CACHE_NAME = 'pwa-cache-v1b92ecceb575d2d358167fe5';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -390,6 +390,7 @@ const urlsToCache = [
   "./img/laxative_osmotic.webp",
   "./img/laxative_saline.webp",
   "./img/laxative_stimulant.webp",
+  "./img/lecotin_solution.webp",
   "./img/liquid_medicine_storage_01.webp",
   "./img/liquid_medicine_storage_02.webp",
   "./img/macsafe_suspension.webp",
@@ -828,6 +829,7 @@ const urlsToCache = [
   "./cards/lactulose_constipation.html",
   "./cards/ped_diarrhea_hidrasec.html",
   "./cards/ped_gi_pecolin_suspension.html",
+  "./cards/lecotin_solution.html",
   "./cards/smecta_1.html",
   "./cards/smecta_2.html",
   "./cards/smecta_3.html",
