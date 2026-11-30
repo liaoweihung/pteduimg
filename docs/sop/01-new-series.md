@@ -8,7 +8,7 @@
 
 | 素材 | 內容 |
 |---|---|
-| 圖片 | 每張一個 PNG，已定稿（9:16 滿版，右下角留空、**不含 Logo**）。網站作業不修圖、不重產；Logo 只在第 3 步加 |
+| 圖片 | 每張一個 PNG，已定稿（3:4 直式滿版，建議 1080×1440，右下角留空、**不含 Logo**）。網站作業不修圖、不重產；Logo 只在第 3 步加 |
 | 逐頁文字 | 每張：標題、摘要、分段重點（小標＋內文）、來源（名稱＋網址）、內容更新日期、資料查核日期、修訂歸屬 |
 | 系列資訊 | 系列 ID（英文小寫）、系列標題、民眾或藥師、分類（民眾填 topics／藥師填 departments，可填多個）、icon、搜尋標籤；選填：排序、相關系列 |
 
@@ -45,13 +45,13 @@ from PIL import Image, ImageStat
 def convert(src, dst, color=None):  # color 可指定 "black" 或 "white"，預設依底色自動選
     im = Image.open(src).convert("RGBA")
     W, H = im.size
-    corner = im.crop((int(W*.8), int(H*.94), W, H)).convert("L")
+    corner = im.crop((int(W*.85), int(H*.93), W, H)).convert("L")  # Logo 區：右 15%、下 7%
     name = color or ("black" if ImageStat.Stat(corner).mean[0] > 128 else "white")
     logo = Image.open(f"docs/brand/assets/logo_{name}_transparent.png")
     logo = logo.crop(logo.getbbox())
-    h = round(H*0.03); w = round(logo.width*h/logo.height)
+    h = round(W*0.054); w = round(logo.width*h/logo.height)  # 依寬度計算，任何比例 Logo 大小一致（1080 寬約 58 px 高）
     logo = logo.resize((w, h), Image.Resampling.LANCZOS)
-    im.paste(logo, (W-w-round(W*0.025), H-h-round(H*0.015)), logo)
+    im.paste(logo, (W-w-round(W*0.025), H-h-round(W*0.027)), logo)
     im.convert("RGB").save(dst, "WEBP", quality=90, method=6)
 ```
 
@@ -141,10 +141,10 @@ python -B build.py --incremental <頁ID1> <頁ID2> ...
 照作業卡 0 第 6 步。本卡的**頁面確認**：
 
 - **Logo**：逐張看疊上 Logo 的圖，確認清楚可見，而且沒有蓋到文字或重要圖案。有問題時**不要自行移動、縮小 Logo 或修圖**，停下來回報，由藥師決定：
-  - **哪幾張、蓋到什麼**：附上右下角的裁切圖（右側 25%、底部 10%）。
+  - **哪幾張、蓋到什麼**：附上右下角的裁切圖（右側 25%、底部 12%）。
   - **可能原因**（逐一核對後寫出是哪一種）：
-    1. 素材在右下角 Logo 區（右邊寬 20%、底部高 6%）放了文字或圖案。
-    2. 圖片不是 9:16，Logo 的大小或位置因此偏掉。
+    1. 素材在右下角 Logo 區（右邊寬 15%、底部高 7%）放了文字或圖案。
+    2. 圖片不是 3:4（例如過扁或過長），Logo 區因此蓋到內容。
     3. 依底色選的 Logo 顏色與背景對比不足，看不清楚。
   - **可行的處理方式**：原因 1、2 退回素材階段，請製圖 AI 避開 Logo 區或重產正確比例（建議做法）；原因 3 改用另一色的 Logo 重新轉檔；只蓋到不重要的裝飾，可由藥師決定直接接受。
 - 開啟一頁生成的 HTML，確認有摘要、分段重點、兩個日期、來源連結，以及「內容更新」那一行；有仿單時確認連結出現。
