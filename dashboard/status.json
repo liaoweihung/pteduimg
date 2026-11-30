@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T13:24:33+08:00",
-  "baseline": "6d2c850fcc429ee209bcaabcd7d13ce976b62450",
-  "scope": "網站來源快照；版本 6d2c850f",
+  "generatedAt": "2026-11-30T15:52:20+08:00",
+  "baseline": "4370c7bd8a352c10247ce031aabe83fbe37ea12e",
+  "scope": "網站來源快照；版本 4370c7bd",
   "counts": {
     "cards": 502,
-    "series": 106,
-    "allSeries": 110,
+    "series": 107,
+    "allSeries": 111,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -19,10 +19,10 @@
     "growth": 1,
     "infectious_diseases": 3,
     "eyes": 3,
-    "gastrointestinal": 7,
+    "gastrointestinal": 8,
     "oral_health": 5,
     "insect_repellent": 2,
-    "elimination_care": 4,
+    "elimination_care": 5,
     "heat_illness": 1,
     "throat": 1,
     "sleep": 2,
@@ -969,7 +969,18 @@
     {
       "id": "constipation_medicines",
       "title": "排便不順，可以怎麼做？",
-      "count": 8,
+      "count": 7,
+      "hidden": false,
+      "areas": [
+        "gastrointestinal",
+        "elimination_care"
+      ],
+      "departments": []
+    },
+    {
+      "id": "forlax_macrogol",
+      "title": "腹樂疏與腹樂輕（Forlax）",
+      "count": 1,
       "hidden": false,
       "areas": [
         "gastrointestinal",
