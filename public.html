@@ -477,8 +477,30 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
         { title: '兒科用藥總整理', icon: '🧸', href: './topics/pediatric-medicine.html' }
     ];
 
-    // 主題順序每次進站隨機；從圖卡頁返回時沿用原本順序
-    let topicOrder = shuffleTopicIds(publicTopicMeta.map(topic => topic.id));
+    // 主題順序隨機並存在本機；每次進站都重新計時，持續有在看就維持原順序，
+    // 超過 48 小時沒進來，下一次進站才重新洗牌
+    const TOPIC_ORDER_KEY = 'pteduimgPublicTopicOrder';
+    const TOPIC_ORDER_IDLE_MS = 48 * 60 * 60 * 1000;
+    let topicOrder = loadTopicOrder();
+    function loadTopicOrder() {
+        const ids = publicTopicMeta.map(topic => topic.id);
+        try {
+            const saved = JSON.parse(localStorage.getItem(TOPIC_ORDER_KEY) || 'null');
+            const idle = saved && typeof saved.lastVisitAt === 'number' ? Date.now() - saved.lastVisitAt : -1;
+            if (saved && Array.isArray(saved.order) && idle >= 0 && idle < TOPIC_ORDER_IDLE_MS) {
+                const kept = saved.order.filter(id => ids.includes(id));
+                ids.forEach(id => { if (!kept.includes(id)) kept.push(id); });
+                saveTopicOrder(kept);
+                return kept;
+            }
+        } catch (e) {}
+        const order = shuffleTopicIds(ids);
+        saveTopicOrder(order);
+        return order;
+    }
+    function saveTopicOrder(order) {
+        try { localStorage.setItem(TOPIC_ORDER_KEY, JSON.stringify({ order, lastVisitAt: Date.now() })); } catch (e) {}
+    }
     function shuffleTopicIds(ids) {
         const list = [...ids];
         for (let i = list.length - 1; i > 0; i--) {
