@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T10:17:20+08:00",
-  "baseline": "260ee9f1f967531adf72db73650bd043fbf2e94a",
-  "scope": "網站來源快照；版本 260ee9f1",
+  "generatedAt": "2026-12-02T01:24:47+08:00",
+  "baseline": "e5085db52808484578e7fa5d9d2ace2d51139e38",
+  "scope": "網站來源快照；版本 e5085db5",
   "counts": {
-    "cards": 519,
+    "cards": 520,
     "series": 110,
     "allSeries": 114,
     "hidden": 4,
@@ -723,7 +723,7 @@
     {
       "id": "motion_sickness_meds",
       "title": "暈車/船/機藥",
-      "count": 2,
+      "count": 3,
       "hidden": false,
       "areas": [
         "travel_medication"
@@ -2481,26 +2481,6 @@
       ]
     },
     {
-      "title": "暈車藥錠劑比較與使用提醒",
-      "path": "cards/motion_sickness_meds_1.html",
-      "series": "motion_sickness_meds",
-      "issues": [
-        "reference_status",
-        "date_status",
-        "footer_status"
-      ]
-    },
-    {
-      "title": "暈車藥糖漿與貼片使用方式",
-      "path": "cards/motion_sickness_meds_2.html",
-      "series": "motion_sickness_meds",
-      "issues": [
-        "reference_status",
-        "date_status",
-        "footer_status"
-      ]
-    },
-    {
       "title": "Diosmin/MPFF使用說明",
       "path": "cards/mpff_use.html",
       "series": "diosmin_use",
@@ -3525,29 +3505,29 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 411,
+      "machine_pass": 412,
       "missing": 108
     },
     "reference_status": {
-      "missing": 187,
-      "machine_pass": 332
+      "missing": 185,
+      "machine_pass": 335
     },
     "date_status": {
-      "missing": 186,
-      "machine_pass": 312,
+      "missing": 184,
+      "machine_pass": 315,
       "partial": 21
     },
     "footer_status": {
-      "missing": 200,
-      "machine_pass": 319
+      "missing": 198,
+      "machine_pass": 322
     },
     "jsonld_status": {
-      "machine_pass": 519
+      "machine_pass": 520
     }
   },
   "sync": {
-    "pages": 523,
-    "fields": 993,
+    "pages": 524,
+    "fields": 992,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -5895,14 +5875,18 @@
       {
         "page": "motion_sickness_meds_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "motion_sickness_meds_2",
         "fields": [
-          "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "motion_sickness_meds_3",
+        "fields": [
           "rules_sha256"
         ]
       },
