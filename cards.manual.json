@@ -2351,12 +2351,20 @@
       "視力模糊"
     ],
     "texts": [
-      "暈車藥錠劑比較與使用提醒",
-      "暈車藥糖漿與貼片使用方式"
+      "暈車藥出發前多久吃？短效、長效、複方錠劑差別與不能一起吃的藥",
+      "兒童暈車糖漿怎麼喝？分齡用量、6 歲以下限制與不能一起吃的藥",
+      "暈車貼片要提早多久貼？Scopolamine 耳後貼片用法、12 歲以下限制與注意事項"
     ],
+    "showFooter": true,
     "steps": [
       "img/motion_sickness_meds_1.webp",
-      "img/motion_sickness_meds_2.webp"
+      "img/motion_sickness_meds_2.webp",
+      "img/motion_sickness_meds_3.webp"
+    ],
+    "favorite_keys": [
+      "motion_sickness_meds-0",
+      "motion_sickness_meds-1",
+      "motion_sickness_meds-motion_sickness_meds_3"
     ]
   },
   "angular_cheilitis": {

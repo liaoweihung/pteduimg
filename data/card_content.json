@@ -3130,59 +3130,192 @@
   },
   {
     "cardId": "motion_sickness_meds",
-    "title": "暈車藥錠劑比較與使用提醒",
     "image": "img/motion_sickness_meds_1.webp",
     "url": "https://liaoweihung.github.io/pteduimg/cards/motion_sickness_meds_1.html",
-    "summary": "暈車藥錠劑可先依短效、長效與複方錠辨識，通常於出發前 30～60 分鐘服用。",
+    "title": "暈車藥出發前多久吃？短效、長效、複方錠劑差別與不能一起吃的藥",
+    "seoTitle": "暈車藥出發前多久吃？Dimenhydrinate、Meclizine、Scopolamine 錠劑怎麼選｜藥局衛教助手",
+    "metaDescription": "口服暈車藥多在出發前 30～60 分鐘服用。短效 Dimenhydrinate 約 4～6 小時，長效 Meclizine 約 12～24 小時，複方錠常同時含 Scopolamine 與 Dimenhydrinate。不同暈車藥不要一起吃，也不要和含抗組織胺的感冒藥、過敏藥併用。",
+    "altText": "暈車藥錠劑衛教圖卡：短效 Dimenhydrinate、長效 Meclizine、含 Scopolamine 複方錠的作用時間與出發前 30～60 分鐘服用提醒",
+    "summary": "口服暈車藥錠劑要在出發前 30～60 分鐘吃，等到已經頭暈想吐才吃，效果會差很多。藥局常見的錠劑分成短效、長效和複方三類，作用時間不同。複方錠常常也含有 Dimenhydrinate，所以不同暈車藥不要一起吃，也不要和含抗組織胺的感冒藥、過敏藥一起吃。",
     "sections": [
       {
-        "heading": "短效錠劑",
-        "text": "Dimenhydrinate：作用約 4～6 小時；若需要再次使用，依產品說明或藥師指示。"
+        "heading": "短效、長效、複方暈車藥差在哪？",
+        "text": "三類的差別主要在作用時間和成分：",
+        "blocks": [
+          {
+            "items": [
+              "短效錠劑｜Dimenhydrinate｜約 4～6 小時｜中短程交通",
+              "長效錠劑｜Meclizine｜約 12～24 小時｜長途搭車、搭船、搭機",
+              "複方錠劑｜Scopolamine＋Dimenhydrinate＋咖啡因等｜依產品標示｜依產品標示"
+            ]
+          },
+          "Dimenhydrinate 和 Meclizine 都是第一代抗組織胺。Scopolamine 是抗膽鹼藥，口乾、視力模糊比較明顯。旅程較長需要再吃時，間隔和一天最多幾次請依產品標示或藥師指示。"
+        ]
       },
       {
-        "heading": "長效錠劑",
-        "text": "Meclizine：作用約 12～24 小時。"
+        "heading": "暈車藥出發前多久吃？",
+        "text": "多數口服暈車藥要在出發前 30～60 分鐘吃。這段時間讓藥物先吸收，上車、上船或起飛時藥效已經開始。已經吐了再吃口服藥，藥可能還沒吸收就吐出來。"
       },
       {
-        "heading": "複方錠劑",
-        "text": "Scopolamine 口服複方：通常出發前 30～60 分鐘服用；孕婦不要自行使用，先詢問醫師或藥師。"
+        "heading": "不同暈車藥可以一起吃嗎？",
+        "text": "不可以。複方暈車錠（例如富旅安錠）除了 Scopolamine，本身也含 Dimenhydrinate 和咖啡因。同時吃短效錠、暈車糖漿，或另一種複方錠，同一個成分就會重複，嗜睡、口乾、頭暈都會加重。一次只選一種，換藥前先問藥師。"
       },
       {
-        "heading": "共同提醒",
-        "text": "可能嗜睡、口乾、視力模糊；服用後避免開車或操作機械。"
+        "heading": "吃暈車藥可以跟感冒藥、過敏藥一起吃嗎？",
+        "text": "不建議自己併用。很多綜合感冒藥、流鼻水藥和過敏藥含有第一代抗組織胺或抗膽鹼成分，和暈車藥加在一起，嗜睡、頭暈、口乾、視力模糊、排尿困難的風險都會增加。最近有在吃藥的話，買暈車藥時把藥袋或藥盒帶給藥師看。"
+      },
+      {
+        "heading": "常見副作用與哪些人要特別留意？",
+        "text": "常見嗜睡、口乾、視力模糊。吃藥後不要開車、騎車、操作機械，也不要喝酒。兒童、孕婦、長者，或有氣喘、青光眼、攝護腺肥大（排尿困難）的人，使用前先問醫師或藥師。兒童請看糖漿篇的分齡用量；暈車貼片和口服藥的用法不同，請看貼片篇。"
+      },
+      {
+        "heading": "不吃藥也能減輕暈車的方法",
+        "text": "出發前睡飽，不要吃太飽、太油。",
+        "blocks": [
+          {
+            "items": [
+              "坐前座，或靠近機翼、船身中段的位置，看前方遠處。",
+              "頭靠穩，少滑手機、少看書。",
+              "開窗或開空調，保持空氣流通。"
+            ]
+          }
+        ]
       }
     ],
-    "altText": "暈車藥錠劑比較與使用提醒衛教圖卡",
-    "sourceConversationId": "6a85bf17-f890-83e8-82f7-99715758761e",
-    "sourceMessageId": "a8414572-e8e1-4c30-9e51-dc6922ab6d3e",
-    "sourceType": "chatgpt_history",
+    "faq": [
+      {
+        "question": "暈車藥飯前吃還是飯後吃？",
+        "answer": "飯前飯後都可以，重點是出發前 30～60 分鐘吃。胃容易不舒服的人，可以配少量清淡食物。"
+      },
+      {
+        "question": "吃暈車藥一定會想睡嗎？",
+        "answer": "不一定，但大多數暈車藥都可能讓人想睡。第一次吃最好安排可以休息的行程，吃藥後不要開車。"
+      },
+      {
+        "question": "已經暈車了才吃，還有用嗎？",
+        "answer": "效果會比出發前吃差很多。暈車藥主要是預防用。已經想吐時，先停下來休息、看遠方、呼吸新鮮空氣；一直吐、吐到喝不下水，要就醫。"
+      }
+    ],
+    "related_links": [
+      {"title": "兒童暈車糖漿怎麼喝？", "url": "../cards/motion_sickness_meds_2.html"},
+      {"title": "暈車耳後貼片怎麼用？", "url": "../cards/motion_sickness_meds_3.html"},
+      {"title": "兒科感冒藥水系列", "url": "../cards/ped_cold_cypromin.html"},
+      {"title": "懷孕期間小毛病", "url": "../cards/pregnancy_minor_fever_pain.html"}
+    ],
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "imageUpdatedAt": "2026-12-02",
+    "revisionCredit": "藥師提供內容並審定，AI 協助仿單核對、圖卡繪製與網頁文字撰寫",
+    "references": [
+      {"title": "食藥署仿單：克暈錠（內衛藥製字第013550號）", "url": "https://mcp.fda.gov.tw/im_detail_1/%E5%85%A7%E8%A1%9B%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC013550%E8%99%9F"},
+      {"title": "食藥署仿單：「強生」美克利靜錠25毫克（內衛藥製字第012916號）", "url": "https://mcp.fda.gov.tw/im_detail_1/%E5%85%A7%E8%A1%9B%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC012916%E8%99%9F"},
+      {"title": "食藥署仿單：「黃氏」富旅安錠（衛署藥製字第038592號）", "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC038592%E8%99%9F"},
+      {"title": "臺大醫院健康電子報：常見用藥 Q&A（動暈症用藥）", "url": "https://epaper.ntuh.gov.tw/health/201605/pdf/%E5%B8%B8%E8%A6%8B%E7%94%A8%E8%97%A5.pdf"},
+      {"title": "臺大醫網：暈車藥怎麼使用？", "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no173/用藥FAQ_No173.pdf"}
+    ],
     "matchConfidence": "high",
     "needsMedicalReview": true
   },
   {
     "cardId": "motion_sickness_meds",
-    "title": "暈車藥糖漿與貼片使用方式",
     "image": "img/motion_sickness_meds_2.webp",
     "url": "https://liaoweihung.github.io/pteduimg/cards/motion_sickness_meds_2.html",
-    "summary": "暈車糖漿常見成分為 Dimenhydrinate；Scopolamine 貼片需提早貼於耳後無毛髮處。",
+    "title": "兒童暈車糖漿怎麼喝？分齡用量、6 歲以下限制與不能一起吃的藥",
+    "seoTitle": "小孩暈車藥怎麼喝？暈車糖漿（Dimenhydrinate）分齡用量與注意事項｜藥局衛教助手",
+    "metaDescription": "暈車糖漿常見成分是 Dimenhydrinate，出發前 30～60 分鐘喝。以人生旅安糖漿為例：12 歲以上每次 16 mL，滿 6 歲未滿 12 歲每次 8 mL，未滿 6 歲先洽醫師。間隔 6 小時以上，24 小時不超過 4 次。",
+    "altText": "兒童暈車糖漿衛教圖卡：Dimenhydrinate 糖漿分齡用量表、間隔 6 小時與 24 小時不超過 4 次提醒",
+    "summary": "暈車糖漿常見成分是 Dimenhydrinate，出發前 30～60 分鐘喝。12 歲以上和成人同量，滿 6 歲到未滿 12 歲喝一半，未滿 6 歲不要自己給，先給醫師看。不同品牌的濃度和瓶裝容量不一樣，給藥前一定要看瓶身標示。",
     "sections": [
       {
-        "heading": "暈車糖漿",
-        "text": "Dimenhydrinate 3 mg/mL：成人與 12 歲以上每次 16 mL（48 mg）；6～未滿 12 歲每次 8 mL（24 mg）；未滿 6 歲不要自行使用。不同品牌濃度可能不同，請依標示或藥師指示。"
+        "heading": "暈車糖漿怎麼喝？不同年齡一次喝多少？",
+        "text": "以人生旅安糖漿（每瓶 16 mL）的仿單為例：",
+        "blocks": [
+          {
+            "items": [
+              "成人及 12 歲以上｜16 mL（1 瓶）",
+              "滿 6 歲、未滿 12 歲｜8 mL（半瓶）",
+              "未滿 6 歲｜請先洽醫師診治，不要自行使用"
+            ]
+          },
+          "出發前 30～60 分鐘喝。旅程中需要再喝，每次間隔 6 小時以上，24 小時內不超過 4 次。半瓶請用量杯或餵藥針筒量，不要用目測。"
+        ]
       },
       {
-        "heading": "Scopolamine 貼片",
-        "text": "至少出發前 4 小時貼於耳後無毛髮處；一片最長可使用 72 小時；一次只貼一片，不要剪開。"
+        "heading": "為什麼未滿 6 歲不要自己給暈車糖漿？",
+        "text": "年紀小的孩子對第一代抗組織胺比較敏感，可能過度想睡，也可能反過來煩躁、興奮，而且孩子不舒服時不容易說清楚。未滿 6 歲容易暈車，出發前先請小兒科醫師評估，平時多用座位調整、看遠方、保持通風這些方法。"
       },
       {
-        "heading": "貼片提醒",
-        "text": "貼完洗手並避免碰眼睛；孕婦使用前先詢問醫師。"
+        "heading": "喝暈車糖漿可以同時吃其他藥嗎？",
+        "text": "不要自己併用。兒童感冒藥水、流鼻水藥水、過敏藥水常常已經含有抗組織胺；複方暈車錠也含 Dimenhydrinate。重複吃會更想睡、頭暈、口乾。孩子最近有在吃診所開的藥，先把藥袋拿給醫師或藥師看。"
       }
     ],
-    "altText": "暈車藥糖漿與貼片使用方式衛教圖卡",
-    "sourceConversationId": "6a85bf17-f890-83e8-82f7-99715758761e",
-    "sourceMessageId": "a8414572-e8e1-4c30-9e51-dc6922ab6d3e",
-    "sourceType": "chatgpt_history",
+    "faq": [
+      {"question": "半瓶沒喝完，可以留到下次出遊嗎？", "answer": "不建議。小瓶裝是照單次用量設計的，開封後剩下的依瓶身標示保存；瓶身沒有寫，就不要留到下次出遊。要用之前也確認效期。"},
+      {"question": "暈車糖漿可以加在牛奶或果汁裡嗎？", "answer": "不建議倒進一整杯。孩子沒喝完，就不知道到底吃了多少藥。用量杯量好，直接喝，再配一點白開水。餵藥技巧可以看餵藥系列。"},
+      {"question": "孩子喝完暈車糖漿還是吐了，可以再喝一次嗎？", "answer": "不要馬上補喝。先問醫師或藥師；下一次要喝，也要間隔 6 小時以上，24 小時內不超過 4 次。一直吐、精神變差或尿變少，要就醫。"}
+    ],
+    "related_links": [
+      {"title": "不同暈車藥可以一起吃嗎？", "url": "../cards/motion_sickness_meds_1.html"},
+      {"title": "兒科用藥總整理", "url": "../topics/pediatric-medicine.html"},
+      {"title": "藥太苦可以加牛奶嗎？", "url": "../cards/child_medicine_feeding_04.html"},
+      {"title": "吃藥後吐了要補嗎？", "url": "../cards/child_medicine_feeding_06.html"},
+      {"title": "兒科感冒藥水系列", "url": "../cards/ped_cold_cypromin.html"}
+    ],
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "imageUpdatedAt": "2026-12-02",
+    "revisionCredit": "藥師提供內容並審定，AI 協助仿單核對、圖卡繪製與網頁文字撰寫",
+    "references": [
+      {"title": "食藥署仿單：人生旅安糖漿（衛署藥製字第010587號）", "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC010587%E8%99%9F"},
+      {"title": "臺大醫網：暈車藥怎麼使用？", "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no173/用藥FAQ_No173.pdf"}
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "motion_sickness_meds",
+    "image": "img/motion_sickness_meds_3.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/motion_sickness_meds_3.html",
+    "title": "暈車貼片要提早多久貼？Scopolamine 耳後貼片用法、12 歲以下限制與注意事項",
+    "seoTitle": "暈車貼片怎麼貼？出發前 4 小時、72 小時藥效與使用注意事項（暈得寧）｜藥局衛教助手",
+    "metaDescription": "Scopolamine 暈車貼片（如暈得寧）要在出發前至少 4 小時貼在耳後無毛髮的皮膚上，一片藥效最長約 72 小時。一次一片、不可剪開，貼完和撕下後都要洗手。未滿 12 歲勿自行使用，也不要再吃口服暈車藥。",
+    "altText": "暈車耳後貼片衛教圖卡：出發前至少 4 小時貼在耳後、藥效約 72 小時、正確使用 4 原則與 12 歲以下限制",
+    "summary": "暈車貼片的成分是 Scopolamine，透過皮膚慢慢吸收，所以要在出發前至少 4 小時貼，不能像口服藥一樣上車前才用。一片最長約 72 小時。一次只貼一片，不可剪開，貼完和撕下後都要洗手，免得藥沾到眼睛。未滿 12 歲不要自己使用。",
+    "sections": [
+      {"heading": "暈車貼片要提早多久貼？貼在哪裡？", "text": "出發前至少 4 小時，貼在耳後沒有毛髮、洗淨擦乾、沒有傷口的皮膚上。一片藥效最長約 72 小時（3 天）。行程超過 72 小時，先撕掉舊的，再換一片貼在另一耳後。"},
+      {
+        "heading": "為什麼不能剪開？為什麼貼完要洗手？",
+        "text": "不能剪開或分半：貼片有控制藥物釋放速度的構造，剪開後釋放會失控，可能吸收太多，或藥效不穩定。",
+        "blocks": [{"items": ["不要碰到銀色含藥面，貼上和撕下後都要徹底洗手：手沾到藥再揉眼睛，可能一邊瞳孔放大、怕光、看不清楚，常被誤以為是眼睛急症。"]}]
+      },
+      {"heading": "小孩可以貼暈車貼片嗎？", "text": "未滿 12 歲不要自己使用，請先看醫師。兒童對 Scopolamine 比較敏感，可能躁動、意識混亂、幻覺、口乾、心跳加快。6～12 歲有需要，可以先問藥師糖漿的用法。"},
+      {"heading": "貼了暈車貼片，還可以吃其他藥嗎？", "text": "不要再吃口服暈車藥，也不要自己併用含第一代抗組織胺的感冒藥、過敏藥，以免口乾、嗜睡、視力模糊、排尿困難加重。使用期間不要喝酒、開車或操作機械。孕婦、哺乳婦、長者，或有青光眼、攝護腺肥大（排尿困難）的人，使用前先問醫師或藥師。"},
+      {
+        "heading": "撕下貼片後要注意什麼？",
+        "text": "撕下後把有藥的兩面對折黏起來，丟在孩子和寵物拿不到的地方，再洗手、清潔貼過的皮膚。",
+        "blocks": [{"items": ["連續貼了好幾天，撕下後少數人會頭暈、噁心、頭痛，通常幾天內會改善；症狀嚴重請就醫。", "要做核磁共振（MRI）前，先撕下貼片，並告訴醫護人員。"]}]
+      }
+    ],
+    "faq": [
+      {"question": "貼著暈車貼片可以洗澡、游泳嗎？", "answer": "短時間淋浴可以，但不要用力搓貼片的位置，也避免長時間泡澡、泡溫泉。貼片掉了，換一片新的貼在另一耳後，掉下來的不要再貼回去，也不要一次貼兩片。"},
+      {"question": "貼了以後口很乾，正常嗎？", "answer": "口乾很常見，可以小口喝水。如果看東西明顯模糊、眼睛痛、尿不出來、很暈、躁動或意識不清，馬上撕下貼片、洗手和清潔皮膚，然後就醫。"},
+      {"question": "暈車貼片和暈車藥哪個比較好？", "answer": "各有適合的情況。貼片一片可以撐到 3 天，適合長時間搭船或長途旅行，但要提早 4 小時貼，而且未滿 12 歲不能自己用。口服藥出發前 30～60 分鐘吃就好，比較適合短程。請藥師依行程、年齡和健康狀況幫你選。"}
+    ],
+    "related_links": [
+      {"title": "兒童暈車糖漿怎麼喝？", "url": "../cards/motion_sickness_meds_2.html"},
+      {"title": "暈車藥錠劑怎麼選？", "url": "../cards/motion_sickness_meds_1.html"},
+      {"title": "兒科感冒藥水系列", "url": "../cards/ped_cold_cypromin.html"},
+      {"title": "懷孕期間小毛病", "url": "../cards/pregnancy_minor_fever_pain.html"},
+      {"title": "哺乳期間小毛病", "url": "../cards/breastfeeding_minor_fever_pain.html"}
+    ],
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "revisionCredit": "藥師提供內容並審定，AI 協助仿單核對、圖卡繪製與網頁文字撰寫",
+    "references": [
+      {"title": "食藥署仿單：暈得寧防暈貼片劑1.5毫克（衛署藥製字第044712號）", "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC044712%E8%99%9F"},
+      {"title": "臺大醫院健康電子報：常見用藥 Q&A（動暈症用藥）", "url": "https://epaper.ntuh.gov.tw/health/201605/pdf/%E5%B8%B8%E8%A6%8B%E7%94%A8%E8%97%A5.pdf"},
+      {"title": "臺大醫網：暈車藥怎麼使用？", "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no173/用藥FAQ_No173.pdf"}
+    ],
     "matchConfidence": "high",
     "needsMedicalReview": true
   },

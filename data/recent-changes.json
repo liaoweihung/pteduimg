@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-139",
+    "completed_at": "2026-12-02",
+    "request_type": "系列追加圖卡",
+    "series_id": "motion_sickness_meds",
+    "series_title": "暈車/船/機藥",
+    "card_count": 1,
+    "first_page_id": "motion_sickness_meds_3",
+    "first_step_index": 2,
+    "first_image": "img/motion_sickness_meds_3.webp"
+  },
+  {
     "request_id": "CR-2026-136",
     "completed_at": "2026-11-30",
     "request_type": "新增系列",

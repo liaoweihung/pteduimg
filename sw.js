@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-v4a1f75eb7b9b9dd859a4c8de';
+const CACHE_NAME = 'pwa-cache-ve7b4c9377965079a58e7974e';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -401,6 +401,7 @@ const urlsToCache = [
   "./img/miyarisan_bm_01.webp",
   "./img/motion_sickness_meds_1.webp",
   "./img/motion_sickness_meds_2.webp",
+  "./img/motion_sickness_meds_3.webp",
   "./img/mpff_use.webp",
   "./img/nasal_1.png",
   "./img/nasal_2.png",
@@ -903,6 +904,7 @@ const urlsToCache = [
   "./cards/10_common_questions.html",
   "./cards/motion_sickness_meds_1.html",
   "./cards/motion_sickness_meds_2.html",
+  "./cards/motion_sickness_meds_3.html",
   "./cards/angular_cheilitis_01.html",
   "./cards/angular_cheilitis_02.html",
   "./cards/angular_cheilitis_03.html",
@@ -1144,6 +1146,8 @@ const coreUrlsToCache = [
 // Generated from imageUpdatedAt in data/card_content.json.
 const revisedImageUrls = [
   "./img/over_one_oint_01.webp",
+  "./img/motion_sickness_meds_1.webp",
+  "./img/motion_sickness_meds_2.webp",
   "./img/bruising_care_1.webp",
   "./img/bruising_care_2.webp",
   "./img/bruising_care_3.webp",

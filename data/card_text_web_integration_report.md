@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：411
+- 成功加入文字頁數：412
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -82,8 +82,9 @@
 | over_one_oint | 兩種藥膏可以一起擦嗎？混擦、分區與使用順序 | https://liaoweihung.github.io/pteduimg/cards/over_one_oint_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | over_one_oint | 藥膏一起擦 | https://liaoweihung.github.io/pteduimg/cards/over_one_oint_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | over_one_oint | 藥膏一起擦 | https://liaoweihung.github.io/pteduimg/cards/over_one_oint_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| motion_sickness_meds | 暈車藥錠劑比較與使用提醒 | https://liaoweihung.github.io/pteduimg/cards/motion_sickness_meds_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| motion_sickness_meds | 暈車藥糖漿與貼片使用方式 | https://liaoweihung.github.io/pteduimg/cards/motion_sickness_meds_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| motion_sickness_meds | 暈車藥出發前多久吃？短效、長效、複方錠劑差別與不能一起吃的藥 | https://liaoweihung.github.io/pteduimg/cards/motion_sickness_meds_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| motion_sickness_meds | 兒童暈車糖漿怎麼喝？分齡用量、6 歲以下限制與不能一起吃的藥 | https://liaoweihung.github.io/pteduimg/cards/motion_sickness_meds_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| motion_sickness_meds | 暈車貼片要提早多久貼？Scopolamine 耳後貼片用法、12 歲以下限制與注意事項 | https://liaoweihung.github.io/pteduimg/cards/motion_sickness_meds_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | sore_throat_otc | 喉嚨痛一定是感冒嗎？4 種常見原因：病毒、乾燥、鼻涕倒流、胃酸逆流 | https://liaoweihung.github.io/pteduimg/cards/sore_throat_causes.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | sore_throat_otc | 喉嚨痛吃什麼藥？含片、喉嚨噴劑、止痛藥、潤喉產品怎麼選 | https://liaoweihung.github.io/pteduimg/cards/sore_throat_otc_choice.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | sore_throat_otc | 喉嚨痛多久要看醫生？7 種要儘快就醫的情況 | https://liaoweihung.github.io/pteduimg/cards/sore_throat_red_flags.html | 是 | 是 | 是 | 是 | 是 | 無 |
