@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T01:24:47+08:00",
-  "baseline": "e5085db52808484578e7fa5d9d2ace2d51139e38",
-  "scope": "網站來源快照；版本 e5085db5",
+  "generatedAt": "2026-12-02T11:48:13+08:00",
+  "baseline": "e08ed7344baf45b2db39b16ed325d49150874d5d",
+  "scope": "網站來源快照；版本 e08ed734",
   "counts": {
-    "cards": 520,
-    "series": 110,
-    "allSeries": 114,
+    "cards": 534,
+    "series": 112,
+    "allSeries": 116,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -17,14 +17,14 @@
     "skin_wound": 30,
     "acne": 6,
     "growth": 1,
-    "infectious_diseases": 3,
+    "infectious_diseases": 4,
     "eyes": 4,
     "gastrointestinal": 8,
     "oral_health": 5,
     "insect_repellent": 2,
     "elimination_care": 5,
     "heat_illness": 1,
-    "throat": 1,
+    "throat": 2,
     "sleep": 2,
     "travel_medication": 5,
     "pregnancy": 3,
@@ -1185,6 +1185,28 @@
       "departments": [
         "pediatrics",
         "pharmacy_general"
+      ]
+    },
+    {
+      "id": "adult_cold",
+      "title": "成人感冒用藥",
+      "count": 6,
+      "hidden": false,
+      "areas": [
+        "infectious_diseases",
+        "throat"
+      ],
+      "departments": []
+    },
+    {
+      "id": "adult_cold_brands",
+      "title": "成人感冒指示藥品牌介紹",
+      "count": 8,
+      "hidden": false,
+      "areas": [],
+      "departments": [
+        "pharmacy_general",
+        "ent"
       ]
     }
   ],
@@ -3505,29 +3527,29 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 412,
+      "machine_pass": 426,
       "missing": 108
     },
     "reference_status": {
       "missing": 185,
-      "machine_pass": 335
+      "machine_pass": 349
     },
     "date_status": {
       "missing": 184,
-      "machine_pass": 315,
+      "machine_pass": 329,
       "partial": 21
     },
     "footer_status": {
       "missing": 198,
-      "machine_pass": 322
+      "machine_pass": 336
     },
     "jsonld_status": {
-      "machine_pass": 520
+      "machine_pass": 534
     }
   },
   "sync": {
-    "pages": 524,
-    "fields": 992,
+    "pages": 538,
+    "fields": 1000,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -3629,7 +3651,6 @@
       {
         "page": "EnteroVirus_vaccine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -3650,7 +3671,6 @@
       {
         "page": "Hantaviridae_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -3860,7 +3880,6 @@
       {
         "page": "Res3_ABCovid_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4106,6 +4125,90 @@
         "page": "add_to_desktop_ios",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_01",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_02",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_03",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_04",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_05",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_06",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_brands_01",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_brands_02",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_brands_03",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_brands_04",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_brands_05",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_brands_06",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_brands_07",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "adult_cold_brands_08",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -5632,7 +5735,6 @@
       {
         "page": "japan_otc_drug_classification",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6754,14 +6856,12 @@
       {
         "page": "sore_throat_otc_choice",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "sore_throat_red_flags",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
