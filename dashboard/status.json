@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T12:24:18+08:00",
-  "baseline": "86a7644724587a824fd93ee3acbb1d0511f6d73f",
-  "scope": "網站來源快照；版本 86a76447",
+  "generatedAt": "2026-12-02T13:14:46+08:00",
+  "baseline": "43b65354154f0fad09f5d71f43fab2530b45d516",
+  "scope": "網站來源快照；版本 43b65354",
   "counts": {
-    "cards": 534,
+    "cards": 535,
     "series": 112,
     "allSeries": 116,
     "hidden": 4,
@@ -1127,7 +1127,7 @@
     {
       "id": "allergic_rhinitis",
       "title": "兒童過敏性鼻炎（鼻過敏）",
-      "count": 6,
+      "count": 7,
       "hidden": false,
       "areas": [
         "infant_care",
@@ -3527,29 +3527,29 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 426,
+      "machine_pass": 427,
       "missing": 108
     },
     "reference_status": {
       "missing": 185,
-      "machine_pass": 349
+      "machine_pass": 350
     },
     "date_status": {
       "missing": 184,
-      "machine_pass": 329,
+      "machine_pass": 330,
       "partial": 21
     },
     "footer_status": {
       "missing": 198,
-      "machine_pass": 336
+      "machine_pass": 337
     },
     "jsonld_status": {
-      "machine_pass": 534
+      "machine_pass": 535
     }
   },
   "sync": {
-    "pages": 538,
-    "fields": 983,
+    "pages": 539,
+    "fields": 984,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4342,6 +4342,12 @@
       },
       {
         "page": "allergic_rhinitis_06",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "allergic_rhinitis_07",
         "fields": [
           "rules_sha256"
         ]
