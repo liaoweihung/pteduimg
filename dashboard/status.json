@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T11:48:13+08:00",
-  "baseline": "e08ed7344baf45b2db39b16ed325d49150874d5d",
-  "scope": "網站來源快照；版本 e08ed734",
+  "generatedAt": "2026-12-02T12:24:18+08:00",
+  "baseline": "86a7644724587a824fd93ee3acbb1d0511f6d73f",
+  "scope": "網站來源快照；版本 86a76447",
   "counts": {
     "cards": 534,
     "series": 112,
@@ -3549,7 +3549,7 @@
   },
   "sync": {
     "pages": 538,
-    "fields": 1000,
+    "fields": 983,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4313,42 +4313,36 @@
       {
         "page": "allergic_rhinitis_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "allergic_rhinitis_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "allergic_rhinitis_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "allergic_rhinitis_04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "allergic_rhinitis_05",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "allergic_rhinitis_06",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4420,42 +4414,36 @@
       {
         "page": "atopic_dermatitis_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "atopic_dermatitis_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "atopic_dermatitis_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "atopic_dermatitis_04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "atopic_dermatitis_05",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "atopic_dermatitis_06",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5596,35 +5584,30 @@
       {
         "page": "insect_bites_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insect_bites_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insect_bites_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insect_bites_04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insect_bites_05",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
