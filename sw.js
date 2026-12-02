@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-vff0ac6008f99e915edd1ba22';
+const CACHE_NAME = 'pwa-cache-vf50e35c564ce3d7c705494b2';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -176,6 +176,7 @@ const urlsToCache = [
   "./img/allergic_rhinitis_04.webp",
   "./img/allergic_rhinitis_05.webp",
   "./img/allergic_rhinitis_06.webp",
+  "./img/allergic_rhinitis_07.webp",
   "./img/amorolfine.webp",
   "./img/angular_cheilitis_01.webp",
   "./img/angular_cheilitis_02.webp",
@@ -1096,6 +1097,7 @@ const urlsToCache = [
   "./cards/allergic_rhinitis_04.html",
   "./cards/allergic_rhinitis_05.html",
   "./cards/allergic_rhinitis_06.html",
+  "./cards/allergic_rhinitis_07.html",
   "./cards/ped_abx_01.html",
   "./cards/ped_abx_02.html",
   "./cards/ped_abx_03.html",
@@ -1189,7 +1191,8 @@ const revisedImageUrls = [
   "./img/insomnia_card06.webp",
   "./img/insomnia_card07.webp",
   "./img/insomnia_card08.webp",
-  "./img/insomnia_card09.webp"
+  "./img/insomnia_card09.webp",
+  "./img/allergic_rhinitis_05.webp"
 ];
 
 self.addEventListener('install', (e) => {

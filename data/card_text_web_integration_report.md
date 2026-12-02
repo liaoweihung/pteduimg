@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：426
+- 成功加入文字頁數：427
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -431,3 +431,4 @@
 | adult_cold_brands | 咳嗽單方怎麼選？乾咳滅咳康錠 vs 有痰愛克痰發泡顆粒 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_06.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_cold_brands | 納寧錠：第二代抗組織胺，流鼻水打噴嚏不易嗜睡 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_07.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_cold_brands | 歐治鼻噴鼻液 0.1%：通鼻噴劑只能短期用 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_08.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| allergic_rhinitis | 鼻噴劑分兩種：救急 vs 每天用 | https://liaoweihung.github.io/pteduimg/cards/allergic_rhinitis_07.html | 是 | 是 | 是 | 是 | 是 | 無 |

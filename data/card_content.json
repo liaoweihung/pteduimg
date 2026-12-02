@@ -19390,6 +19390,10 @@
     ],
     "related_links": [
       {
+        "title": "鼻噴劑分兩種：救急 vs 每天用",
+        "url": "../cards/allergic_rhinitis_07.html"
+      },
+      {
         "title": "兒科用藥總整理",
         "url": "../topics/pediatric-medicine.html"
       }
@@ -19454,11 +19458,12 @@
   {
     "cardId": "allergic_rhinitis",
     "image": "img/allergic_rhinitis_05.webp",
+    "imageUpdatedAt": "2026-12-02",
     "url": "https://liaoweihung.github.io/pteduimg/cards/allergic_rhinitis_05.html",
     "title": "去鼻塞噴劑，只能短期用",
     "seoTitle": "去鼻塞噴劑可以用幾天？藥物性鼻炎、兒童年齡與成分｜藥局衛教助手",
     "metaDescription": "xylometazoline、oxymetazoline 去鼻塞噴劑通鼻很快，但最多連續用 7 天，有些產品更短，以仿單為準；用太久鼻子反而更塞（藥物性鼻炎）。兒童年齡依成分與濃度而不同。",
-    "summary": "血管收縮型去鼻塞噴劑（成分如 xylometazoline、oxymetazoline）能很快緩解鼻塞，但只能短期用：多數仿單寫最多連續 7 天，有些產品只寫 3 天，以手上這一瓶的仿單為準。連續用太久，鼻子反而更塞，就是常說的藥物性鼻炎。給孩子用前，先確認成分、濃度與適用年齡。",
+    "summary": "血管收縮型去鼻塞噴劑（成分如 xylometazoline、oxymetazoline）能很快緩解鼻塞，但只能短期用：多數仿單寫最多連續 7 天，有些產品只寫 3 天，以手上這一瓶的仿單為準。連續用太久，鼻子可能反而更塞，就是常說的藥物性鼻炎。給孩子用前，先確認成分、濃度與適用年齡。",
     "sections": [
       {
         "heading": "怎麼知道是不是去鼻塞噴劑？",
@@ -19503,7 +19508,7 @@
         "answer": "去鼻塞噴劑用太頻繁或太久，停藥後鼻子反而更塞，於是越噴越多。仿單的寫法是「再度鼻塞或鼻塞惡化」。"
       }
     ],
-    "altText": "過敏性鼻炎衛教圖卡第 5 張：去鼻塞噴劑只能短期用，先確認是血管收縮型去鼻塞噴劑，能很快緩解鼻塞但連續用太久鼻子可能更塞，照仿單標示天數使用，用後仍鼻塞請問醫師或藥師，給孩子用前先確認適用年齡與濃度",
+    "altText": "過敏性鼻炎衛教圖卡第 5 張：去鼻塞噴劑只能短期用，先看包裝成分或藥袋，或問藥師，確認是血管收縮型去鼻塞噴劑，這類噴劑能很快緩解鼻塞，連續用太久鼻子可能反而更塞，這就是藥物性鼻炎，最多連續用 7 天、有些產品更短、以這一瓶的仿單為準，用後仍鼻塞請問醫師或藥師，給孩子用前先確認適用年齡與濃度",
     "keywords": "過敏性鼻炎、鼻過敏、小孩鼻過敏、一直打噴嚏、流鼻水、鼻塞、塵蟎、類固醇鼻噴劑、鼻噴劑怎麼噴、抗組織胺、第二代抗組織胺、去鼻塞噴劑、藥物性鼻炎、洗鼻、生理食鹽水洗鼻、洗鼻鹽",
     "updatedAt": "2026-12-02",
     "sourceCheckedAt": "2026-12-02",
@@ -19523,6 +19528,10 @@
       }
     ],
     "related_links": [
+      {
+        "title": "鼻噴劑分兩種：救急 vs 每天用",
+        "url": "../cards/allergic_rhinitis_07.html"
+      },
       {
         "title": "兒科用藥總整理",
         "url": "../topics/pediatric-medicine.html"
@@ -25380,5 +25389,91 @@
         "url": "../cards/nasal_rinse_1.html"
       }
     ]
+  },
+  {
+    "cardId": "allergic_rhinitis",
+    "image": "img/allergic_rhinitis_07.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/allergic_rhinitis_07.html",
+    "title": "鼻噴劑分兩種：救急 vs 每天用",
+    "seoTitle": "去鼻塞噴劑和類固醇鼻噴劑差在哪？怎麼看成分、能用多久｜藥局衛教助手",
+    "metaDescription": "鼻塞救急噴劑（xylometazoline、oxymetazoline）通鼻快，但最多連續用 7 天；每天用的類固醇鼻噴劑（fluticasone）要每天固定噴，不會越噴越塞，但仍要照天數使用。看包裝成分名稱分辨，不要只看瓶子顏色。",
+    "summary": "藥局常見的鼻噴劑分兩種：鼻塞時救急的去鼻塞噴劑，成分是 xylometazoline 或 oxymetazoline，很快就通但只能短期用；每天用的類固醇鼻噴劑，例如 fluticasone，要每天固定噴，用來控制鼻過敏。同一個品牌可能兩種都有，請看包裝上的成分名稱，或問藥師。",
+    "sections": [
+      {
+        "heading": "兩種鼻噴劑怎麼分？",
+        "text": "看包裝上的成分名稱。寫 xylometazoline（西羅美塔柔林）或 oxymetazoline 的，是鼻塞救急用的去鼻塞噴劑；寫 fluticasone 的，是每天用的類固醇鼻噴劑。同一個品牌名下可能兩種都有，不要只看品牌或瓶子顏色。"
+      },
+      {
+        "heading": "救急型去鼻塞噴劑有什麼特點？",
+        "text": "讓鼻黏膜血管收縮，鼻塞很快就通，但只能短期用：最多連續用 7 天，有些產品更短，以這一瓶的仿單為準。用太久可能再度鼻塞或更塞，也就是常說的藥物性鼻炎。兒童適用年齡依成分與濃度不同，詳見「去鼻塞噴劑，只能短期用」。"
+      },
+      {
+        "heading": "每天用的類固醇鼻噴劑有什麼特點？",
+        "text": "以台灣市售 fluticasone 指示藥（歐治鼻舒敏）的仿單為例：4 歲以上可用，未滿 4 歲不要用；每天固定噴 1 次，不是鼻塞才噴。12 歲以上第 1 週每天 1 次、每個鼻孔 2 下，之後每天 1 次、每個鼻孔 1～2 下；4～11 歲每天 1 次、每個鼻孔 1 下。不會越噴越塞，但仍要照天數使用。"
+      },
+      {
+        "heading": "類固醇鼻噴劑可以用多久？",
+        "text": "依同一份仿單：12 歲以上可連續用到 6 個月，4～11 歲可用到 2 個月，之後還要繼續用，請先問醫師。用 7 天症狀沒有改善，要停用並就醫。醫師開的處方類固醇鼻噴劑，用法、年齡與天數依醫囑。"
+      },
+      {
+        "heading": "什麼時候要找醫師或藥師？",
+        "text": "鼻塞反覆發作、救急噴劑停不下來，或類固醇鼻噴劑用 7 天沒改善，請找醫師或藥師討論。給孩子用任何鼻噴劑前，先確認成分、濃度與適用年齡。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "歐治鼻藍瓶、黃瓶差在哪？",
+        "answer": "不要只看瓶子顏色，請看包裝上的成分名稱：寫 xylometazoline 的是救急型去鼻塞噴劑（歐治鼻 0.1% 限 12 歲以上、0.05% 用於 3～11 歲），最多連續用 7 天；寫 fluticasone 的是每天用的類固醇鼻噴劑（歐治鼻舒敏，4 歲以上）。兩者品牌名相近，買之前請確認成分或問藥師。"
+      },
+      {
+        "question": "類固醇鼻噴劑也會越噴越塞嗎？",
+        "answer": "fluticasone 類固醇鼻噴劑不會越噴越塞，但仍要照天數使用；越噴越塞（藥物性鼻炎）是救急型去鼻塞噴劑的問題。"
+      },
+      {
+        "question": "鼻塞時噴類固醇鼻噴劑，會馬上通嗎？",
+        "answer": "類固醇鼻噴劑是每天固定用來控制鼻過敏，不是鼻塞時才噴的救急藥。用 7 天沒改善，請停用並就醫。"
+      },
+      {
+        "question": "小孩可以用哪一種？",
+        "answer": "依成分和濃度而不同。以查到的仿單為例：fluticasone 指示藥 4 歲以上；xylometazoline 0.05% 3～11 歲（需家長監護）、0.1% 12 歲以上；oxymetazoline 0.05% 6 歲以上。給孩子用前請先問藥師。"
+      }
+    ],
+    "altText": "過敏性鼻炎衛教圖卡第 7 張：鼻噴劑分兩種，救急 vs 每天用，先看包裝上的成分名稱、不要只看瓶子顏色。左欄鼻塞救急噴劑（去鼻塞），成分 xylometazoline、oxymetazoline，很快就通但只能短期用，最多連續用 7 天、有些產品更短，用太久可能反而更塞（藥物性鼻炎），小孩依成分、濃度年齡不同；右欄每天用的類固醇鼻噴劑（控制型），成分 fluticasone，每天固定噴、不是鼻塞才噴，4 歲以上、未滿 4 歲不要用，可連續用 12 歲以上 6 個月、4～11 歲 2 個月，不會越噴越塞但仍要照天數使用，用 7 天沒改善停用並就醫",
+    "keywords": "過敏性鼻炎、鼻過敏、小孩鼻過敏、一直打噴嚏、流鼻水、鼻塞、塵蟎、類固醇鼻噴劑、鼻噴劑怎麼噴、抗組織胺、第二代抗組織胺、去鼻塞噴劑、藥物性鼻炎、洗鼻、生理食鹽水洗鼻、洗鼻鹽、鼻噴劑差別、救急鼻噴劑、xylometazoline、oxymetazoline、fluticasone",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "references": [
+      {
+        "title": "長庚醫訊 過敏性鼻炎治療",
+        "url": "https://www.cgmh.org.tw/cgmn/cgmn_file/2012008.pdf"
+      },
+      {
+        "title": "臺大醫院健康電子報 過敏性鼻炎的藥物治療簡介",
+        "url": "https://health.ntuh.gov.tw/health/NTUH_e_Net/NTUH_e_Net_no160/過敏性鼻炎的藥物治療簡介.pdf"
+      },
+      {
+        "title": "臺大醫院 過敏性鼻炎的藥物治療",
+        "url": "https://epaper.ntuh.gov.tw/health/201212/pdf/%E9%81%8E%E6%95%8F%E6%80%A7%E9%BC%BB%E7%82%8E%E7%9A%84%E8%97%A5%E7%89%A9%E6%B2%BB%E7%99%82.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "類固醇鼻噴劑，怎麼噴？",
+        "url": "../cards/allergic_rhinitis_03.html"
+      },
+      {
+        "title": "去鼻塞噴劑，只能短期用",
+        "url": "../cards/allergic_rhinitis_05.html"
+      },
+      {
+        "title": "兒科用藥總整理",
+        "url": "../topics/pediatric-medicine.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "showFooter": true,
+    "expandText": true
   }
 ]
