@@ -4950,5 +4950,75 @@
       "img/biofermin_r_02.webp",
       "img/intestinal_powder_03.webp"
     ]
+  },
+  "adult_cold": {
+    "title": "成人感冒用藥",
+    "category": "public_education",
+    "topics": [
+      "infectious_diseases",
+      "throat"
+    ],
+    "order": 13.5,
+    "hidden": false,
+    "icon": "🤧",
+    "tags": [
+      "成人感冒用藥",
+      "感冒吃普拿疼有用嗎",
+      "感冒藥 咖啡",
+      "感冒藥 喝酒",
+      "感冒藥 柚子",
+      "百保能 尿黃",
+      "感冒藥 心悸",
+      "感冒藥 想睡",
+      "感冒藥 避孕藥",
+      "感冒藥吃三天沒好",
+      "普拿疼",
+      "伏冒",
+      "斯斯",
+      "百保能"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/adult_cold_01.webp",
+      "img/adult_cold_02.webp",
+      "img/adult_cold_03.webp",
+      "img/adult_cold_04.webp",
+      "img/adult_cold_05.webp",
+      "img/adult_cold_06.webp"
+    ]
+  },
+  "adult_cold_brands": {
+    "title": "成人感冒指示藥品牌介紹",
+    "category": "pharmacist_product",
+    "departments": [
+      "pharmacy_general",
+      "ent"
+    ],
+    "order": 17.2,
+    "hidden": false,
+    "icon": "💊",
+    "tags": [
+      "成人感冒指示藥品牌介紹",
+      "普拿疼膜衣錠",
+      "舒抑痛",
+      "伏冒熱飲",
+      "大正百保能感冒顆粒",
+      "斯斯感冒膠囊",
+      "滅咳康",
+      "愛克痰",
+      "納寧",
+      "歐治鼻"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/adult_cold_brands_01.webp",
+      "img/adult_cold_brands_02.webp",
+      "img/adult_cold_brands_03.webp",
+      "img/adult_cold_brands_04.webp",
+      "img/adult_cold_brands_05.webp",
+      "img/adult_cold_brands_06.webp",
+      "img/adult_cold_brands_07.webp",
+      "img/adult_cold_brands_08.webp"
+    ]
   }
 }

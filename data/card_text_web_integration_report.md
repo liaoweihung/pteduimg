@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：412
+- 成功加入文字頁數：426
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -417,3 +417,17 @@
 | probiotic_powder | 妙利散 BM 怎麼吃？成人與兒童用量、停藥時機與注意事項 | https://liaoweihung.github.io/pteduimg/cards/miyarisan_bm_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | probiotic_powder | 表飛鳴－樂散 Biofermin-R 怎麼吃？飯後用法、療程與併用提醒 | https://liaoweihung.github.io/pteduimg/cards/biofermin_r_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | probiotic_powder | 整腸粉包怎麼吃？配水、水溫、拌食與併用提醒 | https://liaoweihung.github.io/pteduimg/cards/intestinal_powder_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold | 感冒吃普拿疼有用嗎？普拿疼、伏冒、斯斯怎麼看成分 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold | 吃感冒藥可以吃柚子、喝咖啡或喝酒嗎？伏冒熱飲能空腹喝嗎？ | https://liaoweihung.github.io/pteduimg/cards/adult_cold_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold | 吃百保能後尿變亮黃？先看台日品名與劑型 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold | 吃感冒藥後心悸、手抖或想睡，怎麼看成分？ | https://liaoweihung.github.io/pteduimg/cards/adult_cold_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold | 感冒藥會影響事前避孕藥嗎？月經來可以吃嗎？ | https://liaoweihung.github.io/pteduimg/cards/adult_cold_05.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold | 感冒藥吃了 3 天沒改善，還要繼續吃嗎？ | https://liaoweihung.github.io/pteduimg/cards/adult_cold_06.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold_brands | 普拿疼膜衣錠 500 毫克：單方乙醯胺酚退燒止痛 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold_brands | 舒抑痛止痛錠：單方 Ibuprofen 消炎止痛 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold_brands | 普拿疼伏冒熱飲散：不含咖啡因的感冒熱飲 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold_brands | 台灣大正百保能感冒顆粒：不含可待因的綜合感冒藥 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold_brands | 斯斯感冒膠囊：含可待因的綜合感冒藥 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_05.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold_brands | 咳嗽單方怎麼選？乾咳滅咳康錠 vs 有痰愛克痰發泡顆粒 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_06.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold_brands | 納寧錠：第二代抗組織胺，流鼻水打噴嚏不易嗜睡 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_07.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold_brands | 歐治鼻噴鼻液 0.1%：通鼻噴劑只能短期用 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_08.html | 是 | 是 | 是 | 是 | 是 | 無 |

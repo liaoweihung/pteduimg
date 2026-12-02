@@ -3467,6 +3467,10 @@
       {
         "title": "懷孕頭痛、發燒可以吃什麼？",
         "url": "../cards/pregnancy_minor_fever_pain.html"
+      },
+      {
+        "title": "感冒吃普拿疼有用嗎？普拿疼、伏冒、斯斯怎麼看成分",
+        "url": "../cards/adult_cold_01.html"
       }
     ],
     "updatedAt": "2026-11-22",
@@ -11322,7 +11326,13 @@
         "url": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=3928"
       }
     ],
-    "revisionCredit": "本站整理靜態文字、法規重點及核對官方來源；2026-11-21 依藥師定稿更新標題、摘要與常見問題"
+    "revisionCredit": "本站整理靜態文字、法規重點及核對官方來源；2026-11-21 依藥師定稿更新標題、摘要與常見問題",
+    "related_links": [
+      {
+        "title": "吃百保能後尿變亮黃？先看台日品名與劑型",
+        "url": "../cards/adult_cold_03.html"
+      }
+    ]
   },
   {
     "cardId": "child_height_weight",
@@ -23770,5 +23780,1135 @@
     ],
     "matchConfidence": "high",
     "needsMedicalReview": true
+  },
+  {
+    "cardId": "adult_cold",
+    "image": "img/adult_cold_01.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_01.html",
+    "title": "感冒吃普拿疼有用嗎？普拿疼、伏冒、斯斯怎麼看成分",
+    "seoTitle": "感冒吃普拿疼有用嗎？普拿疼、伏冒熱飲、斯斯成分差在哪｜藥局衛教助手",
+    "metaDescription": "單方普拿疼能退燒、止痛，對流鼻水、鼻塞、咳嗽通常幫不上忙。伏冒熱飲、伏冒錠、斯斯感冒藥多數也含乙醯胺酚，加吃前先看兩盒成分有沒有重複，成人 24 小時所有來源合計不超過 4,000 mg。",
+    "summary": "單方普拿疼可緩解發燒、頭痛、喉嚨痛與肌肉痠痛。若困擾你的是流鼻水、鼻塞或咳嗽，加吃止痛藥通常幫不上忙。準備再吃一種藥前，先看兩盒的「有效成分」有沒有重複。",
+    "sections": [
+      {
+        "heading": "普拿疼、伏冒、斯斯成分差在哪？",
+        "text": "- 普拿疼膜衣錠 500 毫克／普拿疼止痛加強錠：前者是單方乙醯胺酚（acetaminophen，也叫 paracetamol）；後者另含咖啡因。\n- 伏冒熱飲散／伏冒熱飲散劑加強配方：兩款都有乙醯胺酚、phenylephrine 和維生素 C。加強配方另含止咳成分 dextromethorphan 和咖啡因。\n- 伏冒膜衣錠／伏冒加強錠：兩款都有乙醯胺酚、phenylephrine 和咖啡因。加強錠另含 noscapine、terpin hydrate 和維生素 C。常用劑量的口服 phenylephrine 改善鼻塞的效果缺乏支持。\n- 斯斯感冒膠囊：含乙醯胺酚、ethenzamide、可待因（codeine phosphate）、chlorpheniramine、甲基麻黃鹼（dl-methylephedrine HCl）及咖啡因。未滿 12 歲及哺乳期間禁用；曾因感冒藥或止痛藥誘發氣喘者請勿使用。\n- 斯斯感冒加強錠：含乙醯胺酚、chlorpheniramine、dextromethorphan、guaifenesin 及 pseudoephedrine。這款用 dextromethorphan 止咳。兩款斯斯感冒藥都可能使人嗜睡。"
+      },
+      {
+        "heading": "怎麼避免重複吃到乙醯胺酚？",
+        "text": "- 普拿疼、含乙醯胺酚的感冒熱飲及診所退燒藥可能重複。藥袋沒寫清楚時，帶藥袋或拍外盒給藥師看。\n- 先遵守每個產品的單次用量、間隔及每日次數。一般成人所有來源的乙醯胺酚合計，24 小時不得超過 4,000 mg；個人或產品的上限可能更低。一般伏冒熱飲散本身就限制 24 小時最多 4 次。\n- 懷疑吃過量，即使目前感覺正常，也應立即就醫。"
+      },
+      {
+        "heading": "只有一種症狀時怎麼選？",
+        "text": "可請藥師評估是否需要單方。例如退燒止痛可評估乙醯胺酚或 ibuprofen；乾咳可評估 dextromethorphan；痰黏難咳可評估 acetylcysteine 或 bromhexine。曾對消炎止痛藥過敏或有胃潰瘍，選藥前先告知藥師。"
+      }
+    ],
+    "altText": "感冒吃普拿疼有用嗎衛教圖卡：單方普拿疼能退燒止痛，伏冒熱飲散與加強配方成分比較，加吃前看兩盒有沒有乙醯胺酚，懷疑吃過量即使感覺正常也要立即就醫",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "FDA：口服 phenylephrine 療效審查",
+        "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-clarifies-results-recent-advisory-committee-meeting-oral-phenylephrine"
+      },
+      {
+        "title": "FDA：乙醯胺酚安全說明",
+        "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen"
+      },
+      {
+        "title": "食藥署：含可待因藥品公告",
+        "url": "https://www.fda.gov.tw/Tc/newsContent.aspx?cid=3&id=22319"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "吃了普拿疼，還可以喝伏冒熱飲嗎？",
+        "answer": "不要自己疊加。伏冒熱飲每包也含乙醯胺酚 500 mg，和普拿疼一起吃會重複，容易超過一天的上限。真的需要換藥或加藥，先給藥師看兩盒的成分。"
+      },
+      {
+        "question": "伏冒熱飲是治感冒的嗎？",
+        "answer": "它能緩解發燒、頭痛、喉嚨痛等感冒不適，不會讓感冒好得比較快。一般感冒多數會在 1～2 週內自己好轉。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "吃感冒藥可以吃柚子、喝咖啡或喝酒嗎？伏冒熱飲能空腹喝嗎？",
+        "url": "../cards/adult_cold_02.html"
+      },
+      {
+        "title": "吃感冒藥後心悸、手抖或想睡，怎麼看成分？",
+        "url": "../cards/adult_cold_04.html"
+      },
+      {
+        "title": "喉嚨痛吃什麼藥？含片、喉嚨噴劑、止痛藥、潤喉產品怎麼選",
+        "url": "../cards/sore_throat_otc_choice.html"
+      },
+      {
+        "title": "懷孕頭痛、發燒可以吃什麼？",
+        "url": "../cards/pregnancy_minor_fever_pain.html"
+      },
+      {
+        "title": "哺乳期間頭痛、發燒可以吃什麼？",
+        "url": "../cards/breastfeeding_minor_fever_pain.html"
+      },
+      {
+        "title": "兒科用藥總整理",
+        "url": "../topics/pediatric-medicine.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold",
+    "image": "img/adult_cold_02.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_02.html",
+    "title": "吃感冒藥可以吃柚子、喝咖啡或喝酒嗎？伏冒熱飲能空腹喝嗎？",
+    "seoTitle": "吃感冒藥可以喝咖啡、喝酒、吃柚子嗎？伏冒熱飲空腹能喝嗎｜藥局衛教助手",
+    "metaDescription": "服用綜合感冒藥期間避免飲酒。伏冒加強熱飲、斯斯感冒膠囊本身含咖啡因，再喝咖啡可能心悸、失眠。fexofenadine 要配白開水，避免葡萄柚汁、柳橙汁、蘋果汁。一般伏冒熱飲仿單沒有指定空腹或飯後。",
+    "summary": "吃綜合感冒藥期間避免喝酒；想喝咖啡先看藥裡有沒有咖啡因；果汁會不會影響藥效，要看確切藥名。一般伏冒熱飲的仿單沒有指定空腹或飯後喝，照手上那款的說明服用即可。",
+    "sections": [
+      {
+        "heading": "吃感冒藥可以喝酒嗎？",
+        "text": "- 服用綜合感冒藥期間避免飲酒。 酒精會加重可待因、第一代抗組織胺造成的嗜睡，與消炎止痛藥併用也會增加胃出血風險。經常飲酒或有肝病，使用乙醯胺酚前請先詢問醫師或藥師。不同配方沒有共用的停藥後飲酒時限。"
+      },
+      {
+        "heading": "吃感冒藥可以喝咖啡嗎？",
+        "text": "- 喝咖啡前先看成分。 伏冒加強熱飲、伏冒加強錠、斯斯感冒膠囊本身就含咖啡因。再喝咖啡、濃茶或能量飲，可能更容易心悸、手抖或失眠。應留意總量及產品警語；斯斯感冒膠囊仿單提醒避免再服用含咖啡因的藥品或飲料。"
+      },
+      {
+        "heading": "吃感冒藥可以吃葡萄柚、柚子或喝果汁嗎？",
+        "text": "- 會不會交互作用，取決於確切藥名。服用 fexofenadine 請用白開水，避免用葡萄柚汁、柳橙汁或蘋果汁送服，這些果汁會降低吸收。\n- 葡萄柚汁可能改變 dextromethorphan 在體內的暴露量。研究測量的是藥物濃度與代謝，不能由此推算止咳效果會延長多久。\n- 正在服用慢性病藥物，可帶藥單問哪些藥須避開葡萄柚或柚子。各成分影響時間不同，別把「隔幾小時」當成通則。"
+      },
+      {
+        "heading": "伏冒熱飲可以空腹喝嗎？",
+        "text": "單方乙醯胺酚通常可空腹或隨餐服用。一般伏冒熱飲是複方，每包含乙醯胺酚 500 mg、phenylephrine HCl 8.30 mg、維生素 C 33.35 mg；加強配方另含咖啡因及止咳成分。一般款仿單列有沖泡方式、服用間隔及次數，沒有指定必須空腹或飯後喝。請照手上那款的說明服用。\n\n吃藥後胃不舒服，先查是否含 ibuprofen 等消炎止痛藥，並請藥師確認下一次怎麼吃。若出現劇烈胃痛、黑便或吐血，應停用可疑藥品並立即就醫。"
+      }
+    ],
+    "altText": "吃感冒藥咖啡、酒、果汁怎麼選衛教圖卡：服用綜合感冒藥期間避免飲酒，先看藥裡有沒有咖啡因，fexofenadine 請配白開水，伏冒熱飲仿單沒有指定空腹或飯後",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "FDA：果汁與藥物",
+        "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+      },
+      {
+        "title": "Dextromethorphan 人體研究",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12095536/"
+      },
+      {
+        "title": "Fexofenadine 人體研究",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11823753/"
+      },
+      {
+        "title": "FDA：乙醯胺酚與飲酒警語",
+        "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "吃完感冒藥多久可以喝酒？",
+        "answer": "沒有一個所有感冒藥都適用的時間。不同成分在體內停留的時間不一樣，服藥期間先不要喝，真的需要再問藥師手上那款。"
+      },
+      {
+        "question": "吃感冒藥胃痛怎麼辦？",
+        "answer": "先看成分有沒有 ibuprofen 等消炎止痛藥，再問藥師下一次怎麼吃。劇烈胃痛、黑便或吐血，停藥並立即就醫。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "感冒吃普拿疼有用嗎？普拿疼、伏冒、斯斯怎麼看成分",
+        "url": "../cards/adult_cold_01.html"
+      },
+      {
+        "title": "感冒藥吃了 3 天沒改善，還要繼續吃嗎？",
+        "url": "../cards/adult_cold_06.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold",
+    "image": "img/adult_cold_03.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_03.html",
+    "title": "吃百保能後尿變亮黃？先看台日品名與劑型",
+    "seoTitle": "吃大正百保能尿變黃正常嗎？台灣版和日本黃金 A 成分差在哪｜藥局衛教助手",
+    "metaDescription": "大正百保能感冒顆粒、欣大正百保能感冒顆粒、大正百保能感冒錠和日本百保能黃金 A 微粒都含維生素 B2，尿液變亮黃是 B2 排出的常見現象。日本黃金 A 含二氫可待因，未滿 12 歲不可服用、哺乳期間應避免。",
+    "summary": "吃百保能後尿液變亮黃，通常是成分裡的維生素 B2 隨尿排出，屬常見現象。台灣和日本的百保能雖然名字很像，成分並不相同：日本黃金 A 微粒含二氫可待因，台灣的感冒顆粒、錠和膠囊則用 dextromethorphan 止咳。",
+    "sections": [
+      {
+        "heading": "哪些百保能含維生素 B2？",
+        "text": "日本百保能黃金 A 微粒、台灣大正百保能感冒顆粒、欣大正百保能感冒顆粒及大正百保能感冒錠，都列有維生素 B2（riboflavin）。服後尿液變亮黃，是 B2 隨尿排出的常見現象。台灣大正百保能感冒膠囊沒有列 B2；若尿色持續異常、看到血尿或合併其他不適，請就醫確認。"
+      },
+      {
+        "heading": "台灣和日本百保能的止咳成分有什麼差別？",
+        "text": "- 日本百保能黃金 A 微粒：每包有二氫可待因磷酸鹽 8 mg、乙醯胺酚 300 mg，另含 guaifenesin、dl-methylephedrine、chlorpheniramine、咖啡因及 B2。\n- 台灣上述感冒顆粒、錠與膠囊：均含乙醯胺酚及 dextromethorphan。原版感冒顆粒與感冒膠囊含 dl-methylephedrine，欣大正感冒顆粒及感冒錠未列。\n- 台灣大正百保能止咳糖漿：含可待因磷酸鹽，未列乙醯胺酚。請按糖漿本身的仿單使用。\n\n感覺哪款「較有感」無法判斷哪款整體療效更好。用藥時先確認品名、劑型及當地仿單；已吃含乙醯胺酚的配方，勿自行再加普拿疼。"
+      },
+      {
+        "heading": "日本黃金 A 要注意什麼？",
+        "text": "- 日本原廠仿單列未滿 12 歲不可服用；哺乳期間應避免服用，服用期間不可哺乳。若正在哺乳，請先詢問可以繼續哺乳的替代藥品。\n- 若需接受藥物尿液檢驗，依檢驗單位規定申報近期用藥並保留包裝。含二氫可待因的配方可能影響鴉片類篩檢；初篩有疑義時依程序確認。\n- 自行從境外帶回、未在台取得許可或依法專案核准的產品，不在台灣藥害救濟所定合法藥物範圍。"
+      }
+    ],
+    "altText": "吃百保能後尿變亮黃衛教圖卡：含維生素 B2 的台日百保能品項、台灣大正百保能感冒膠囊沒有列 B2、日本黃金 A 微粒含二氫可待因的年齡與哺乳提醒及藥物尿檢申報",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "日本大正 Gold A 微粒仿單",
+        "url": "https://www.catalog-taisho.com/content/dam/selfmedication/jp/ja/pabron/images/04515/pdf/04515_ProductPDF_en_61.pdf"
+      },
+      {
+        "title": "濫用藥物尿液檢驗作業準則",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0030044"
+      },
+      {
+        "title": "藥害救濟法第 3 條",
+        "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=196957"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "吃百保能尿很黃，是傷腎嗎？",
+        "answer": "含維生素 B2 的配方，尿液變亮黃是常見現象，不代表傷腎。尿色一直異常、看到血尿或合併其他不舒服，請就醫。"
+      },
+      {
+        "question": "日本黃金 A 可以帶回台灣嗎？",
+        "answer": "自用有數量限制，也不能轉賣。帶藥規定請看日本成藥分級與出國帶藥的圖卡。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "吃感冒藥後心悸、手抖或想睡，怎麼看成分？",
+        "url": "../cards/adult_cold_04.html"
+      },
+      {
+        "title": "哺乳期間咳嗽可以吃什麼？",
+        "url": "../cards/breastfeeding_minor_cough.html"
+      },
+      {
+        "title": "日本藥品怎麼分級？第一、二、三類差在哪？",
+        "url": "../cards/japan_otc_drug_classification.html"
+      },
+      {
+        "title": "出國可以帶藥嗎？",
+        "url": "../cards/01_can_i_bring_medicine.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold",
+    "image": "img/adult_cold_04.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_04.html",
+    "title": "吃感冒藥後心悸、手抖或想睡，怎麼看成分？",
+    "seoTitle": "吃感冒藥心悸、手抖、想睡怎麼辦？看懂鼻塞藥與抗組織胺成分｜藥局衛教助手",
+    "metaDescription": "鼻塞藥（如 pseudoephedrine）或含咖啡因的感冒藥可能讓人心悸、手抖、睡不著；第一代抗組織胺或可待因可能讓人想睡。伏冒日夜膜衣錠的夜錠含 diphenhydramine 25 mg。血管收縮型通鼻噴劑只宜短期使用。",
+    "summary": "吃感冒藥後心悸、手抖、睡不著，常和鼻塞藥（如 pseudoephedrine）或咖啡因有關；想睡、反應變慢，常和第一代抗組織胺或可待因有關。有高血壓、心臟病、甲狀腺亢進、青光眼或攝護腺肥大，買藥前先告訴藥師。",
+    "sections": [
+      {
+        "heading": "吃感冒藥後心悸、手抖、睡不著怎麼辦？",
+        "text": "有些鼻塞藥（例如 pseudoephedrine）或含咖啡因的配方會引起這些不適。若有高血壓、心臟病、甲狀腺亢進或青光眼，買藥前先告知藥師。斯斯感冒膠囊另含甲基麻黃鹼（dl-methylephedrine HCl），仿單列其作用為擴張支氣管、鎮咳。若心悸持續、伴胸痛或呼吸困難，請儘速就醫。"
+      },
+      {
+        "heading": "吃感冒藥後想睡、口乾、排尿困難？",
+        "text": "第一代抗組織胺可能造成嗜睡、反應變慢及排尿困難。含可待因的藥也可能使人嗜睡。服用標示會影響駕駛的藥品，應避免開車、騎車或操作機械。有攝護腺肥大且排尿困難、隅角閉鎖性青光眼，或年長者容易跌倒，請先問藥師；突然完全尿不出來應就醫。\n\n- 伏冒綜合鼻炎錠：有第一代抗組織胺 chlorpheniramine，另含 pseudoephedrine。\n- 伏冒日夜膜衣錠：日錠與夜錠都有乙醯胺酚、dextromethorphan 及 phenylephrine；夜錠另有 diphenhydramine 25 mg。\n- 伏冒熱飲散／伏冒治咳膜衣錠：這兩款均未列咖啡因及第一代抗組織胺。伏冒加強熱飲、伏冒膜衣錠及伏冒加強錠則列有咖啡因。\n- 斯斯鼻炎膠囊：含 chlorpheniramine 及顛茄生物鹼，選藥時要留意嗜睡及排尿困難。\n\n若平時有過敏性鼻炎，這次又有鼻癢、打噴嚏，可請藥師評估較少嗜睡的第二代抗組織胺。單純病毒性感冒流鼻水，第二代抗組織胺的效益有限；即使使用較少嗜睡的藥，仍須留意個人反應。"
+      },
+      {
+        "heading": "通鼻噴劑可以連用幾天？",
+        "text": "血管收縮型通鼻噴劑宜短期使用。連用 3 天仍未改善，或鼻塞愈來愈嚴重，應就醫評估。歐治鼻 0.1%（xylometazoline HCl 1 mg/mL）仿單規定即使有改善也勿連用超過 7 天；思鼻力（oxymetazoline HCl 0.5 mg/mL）仿單提醒反覆使用可能造成反彈性充血，未列同一天數。請依手上產品的仿單使用。"
+      },
+      {
+        "heading": "買鼻塞藥為什麼要登記？",
+        "text": "含麻黃素類指示藥的供應量以每人每次 7 日用量為原則；超過 7 日量時，藥局應徵得當事人同意後登記。"
+      }
+    ],
+    "altText": "吃感冒藥後心悸還是想睡衛教圖卡：鼻塞藥與咖啡因可能心悸手抖，第一代抗組織胺與可待因可能嗜睡，看懂伏冒日夜膜衣錠，血管收縮型通鼻噴劑只宜短期使用",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "成人病毒性感冒與 loratadine 試驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11588693/"
+      },
+      {
+        "title": "抗組織胺與模擬駕駛試驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10691585/"
+      },
+      {
+        "title": "食藥署鼻用製劑基準",
+        "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639160127935006386#page=194"
+      },
+      {
+        "title": "高雄市衛生局：購買量及登記說明",
+        "url": "https://mei.kcg.gov.tw/News_Content.aspx?n=BBF2DDAD69A41B16&sms=33891424602B0C38&s=7A990633A0B27666"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "斯斯感冒藥會想睡嗎？",
+        "answer": "斯斯感冒膠囊和斯斯感冒加強錠都含第一代抗組織胺 chlorpheniramine，可能讓人想睡，吃藥後不要開車、騎車。"
+      },
+      {
+        "question": "伏冒會想睡嗎？",
+        "answer": "要看哪一款。伏冒綜合鼻炎錠和伏冒日夜膜衣錠的夜錠含第一代抗組織胺，可能想睡；伏冒熱飲散、伏冒治咳膜衣錠沒有列第一代抗組織胺。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "感冒吃普拿疼有用嗎？普拿疼、伏冒、斯斯怎麼看成分",
+        "url": "../cards/adult_cold_01.html"
+      },
+      {
+        "title": "吃百保能後尿變亮黃？先看台日品名與劑型",
+        "url": "../cards/adult_cold_03.html"
+      },
+      {
+        "title": "孩子一直打噴嚏，是鼻過敏嗎？",
+        "url": "../cards/allergic_rhinitis_01.html"
+      },
+      {
+        "title": "鼻噴劑怎麼用？5 步驟",
+        "url": "../cards/nasal_1.html"
+      },
+      {
+        "title": "如何使用洗鼻器？洗鼻用途與四步驟",
+        "url": "../cards/nasal_rinse_1.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold",
+    "image": "img/adult_cold_05.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_05.html",
+    "title": "感冒藥會影響事前避孕藥嗎？月經來可以吃嗎？",
+    "seoTitle": "吃感冒藥、阿莫西林會影響避孕藥嗎？嘔吐腹瀉怎麼辦｜藥局衛教助手",
+    "metaDescription": "乙醯胺酚、ibuprofen 等常見感冒藥，以及阿莫西林等多數一般抗生素，通常不會降低複合式口服避孕藥的效果。吃完避孕藥就吐了，先看品牌的嘔吐或漏服說明；嘔吐或腹瀉持續達 48 小時，要加用保險套直到連續吃滿 7 天有效錠。",
+    "summary": "以下適用於複合式口服避孕藥。常見感冒藥和多數一般抗生素（例如阿莫西林）通常不會降低避孕效果，照原時間吃避孕藥即可。真正要注意的是感冒合併嘔吐或腹瀉：要看發生的時間和持續多久。",
+    "sections": [
+      {
+        "heading": "常見感冒藥和阿莫西林會影響避孕藥嗎？",
+        "text": "以下適用於複合式口服避孕藥。乙醯胺酚、ibuprofen 等常見感冒對症用藥，以及阿莫西林等多數一般抗生素，通常不會降低避孕效果。照原時間吃避孕藥即可。Rifampin、rifabutin、部分抗癲癇藥及聖約翰草則可能降低避孕效果，使用前要請醫師或藥師評估避孕方式。"
+      },
+      {
+        "heading": "吃避孕藥後嘔吐或腹瀉怎麼辦？",
+        "text": "- 剛吃完有效錠就吐了：先看手上品牌的嘔吐或漏服說明。有些仿單建議在特定時限內補一顆有效錠。美國 CDC 的一般流程對未滿 48 小時的嘔吐或腹瀉通常不要求補服；若不確定手上的藥如何處理，拿藥盒詢問藥師。\n- 嘔吐或腹瀉持續達 48 小時：依美國 CDC 流程，能服藥就繼續每天按時吃。使用保險套或避免性行為，直到症狀停止後已連續服滿 7 天有效錠。\n- 若發生在最後一週有效錠：吃完本盒有效錠，略過安慰劑或停藥期，隔天直接開新盒。若無法立即開新盒，持續使用保險套或避免性行為，直到已連續吃滿新盒的 7 天有效錠。\n- 若發生在新盒第一週，且過去 5 天曾有無防護性行為：儘快聯絡婦產科或藥師，評估緊急避孕的選項。以上兩項週次提醒適用於症狀持續達 48 小時的情況。"
+      },
+      {
+        "heading": "月經來可以吃感冒藥嗎？",
+        "text": "一般可以。若另吃經痛藥，先核對有效成分：經痛藥和綜合感冒藥可能同時含乙醯胺酚，兩種消炎止痛藥也不宜自行疊加。重複用藥會增加副作用；即使兩次錯開，仍要計入當天用量。"
+      }
+    ],
+    "altText": "吃感冒藥會影響事前避孕藥嗎衛教圖卡：常見感冒藥與阿莫西林通常不降低避孕效果，剛吃完有效錠就吐了怎麼辦，嘔吐或腹瀉持續達 48 小時的處理，新盒第一週與最後一週有效錠的提醒",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "美國 CDC：複合式避孕藥與其他藥物",
+        "url": "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html"
+      },
+      {
+        "title": "美國 CDC：嘔吐或腹瀉處理流程（圖 4）",
+        "url": "https://www.cdc.gov/contraception/hcp/usspr/combined-hormonal-contraceptives.html"
+      },
+      {
+        "title": "NHS：服藥後嘔吐的補服說明",
+        "url": "https://www.nhs.uk/contraception/methods-of-contraception/combined-pill/sickness-or-diarrhoea/"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "吃日本大正感冒藥會影響避孕藥嗎？",
+        "answer": "常見感冒對症成分通常不會降低複合式口服避孕藥的效果。如果吃了感冒藥後一直吐或拉肚子，才要依上面的嘔吐或腹瀉流程處理。"
+      },
+      {
+        "question": "經痛藥和感冒藥可以一起吃嗎？",
+        "answer": "先看成分。兩者可能都含乙醯胺酚，或都是消炎止痛藥，重複吃會增加副作用。拿兩盒給藥師看最快。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "懷孕頭痛、發燒可以吃什麼？",
+        "url": "../cards/pregnancy_minor_fever_pain.html"
+      },
+      {
+        "title": "哺乳期間頭痛、發燒可以吃什麼？",
+        "url": "../cards/breastfeeding_minor_fever_pain.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold",
+    "image": "img/adult_cold_06.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_06.html",
+    "title": "感冒藥吃了 3 天沒改善，還要繼續吃嗎？",
+    "seoTitle": "感冒藥吃 3 天沒好怎麼辦？就醫警訊、漏吃與舊藥包能不能吃｜藥局衛教助手",
+    "metaDescription": "一般感冒多數成人約 1～2 週逐漸康復。自行吃感冒藥 3 天仍沒改善，或反而更不舒服，應就醫評估。呼吸困難、嘴唇發紫、胸痛、意識改變要立即就醫。漏吃不要補雙倍，上次剩下的混合藥包不要自行拿來吃。",
+    "summary": "一般感冒由病毒引起，多數成人約 1–2 週逐漸康復。綜合感冒藥用來緩解不適。自行吃藥 3 天仍沒改善，或期間反而更不舒服，應就醫評估。 若症狀已明顯改善，只剩輕微鼻水或咳嗽，與「吃了 3 天完全沒改善」是不同情況。",
+    "sections": [
+      {
+        "heading": "漏吃了，或已經好多了怎麼辦？",
+        "text": "- 藥袋註明「需要時使用」的退燒、止痛藥，症狀緩解可停用；漏吃不用補雙倍。\n- 若是診所混合藥包，或不清楚哪些要按時吃、哪些可按需要使用，先問原診所或藥師。抗生素及流感抗病毒藥請按醫囑的劑量與療程服用。\n- 上次剩下的混合藥包，即使症狀很像，也不要自行拿來吃或分給家人。過去的處方、成分和保存狀況都可能不適合這次病情。"
+      },
+      {
+        "heading": "哪些情況不要等到第 3 天？",
+        "text": "- 呼吸困難、嘴唇發紫、胸痛、意識改變，應立即就醫。\n- 咳出血痰、發燒合併明顯畏寒或濃痰、喉嚨痛到無法吞口水、明顯脫水，請儘速就醫。痰變黃綠本身不能判定細菌感染，也不足以決定要用抗生素。\n- 若是流感重症高風險族群，出現疑似流感症狀時宜及早聯絡醫師，尤其是症狀快速惡化時。"
+      }
+    ],
+    "altText": "感冒藥吃了 3 天什麼時候要就醫衛教圖卡：呼吸困難、嘴唇發紫、胸痛、意識改變立即就醫，自行服藥 3 天仍沒改善應就醫評估，一般感冒 1 到 2 週逐漸康復，漏吃不要補雙倍",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "衛福部：認識感冒正確用藥",
+        "url": "https://www.mohw.gov.tw/cp-2643-20844-1.html"
+      },
+      {
+        "title": "疾管署：流感危險徵兆",
+        "url": "https://www.cdc.gov.tw/Bulletin/Detail/UJ-XBiGAKejUCA3OUvYpVQ?typeid=9"
+      },
+      {
+        "title": "疾管署：流感抗病毒藥劑問答",
+        "url": "https://www.cdc.gov.tw/Category/QAPage/YgeC_ca-wDJqW2fnH6CLdg"
+      },
+      {
+        "title": "美國 CDC：成人急性支氣管炎與痰色說明",
+        "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "感冒吃藥會好得比較快嗎？",
+        "answer": "綜合感冒藥主要是緩解不適，讓你比較好休息，不會縮短一般感冒的病程。"
+      },
+      {
+        "question": "痰變黃綠色，就要吃抗生素嗎？",
+        "answer": "不一定。痰的顏色本身不能判定是不是細菌感染。是否需要抗生素，由醫師看整體狀況決定。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "吃感冒藥可以吃柚子、喝咖啡或喝酒嗎？伏冒熱飲能空腹喝嗎？",
+        "url": "../cards/adult_cold_02.html"
+      },
+      {
+        "title": "喉嚨痛多久要看醫生？7 種要儘快就醫的情況",
+        "url": "../cards/sore_throat_red_flags.html"
+      },
+      {
+        "title": "三合一快篩怎麼用？",
+        "url": "../cards/Res3_ABCovid_1.html"
+      },
+      {
+        "title": "成人得流感，克流感怎麼吃？",
+        "url": "../cards/flu_oseltamivir_01.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold_brands",
+    "image": "img/adult_cold_brands_01.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_01.html",
+    "title": "普拿疼膜衣錠 500 毫克：單方乙醯胺酚退燒止痛",
+    "seoTitle": "普拿疼膜衣錠 500mg（藍盒）成分、用法用量與每日上限｜藥局衛教助手",
+    "metaDescription": "普拿疼膜衣錠每錠含 acetaminophen 500 mg，核准用於退燒、止痛。12 歲以上每次 1～2 錠，每 4～6 小時一次，24 小時不超過 4 次、8 錠（4,000 mg）。不含咖啡因與抗組織胺，對流鼻水、鼻塞、咳嗽沒有作用。",
+    "summary": "普拿疼膜衣錠（藍盒）是單方乙醯胺酚 500 mg，用來退燒、止痛，不含咖啡因與抗組織胺。它對流鼻水、鼻塞、咳嗽沒有作用。最需要注意的是不要和其他含乙醯胺酚的感冒藥一起吃。",
+    "sections": [
+      {
+        "heading": "藥品資訊",
+        "text": "- 品名：普拿疼膜衣錠500毫克\n- 許可證字號：衛署藥輸字第023624號\n- 類別：醫師藥師藥劑生指示藥品\n- 成分：每錠 acetaminophen 500 mg\n- 外觀：白色膜衣錠，錠面有「P」字樣"
+      },
+      {
+        "heading": "核准適應症",
+        "text": "退燒、止痛（緩解頭痛、牙痛、咽喉痛、關節痛、神經痛、肌肉酸痛、月經痛）。"
+      },
+      {
+        "heading": "用法用量",
+        "text": "- 成人及 12 歲以上：每次 1～2 錠，症狀持續時每 4～6 小時一次；間隔至少 4 小時，24 小時不超過 4 次（不超過 8 錠、4,000 mg）\n- 6 歲以上未滿 12 歲：成人劑量的 1/2\n- 未滿 6 歲：請洽醫師診治，不宜自行使用"
+      },
+      {
+        "heading": "怎麼吃？",
+        "text": "- 空腹或飯後都可以，配開水吞服。\n- 退燒、止痛是需要時才吃，不痛不燒就不必吃；漏吃不要一次補兩倍。"
+      },
+      {
+        "heading": "注意事項",
+        "text": "- 避免重複用藥：伏冒、斯斯感冒藥、大正百保能等多數綜合感冒藥都含乙醯胺酚，不要同時吃。所有來源合計，成人 24 小時不超過 4,000 mg。\n- 不要併服含酒精飲料：仿單酒精警語提醒有急性肝衰竭風險。經常飲酒、肝腎有問題、體重過輕或營養不良，使用前請洽醫師。\n- 成人連續服用超過 7 天症狀未緩解，請就醫。\n- 孕婦、哺乳婦使用前先問醫師或藥師，以最低有效劑量、最短時間使用。\n- 不含嗜睡成分，也不含咖啡因。"
+      },
+      {
+        "heading": "同類產品對照",
+        "text": "- 普拿疼止痛加強錠｜許可證字號：衛部藥輸字第026245號｜成分：acetaminophen 500 mg ＋ caffeine 65 mg\n- 普拿疼速效膜衣錠｜許可證字號：衛署藥輸字第023761號｜成分：acetaminophen 500 mg\n- 斯斯止痛錠500毫克｜許可證字號：衛署藥製字第038143號｜成分：acetaminophen 500 mg\n\n以上同樣是乙醯胺酚，不要和普拿疼一起吃。止痛加強錠另含咖啡因，晚上服用可能影響睡眠。"
+      }
+    ],
+    "altText": "普拿疼膜衣錠 500mg 藍盒藥品介紹圖卡：單方 Acetaminophen 500mg、核准退燒止痛、12 歲以上每次 1 到 2 錠每 4 到 6 小時一次、24 小時上限 8 錠、勿與其他感冒藥混吃、服藥期間禁酒",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "衛生福利部食品藥物管理署：普拿疼膜衣錠500毫克核准藥品資料（衛署藥輸字第023624號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC023624%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：普拿疼止痛加強錠核准藥品資料（衛部藥輸字第026245號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC026245%E8%99%9F"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "感冒流鼻水、咳嗽，吃普拿疼有用嗎？",
+        "answer": "沒有直接作用。普拿疼只負責退燒、止痛，不含治流鼻水、鼻塞或止咳的成分。"
+      },
+      {
+        "question": "吃了普拿疼可以再喝伏冒熱飲嗎？",
+        "answer": "不要。伏冒熱飲每包也含乙醯胺酚 500 mg，兩者一起吃容易超過一天上限。"
+      },
+      {
+        "question": "普拿疼可以空腹吃嗎？",
+        "answer": "可以。普拿疼不是消炎止痛藥（NSAID），空腹或飯後吃都可以。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "舒抑痛止痛錠：單方 Ibuprofen 消炎止痛",
+        "url": "../cards/adult_cold_brands_02.html"
+      },
+      {
+        "title": "普拿疼伏冒熱飲散：不含咖啡因的感冒熱飲",
+        "url": "../cards/adult_cold_brands_03.html"
+      },
+      {
+        "title": "感冒吃普拿疼有用嗎？普拿疼、伏冒、斯斯怎麼看成分",
+        "url": "../cards/adult_cold_01.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold_brands",
+    "image": "img/adult_cold_brands_02.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_02.html",
+    "title": "舒抑痛止痛錠：單方 Ibuprofen 消炎止痛",
+    "seoTitle": "舒抑痛止痛錠 Ibuprofen 200mg 用法用量、每日上限與注意事項｜藥局衛教助手",
+    "metaDescription": "舒抑痛止痛錠每錠含 ibuprofen 200 mg，屬非類固醇消炎止痛藥（NSAID），可緩解感冒相關疼痛、經痛並退燒。成人及 12 歲以上每 4～6 小時 1 錠，未改善可 2 錠，24 小時不超過 6 錠，建議飯後服用。",
+    "summary": "舒抑痛止痛錠是單方 ibuprofen 200 mg，屬非類固醇消炎止痛藥（NSAID）。和普拿疼不同，它有抗發炎作用，可用於感冒相關疼痛、經痛和退燒，但同樣不能止咳或止流鼻水。建議飯後吃，有胃潰瘍、腎病或對止痛藥過敏要避開。",
+    "sections": [
+      {
+        "heading": "藥品資訊",
+        "text": "- 品名：舒抑痛止痛錠\n- 許可證字號：衛署藥製字第012765號\n- 類別：醫師藥師藥劑生指示藥品\n- 成分：每錠 ibuprofen 200 mg"
+      },
+      {
+        "heading": "核准適應症",
+        "text": "暫時性解除頭痛、肌肉疼痛、關節炎的輕度疼痛、牙痛、背痛、輕度疼痛及與感冒有關的疼痛、經痛及解熱作用。"
+      },
+      {
+        "heading": "用法用量",
+        "text": "- 成人及 12 歲以上：症狀持續時每 4～6 小時 1 錠；1 錠未改善可服 2 錠。24 小時內不超過 6 錠，除非醫師指示。使用最小有效劑量。\n- 未滿 12 歲、65 歲以上：請洽醫師診治"
+      },
+      {
+        "heading": "怎麼吃？",
+        "text": "- 建議飯後配開水吞服，減少胃不舒服。\n- 不要和其他消炎止痛藥一起吃，例如診所開的消炎止痛藥、日本 EVE（同樣含 ibuprofen）。"
+      },
+      {
+        "heading": "注意事項",
+        "text": "- 以下情形請勿使用：對本藥成分過敏；目前有消化性潰瘍、出血或穿孔，或曾因消炎止痛藥造成腸胃出血；嚴重肝、腎衰竭；吃阿斯匹靈或其他消炎止痛藥後曾發生氣喘、蕁麻疹；冠狀動脈繞道手術後 14 天內。\n- 使用前請洽醫師：孕婦、計畫懷孕或哺乳婦；曾有消化性潰瘍、凝血異常、肝病、心臟病或氣喘。\n- 高血壓、高血脂、糖尿病、吸菸、正在用其他藥品，先問藥師。\n- 不得與酒精性飲料併用，可能造成胃出血。\n- 退燒超過 3 天、止痛超過 5 天症狀未緩解或更惡化，停藥就醫。\n- 解黑便、吐血、劇烈胃痛，立即停藥就醫。"
+      },
+      {
+        "heading": "同類產品對照",
+        "text": "- 痛護寧膜衣錠200毫克｜許可證字號：衛署藥製字第048120號｜成分：ibuprofen 200 mg\n- 斯斯去痛膜衣錠｜許可證字號：衛署藥製字第047470號｜成分：ibuprofen\n- 斯斯舒痛軟膠囊｜許可證字號：衛署藥製字第049553號｜成分：ibuprofen\n- 速治疼軟膠囊400毫克｜許可證字號：衛部藥輸字第027985號｜成分：ibuprofen 400 mg\n\n每顆含量不同（200 mg 或 400 mg），每日上限請看各自仿單，不要用顆數換算。"
+      }
+    ],
+    "altText": "舒抑痛止痛錠 Ibuprofen 藥品介紹圖卡：單方 NSAID 消炎止痛、核准退燒與感冒相關疼痛和經痛、成人每 4 到 6 小時 1 錠、24 小時內勿超過 6 錠、建議飯後吃、胃潰瘍腎病 NSAID 過敏避開",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "衛生福利部食品藥物管理署：舒抑痛止痛錠核准藥品資料（衛署藥製字第012765號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC012765%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：斯斯去痛膜衣錠核准藥品資料（衛署藥製字第047470號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC047470%E8%99%9F"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "感冒喉嚨痛，選普拿疼還是 ibuprofen？",
+        "answer": "兩者都能止痛、退燒。胃不好、腎功能不好、對消炎止痛藥過敏，選乙醯胺酚較適合；沒有這些情形，喉嚨或肌肉痠痛明顯，也可以請藥師評估 ibuprofen。"
+      },
+      {
+        "question": "ibuprofen 可以和日本 EVE 一起吃嗎？",
+        "answer": "不行。EVE 的主成分也是 ibuprofen，一起吃會過量。"
+      },
+      {
+        "question": "吃了 ibuprofen 胃痛怎麼辦？",
+        "answer": "下次改飯後吃，並請藥師評估是否換藥。劇烈胃痛或解黑便，停藥並立即就醫。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "普拿疼膜衣錠 500 毫克：單方乙醯胺酚退燒止痛",
+        "url": "../cards/adult_cold_brands_01.html"
+      },
+      {
+        "title": "感冒藥會影響事前避孕藥嗎？月經來可以吃嗎？",
+        "url": "../cards/adult_cold_05.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold_brands",
+    "image": "img/adult_cold_brands_03.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_03.html",
+    "title": "普拿疼伏冒熱飲散：不含咖啡因的感冒熱飲",
+    "seoTitle": "伏冒熱飲散（一般）成分、泡法、一天幾包，和加強配方差在哪｜藥局衛教助手",
+    "metaDescription": "普拿疼伏冒熱飲散每包含 acetaminophen 500 mg、phenylephrine HCl 8.30 mg、維生素 C 33.35 mg，不含咖啡因、抗組織胺和止咳成分。12 歲以上每次 1 包，每 4～6 小時一次，24 小時不超過 4 包。喝了就不要再吃普拿疼。",
+    "summary": "普拿疼伏冒熱飲散（一般款）含乙醯胺酚、鼻塞成分 phenylephrine 和維生素 C，不含咖啡因、抗組織胺，也不含止咳成分。它是藥，不是熱茶：喝了就不要再吃普拿疼或其他綜合感冒藥。",
+    "sections": [
+      {
+        "heading": "藥品資訊",
+        "text": "- 品名：普拿疼伏冒熱飲散\n- 許可證字號：衛署藥輸字第023935號\n- 類別：醫師藥師藥劑生指示藥品\n- 成分：每包 5 g 含 acetaminophen 500 mg、phenylephrine HCl 8.30 mg、ascorbic acid（維生素 C）33.35 mg"
+      },
+      {
+        "heading": "核准適應症",
+        "text": "緩解感冒之各種症狀（鼻塞、咽喉痛、發燒、頭痛、關節痛、肌肉酸痛）。"
+      },
+      {
+        "heading": "用法用量",
+        "text": "- 成人及 12 歲以上：每次 1 包，先用半杯溫熱水攪勻，再加水到約 150 mL 飲用；每 4～6 小時一次，24 小時不超過 4 包\n- 未滿 12 歲：請洽醫師診治"
+      },
+      {
+        "heading": "怎麼喝？",
+        "text": "- 喝了伏冒熱飲，就不要再吃普拿疼或其他含乙醯胺酚的藥。\n- 仿單沒有指定空腹或飯後，照說明沖泡、服用即可。"
+      },
+      {
+        "heading": "注意事項",
+        "text": "- 含鼻塞成分 phenylephrine，高血壓、心臟病、甲狀腺亢進、青光眼，使用前先問醫師或藥師。\n- 不含止咳成分，咳嗽明顯請藥師另外評估。\n- 熱飲只緩解症狀，不會讓感冒好得比較快；自行服用 3 天沒改善，請就醫。\n- 不含咖啡因與抗組織胺。"
+      },
+      {
+        "heading": "伏冒系列對照",
+        "text": "- 普拿疼伏冒熱飲散劑加強配方｜許可證字號：衛署藥製字第050881號｜和一般熱飲散的差別：多了止咳 dextromethorphan 和咖啡因｜嗜睡／咖啡因：不含第一代抗組織胺；含咖啡因\n- 普拿疼伏冒膜衣錠｜許可證字號：衛署藥輸字第024614號｜和一般熱飲散的差別：乙醯胺酚＋phenylephrine＋咖啡因，無止咳｜嗜睡／咖啡因：不含第一代抗組織胺；含咖啡因\n- 普拿疼伏冒加強錠｜許可證字號：衛署藥輸字第023784號｜和一般熱飲散的差別：多了止咳 noscapine、terpin hydrate、咖啡因｜嗜睡／咖啡因：不含第一代抗組織胺；含咖啡因\n- 普拿疼伏冒治咳膜衣錠｜許可證字號：衛署藥製字第051386號｜和一般熱飲散的差別：乙醯胺酚＋phenylephrine＋dextromethorphan｜嗜睡／咖啡因：未列咖啡因及第一代抗組織胺\n- 普拿疼伏冒綜合鼻炎錠｜許可證字號：衛署藥輸字第025297號｜和一般熱飲散的差別：乙醯胺酚＋pseudoephedrine＋第一代抗組織胺 chlorpheniramine｜嗜睡／咖啡因：**可能嗜睡**；無咖啡因\n- 普拿疼伏冒日夜膜衣錠｜許可證字號：衛署藥製字第048683號｜和一般熱飲散的差別：日夜錠都有乙醯胺酚、dextromethorphan、phenylephrine；夜錠另含 diphenhydramine 25 mg｜嗜睡／咖啡因：**夜錠可能嗜睡**\n\n全系列都含乙醯胺酚，彼此不要混吃，也不要再加普拿疼。含 dextromethorphan 的品項，正在服用 MAOI 類抗憂鬱藥或停藥未滿兩週不可使用，服用其他抗憂鬱藥請先問藥師。"
+      }
+    ],
+    "altText": "普拿疼伏冒熱飲散藥品介紹圖卡：每包 5g 含 Acetaminophen 500mg 與 Phenylephrine 8.3mg 加維生素 C、無止咳成分與咖啡因、緩解鼻塞喉嚨痛發燒頭痛肌肉痠痛、12 歲以上每次 1 包泡約 150mL 溫熱水、24 小時最多 4 包",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "衛生福利部食品藥物管理署：普拿疼伏冒熱飲散核准藥品資料（衛署藥輸字第023935號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC023935%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：普拿疼伏冒熱飲散劑加強配方核准藥品資料（衛署藥製字第050881號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC050881%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：普拿疼伏冒膜衣錠核准藥品資料（衛署藥輸字第024614號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024614%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：普拿疼伏冒加強錠核准藥品資料（衛署藥輸字第023784號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC023784%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：普拿疼伏冒治咳膜衣錠核准藥品資料（衛署藥製字第051386號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC051386%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：普拿疼伏冒綜合鼻炎錠核准藥品資料（衛署藥輸字第025297號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC025297%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：普拿疼伏冒日夜膜衣錠核准藥品資料（衛署藥製字第048683號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC048683%E8%99%9F"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "伏冒熱飲一般款和加強配方差在哪？",
+        "answer": "加強配方多了止咳成分 dextromethorphan 和咖啡因。沒有咳嗽，或怕晚上睡不著，一般款較適合。"
+      },
+      {
+        "question": "伏冒全系列都不會想睡嗎？",
+        "answer": "不是。伏冒綜合鼻炎錠和伏冒日夜膜衣錠的夜錠含第一代抗組織胺，可能想睡，服用後不要開車、騎車。"
+      },
+      {
+        "question": "伏冒熱飲可以空腹喝嗎？",
+        "answer": "一般款仿單沒有指定空腹或飯後，照說明服用即可。喝完胃不舒服，請問藥師。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "普拿疼膜衣錠 500 毫克：單方乙醯胺酚退燒止痛",
+        "url": "../cards/adult_cold_brands_01.html"
+      },
+      {
+        "title": "台灣大正百保能感冒顆粒：不含可待因的綜合感冒藥",
+        "url": "../cards/adult_cold_brands_04.html"
+      },
+      {
+        "title": "咳嗽單方怎麼選？乾咳滅咳康錠 vs 有痰愛克痰發泡顆粒",
+        "url": "../cards/adult_cold_brands_06.html"
+      },
+      {
+        "title": "感冒吃普拿疼有用嗎？普拿疼、伏冒、斯斯怎麼看成分",
+        "url": "../cards/adult_cold_01.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold_brands",
+    "image": "img/adult_cold_brands_04.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_04.html",
+    "title": "台灣大正百保能感冒顆粒：不含可待因的綜合感冒藥",
+    "seoTitle": "大正百保能感冒顆粒（台灣版）成分、用法、會嗜睡嗎？和日本黃金 A 差別｜藥局衛教助手",
+    "metaDescription": "台灣大正百保能感冒顆粒每包 1.2 g 含 acetaminophen 300 mg、dextromethorphan HBr 15 mg、dl-methylephedrine HCl 10 mg、化痰成分、第一代抗組織胺、咖啡因及維生素 B1、B2，不含可待因。15 歲以上每次 1 包，一日 3 次，飯後服用。會嗜睡。",
+    "summary": "台灣大正百保能感冒顆粒是全症狀的綜合感冒藥，發燒、鼻水、鼻塞、咳嗽、有痰都涵蓋。它用 dextromethorphan 止咳，沒有列日本黃金 A 的二氫可待因。含第一代抗組織胺，吃了會想睡；含維生素 B2，尿液變亮黃是常見現象。",
+    "sections": [
+      {
+        "heading": "藥品資訊",
+        "text": "- 品名：大正百保能感冒顆粒\n- 許可證字號：衛署藥製字第027902號\n- 類別：醫師藥師藥劑生指示藥品\n- 成分（每包 1.2 g）：acetaminophen 300 mg、dextromethorphan HBr 15 mg、dl-methylephedrine HCl 10 mg、potassium guaiacolsulfonate 60 mg、carbinoxamine maleate 2.5 mg、caffeine anhydrous 30 mg、thiamine mononitrate（維生素 B1）8 mg、riboflavin（維生素 B2）4 mg"
+      },
+      {
+        "heading": "核准適應症",
+        "text": "緩解感冒之各種症狀（發燒、頭痛、關節痛、肌肉痛、咽喉痛、流鼻水、鼻塞、打噴嚏、咳嗽、喀痰）。"
+      },
+      {
+        "heading": "用法用量",
+        "text": "- 成人及 15 歲以上：每次 1 包，一日 3 次，飯後 30 分鐘內服用\n- 未滿 15 歲：依仿單分齡用量，或請洽醫師、藥師\n\n未滿 6 歲幼童不建議自行服用市售綜合感冒藥。"
+      },
+      {
+        "heading": "怎麼吃？",
+        "text": "- 每包已含乙醯胺酚 300 mg，不要再加普拿疼或其他感冒藥。\n- 尿液變亮黃，是維生素 B2 隨尿排出，屬常見現象。"
+      },
+      {
+        "heading": "注意事項",
+        "text": "- 會嗜睡：含第一代抗組織胺 carbinoxamine，服藥後不要開車、騎車或操作機械。攝護腺肥大排尿困難、青光眼、年長者先問藥師。\n- 含 dl-methylephedrine 與咖啡因：高血壓、心臟病、甲狀腺亢進，使用前先問藥師；可能心悸、睡不著。\n- 含 dextromethorphan：正在服用 MAOI 類抗憂鬱藥或停藥未滿兩週不可使用；服用其他抗憂鬱藥請先問藥師。\n- 台灣核准、正當使用的藥品，可依法申請藥害救濟；自行從日本帶回的黃金 A 不在範圍內。"
+      },
+      {
+        "heading": "台灣大正百保能系列對照",
+        "text": "- 欣大正百保能感冒顆粒｜許可證字號：衛部藥製字第059712號｜和感冒顆粒的差別：未列 dl-methylephedrine、維生素 B1；仍含第一代抗組織胺 carbinoxamine，會嗜睡\n- 大正百保能感冒錠｜許可證字號：衛部藥製字第060119號｜和感冒顆粒的差別：錠劑；成分同欣大正感冒顆粒，未列 dl-methylephedrine；會嗜睡\n- 大正百保能感冒膠囊｜許可證字號：衛署藥製字第042670號｜和感冒顆粒的差別：化痰成分為 guaifenesin；含 dl-methylephedrine；未列維生素 B2\n- 大正百保能止咳糖漿｜許可證字號：衛署藥製字第030515號｜和感冒顆粒的差別：**含可待因（codeine phosphate）**，未列乙醯胺酚；未滿 12 歲及哺乳婦禁用"
+      }
+    ],
+    "altText": "台灣大正百保能感冒顆粒藥品介紹圖卡：台版不含可待因、每包 1.2g 含 Acetaminophen 300mg 與 Dextromethorphan 15mg 與 dl-Methylephedrine HCl 10mg、全症狀感冒、15 歲以上每次 1 包一日 3 次飯後 30 分鐘內、會嗜睡勿開車、尿變螢光黃是維生素 B2",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "衛生福利部食品藥物管理署：大正百保能感冒顆粒核准藥品資料（衛署藥製字第027902號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC027902%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：欣大正百保能感冒顆粒核准藥品資料（衛部藥製字第059712號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC059712%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：大正百保能感冒錠核准藥品資料（衛部藥製字第060119號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC060119%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：大正百保能感冒膠囊核准藥品資料（衛署藥製字第042670號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC042670%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：大正百保能止咳糖漿核准藥品資料（衛署藥製字第030515號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC030515%E8%99%9F"
+      },
+      {
+        "title": "藥害救濟法第 3 條",
+        "url": "https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=196957"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "吃台灣大正百保能感冒顆粒，驗尿會有鴉片類陽性嗎？",
+        "answer": "台灣的感冒顆粒、感冒錠、感冒膠囊都沒有列可待因類成分（止咳糖漿例外）。要做藥物尿檢，仍依規定申報近期用藥並保留包裝。"
+      },
+      {
+        "question": "為什麼有人覺得日本版比較有效？",
+        "answer": "日本黃金 A 含二氫可待因，止咳體感可能較明顯，但未滿 12 歲不可服用、哺乳期間應避免，也可能影響鴉片類篩檢。「比較有感」不等於整體療效比較好。"
+      },
+      {
+        "question": "吃完尿變得很黃，是傷腎嗎？",
+        "answer": "不是。這是維生素 B2 排出的常見現象。尿色一直異常或看到血尿，請就醫。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "普拿疼伏冒熱飲散：不含咖啡因的感冒熱飲",
+        "url": "../cards/adult_cold_brands_03.html"
+      },
+      {
+        "title": "斯斯感冒膠囊：含可待因的綜合感冒藥",
+        "url": "../cards/adult_cold_brands_05.html"
+      },
+      {
+        "title": "吃百保能後尿變亮黃？先看台日品名與劑型",
+        "url": "../cards/adult_cold_03.html"
+      },
+      {
+        "title": "日本藥品怎麼分級？第一、二、三類差在哪？",
+        "url": "../cards/japan_otc_drug_classification.html"
+      },
+      {
+        "title": "出國可以帶藥嗎？",
+        "url": "../cards/01_can_i_bring_medicine.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold_brands",
+    "image": "img/adult_cold_brands_05.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_05.html",
+    "title": "斯斯感冒膠囊：含可待因的綜合感冒藥",
+    "seoTitle": "斯斯感冒膠囊成分、用法、誰不能吃？和斯斯感冒加強錠差別｜藥局衛教助手",
+    "metaDescription": "斯斯感冒膠囊每粒含 acetaminophen 100 mg、ethenzamide 83.33 mg、codeine phosphate 3 mg、chlorpheniramine 1.25 mg、dl-methylephedrine HCl 6.67 mg、咖啡因 20 mg。成人及 15 歲以上每次 2 粒，一天 2 次，飯後服用。未滿 12 歲、哺乳婦、懷孕 28 週以上禁用。",
+    "summary": "斯斯感冒膠囊是全症狀的綜合感冒藥，同時含可待因（codeine）和兩種止痛成分（乙醯胺酚、ethenzamide）。禁用族群比一般人想的多：未滿 12 歲、哺乳婦、懷孕 28 週以上、蠶豆症、曾因感冒藥或止痛藥引起氣喘都不能吃。含第一代抗組織胺，會想睡。",
+    "sections": [
+      {
+        "heading": "藥品資訊",
+        "text": "- 品名：斯斯感冒膠囊\n- 許可證字號：衛署藥製字第032026號\n- 類別：醫師藥師藥劑生指示藥品\n- 成分（每粒）：acetaminophen 100 mg、ethenzamide 83.33 mg、codeine phosphate 3 mg、chlorpheniramine maleate 1.25 mg、dl-methylephedrine HCl 6.67 mg、caffeine anhydrous 20 mg"
+      },
+      {
+        "heading": "核准適應症",
+        "text": "緩解感冒之各種症狀（咽喉痛、發燒、頭痛、關節痛、肌肉痛、流鼻水、鼻塞、打噴嚏、咳嗽）。"
+      },
+      {
+        "heading": "用法用量",
+        "text": "- 成人及 15 歲以上：一天 2 次，一次 2 粒，飯後服用\n- 12 歲以上未滿 15 歲：一天 2 次，一次 1 粒，飯後服用\n- 未滿 12 歲：禁用"
+      },
+      {
+        "heading": "怎麼吃？",
+        "text": "- 飯後配開水整粒吞服。\n- 已含乙醯胺酚和 ethenzamide 兩種止痛成分，不要再加普拿疼、ibuprofen 或其他感冒藥。\n- 仿單提醒避免再服用含咖啡因的藥品或飲料。"
+      },
+      {
+        "heading": "注意事項",
+        "text": "- 請勿使用：未滿 12 歲；哺乳婦；懷孕 28 週以上；蠶豆症；曾因本藥或其他感冒藥、止痛藥引起氣喘；18 歲以下水痘或流感症狀（可能引發雷氏症候群）；CYP2D6 超快速代謝者。\n- 使用前請洽醫師：12～18 歲有呼吸功能不全、神經肌肉疾病、嚴重心肺疾病、上呼吸道或肺部感染等情形；肝腎功能不全；消化性潰瘍或使用抗凝血劑；正在服用抗憂鬱藥等血清素作用藥品；心臟病、65 歲以上；青光眼、攝護腺肥大排尿困難。\n- 會嗜睡：含第一代抗組織胺與可待因，服藥後不要開車、騎車或操作機械。\n- 要做藥物尿檢，依規定申報近期用藥並保留包裝；含可待因可能影響鴉片類篩檢。"
+      },
+      {
+        "heading": "斯斯系列對照",
+        "text": "- 斯斯感冒加強錠｜許可證字號：衛署藥製字第049576號｜和感冒膠囊的差別：不含可待因、ethenzamide、咖啡因；改用 dextromethorphan 止咳，另含化痰 guaifenesin、鼻塞 pseudoephedrine、第一代抗組織胺 chlorpheniramine；仍會嗜睡\n- 斯斯鼻炎膠囊｜許可證字號：衛署藥製字第032037號｜和感冒膠囊的差別：不含退燒止痛；含 pseudoephedrine、chlorpheniramine、顛茄總生物鹼、咖啡因；適應症為過敏性鼻炎\n- 斯斯咳嗽膠囊｜許可證字號：衛署藥製字第035956號｜和感冒膠囊的差別：不含乙醯胺酚；止咳化痰用，含 dextromethorphan、noscapine、guaiacolsulfonate、carbinoxamine、dl-methylephedrine\n\n含 pseudoephedrine 的品項，購買超過 7 日用量需登記。"
+      }
+    ],
+    "altText": "斯斯感冒膠囊藥品介紹圖卡：含可待因與雙止痛成分、每粒 Acetaminophen 100mg 與 Ethenzamide 83.3mg 與 Codeine 3mg、全症狀感冒、成人每次 2 粒一日 2 次、未滿 12 歲及哺乳婦禁用、阿斯匹靈過敏與蠶豆症避開、會嗜睡勿開車",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "衛生福利部食品藥物管理署：斯斯感冒膠囊核准藥品資料（衛署藥製字第032026號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC032026%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：斯斯感冒加強錠核准藥品資料（衛署藥製字第049576號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC049576%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：斯斯鼻炎膠囊核准藥品資料（衛署藥製字第032037號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC032037%E8%99%9F"
+      },
+      {
+        "title": "食藥署含可待因藥品公告",
+        "url": "https://www.fda.gov.tw/Tc/newsContent.aspx?cid=3&id=22319"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "斯斯感冒膠囊和斯斯感冒加強錠差在哪？",
+        "answer": "感冒膠囊含可待因和 ethenzamide；感冒加強錠不含這兩種，也不含咖啡因，改用 dextromethorphan 止咳，並多了化痰成分。兩款都會想睡。"
+      },
+      {
+        "question": "膠囊可以打開倒出來吃嗎？",
+        "answer": "不建議。吞膠囊有困難，請藥師幫忙改選錠劑或顆粒劑型。"
+      },
+      {
+        "question": "吃斯斯感冒膠囊會想睡嗎？",
+        "answer": "會。含第一代抗組織胺和可待因，服藥後不要開車、騎車。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "台灣大正百保能感冒顆粒：不含可待因的綜合感冒藥",
+        "url": "../cards/adult_cold_brands_04.html"
+      },
+      {
+        "title": "吃感冒藥後心悸、手抖或想睡，怎麼看成分？",
+        "url": "../cards/adult_cold_04.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold_brands",
+    "image": "img/adult_cold_brands_06.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_06.html",
+    "title": "咳嗽單方怎麼選？乾咳滅咳康錠 vs 有痰愛克痰發泡顆粒",
+    "seoTitle": "乾咳還是有痰？滅咳康錠（Dextromethorphan）與愛克痰（Acetylcysteine）用法比較｜藥局衛教助手",
+    "metaDescription": "乾咳無痰可評估單方止咳藥，例如滅咳康錠（dextromethorphan HBr 15 mg），12 歲以上每次 1 錠，一日 3～4 次。痰濃咳不出可評估化痰藥，例如愛克痰發泡顆粒（acetylcysteine 200 mg），12 歲以上每次 1 包，一天 3 次，用 150 mL 以上的水溶解。",
+    "summary": "只有咳嗽時，先分「乾咳」還是「有痰」。乾咳、喉嚨癢、咳不出東西，可評估單方止咳藥 dextromethorphan；痰很黏、卡著咳不出來，可評估化痰藥 acetylcysteine。有痰時不要只用止咳藥把咳嗽壓下來。",
+    "sections": [
+      {
+        "heading": "兩款比較",
+        "text": "- 許可證字號｜乾咳代表：滅咳康錠15毫克：內衛藥製字第001500號｜化痰代表：愛克痰發泡顆粒200毫克：衛部藥製字第059034號\n- 類別｜乾咳代表：滅咳康錠15毫克：醫師藥師藥劑生指示藥品｜化痰代表：愛克痰發泡顆粒200毫克：醫師藥師藥劑生指示藥品\n- 成分｜乾咳代表：滅咳康錠15毫克：dextromethorphan HBr 15 mg｜化痰代表：愛克痰發泡顆粒200毫克：acetylcysteine 200 mg\n- 作用｜乾咳代表：滅咳康錠15毫克：鎮咳｜化痰代表：愛克痰發泡顆粒200毫克：減少呼吸道黏膜分泌物的黏稠性\n- 12 歲以上｜乾咳代表：滅咳康錠15毫克：每次 1 錠，一日 3～4 次｜化痰代表：愛克痰發泡顆粒200毫克：每次 1 包，一天 3 次，用 150 mL 以上的水溶解後服用\n- 6 歲以上未滿 12 歲｜乾咳代表：滅咳康錠15毫克：每次 1/2 錠｜化痰代表：愛克痰發泡顆粒200毫克：每次 1/2 包\n- 3 歲以上未滿 6 歲｜乾咳代表：滅咳康錠15毫克：每次 1/4 錠｜化痰代表：愛克痰發泡顆粒200毫克：每次 1/4 包\n- 未滿 3 歲｜乾咳代表：滅咳康錠15毫克：請洽醫師診治｜化痰代表：愛克痰發泡顆粒200毫克：請洽醫師診治"
+      },
+      {
+        "heading": "為什麼咳嗽要分乾咳和有痰？",
+        "text": "- 乾咳：喉嚨癢、咳不出東西，止咳藥可以減少咳嗽反射。\n- 有痰：痰黏、卡在喉嚨或氣管咳不出來，化痰藥讓痰變稀、比較好咳出。只用止咳藥壓住咳嗽，痰反而不容易排出。"
+      },
+      {
+        "heading": "注意事項",
+        "text": "滅咳康錠（dextromethorphan）\n- 正在服用 MAOI 類抗憂鬱藥或停藥未滿兩週不可使用；服用其他抗憂鬱藥請先問藥師。\n- 可能輕微想睡、頭暈。\n- 葡萄柚汁可能改變 dextromethorphan 在體內的濃度，正在服用時少吃葡萄柚、柚子。\n- 不要再加含止咳成分的綜合感冒藥（例如伏冒加強熱飲、大正百保能感冒顆粒）。\n\n愛克痰發泡顆粒（acetylcysteine）\n- 苯酮尿症（含 aspartame）、對本藥成分過敏者請勿使用。\n- 氣喘、慢性阻塞性肺病、吸菸引起的咳嗽有濃痰，使用前請洽醫師；孕婦、哺乳婦、65 歲以上先問醫師藥師。\n- 痰會變多變稀，咳不出來時可以換姿勢、拍痰。多喝溫開水。\n- 不得與含酒精飲料併用。\n- 咳嗽持續一週以上、高燒、出疹或持續頭痛，停藥就醫。\n\n藥師提醒：台灣目前沒有單方 ambroxol 的指示藥（都是處方藥）；藥局可買到的單方化痰指示藥以 acetylcysteine、bromhexine 為主。"
+      },
+      {
+        "heading": "同類產品對照",
+        "text": "- 單方止咳｜品名：「生達」邁咳錠15毫克｜許可證字號：衛署藥製字第015600號｜成分：dextromethorphan HBr 15 mg\n- 單方化痰｜品名：「贊邦」富泌舒痰顆粒200公絲｜許可證字號：衛署藥輸字第024035號｜成分：acetylcysteine 200 mg\n- 單方化痰｜品名：「永信」袪痰錠｜許可證字號：衛署藥製字第004219號｜成分：bromhexine HCl\n- 單方化痰｜品名：必疏痰錠8毫克｜許可證字號：衛署藥製字第034636號｜成分：bromhexine HCl 8 mg"
+      }
+    ],
+    "altText": "咳嗽單方怎麼選衛教圖卡：乾咳無痰選滅咳康錠 15mg 單方 Dextromethorphan、濃痰咳不出選愛克痰發泡顆粒 200mg 單方 Acetylcysteine、兩者用法與注意事項比較、台灣無單方 Ambroxol 指示藥",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "衛生福利部食品藥物管理署：滅咳康錠15毫克核准藥品資料（內衛藥製字第001500號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E5%85%A7%E8%A1%9B%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC001500%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：愛克痰發泡顆粒200毫克核准藥品資料（衛部藥製字第059034號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC059034%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：「永信」袪痰錠核准藥品資料（衛署藥製字第004219號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC004219%E8%99%9F"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "吃綜合感冒藥，還可以再加滅咳康嗎？",
+        "answer": "先看成分。很多止咳型感冒藥已經含 dextromethorphan（例如伏冒加強熱飲、大正百保能感冒顆粒），再加會重複。"
+      },
+      {
+        "question": "愛克痰可以用熱水泡嗎？",
+        "answer": "仿單寫用 150 mL 以上的水溶解，冷開水或溫開水都可以，泡好儘快喝完。"
+      },
+      {
+        "question": "咳嗽有血痰、喘或胸痛，可以只吃成藥嗎？",
+        "answer": "不行，請就醫。濃痰合併發燒畏寒，也要儘速就醫。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "普拿疼伏冒熱飲散：不含咖啡因的感冒熱飲",
+        "url": "../cards/adult_cold_brands_03.html"
+      },
+      {
+        "title": "感冒吃普拿疼有用嗎？普拿疼、伏冒、斯斯怎麼看成分",
+        "url": "../cards/adult_cold_01.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold_brands",
+    "image": "img/adult_cold_brands_07.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_07.html",
+    "title": "納寧錠：第二代抗組織胺，流鼻水打噴嚏不易嗜睡",
+    "seoTitle": "納寧錠 Loratadine 10mg 用法、會嗜睡嗎？和其他二代抗組織胺比較｜藥局衛教助手",
+    "metaDescription": "納寧錠每錠含 loratadine 10 mg，屬第二代抗組織胺，可暫時緩解過敏性鼻炎的流鼻水、打噴嚏、鼻癢、眼睛癢與皮膚癢疹。12 歲以上每日 1 錠，24 小時不超過 1 錠，飯前飯後皆可。不含麻黃鹼類與咖啡因。",
+    "summary": "納寧錠是第二代抗組織胺 loratadine 10 mg，一天吃 1 顆，比綜合感冒藥裡的第一代抗組織胺不容易想睡。它適合過敏性鼻炎的流鼻水、打噴嚏、鼻癢；單純病毒性感冒的流鼻水，效益有限，對嚴重鼻塞效果也有限。",
+    "sections": [
+      {
+        "heading": "藥品資訊",
+        "text": "- 品名：納寧錠\n- 許可證字號：衛署藥輸字第017219號\n- 類別：醫師藥師藥劑生指示藥品\n- 成分：每錠 loratadine 10 mg"
+      },
+      {
+        "heading": "核准適應症",
+        "text": "暫時緩解過敏性鼻炎、枯草熱所引起之相關症狀（鼻塞、流鼻水、打噴嚏、眼睛及喉部搔癢）或過敏所引起之搔癢、皮膚癢疹。"
+      },
+      {
+        "heading": "用法用量",
+        "text": "- 成人及 12 歲以上：每日 1 次，每次 1 錠；24 小時不超過 1 錠\n- 未滿 12 歲：不宜自行使用\n\n飯前飯後皆可。"
+      },
+      {
+        "heading": "注意事項",
+        "text": "- 不易嗜睡，但少數人仍可能疲倦、口乾；第一次吃先觀察自己的反應。\n- 嚴重肝腎疾病、65 歲以上，使用前先問醫師或藥師。\n- 懷孕期間除非醫師藥師指示，不要使用；loratadine 會分泌到乳汁，哺乳婦先問醫師藥師。\n- 不要自行和其他抗組織胺（包括含抗組織胺的綜合感冒藥）一起吃。\n- 吃超過建議量不會比較有效，反而增加副作用。"
+      },
+      {
+        "heading": "同類產品對照",
+        "text": "- 理冒敏寧膜衣錠10毫克｜許可證字號：衛署藥製字第057893號｜成分：cetirizine HCl 10 mg（第二代）｜提醒：少數人仍可能想睡\n- 理冒敏福口溶錠｜許可證字號：衛署藥製字第048662號｜成分：loratadine 10 mg（口溶錠）｜提醒：和納寧錠同成分，不要一起吃\n- 汎敏定膜衣錠60毫克｜許可證字號：衛署藥製字第049113號｜成分：fexofenadine HCl 60 mg（第二代）｜提醒：配白開水，不要用葡萄柚汁、柳橙汁、蘋果汁送服\n- 斯斯鼻炎膠囊（對照）｜許可證字號：衛署藥製字第032037號｜成分：第一代抗組織胺＋pseudoephedrine＋顛茄總生物鹼｜提醒：會嗜睡；攝護腺肥大、青光眼、高血壓先問藥師"
+      }
+    ],
+    "altText": "納寧錠 Loratadine 10mg 藥品介紹圖卡：第二代抗組織胺不易嗜睡、12 歲以上每日 1 次每次 1 錠、24 小時上限 1 錠、緩解過敏性鼻炎流鼻水打噴嚏鼻眼癢、同類還有 Cetirizine 與 Fexofenadine",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "衛生福利部食品藥物管理署：納寧錠核准藥品資料（衛署藥輸字第017219號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC017219%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：理冒敏寧膜衣錠10毫克核准藥品資料（衛署藥製字第057893號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC057893%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：汎敏定膜衣錠60毫克核准藥品資料（衛署藥製字第049113號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC049113%E8%99%9F"
+      },
+      {
+        "title": "Fexofenadine 與果汁人體研究",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11823753/"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "吃了第二代抗組織胺，為什麼鼻子還是塞？",
+        "answer": "第二代抗組織胺主要改善流鼻水、打噴嚏、鼻癢，對嚴重鼻塞效果有限。鼻塞為主可以洗鼻，或請藥師評估短期使用通鼻噴劑。"
+      },
+      {
+        "question": "汎敏定為什麼不能配柳橙汁？",
+        "answer": "葡萄柚汁、柳橙汁、蘋果汁會降低 fexofenadine 的吸收，請用白開水服用。"
+      },
+      {
+        "question": "一天一顆壓不住，可以自己多吃一顆嗎？",
+        "answer": "不行。超過建議量不會比較有效，症狀控制不好請問藥師或就醫。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "歐治鼻噴鼻液 0.1%：通鼻噴劑只能短期用",
+        "url": "../cards/adult_cold_brands_08.html"
+      },
+      {
+        "title": "吃感冒藥後心悸、手抖或想睡，怎麼看成分？",
+        "url": "../cards/adult_cold_04.html"
+      },
+      {
+        "title": "如何使用洗鼻器？洗鼻用途與四步驟",
+        "url": "../cards/nasal_rinse_1.html"
+      },
+      {
+        "title": "孩子一直打噴嚏，是鼻過敏嗎？",
+        "url": "../cards/allergic_rhinitis_01.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_cold_brands",
+    "image": "img/adult_cold_brands_08.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_08.html",
+    "title": "歐治鼻噴鼻液 0.1%：通鼻噴劑只能短期用",
+    "seoTitle": "歐治鼻噴鼻液 0.1%（Xylometazoline）怎麼噴、可以用幾天？反彈性鼻塞｜藥局衛教助手",
+    "metaDescription": "歐治鼻噴鼻液 0.1% 每毫升含 xylometazoline HCl 1 mg，是局部血管收縮型通鼻噴劑。12 歲以上每次每鼻孔噴 1 下，間隔 8～10 小時，每鼻孔每天不超過 3 下。仿單限連續使用不超過 7 天，藥師建議 3～5 天，用太久會反彈性鼻塞。",
+    "summary": "歐治鼻噴鼻液 0.1% 是血管收縮型通鼻噴劑，幾分鐘內就能通鼻，不會想睡。但它只能短期救急：仿單規定連續使用不超過 7 天，藥師建議以 3～5 天為限，用太久會出現「反彈性鼻塞」，越噴越塞。",
+    "sections": [
+      {
+        "heading": "藥品資訊",
+        "text": "- 品名：歐治鼻噴鼻液0.1%（西羅美塔柔林）\n- 許可證字號：衛署藥輸字第024654號\n- 類別：醫師藥師藥劑生指示藥品\n- 成分：每毫升含 xylometazoline hydrochloride 1 mg（0.1%）；不含類固醇、不含抗組織胺"
+      },
+      {
+        "heading": "核准適應症",
+        "text": "暫時緩解因鼻炎、過敏性鼻炎、過敏或感冒引起之鼻塞、流鼻水症狀。"
+      },
+      {
+        "heading": "用法用量",
+        "text": "- 12 歲以上：每次每鼻孔噴 1 下，每次間隔 8～10 小時；每鼻孔每天不超過 3 下\n- 未滿 12 歲：請勿使用"
+      },
+      {
+        "heading": "怎麼噴？",
+        "text": "- 使用前先擤鼻涕。\n- 噴頭朝向鼻翼外側，避開鼻中膈。完整步驟請看鼻噴劑 5 步驟圖卡。\n- 不要噴進眼睛或口腔；一人一瓶，不和他人共用。\n- 忘記噴，下次不要噴兩倍量。"
+      },
+      {
+        "heading": "可以連續用幾天？",
+        "text": "仿單規定：即使症狀有改善，也不要連續使用超過 7 天。藥師建議以 3～5 天為限；連用 3 天沒改善，或鼻塞越來越嚴重，請就醫。用太久鼻黏膜會反彈性腫脹，變成停噴就塞、越噴越塞（藥物性鼻炎）。"
+      },
+      {
+        "heading": "注意事項",
+        "text": "- 請勿使用：孕婦；未滿 12 歲；狹角性青光眼；乾燥性或萎縮性鼻炎；近期接受經鼻手術。\n- 使用前請洽醫師：哺乳婦；心臟病、高血壓、甲狀腺疾病、糖尿病、青光眼、攝護腺肥大排尿困難。\n- 正在服用 MAOI 或兩週內停用、三環或四環抗憂鬱藥，或正在使用其他含鼻塞成分的感冒、鼻炎藥，先問醫師藥師。\n- 可能有暫時的鼻腔乾燥、灼熱、刺痛、打噴嚏。\n- 不影響駕駛及操作機械。"
+      },
+      {
+        "heading": "同類產品對照",
+        "text": "- 思鼻力鼻通液0.5公絲/公撮｜許可證字號：衛署藥製字第043440號｜成分：oxymetazoline HCl 0.05%\n- 拿舒理鼻噴劑0.05%｜許可證字號：衛署藥製字第057785號｜成分：oxymetazoline HCl 0.05%\n- 斯斯鼻通噴鼻液0.1%｜許可證字號：衛署藥製字第043631號｜成分：xylometazoline HCl 0.1%（與歐治鼻同成分同濃度）\n- 大正百保能噴鼻液0.1%｜許可證字號：衛署藥製字第047345號｜成分：xylometazoline HCl 0.1%（與歐治鼻同成分同濃度）\n\n同樣是血管收縮型噴劑，都只能短期用，不要兩瓶輪流噴。"
+      }
+    ],
+    "altText": "歐治鼻噴鼻液 0.1% 藍盒藥品介紹圖卡：局部通鼻噴劑限噴 3 到 5 天、Xylometazoline 0.1% 血管收縮劑不含類固醇與抗組織胺、12 歲以上每側鼻孔 1 噴每日最多 3 次、未滿 12 歲禁用、連噴過久引發反彈性鼻塞、孕婦避免使用",
+    "updatedAt": "2026-12-02",
+    "sourceCheckedAt": "2026-12-02",
+    "references": [
+      {
+        "title": "衛生福利部食品藥物管理署：歐治鼻噴鼻液0.1%核准藥品資料（衛署藥輸字第024654號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024654%E8%99%9F"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：思鼻力鼻通液0.5公絲/公撮核准藥品資料（衛署藥製字第043440號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC043440%E8%99%9F"
+      },
+      {
+        "title": "食藥署鼻用製劑基準",
+        "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639160127935006386#page=194"
+      }
+    ],
+    "revisionCredit": "藥師提供素材與定稿文字，AI 協助圖卡繪製、仿單對照與網頁文字整理；醫療內容待藥師複核",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "歐治鼻和醫師開的類固醇鼻噴劑一樣嗎？",
+        "answer": "不一樣。歐治鼻是血管收縮劑，很快通鼻但只能短期用；類固醇鼻噴劑不會反彈性鼻塞，要規律使用數天到數週才看得出效果，用於控制過敏。"
+      },
+      {
+        "question": "已經連噴一兩週，不噴就吸不到氣怎麼辦？",
+        "answer": "可能已經是藥物性鼻炎（反彈性鼻塞）。不要再加量，請到耳鼻喉科讓醫師協助停藥。"
+      },
+      {
+        "question": "有高血壓，可以用通鼻噴劑嗎？",
+        "answer": "使用前先問醫師。噴劑仍有血管收縮作用；鼻塞也可以先試試生理食鹽水洗鼻。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "納寧錠：第二代抗組織胺，流鼻水打噴嚏不易嗜睡",
+        "url": "../cards/adult_cold_brands_07.html"
+      },
+      {
+        "title": "吃感冒藥後心悸、手抖或想睡，怎麼看成分？",
+        "url": "../cards/adult_cold_04.html"
+      },
+      {
+        "title": "鼻噴劑怎麼用？5 步驟",
+        "url": "../cards/nasal_1.html"
+      },
+      {
+        "title": "如何使用洗鼻器？洗鼻用途與四步驟",
+        "url": "../cards/nasal_rinse_1.html"
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-ve7b4c9377965079a58e7974e';
+const CACHE_NAME = 'pwa-cache-v3f653f73c4f96e657ef366d7';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -142,6 +142,20 @@ const urlsToCache = [
   "./img/acne_topicals_12_irritation.webp",
   "./img/add_to_desktop_android.webp",
   "./img/add_to_desktop_ios.webp",
+  "./img/adult_cold_01.webp",
+  "./img/adult_cold_02.webp",
+  "./img/adult_cold_03.webp",
+  "./img/adult_cold_04.webp",
+  "./img/adult_cold_05.webp",
+  "./img/adult_cold_06.webp",
+  "./img/adult_cold_brands_01.webp",
+  "./img/adult_cold_brands_02.webp",
+  "./img/adult_cold_brands_03.webp",
+  "./img/adult_cold_brands_04.webp",
+  "./img/adult_cold_brands_05.webp",
+  "./img/adult_cold_brands_06.webp",
+  "./img/adult_cold_brands_07.webp",
+  "./img/adult_cold_brands_08.webp",
   "./img/adult_diaper_1.webp",
   "./img/adult_diaper_2.webp",
   "./img/adult_diaper_3.webp",
@@ -1107,6 +1121,20 @@ const urlsToCache = [
   "./cards/miyarisan_bm_01.html",
   "./cards/biofermin_r_02.html",
   "./cards/intestinal_powder_03.html",
+  "./cards/adult_cold_01.html",
+  "./cards/adult_cold_02.html",
+  "./cards/adult_cold_03.html",
+  "./cards/adult_cold_04.html",
+  "./cards/adult_cold_05.html",
+  "./cards/adult_cold_06.html",
+  "./cards/adult_cold_brands_01.html",
+  "./cards/adult_cold_brands_02.html",
+  "./cards/adult_cold_brands_03.html",
+  "./cards/adult_cold_brands_04.html",
+  "./cards/adult_cold_brands_05.html",
+  "./cards/adult_cold_brands_06.html",
+  "./cards/adult_cold_brands_07.html",
+  "./cards/adult_cold_brands_08.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",

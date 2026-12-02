@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-140",
+    "completed_at": "2026-12-02",
+    "request_type": "新增系列",
+    "series_id": "adult_cold",
+    "series_title": "成人感冒用藥",
+    "card_count": 6,
+    "first_page_id": "adult_cold_01",
+    "first_step_index": 0,
+    "first_image": "img/adult_cold_01.webp"
+  },
+  {
     "request_id": "CR-2026-139",
     "completed_at": "2026-12-02",
     "request_type": "系列追加圖卡",
