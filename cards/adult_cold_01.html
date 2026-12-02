@@ -688,6 +688,38 @@
       .label-link { flex-direction:column; }
       .label-link-license { justify-content:space-between; }
     }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -735,11 +767,13 @@
             <p class="card-summary">單方普拿疼可緩解發燒、頭痛、喉嚨痛與肌肉痠痛。若困擾你的是流鼻水、鼻塞或咳嗽，加吃止痛藥通常幫不上忙。準備再吃一種藥前，先看兩盒的「有效成分」有沒有重複。</p>
           <section>
             <h2>普拿疼、伏冒、斯斯成分差在哪？</h2>
-            <p>- 普拿疼膜衣錠 500 毫克／普拿疼止痛加強錠：前者是單方乙醯胺酚（acetaminophen，也叫 paracetamol）；後者另含咖啡因。 - 伏冒熱飲散／伏冒熱飲散劑加強配方：兩款都有乙醯胺酚、phenylephrine 和維生素 C。加強配方另含止咳成分 dextromethorphan 和咖啡因。 - 伏冒膜衣錠／伏冒加強錠：兩款都有乙醯胺酚、phenylephrine 和咖啡因。加強錠另含 noscapine、terpin hydrate 和維生素 C。常用劑量的口服 phenylephrine 改善鼻塞的效果缺乏支持。 - 斯斯感冒膠囊：含乙醯胺酚、ethenzamide、可待因（codeine phosphate）、chlorpheniramine、甲基麻黃鹼（dl-methylephedrine HCl）及咖啡因。未滿 12 歲及哺乳期間禁用；曾因感冒藥或止痛藥誘發氣喘者請勿使用。 - 斯斯感冒加強錠：含乙醯胺酚、chlorpheniramine、dextromethorphan、guaifenesin 及 pseudoephedrine。這款用 dextromethorphan 止咳。兩款斯斯感冒藥都可能使人嗜睡。</p>
+            <p>整理如下：</p>
+            <div class="table-wrap"><table><thead><tr><th>手上的品名</th><th>成分差在哪裡？</th></tr></thead><tbody><tr><td>普拿疼膜衣錠 500 毫克／普拿疼止痛加強錠</td><td>前者是單方乙醯胺酚（acetaminophen，也叫 paracetamol）；後者另含咖啡因。</td></tr><tr><td>伏冒熱飲散／伏冒熱飲散劑加強配方</td><td>兩款都有乙醯胺酚、phenylephrine 和維生素 C。加強配方另含止咳成分 dextromethorphan 和咖啡因。</td></tr><tr><td>伏冒膜衣錠／伏冒加強錠</td><td>兩款都有乙醯胺酚、phenylephrine 和咖啡因。加強錠另含 noscapine、terpin hydrate 和維生素 C。常用劑量的口服 phenylephrine 改善鼻塞的效果缺乏支持。</td></tr><tr><td>斯斯感冒膠囊</td><td>含乙醯胺酚、ethenzamide、可待因（codeine phosphate）、chlorpheniramine、甲基麻黃鹼（dl-methylephedrine HCl）及咖啡因。未滿 12 歲及哺乳期間禁用；曾因感冒藥或止痛藥誘發氣喘者請勿使用。</td></tr><tr><td>斯斯感冒加強錠</td><td>含乙醯胺酚、chlorpheniramine、dextromethorphan、guaifenesin 及 pseudoephedrine。這款用 dextromethorphan 止咳。兩款斯斯感冒藥都可能使人嗜睡。</td></tr></tbody></table></div>
           </section>
           <section>
             <h2>怎麼避免重複吃到乙醯胺酚？</h2>
-            <p>- 普拿疼、含乙醯胺酚的感冒熱飲及診所退燒藥可能重複。藥袋沒寫清楚時，帶藥袋或拍外盒給藥師看。 - 先遵守每個產品的單次用量、間隔及每日次數。一般成人所有來源的乙醯胺酚合計，24 小時不得超過 4,000 mg；個人或產品的上限可能更低。一般伏冒熱飲散本身就限制 24 小時最多 4 次。 - 懷疑吃過量，即使目前感覺正常，也應立即就醫。</p>
+            <p>普拿疼、含乙醯胺酚的感冒熱飲及診所退燒藥可能重複。藥袋沒寫清楚時，帶藥袋或拍外盒給藥師看。</p>
+            <ul><li>先遵守每個產品的單次用量、間隔及每日次數。一般成人所有來源的乙醯胺酚合計，24 小時不得超過 4,000 mg；個人或產品的上限可能更低。一般伏冒熱飲散本身就限制 24 小時最多 4 次。</li><li>懷疑吃過量，即使目前感覺正常，也應立即就醫。</li></ul>
           </section>
           <section>
             <h2>只有一種症狀時怎麼選？</h2>

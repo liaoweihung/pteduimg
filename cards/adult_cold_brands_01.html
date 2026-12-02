@@ -664,6 +664,38 @@
       .label-link { flex-direction:column; }
       .label-link-license { justify-content:space-between; }
     }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -711,7 +743,8 @@
             <p class="card-summary">普拿疼膜衣錠（藍盒）是單方乙醯胺酚 500 mg，用來退燒、止痛，不含咖啡因與抗組織胺。它對流鼻水、鼻塞、咳嗽沒有作用。最需要注意的是不要和其他含乙醯胺酚的感冒藥一起吃。</p>
           <section>
             <h2>藥品資訊</h2>
-            <p>- 品名：普拿疼膜衣錠500毫克 - 許可證字號：衛署藥輸字第023624號 - 類別：醫師藥師藥劑生指示藥品 - 成分：每錠 acetaminophen 500 mg - 外觀：白色膜衣錠，錠面有「P」字樣</p>
+            <p>品名：普拿疼膜衣錠500毫克</p>
+            <ul><li>許可證字號：衛署藥輸字第023624號</li><li>類別：醫師藥師藥劑生指示藥品</li><li>成分：每錠 acetaminophen 500 mg</li><li>外觀：白色膜衣錠，錠面有「P」字樣</li></ul>
           </section>
           <section>
             <h2>核准適應症</h2>
@@ -719,19 +752,23 @@
           </section>
           <section>
             <h2>用法用量</h2>
-            <p>- 成人及 12 歲以上：每次 1～2 錠，症狀持續時每 4～6 小時一次；間隔至少 4 小時，24 小時不超過 4 次（不超過 8 錠、4,000 mg） - 6 歲以上未滿 12 歲：成人劑量的 1/2 - 未滿 6 歲：請洽醫師診治，不宜自行使用</p>
+            <p>整理如下：</p>
+            <div class="table-wrap"><table><thead><tr><th>年齡</th><th>用法</th></tr></thead><tbody><tr><td>成人及 12 歲以上</td><td>每次 1～2 錠，症狀持續時每 4～6 小時一次；間隔至少 4 小時，24 小時不超過 4 次（不超過 8 錠、4,000 mg）</td></tr><tr><td>6 歲以上未滿 12 歲</td><td>成人劑量的 1/2</td></tr><tr><td>未滿 6 歲</td><td>請洽醫師診治，不宜自行使用</td></tr></tbody></table></div>
           </section>
           <section>
             <h2>怎麼吃？</h2>
-            <p>- 空腹或飯後都可以，配開水吞服。 - 退燒、止痛是需要時才吃，不痛不燒就不必吃；漏吃不要一次補兩倍。</p>
+            <p>空腹或飯後都可以，配開水吞服。</p>
+            <ul><li>退燒、止痛是需要時才吃，不痛不燒就不必吃；漏吃不要一次補兩倍。</li></ul>
           </section>
           <section>
             <h2>注意事項</h2>
-            <p>- 避免重複用藥：伏冒、斯斯感冒藥、大正百保能等多數綜合感冒藥都含乙醯胺酚，不要同時吃。所有來源合計，成人 24 小時不超過 4,000 mg。 - 不要併服含酒精飲料：仿單酒精警語提醒有急性肝衰竭風險。經常飲酒、肝腎有問題、體重過輕或營養不良，使用前請洽醫師。 - 成人連續服用超過 7 天症狀未緩解，請就醫。 - 孕婦、哺乳婦使用前先問醫師或藥師，以最低有效劑量、最短時間使用。 - 不含嗜睡成分，也不含咖啡因。</p>
+            <p>避免重複用藥：伏冒、斯斯感冒藥、大正百保能等多數綜合感冒藥都含乙醯胺酚，不要同時吃。所有來源合計，成人 24 小時不超過 4,000 mg。</p>
+            <ul><li><strong>不要併服含酒精飲料</strong>：仿單酒精警語提醒有急性肝衰竭風險。經常飲酒、肝腎有問題、體重過輕或營養不良，使用前請洽醫師。</li><li>成人連續服用超過 7 天症狀未緩解，請就醫。</li><li>孕婦、哺乳婦使用前先問醫師或藥師，以最低有效劑量、最短時間使用。</li><li>不含嗜睡成分，也不含咖啡因。</li></ul>
           </section>
           <section>
             <h2>同類產品對照</h2>
-            <p>- 普拿疼止痛加強錠｜許可證字號：衛部藥輸字第026245號｜成分：acetaminophen 500 mg ＋ caffeine 65 mg - 普拿疼速效膜衣錠｜許可證字號：衛署藥輸字第023761號｜成分：acetaminophen 500 mg - 斯斯止痛錠500毫克｜許可證字號：衛署藥製字第038143號｜成分：acetaminophen 500 mg 以上同樣是乙醯胺酚，不要和普拿疼一起吃。止痛加強錠另含咖啡因，晚上服用可能影響睡眠。</p>
+            <div class="table-wrap"><table><thead><tr><th>品名</th><th>許可證字號</th><th>成分</th></tr></thead><tbody><tr><td>普拿疼止痛加強錠</td><td>衛部藥輸字第026245號</td><td>acetaminophen 500 mg ＋ caffeine 65 mg</td></tr><tr><td>普拿疼速效膜衣錠</td><td>衛署藥輸字第023761號</td><td>acetaminophen 500 mg</td></tr><tr><td>斯斯止痛錠500毫克</td><td>衛署藥製字第038143號</td><td>acetaminophen 500 mg</td></tr></tbody></table></div>
+            <p>以上同樣是乙醯胺酚，不要和普拿疼一起吃。止痛加強錠另含咖啡因，晚上服用可能影響睡眠。</p>
           </section>
 <section><h2>常見問題</h2>
 <h3>感冒流鼻水、咳嗽，吃普拿疼有用嗎？</h3><p>沒有直接作用。普拿疼只負責退燒、止痛，不含治流鼻水、鼻塞或止咳的成分。</p>

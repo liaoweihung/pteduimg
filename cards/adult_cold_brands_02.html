@@ -664,6 +664,38 @@
       .label-link { flex-direction:column; }
       .label-link-license { justify-content:space-between; }
     }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -711,7 +743,8 @@
             <p class="card-summary">舒抑痛止痛錠是單方 ibuprofen 200 mg，屬非類固醇消炎止痛藥（NSAID）。和普拿疼不同，它有抗發炎作用，可用於感冒相關疼痛、經痛和退燒，但同樣不能止咳或止流鼻水。建議飯後吃，有胃潰瘍、腎病或對止痛藥過敏要避開。</p>
           <section>
             <h2>藥品資訊</h2>
-            <p>- 品名：舒抑痛止痛錠 - 許可證字號：衛署藥製字第012765號 - 類別：醫師藥師藥劑生指示藥品 - 成分：每錠 ibuprofen 200 mg</p>
+            <p>品名：舒抑痛止痛錠</p>
+            <ul><li>許可證字號：衛署藥製字第012765號</li><li>類別：醫師藥師藥劑生指示藥品</li><li>成分：每錠 ibuprofen 200 mg</li></ul>
           </section>
           <section>
             <h2>核准適應症</h2>
@@ -719,19 +752,23 @@
           </section>
           <section>
             <h2>用法用量</h2>
-            <p>- 成人及 12 歲以上：症狀持續時每 4～6 小時 1 錠；1 錠未改善可服 2 錠。24 小時內不超過 6 錠，除非醫師指示。使用最小有效劑量。 - 未滿 12 歲、65 歲以上：請洽醫師診治</p>
+            <p>整理如下：</p>
+            <div class="table-wrap"><table><thead><tr><th>年齡</th><th>用法</th></tr></thead><tbody><tr><td>成人及 12 歲以上</td><td>症狀持續時每 4～6 小時 1 錠；1 錠未改善可服 2 錠。24 小時內不超過 6 錠，除非醫師指示。使用最小有效劑量。</td></tr><tr><td>未滿 12 歲、65 歲以上</td><td>請洽醫師診治</td></tr></tbody></table></div>
           </section>
           <section>
             <h2>怎麼吃？</h2>
-            <p>- 建議飯後配開水吞服，減少胃不舒服。 - 不要和其他消炎止痛藥一起吃，例如診所開的消炎止痛藥、日本 EVE（同樣含 ibuprofen）。</p>
+            <p>建議飯後配開水吞服，減少胃不舒服。</p>
+            <ul><li>不要和其他消炎止痛藥一起吃，例如診所開的消炎止痛藥、日本 EVE（同樣含 ibuprofen）。</li></ul>
           </section>
           <section>
             <h2>注意事項</h2>
-            <p>- 以下情形請勿使用：對本藥成分過敏；目前有消化性潰瘍、出血或穿孔，或曾因消炎止痛藥造成腸胃出血；嚴重肝、腎衰竭；吃阿斯匹靈或其他消炎止痛藥後曾發生氣喘、蕁麻疹；冠狀動脈繞道手術後 14 天內。 - 使用前請洽醫師：孕婦、計畫懷孕或哺乳婦；曾有消化性潰瘍、凝血異常、肝病、心臟病或氣喘。 - 高血壓、高血脂、糖尿病、吸菸、正在用其他藥品，先問藥師。 - 不得與酒精性飲料併用，可能造成胃出血。 - 退燒超過 3 天、止痛超過 5 天症狀未緩解或更惡化，停藥就醫。 - 解黑便、吐血、劇烈胃痛，立即停藥就醫。</p>
+            <p>以下情形請勿使用：對本藥成分過敏；目前有消化性潰瘍、出血或穿孔，或曾因消炎止痛藥造成腸胃出血；嚴重肝、腎衰竭；吃阿斯匹靈或其他消炎止痛藥後曾發生氣喘、蕁麻疹；冠狀動脈繞道手術後 14 天內。</p>
+            <ul><li><strong>使用前請洽醫師</strong>：孕婦、計畫懷孕或哺乳婦；曾有消化性潰瘍、凝血異常、肝病、心臟病或氣喘。</li><li>高血壓、高血脂、糖尿病、吸菸、正在用其他藥品，先問藥師。</li><li><strong>不得與酒精性飲料併用</strong>，可能造成胃出血。</li><li>退燒超過 3 天、止痛超過 5 天症狀未緩解或更惡化，停藥就醫。</li><li>解黑便、吐血、劇烈胃痛，立即停藥就醫。</li></ul>
           </section>
           <section>
             <h2>同類產品對照</h2>
-            <p>- 痛護寧膜衣錠200毫克｜許可證字號：衛署藥製字第048120號｜成分：ibuprofen 200 mg - 斯斯去痛膜衣錠｜許可證字號：衛署藥製字第047470號｜成分：ibuprofen - 斯斯舒痛軟膠囊｜許可證字號：衛署藥製字第049553號｜成分：ibuprofen - 速治疼軟膠囊400毫克｜許可證字號：衛部藥輸字第027985號｜成分：ibuprofen 400 mg 每顆含量不同（200 mg 或 400 mg），每日上限請看各自仿單，不要用顆數換算。</p>
+            <div class="table-wrap"><table><thead><tr><th>品名</th><th>許可證字號</th><th>成分</th></tr></thead><tbody><tr><td>痛護寧膜衣錠200毫克</td><td>衛署藥製字第048120號</td><td>ibuprofen 200 mg</td></tr><tr><td>斯斯去痛膜衣錠</td><td>衛署藥製字第047470號</td><td>ibuprofen</td></tr><tr><td>斯斯舒痛軟膠囊</td><td>衛署藥製字第049553號</td><td>ibuprofen</td></tr><tr><td>速治疼軟膠囊400毫克</td><td>衛部藥輸字第027985號</td><td>ibuprofen 400 mg</td></tr></tbody></table></div>
+            <p>每顆含量不同（200 mg 或 400 mg），每日上限請看各自仿單，不要用顆數換算。</p>
           </section>
 <section><h2>常見問題</h2>
 <h3>感冒喉嚨痛，選普拿疼還是 ibuprofen？</h3><p>兩者都能止痛、退燒。胃不好、腎功能不好、對消炎止痛藥過敏，選乙醯胺酚較適合；沒有這些情形，喉嚨或肌肉痠痛明顯，也可以請藥師評估 ibuprofen。</p>

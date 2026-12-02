@@ -664,6 +664,38 @@
       .label-link { flex-direction:column; }
       .label-link-license { justify-content:space-between; }
     }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -711,7 +743,8 @@
             <p class="card-summary">斯斯感冒膠囊是全症狀的綜合感冒藥，同時含可待因（codeine）和兩種止痛成分（乙醯胺酚、ethenzamide）。禁用族群比一般人想的多：未滿 12 歲、哺乳婦、懷孕 28 週以上、蠶豆症、曾因感冒藥或止痛藥引起氣喘都不能吃。含第一代抗組織胺，會想睡。</p>
           <section>
             <h2>藥品資訊</h2>
-            <p>- 品名：斯斯感冒膠囊 - 許可證字號：衛署藥製字第032026號 - 類別：醫師藥師藥劑生指示藥品 - 成分（每粒）：acetaminophen 100 mg、ethenzamide 83.33 mg、codeine phosphate 3 mg、chlorpheniramine maleate 1.25 mg、dl-methylephedrine HCl 6.67 mg、caffeine anhydrous 20 mg</p>
+            <p>品名：斯斯感冒膠囊</p>
+            <ul><li>許可證字號：衛署藥製字第032026號</li><li>類別：醫師藥師藥劑生指示藥品</li><li>成分（每粒）：acetaminophen 100 mg、ethenzamide 83.33 mg、codeine phosphate 3 mg、chlorpheniramine maleate 1.25 mg、dl-methylephedrine HCl 6.67 mg、caffeine anhydrous 20 mg</li></ul>
           </section>
           <section>
             <h2>核准適應症</h2>
@@ -719,19 +752,23 @@
           </section>
           <section>
             <h2>用法用量</h2>
-            <p>- 成人及 15 歲以上：一天 2 次，一次 2 粒，飯後服用 - 12 歲以上未滿 15 歲：一天 2 次，一次 1 粒，飯後服用 - 未滿 12 歲：禁用</p>
+            <p>整理如下：</p>
+            <div class="table-wrap"><table><thead><tr><th>年齡</th><th>用法</th></tr></thead><tbody><tr><td>成人及 15 歲以上</td><td>一天 2 次，一次 2 粒，飯後服用</td></tr><tr><td>12 歲以上未滿 15 歲</td><td>一天 2 次，一次 1 粒，飯後服用</td></tr><tr><td>未滿 12 歲</td><td>禁用</td></tr></tbody></table></div>
           </section>
           <section>
             <h2>怎麼吃？</h2>
-            <p>- 飯後配開水整粒吞服。 - 已含乙醯胺酚和 ethenzamide 兩種止痛成分，不要再加普拿疼、ibuprofen 或其他感冒藥。 - 仿單提醒避免再服用含咖啡因的藥品或飲料。</p>
+            <p>飯後配開水整粒吞服。</p>
+            <ul><li>已含乙醯胺酚和 ethenzamide 兩種止痛成分，不要再加普拿疼、ibuprofen 或其他感冒藥。</li><li>仿單提醒避免再服用含咖啡因的藥品或飲料。</li></ul>
           </section>
           <section>
             <h2>注意事項</h2>
-            <p>- 請勿使用：未滿 12 歲；哺乳婦；懷孕 28 週以上；蠶豆症；曾因本藥或其他感冒藥、止痛藥引起氣喘；18 歲以下水痘或流感症狀（可能引發雷氏症候群）；CYP2D6 超快速代謝者。 - 使用前請洽醫師：12～18 歲有呼吸功能不全、神經肌肉疾病、嚴重心肺疾病、上呼吸道或肺部感染等情形；肝腎功能不全；消化性潰瘍或使用抗凝血劑；正在服用抗憂鬱藥等血清素作用藥品；心臟病、65 歲以上；青光眼、攝護腺肥大排尿困難。 - 會嗜睡：含第一代抗組織胺與可待因，服藥後不要開車、騎車或操作機械。 - 要做藥物尿檢，依規定申報近期用藥並保留包裝；含可待因可能影響鴉片類篩檢。</p>
+            <p>請勿使用：未滿 12 歲；哺乳婦；懷孕 28 週以上；蠶豆症；曾因本藥或其他感冒藥、止痛藥引起氣喘；18 歲以下水痘或流感症狀（可能引發雷氏症候群）；CYP2D6 超快速代謝者。</p>
+            <ul><li><strong>使用前請洽醫師</strong>：12～18 歲有呼吸功能不全、神經肌肉疾病、嚴重心肺疾病、上呼吸道或肺部感染等情形；肝腎功能不全；消化性潰瘍或使用抗凝血劑；正在服用抗憂鬱藥等血清素作用藥品；心臟病、65 歲以上；青光眼、攝護腺肥大排尿困難。</li><li><strong>會嗜睡</strong>：含第一代抗組織胺與可待因，服藥後不要開車、騎車或操作機械。</li><li>要做藥物尿檢，依規定申報近期用藥並保留包裝；含可待因可能影響鴉片類篩檢。</li></ul>
           </section>
           <section>
             <h2>斯斯系列對照</h2>
-            <p>- 斯斯感冒加強錠｜許可證字號：衛署藥製字第049576號｜和感冒膠囊的差別：不含可待因、ethenzamide、咖啡因；改用 dextromethorphan 止咳，另含化痰 guaifenesin、鼻塞 pseudoephedrine、第一代抗組織胺 chlorpheniramine；仍會嗜睡 - 斯斯鼻炎膠囊｜許可證字號：衛署藥製字第032037號｜和感冒膠囊的差別：不含退燒止痛；含 pseudoephedrine、chlorpheniramine、顛茄總生物鹼、咖啡因；適應症為過敏性鼻炎 - 斯斯咳嗽膠囊｜許可證字號：衛署藥製字第035956號｜和感冒膠囊的差別：不含乙醯胺酚；止咳化痰用，含 dextromethorphan、noscapine、guaiacolsulfonate、carbinoxamine、dl-methylephedrine 含 pseudoephedrine 的品項，購買超過 7 日用量需登記。</p>
+            <div class="table-wrap"><table><thead><tr><th>品名</th><th>許可證字號</th><th>和感冒膠囊的差別</th></tr></thead><tbody><tr><td>斯斯感冒加強錠</td><td>衛署藥製字第049576號</td><td>不含可待因、ethenzamide、咖啡因；改用 dextromethorphan 止咳，另含化痰 guaifenesin、鼻塞 pseudoephedrine、第一代抗組織胺 chlorpheniramine；仍會嗜睡</td></tr><tr><td>斯斯鼻炎膠囊</td><td>衛署藥製字第032037號</td><td>不含退燒止痛；含 pseudoephedrine、chlorpheniramine、顛茄總生物鹼、咖啡因；適應症為過敏性鼻炎</td></tr><tr><td>斯斯咳嗽膠囊</td><td>衛署藥製字第035956號</td><td>不含乙醯胺酚；止咳化痰用，含 dextromethorphan、noscapine、guaiacolsulfonate、carbinoxamine、dl-methylephedrine</td></tr></tbody></table></div>
+            <p>含 pseudoephedrine 的品項，購買超過 7 日用量需登記。</p>
           </section>
 <section><h2>常見問題</h2>
 <h3>斯斯感冒膠囊和斯斯感冒加強錠差在哪？</h3><p>感冒膠囊含可待因和 ethenzamide；感冒加強錠不含這兩種，也不含咖啡因，改用 dextromethorphan 止咳，並多了化痰成分。兩款都會想睡。</p>

@@ -688,6 +688,38 @@
       .label-link { flex-direction:column; }
       .label-link-license { justify-content:space-between; }
     }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -739,7 +771,9 @@
           </section>
           <section>
             <h2>吃感冒藥後想睡、口乾、排尿困難？</h2>
-            <p>第一代抗組織胺可能造成嗜睡、反應變慢及排尿困難。含可待因的藥也可能使人嗜睡。服用標示會影響駕駛的藥品，應避免開車、騎車或操作機械。有攝護腺肥大且排尿困難、隅角閉鎖性青光眼，或年長者容易跌倒，請先問藥師；突然完全尿不出來應就醫。 - 伏冒綜合鼻炎錠：有第一代抗組織胺 chlorpheniramine，另含 pseudoephedrine。 - 伏冒日夜膜衣錠：日錠與夜錠都有乙醯胺酚、dextromethorphan 及 phenylephrine；夜錠另有 diphenhydramine 25 mg。 - 伏冒熱飲散／伏冒治咳膜衣錠：這兩款均未列咖啡因及第一代抗組織胺。伏冒加強熱飲、伏冒膜衣錠及伏冒加強錠則列有咖啡因。 - 斯斯鼻炎膠囊：含 chlorpheniramine 及顛茄生物鹼，選藥時要留意嗜睡及排尿困難。 若平時有過敏性鼻炎，這次又有鼻癢、打噴嚏，可請藥師評估較少嗜睡的第二代抗組織胺。單純病毒性感冒流鼻水，第二代抗組織胺的效益有限；即使使用較少嗜睡的藥，仍須留意個人反應。</p>
+            <p>第一代抗組織胺可能造成嗜睡、反應變慢及排尿困難。含可待因的藥也可能使人嗜睡。服用標示會影響駕駛的藥品，應避免開車、騎車或操作機械。有攝護腺肥大且排尿困難、隅角閉鎖性青光眼，或年長者容易跌倒，請先問藥師；突然完全尿不出來應就醫。</p>
+            <div class="table-wrap"><table><thead><tr><th>核對這個品名</th><th>值得看的成分</th></tr></thead><tbody><tr><td>伏冒綜合鼻炎錠</td><td>有第一代抗組織胺 chlorpheniramine，另含 pseudoephedrine。</td></tr><tr><td>伏冒日夜膜衣錠</td><td>日錠與夜錠都有乙醯胺酚、dextromethorphan 及 phenylephrine；夜錠另有 diphenhydramine 25 mg。</td></tr><tr><td>伏冒熱飲散／伏冒治咳膜衣錠</td><td>這兩款均未列咖啡因及第一代抗組織胺。伏冒加強熱飲、伏冒膜衣錠及伏冒加強錠則列有咖啡因。</td></tr><tr><td>斯斯鼻炎膠囊</td><td>含 chlorpheniramine 及顛茄生物鹼，選藥時要留意嗜睡及排尿困難。</td></tr></tbody></table></div>
+<p>若平時有過敏性鼻炎，這次又有鼻癢、打噴嚏，可請藥師評估較少嗜睡的第二代抗組織胺。單純病毒性感冒流鼻水，第二代抗組織胺的效益有限；即使使用較少嗜睡的藥，仍須留意個人反應。</p>
           </section>
           <section>
             <h2>通鼻噴劑可以連用幾天？</h2>

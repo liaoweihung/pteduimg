@@ -530,9 +530,62 @@ LABEL_LINK_STYLES = """    .label-links {
     }
 """
 
+TABLE_STYLES = """    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
+"""
+
 
 def render_article_inline(text):
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", esc(text))
+
+
+def render_table_block(table):
+    if not isinstance(table, dict):
+        return ""
+    headers = table.get("headers") or []
+    rows = table.get("rows") or []
+    if not headers and not rows:
+        return ""
+    thead = ""
+    if headers:
+        ths = "".join(f"<th>{render_article_inline(str(h))}</th>" for h in headers)
+        thead = f"<thead><tr>{ths}</tr></thead>"
+    trs = []
+    for row in rows:
+        tds = "".join(f"<td>{render_article_inline(str(cell))}</td>" for cell in row)
+        trs.append(f"<tr>{tds}</tr>")
+    tbody = f"<tbody>{''.join(trs)}</tbody>" if trs else ""
+    return f'<div class="table-wrap"><table>{thead}{tbody}</table></div>'
 
 
 def render_article_blocks(blocks):
@@ -540,6 +593,8 @@ def render_article_blocks(blocks):
     for block in blocks:
         if isinstance(block, str):
             parts.append(f"<p>{render_article_inline(block)}</p>")
+        elif isinstance(block, dict) and block.get("table"):
+            parts.append(render_table_block(block["table"]))
         else:
             tag = "ol" if block.get("ordered") else "ul"
             items = "".join(f"<li>{render_article_inline(item)}</li>" for item in block["items"])
@@ -560,13 +615,21 @@ def render_card_text_content(card_content, h1, category_label, step_number, tota
             continue
         heading = clean_seo_text(section.get("heading"))
         text = clean_seo_text(section.get("text"))
-        if not heading or not text:
+        if not heading or (not text and not section.get("blocks") and not section.get("table")):
             continue
-        paragraph = f"<strong>{esc(text)}</strong>" if section.get("emphasize") else esc(text)
+        paragraphs = []
+        if text:
+            paragraph = f"<strong>{esc(text)}</strong>" if section.get("emphasize") else esc(text)
+            paragraphs.append(f"<p>{paragraph}</p>")
+        extra_parts = []
+        if section.get("table"):
+            extra_parts.append(render_table_block(section["table"]))
         blocks = render_article_blocks(section.get("blocks") or [])
-        paragraphs = [f"<p>{paragraph}</p>"]
         if blocks:
-            paragraphs.insert(0 if section.get("textAfterBlocks") else 1, blocks)
+            extra_parts.append(blocks)
+        if extra_parts:
+            extra_html = "\n            ".join(extra_parts)
+            paragraphs.insert(0 if section.get("textAfterBlocks") else 1, extra_html)
         section_body = "\n            ".join(paragraphs)
         section_html.append(
             f"""          <section>
@@ -1756,6 +1819,8 @@ def generate_card_pages(cards, seo_index, card_content_index, only_image_ids=Non
                                         cards=cards, manual_cards=manual_cards)
             if render_label_links(step):
                 page_html = page_html.replace("  </style>", LABEL_LINK_STYLES + "  </style>", 1)
+            if '<div class="table-wrap">' in page_html:
+                page_html = page_html.replace("  </style>", TABLE_STYLES + "  </style>", 1)
             if image_id in pilot_pages:
                 page_html = page_html.replace("  </style>", ACNE_PILOT_STYLES + footer_styles(ROOT) + "\n  </style>", 1)
             elif show_shared_footer(card_id, card, card_content):

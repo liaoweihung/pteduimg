@@ -664,6 +664,38 @@
       .label-link { flex-direction:column; }
       .label-link-license { justify-content:space-between; }
     }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -711,7 +743,8 @@
             <p class="card-summary">納寧錠是第二代抗組織胺 loratadine 10 mg，一天吃 1 顆，比綜合感冒藥裡的第一代抗組織胺不容易想睡。它適合過敏性鼻炎的流鼻水、打噴嚏、鼻癢；單純病毒性感冒的流鼻水，效益有限，對嚴重鼻塞效果也有限。</p>
           <section>
             <h2>藥品資訊</h2>
-            <p>- 品名：納寧錠 - 許可證字號：衛署藥輸字第017219號 - 類別：醫師藥師藥劑生指示藥品 - 成分：每錠 loratadine 10 mg</p>
+            <p>品名：納寧錠</p>
+            <ul><li>許可證字號：衛署藥輸字第017219號</li><li>類別：醫師藥師藥劑生指示藥品</li><li>成分：每錠 loratadine 10 mg</li></ul>
           </section>
           <section>
             <h2>核准適應症</h2>
@@ -719,15 +752,18 @@
           </section>
           <section>
             <h2>用法用量</h2>
-            <p>- 成人及 12 歲以上：每日 1 次，每次 1 錠；24 小時不超過 1 錠 - 未滿 12 歲：不宜自行使用 飯前飯後皆可。</p>
+            <div class="table-wrap"><table><thead><tr><th>年齡</th><th>用法</th></tr></thead><tbody><tr><td>成人及 12 歲以上</td><td>每日 1 次，每次 1 錠；24 小時不超過 1 錠</td></tr><tr><td>未滿 12 歲</td><td>不宜自行使用</td></tr></tbody></table></div>
+            <p>飯前飯後皆可。</p>
           </section>
           <section>
             <h2>注意事項</h2>
-            <p>- 不易嗜睡，但少數人仍可能疲倦、口乾；第一次吃先觀察自己的反應。 - 嚴重肝腎疾病、65 歲以上，使用前先問醫師或藥師。 - 懷孕期間除非醫師藥師指示，不要使用；loratadine 會分泌到乳汁，哺乳婦先問醫師藥師。 - 不要自行和其他抗組織胺（包括含抗組織胺的綜合感冒藥）一起吃。 - 吃超過建議量不會比較有效，反而增加副作用。</p>
+            <p>不易嗜睡，但少數人仍可能疲倦、口乾；第一次吃先觀察自己的反應。</p>
+            <ul><li>嚴重肝腎疾病、65 歲以上，使用前先問醫師或藥師。</li><li>懷孕期間除非醫師藥師指示，不要使用；loratadine 會分泌到乳汁，哺乳婦先問醫師藥師。</li><li>不要自行和其他抗組織胺（包括含抗組織胺的綜合感冒藥）一起吃。</li><li>吃超過建議量不會比較有效，反而增加副作用。</li></ul>
           </section>
           <section>
             <h2>同類產品對照</h2>
-            <p>- 理冒敏寧膜衣錠10毫克｜許可證字號：衛署藥製字第057893號｜成分：cetirizine HCl 10 mg（第二代）｜提醒：少數人仍可能想睡 - 理冒敏福口溶錠｜許可證字號：衛署藥製字第048662號｜成分：loratadine 10 mg（口溶錠）｜提醒：和納寧錠同成分，不要一起吃 - 汎敏定膜衣錠60毫克｜許可證字號：衛署藥製字第049113號｜成分：fexofenadine HCl 60 mg（第二代）｜提醒：配白開水，不要用葡萄柚汁、柳橙汁、蘋果汁送服 - 斯斯鼻炎膠囊（對照）｜許可證字號：衛署藥製字第032037號｜成分：第一代抗組織胺＋pseudoephedrine＋顛茄總生物鹼｜提醒：會嗜睡；攝護腺肥大、青光眼、高血壓先問藥師</p>
+            <p>整理如下：</p>
+            <div class="table-wrap"><table><thead><tr><th>品名</th><th>許可證字號</th><th>成分</th><th>提醒</th></tr></thead><tbody><tr><td>理冒敏寧膜衣錠10毫克</td><td>衛署藥製字第057893號</td><td>cetirizine HCl 10 mg（第二代）</td><td>少數人仍可能想睡</td></tr><tr><td>理冒敏福口溶錠</td><td>衛署藥製字第048662號</td><td>loratadine 10 mg（口溶錠）</td><td>和納寧錠同成分，不要一起吃</td></tr><tr><td>汎敏定膜衣錠60毫克</td><td>衛署藥製字第049113號</td><td>fexofenadine HCl 60 mg（第二代）</td><td>配白開水，不要用葡萄柚汁、柳橙汁、蘋果汁送服</td></tr><tr><td>斯斯鼻炎膠囊（對照）</td><td>衛署藥製字第032037號</td><td>第一代抗組織胺＋pseudoephedrine＋顛茄總生物鹼</td><td>會嗜睡；攝護腺肥大、青光眼、高血壓先問藥師</td></tr></tbody></table></div>
           </section>
 <section><h2>常見問題</h2>
 <h3>吃了第二代抗組織胺，為什麼鼻子還是塞？</h3><p>第二代抗組織胺主要改善流鼻水、打噴嚏、鼻癢，對嚴重鼻塞效果有限。鼻塞為主可以洗鼻，或請藥師評估短期使用通鼻噴劑。</p>

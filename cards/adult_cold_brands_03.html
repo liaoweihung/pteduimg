@@ -664,6 +664,38 @@
       .label-link { flex-direction:column; }
       .label-link-license { justify-content:space-between; }
     }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -711,7 +743,8 @@
             <p class="card-summary">普拿疼伏冒熱飲散（一般款）含乙醯胺酚、鼻塞成分 phenylephrine 和維生素 C，不含咖啡因、抗組織胺，也不含止咳成分。它是藥，不是熱茶：喝了就不要再吃普拿疼或其他綜合感冒藥。</p>
           <section>
             <h2>藥品資訊</h2>
-            <p>- 品名：普拿疼伏冒熱飲散 - 許可證字號：衛署藥輸字第023935號 - 類別：醫師藥師藥劑生指示藥品 - 成分：每包 5 g 含 acetaminophen 500 mg、phenylephrine HCl 8.30 mg、ascorbic acid（維生素 C）33.35 mg</p>
+            <p>品名：普拿疼伏冒熱飲散</p>
+            <ul><li>許可證字號：衛署藥輸字第023935號</li><li>類別：醫師藥師藥劑生指示藥品</li><li>成分：每包 5 g 含 acetaminophen 500 mg、phenylephrine HCl 8.30 mg、ascorbic acid（維生素 C）33.35 mg</li></ul>
           </section>
           <section>
             <h2>核准適應症</h2>
@@ -719,19 +752,23 @@
           </section>
           <section>
             <h2>用法用量</h2>
-            <p>- 成人及 12 歲以上：每次 1 包，先用半杯溫熱水攪勻，再加水到約 150 mL 飲用；每 4～6 小時一次，24 小時不超過 4 包 - 未滿 12 歲：請洽醫師診治</p>
+            <p>整理如下：</p>
+            <div class="table-wrap"><table><thead><tr><th>年齡</th><th>用法</th></tr></thead><tbody><tr><td>成人及 12 歲以上</td><td>每次 1 包，先用半杯溫熱水攪勻，再加水到約 150 mL 飲用；每 4～6 小時一次，24 小時不超過 4 包</td></tr><tr><td>未滿 12 歲</td><td>請洽醫師診治</td></tr></tbody></table></div>
           </section>
           <section>
             <h2>怎麼喝？</h2>
-            <p>- 喝了伏冒熱飲，就不要再吃普拿疼或其他含乙醯胺酚的藥。 - 仿單沒有指定空腹或飯後，照說明沖泡、服用即可。</p>
+            <p>喝了伏冒熱飲，就不要再吃普拿疼或其他含乙醯胺酚的藥。</p>
+            <ul><li>仿單沒有指定空腹或飯後，照說明沖泡、服用即可。</li></ul>
           </section>
           <section>
             <h2>注意事項</h2>
-            <p>- 含鼻塞成分 phenylephrine，高血壓、心臟病、甲狀腺亢進、青光眼，使用前先問醫師或藥師。 - 不含止咳成分，咳嗽明顯請藥師另外評估。 - 熱飲只緩解症狀，不會讓感冒好得比較快；自行服用 3 天沒改善，請就醫。 - 不含咖啡因與抗組織胺。</p>
+            <p>含鼻塞成分 phenylephrine，高血壓、心臟病、甲狀腺亢進、青光眼，使用前先問醫師或藥師。</p>
+            <ul><li>不含止咳成分，咳嗽明顯請藥師另外評估。</li><li>熱飲只緩解症狀，不會讓感冒好得比較快；自行服用 3 天沒改善，請就醫。</li><li>不含咖啡因與抗組織胺。</li></ul>
           </section>
           <section>
             <h2>伏冒系列對照</h2>
-            <p>- 普拿疼伏冒熱飲散劑加強配方｜許可證字號：衛署藥製字第050881號｜和一般熱飲散的差別：多了止咳 dextromethorphan 和咖啡因｜嗜睡／咖啡因：不含第一代抗組織胺；含咖啡因 - 普拿疼伏冒膜衣錠｜許可證字號：衛署藥輸字第024614號｜和一般熱飲散的差別：乙醯胺酚＋phenylephrine＋咖啡因，無止咳｜嗜睡／咖啡因：不含第一代抗組織胺；含咖啡因 - 普拿疼伏冒加強錠｜許可證字號：衛署藥輸字第023784號｜和一般熱飲散的差別：多了止咳 noscapine、terpin hydrate、咖啡因｜嗜睡／咖啡因：不含第一代抗組織胺；含咖啡因 - 普拿疼伏冒治咳膜衣錠｜許可證字號：衛署藥製字第051386號｜和一般熱飲散的差別：乙醯胺酚＋phenylephrine＋dextromethorphan｜嗜睡／咖啡因：未列咖啡因及第一代抗組織胺 - 普拿疼伏冒綜合鼻炎錠｜許可證字號：衛署藥輸字第025297號｜和一般熱飲散的差別：乙醯胺酚＋pseudoephedrine＋第一代抗組織胺 chlorpheniramine｜嗜睡／咖啡因：**可能嗜睡**；無咖啡因 - 普拿疼伏冒日夜膜衣錠｜許可證字號：衛署藥製字第048683號｜和一般熱飲散的差別：日夜錠都有乙醯胺酚、dextromethorphan、phenylephrine；夜錠另含 diphenhydramine 25 mg｜嗜睡／咖啡因：**夜錠可能嗜睡** 全系列都含乙醯胺酚，彼此不要混吃，也不要再加普拿疼。含 dextromethorphan 的品項，正在服用 MAOI 類抗憂鬱藥或停藥未滿兩週不可使用，服用其他抗憂鬱藥請先問藥師。</p>
+            <div class="table-wrap"><table><thead><tr><th>品名</th><th>許可證字號</th><th>和一般熱飲散的差別</th><th>嗜睡／咖啡因</th></tr></thead><tbody><tr><td>普拿疼伏冒熱飲散劑加強配方</td><td>衛署藥製字第050881號</td><td>多了止咳 dextromethorphan 和咖啡因</td><td>不含第一代抗組織胺；含咖啡因</td></tr><tr><td>普拿疼伏冒膜衣錠</td><td>衛署藥輸字第024614號</td><td>乙醯胺酚＋phenylephrine＋咖啡因，無止咳</td><td>不含第一代抗組織胺；含咖啡因</td></tr><tr><td>普拿疼伏冒加強錠</td><td>衛署藥輸字第023784號</td><td>多了止咳 noscapine、terpin hydrate、咖啡因</td><td>不含第一代抗組織胺；含咖啡因</td></tr><tr><td>普拿疼伏冒治咳膜衣錠</td><td>衛署藥製字第051386號</td><td>乙醯胺酚＋phenylephrine＋dextromethorphan</td><td>未列咖啡因及第一代抗組織胺</td></tr><tr><td>普拿疼伏冒綜合鼻炎錠</td><td>衛署藥輸字第025297號</td><td>乙醯胺酚＋pseudoephedrine＋第一代抗組織胺 chlorpheniramine</td><td><strong>可能嗜睡</strong>；無咖啡因</td></tr><tr><td>普拿疼伏冒日夜膜衣錠</td><td>衛署藥製字第048683號</td><td>日夜錠都有乙醯胺酚、dextromethorphan、phenylephrine；夜錠另含 diphenhydramine 25 mg</td><td><strong>夜錠可能嗜睡</strong></td></tr></tbody></table></div>
+            <p>全系列都含乙醯胺酚，彼此不要混吃，也不要再加普拿疼。含 dextromethorphan 的品項，正在服用 MAOI 類抗憂鬱藥或停藥未滿兩週不可使用，服用其他抗憂鬱藥請先問藥師。</p>
           </section>
 <section><h2>常見問題</h2>
 <h3>伏冒熱飲一般款和加強配方差在哪？</h3><p>加強配方多了止咳成分 dextromethorphan 和咖啡因。沒有咳嗽，或怕晚上睡不著，一般款較適合。</p>

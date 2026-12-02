@@ -664,6 +664,38 @@
       .label-link { flex-direction:column; }
       .label-link-license { justify-content:space-between; }
     }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -711,7 +743,8 @@
             <p class="card-summary">歐治鼻噴鼻液 0.1% 是血管收縮型通鼻噴劑，幾分鐘內就能通鼻，不會想睡。但它只能短期救急：仿單規定連續使用不超過 7 天，藥師建議以 3～5 天為限，用太久會出現「反彈性鼻塞」，越噴越塞。</p>
           <section>
             <h2>藥品資訊</h2>
-            <p>- 品名：歐治鼻噴鼻液0.1%（西羅美塔柔林） - 許可證字號：衛署藥輸字第024654號 - 類別：醫師藥師藥劑生指示藥品 - 成分：每毫升含 xylometazoline hydrochloride 1 mg（0.1%）；不含類固醇、不含抗組織胺</p>
+            <p>品名：歐治鼻噴鼻液0.1%（西羅美塔柔林）</p>
+            <ul><li>許可證字號：衛署藥輸字第024654號</li><li>類別：醫師藥師藥劑生指示藥品</li><li>成分：每毫升含 xylometazoline hydrochloride 1 mg（0.1%）；不含類固醇、不含抗組織胺</li></ul>
           </section>
           <section>
             <h2>核准適應症</h2>
@@ -719,11 +752,13 @@
           </section>
           <section>
             <h2>用法用量</h2>
-            <p>- 12 歲以上：每次每鼻孔噴 1 下，每次間隔 8～10 小時；每鼻孔每天不超過 3 下 - 未滿 12 歲：請勿使用</p>
+            <p>整理如下：</p>
+            <div class="table-wrap"><table><thead><tr><th>年齡</th><th>用法</th></tr></thead><tbody><tr><td>12 歲以上</td><td>每次每鼻孔噴 1 下，每次間隔 8～10 小時；每鼻孔每天不超過 3 下</td></tr><tr><td>未滿 12 歲</td><td>請勿使用</td></tr></tbody></table></div>
           </section>
           <section>
             <h2>怎麼噴？</h2>
-            <p>- 使用前先擤鼻涕。 - 噴頭朝向鼻翼外側，避開鼻中膈。完整步驟請看鼻噴劑 5 步驟圖卡。 - 不要噴進眼睛或口腔；一人一瓶，不和他人共用。 - 忘記噴，下次不要噴兩倍量。</p>
+            <p>使用前先擤鼻涕。</p>
+            <ul><li>噴頭朝向鼻翼外側，避開鼻中膈。完整步驟請看鼻噴劑 5 步驟圖卡。</li><li>不要噴進眼睛或口腔；一人一瓶，不和他人共用。</li><li>忘記噴，下次不要噴兩倍量。</li></ul>
           </section>
           <section>
             <h2>可以連續用幾天？</h2>
@@ -731,11 +766,13 @@
           </section>
           <section>
             <h2>注意事項</h2>
-            <p>- 請勿使用：孕婦；未滿 12 歲；狹角性青光眼；乾燥性或萎縮性鼻炎；近期接受經鼻手術。 - 使用前請洽醫師：哺乳婦；心臟病、高血壓、甲狀腺疾病、糖尿病、青光眼、攝護腺肥大排尿困難。 - 正在服用 MAOI 或兩週內停用、三環或四環抗憂鬱藥，或正在使用其他含鼻塞成分的感冒、鼻炎藥，先問醫師藥師。 - 可能有暫時的鼻腔乾燥、灼熱、刺痛、打噴嚏。 - 不影響駕駛及操作機械。</p>
+            <p>請勿使用：孕婦；未滿 12 歲；狹角性青光眼；乾燥性或萎縮性鼻炎；近期接受經鼻手術。</p>
+            <ul><li><strong>使用前請洽醫師</strong>：哺乳婦；心臟病、高血壓、甲狀腺疾病、糖尿病、青光眼、攝護腺肥大排尿困難。</li><li>正在服用 MAOI 或兩週內停用、三環或四環抗憂鬱藥，或正在使用其他含鼻塞成分的感冒、鼻炎藥，先問醫師藥師。</li><li>可能有暫時的鼻腔乾燥、灼熱、刺痛、打噴嚏。</li><li>不影響駕駛及操作機械。</li></ul>
           </section>
           <section>
             <h2>同類產品對照</h2>
-            <p>- 思鼻力鼻通液0.5公絲/公撮｜許可證字號：衛署藥製字第043440號｜成分：oxymetazoline HCl 0.05% - 拿舒理鼻噴劑0.05%｜許可證字號：衛署藥製字第057785號｜成分：oxymetazoline HCl 0.05% - 斯斯鼻通噴鼻液0.1%｜許可證字號：衛署藥製字第043631號｜成分：xylometazoline HCl 0.1%（與歐治鼻同成分同濃度） - 大正百保能噴鼻液0.1%｜許可證字號：衛署藥製字第047345號｜成分：xylometazoline HCl 0.1%（與歐治鼻同成分同濃度） 同樣是血管收縮型噴劑，都只能短期用，不要兩瓶輪流噴。</p>
+            <div class="table-wrap"><table><thead><tr><th>品名</th><th>許可證字號</th><th>成分</th></tr></thead><tbody><tr><td>思鼻力鼻通液0.5公絲/公撮</td><td>衛署藥製字第043440號</td><td>oxymetazoline HCl 0.05%</td></tr><tr><td>拿舒理鼻噴劑0.05%</td><td>衛署藥製字第057785號</td><td>oxymetazoline HCl 0.05%</td></tr><tr><td>斯斯鼻通噴鼻液0.1%</td><td>衛署藥製字第043631號</td><td>xylometazoline HCl 0.1%（與歐治鼻同成分同濃度）</td></tr><tr><td>大正百保能噴鼻液0.1%</td><td>衛署藥製字第047345號</td><td>xylometazoline HCl 0.1%（與歐治鼻同成分同濃度）</td></tr></tbody></table></div>
+            <p>同樣是血管收縮型噴劑，都只能短期用，不要兩瓶輪流噴。</p>
           </section>
 <section><h2>常見問題</h2>
 <h3>歐治鼻和醫師開的類固醇鼻噴劑一樣嗎？</h3><p>不一樣。歐治鼻是血管收縮劑，很快通鼻但只能短期用；類固醇鼻噴劑不會反彈性鼻塞，要規律使用數天到數週才看得出效果，用於控制過敏。</p>

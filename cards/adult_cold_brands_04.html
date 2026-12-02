@@ -664,6 +664,38 @@
       .label-link { flex-direction:column; }
       .label-link-license { justify-content:space-between; }
     }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -711,7 +743,8 @@
             <p class="card-summary">台灣大正百保能感冒顆粒是全症狀的綜合感冒藥，發燒、鼻水、鼻塞、咳嗽、有痰都涵蓋。它用 dextromethorphan 止咳，沒有列日本黃金 A 的二氫可待因。含第一代抗組織胺，吃了會想睡；含維生素 B2，尿液變亮黃是常見現象。</p>
           <section>
             <h2>藥品資訊</h2>
-            <p>- 品名：大正百保能感冒顆粒 - 許可證字號：衛署藥製字第027902號 - 類別：醫師藥師藥劑生指示藥品 - 成分（每包 1.2 g）：acetaminophen 300 mg、dextromethorphan HBr 15 mg、dl-methylephedrine HCl 10 mg、potassium guaiacolsulfonate 60 mg、carbinoxamine maleate 2.5 mg、caffeine anhydrous 30 mg、thiamine mononitrate（維生素 B1）8 mg、riboflavin（維生素 B2）4 mg</p>
+            <p>品名：大正百保能感冒顆粒</p>
+            <ul><li>許可證字號：衛署藥製字第027902號</li><li>類別：醫師藥師藥劑生指示藥品</li><li>成分（每包 1.2 g）：acetaminophen 300 mg、dextromethorphan HBr 15 mg、dl-methylephedrine HCl 10 mg、potassium guaiacolsulfonate 60 mg、carbinoxamine maleate 2.5 mg、caffeine anhydrous 30 mg、thiamine mononitrate（維生素 B1）8 mg、riboflavin（維生素 B2）4 mg</li></ul>
           </section>
           <section>
             <h2>核准適應症</h2>
@@ -719,19 +752,23 @@
           </section>
           <section>
             <h2>用法用量</h2>
-            <p>- 成人及 15 歲以上：每次 1 包，一日 3 次，飯後 30 分鐘內服用 - 未滿 15 歲：依仿單分齡用量，或請洽醫師、藥師 未滿 6 歲幼童不建議自行服用市售綜合感冒藥。</p>
+            <div class="table-wrap"><table><thead><tr><th>年齡</th><th>用法</th></tr></thead><tbody><tr><td>成人及 15 歲以上</td><td>每次 1 包，一日 3 次，飯後 30 分鐘內服用</td></tr><tr><td>未滿 15 歲</td><td>依仿單分齡用量，或請洽醫師、藥師</td></tr></tbody></table></div>
+            <p>未滿 6 歲幼童不建議自行服用市售綜合感冒藥。</p>
           </section>
           <section>
             <h2>怎麼吃？</h2>
-            <p>- 每包已含乙醯胺酚 300 mg，不要再加普拿疼或其他感冒藥。 - 尿液變亮黃，是維生素 B2 隨尿排出，屬常見現象。</p>
+            <p>每包已含乙醯胺酚 300 mg，不要再加普拿疼或其他感冒藥。</p>
+            <ul><li>尿液變亮黃，是維生素 B2 隨尿排出，屬常見現象。</li></ul>
           </section>
           <section>
             <h2>注意事項</h2>
-            <p>- 會嗜睡：含第一代抗組織胺 carbinoxamine，服藥後不要開車、騎車或操作機械。攝護腺肥大排尿困難、青光眼、年長者先問藥師。 - 含 dl-methylephedrine 與咖啡因：高血壓、心臟病、甲狀腺亢進，使用前先問藥師；可能心悸、睡不著。 - 含 dextromethorphan：正在服用 MAOI 類抗憂鬱藥或停藥未滿兩週不可使用；服用其他抗憂鬱藥請先問藥師。 - 台灣核准、正當使用的藥品，可依法申請藥害救濟；自行從日本帶回的黃金 A 不在範圍內。</p>
+            <p>會嗜睡：含第一代抗組織胺 carbinoxamine，服藥後不要開車、騎車或操作機械。攝護腺肥大排尿困難、青光眼、年長者先問藥師。</p>
+            <ul><li>含 dl-methylephedrine 與咖啡因：高血壓、心臟病、甲狀腺亢進，使用前先問藥師；可能心悸、睡不著。</li><li>含 dextromethorphan：正在服用 MAOI 類抗憂鬱藥或停藥未滿兩週不可使用；服用其他抗憂鬱藥請先問藥師。</li><li>台灣核准、正當使用的藥品，可依法申請藥害救濟；自行從日本帶回的黃金 A 不在範圍內。</li></ul>
           </section>
           <section>
             <h2>台灣大正百保能系列對照</h2>
-            <p>- 欣大正百保能感冒顆粒｜許可證字號：衛部藥製字第059712號｜和感冒顆粒的差別：未列 dl-methylephedrine、維生素 B1；仍含第一代抗組織胺 carbinoxamine，會嗜睡 - 大正百保能感冒錠｜許可證字號：衛部藥製字第060119號｜和感冒顆粒的差別：錠劑；成分同欣大正感冒顆粒，未列 dl-methylephedrine；會嗜睡 - 大正百保能感冒膠囊｜許可證字號：衛署藥製字第042670號｜和感冒顆粒的差別：化痰成分為 guaifenesin；含 dl-methylephedrine；未列維生素 B2 - 大正百保能止咳糖漿｜許可證字號：衛署藥製字第030515號｜和感冒顆粒的差別：**含可待因（codeine phosphate）**，未列乙醯胺酚；未滿 12 歲及哺乳婦禁用</p>
+            <p>整理如下：</p>
+            <div class="table-wrap"><table><thead><tr><th>品名</th><th>許可證字號</th><th>和感冒顆粒的差別</th></tr></thead><tbody><tr><td>欣大正百保能感冒顆粒</td><td>衛部藥製字第059712號</td><td>未列 dl-methylephedrine、維生素 B1；仍含第一代抗組織胺 carbinoxamine，會嗜睡</td></tr><tr><td>大正百保能感冒錠</td><td>衛部藥製字第060119號</td><td>錠劑；成分同欣大正感冒顆粒，未列 dl-methylephedrine；會嗜睡</td></tr><tr><td>大正百保能感冒膠囊</td><td>衛署藥製字第042670號</td><td>化痰成分為 guaifenesin；含 dl-methylephedrine；未列維生素 B2</td></tr><tr><td>大正百保能止咳糖漿</td><td>衛署藥製字第030515號</td><td><strong>含可待因（codeine phosphate）</strong>，未列乙醯胺酚；未滿 12 歲及哺乳婦禁用</td></tr></tbody></table></div>
           </section>
 <section><h2>常見問題</h2>
 <h3>吃台灣大正百保能感冒顆粒，驗尿會有鴉片類陽性嗎？</h3><p>台灣的感冒顆粒、感冒錠、感冒膠囊都沒有列可待因類成分（止咳糖漿例外）。要做藥物尿檢，仍依規定申報近期用藥並保留包裝。</p>

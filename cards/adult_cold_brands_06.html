@@ -664,6 +664,38 @@
       .label-link { flex-direction:column; }
       .label-link-license { justify-content:space-between; }
     }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -711,19 +743,26 @@
             <p class="card-summary">只有咳嗽時，先分「乾咳」還是「有痰」。乾咳、喉嚨癢、咳不出東西，可評估單方止咳藥 dextromethorphan；痰很黏、卡著咳不出來，可評估化痰藥 acetylcysteine。有痰時不要只用止咳藥把咳嗽壓下來。</p>
           <section>
             <h2>兩款比較</h2>
-            <p>- 許可證字號｜乾咳代表：滅咳康錠15毫克：內衛藥製字第001500號｜化痰代表：愛克痰發泡顆粒200毫克：衛部藥製字第059034號 - 類別｜乾咳代表：滅咳康錠15毫克：醫師藥師藥劑生指示藥品｜化痰代表：愛克痰發泡顆粒200毫克：醫師藥師藥劑生指示藥品 - 成分｜乾咳代表：滅咳康錠15毫克：dextromethorphan HBr 15 mg｜化痰代表：愛克痰發泡顆粒200毫克：acetylcysteine 200 mg - 作用｜乾咳代表：滅咳康錠15毫克：鎮咳｜化痰代表：愛克痰發泡顆粒200毫克：減少呼吸道黏膜分泌物的黏稠性 - 12 歲以上｜乾咳代表：滅咳康錠15毫克：每次 1 錠，一日 3～4 次｜化痰代表：愛克痰發泡顆粒200毫克：每次 1 包，一天 3 次，用 150 mL 以上的水溶解後服用 - 6 歲以上未滿 12 歲｜乾咳代表：滅咳康錠15毫克：每次 1/2 錠｜化痰代表：愛克痰發泡顆粒200毫克：每次 1/2 包 - 3 歲以上未滿 6 歲｜乾咳代表：滅咳康錠15毫克：每次 1/4 錠｜化痰代表：愛克痰發泡顆粒200毫克：每次 1/4 包 - 未滿 3 歲｜乾咳代表：滅咳康錠15毫克：請洽醫師診治｜化痰代表：愛克痰發泡顆粒200毫克：請洽醫師診治</p>
+            <p>整理如下：</p>
+            <div class="table-wrap"><table><thead><tr><th>項目</th><th>乾咳代表：滅咳康錠15毫克</th><th>化痰代表：愛克痰發泡顆粒200毫克</th></tr></thead><tbody><tr><td>許可證字號</td><td>內衛藥製字第001500號</td><td>衛部藥製字第059034號</td></tr><tr><td>類別</td><td>醫師藥師藥劑生指示藥品</td><td>醫師藥師藥劑生指示藥品</td></tr><tr><td>成分</td><td>dextromethorphan HBr 15 mg</td><td>acetylcysteine 200 mg</td></tr><tr><td>作用</td><td>鎮咳</td><td>減少呼吸道黏膜分泌物的黏稠性</td></tr><tr><td>12 歲以上</td><td>每次 1 錠，一日 3～4 次</td><td>每次 1 包，一天 3 次，用 150 mL 以上的水溶解後服用</td></tr><tr><td>6 歲以上未滿 12 歲</td><td>每次 1/2 錠</td><td>每次 1/2 包</td></tr><tr><td>3 歲以上未滿 6 歲</td><td>每次 1/4 錠</td><td>每次 1/4 包</td></tr><tr><td>未滿 3 歲</td><td>請洽醫師診治</td><td>請洽醫師診治</td></tr></tbody></table></div>
           </section>
           <section>
             <h2>為什麼咳嗽要分乾咳和有痰？</h2>
-            <p>- 乾咳：喉嚨癢、咳不出東西，止咳藥可以減少咳嗽反射。 - 有痰：痰黏、卡在喉嚨或氣管咳不出來，化痰藥讓痰變稀、比較好咳出。只用止咳藥壓住咳嗽，痰反而不容易排出。</p>
+            <p>乾咳：喉嚨癢、咳不出東西，止咳藥可以減少咳嗽反射。</p>
+            <ul><li><strong>有痰</strong>：痰黏、卡在喉嚨或氣管咳不出來，化痰藥讓痰變稀、比較好咳出。只用止咳藥壓住咳嗽，痰反而不容易排出。</li></ul>
           </section>
           <section>
             <h2>注意事項</h2>
-            <p>滅咳康錠（dextromethorphan） - 正在服用 MAOI 類抗憂鬱藥或停藥未滿兩週不可使用；服用其他抗憂鬱藥請先問藥師。 - 可能輕微想睡、頭暈。 - 葡萄柚汁可能改變 dextromethorphan 在體內的濃度，正在服用時少吃葡萄柚、柚子。 - 不要再加含止咳成分的綜合感冒藥（例如伏冒加強熱飲、大正百保能感冒顆粒）。 愛克痰發泡顆粒（acetylcysteine） - 苯酮尿症（含 aspartame）、對本藥成分過敏者請勿使用。 - 氣喘、慢性阻塞性肺病、吸菸引起的咳嗽有濃痰，使用前請洽醫師；孕婦、哺乳婦、65 歲以上先問醫師藥師。 - 痰會變多變稀，咳不出來時可以換姿勢、拍痰。多喝溫開水。 - 不得與含酒精飲料併用。 - 咳嗽持續一週以上、高燒、出疹或持續頭痛，停藥就醫。 藥師提醒：台灣目前沒有單方 ambroxol 的指示藥（都是處方藥）；藥局可買到的單方化痰指示藥以 acetylcysteine、bromhexine 為主。</p>
+            <p>滅咳康錠（dextromethorphan）</p>
+            <ul><li>正在服用 MAOI 類抗憂鬱藥或停藥未滿兩週不可使用；服用其他抗憂鬱藥請先問藥師。</li><li>可能輕微想睡、頭暈。</li><li>葡萄柚汁可能改變 dextromethorphan 在體內的濃度，正在服用時少吃葡萄柚、柚子。</li><li>不要再加含止咳成分的綜合感冒藥（例如伏冒加強熱飲、大正百保能感冒顆粒）。</li></ul>
+<p><strong>愛克痰發泡顆粒（acetylcysteine）</strong></p>
+<ul><li>苯酮尿症（含 aspartame）、對本藥成分過敏者請勿使用。</li><li>氣喘、慢性阻塞性肺病、吸菸引起的咳嗽有濃痰，使用前請洽醫師；孕婦、哺乳婦、65 歲以上先問醫師藥師。</li><li>痰會變多變稀，咳不出來時可以換姿勢、拍痰。多喝溫開水。</li><li>不得與含酒精飲料併用。</li><li>咳嗽持續一週以上、高燒、出疹或持續頭痛，停藥就醫。</li></ul>
+<p><strong>藥師提醒</strong>：台灣目前沒有單方 ambroxol 的指示藥（都是處方藥）；藥局可買到的單方化痰指示藥以 acetylcysteine、bromhexine 為主。</p>
           </section>
           <section>
             <h2>同類產品對照</h2>
-            <p>- 單方止咳｜品名：「生達」邁咳錠15毫克｜許可證字號：衛署藥製字第015600號｜成分：dextromethorphan HBr 15 mg - 單方化痰｜品名：「贊邦」富泌舒痰顆粒200公絲｜許可證字號：衛署藥輸字第024035號｜成分：acetylcysteine 200 mg - 單方化痰｜品名：「永信」袪痰錠｜許可證字號：衛署藥製字第004219號｜成分：bromhexine HCl - 單方化痰｜品名：必疏痰錠8毫克｜許可證字號：衛署藥製字第034636號｜成分：bromhexine HCl 8 mg</p>
+            <p>整理如下：</p>
+            <div class="table-wrap"><table><thead><tr><th>分類</th><th>品名</th><th>許可證字號</th><th>成分</th></tr></thead><tbody><tr><td>單方止咳</td><td>「生達」邁咳錠15毫克</td><td>衛署藥製字第015600號</td><td>dextromethorphan HBr 15 mg</td></tr><tr><td>單方化痰</td><td>「贊邦」富泌舒痰顆粒200公絲</td><td>衛署藥輸字第024035號</td><td>acetylcysteine 200 mg</td></tr><tr><td>單方化痰</td><td>「永信」袪痰錠</td><td>衛署藥製字第004219號</td><td>bromhexine HCl</td></tr><tr><td>單方化痰</td><td>必疏痰錠8毫克</td><td>衛署藥製字第034636號</td><td>bromhexine HCl 8 mg</td></tr></tbody></table></div>
           </section>
 <section><h2>常見問題</h2>
 <h3>吃綜合感冒藥，還可以再加滅咳康嗎？</h3><p>先看成分。很多止咳型感冒藥已經含 dextromethorphan（例如伏冒加強熱飲、大正百保能感冒顆粒），再加會重複。</p>

@@ -688,6 +688,38 @@
       .label-link { flex-direction:column; }
       .label-link-license { justify-content:space-between; }
     }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -739,11 +771,13 @@
           </section>
           <section>
             <h2>台灣和日本百保能的止咳成分有什麼差別？</h2>
-            <p>- 日本百保能黃金 A 微粒：每包有二氫可待因磷酸鹽 8 mg、乙醯胺酚 300 mg，另含 guaifenesin、dl-methylephedrine、chlorpheniramine、咖啡因及 B2。 - 台灣上述感冒顆粒、錠與膠囊：均含乙醯胺酚及 dextromethorphan。原版感冒顆粒與感冒膠囊含 dl-methylephedrine，欣大正感冒顆粒及感冒錠未列。 - 台灣大正百保能止咳糖漿：含可待因磷酸鹽，未列乙醯胺酚。請按糖漿本身的仿單使用。 感覺哪款「較有感」無法判斷哪款整體療效更好。用藥時先確認品名、劑型及當地仿單；已吃含乙醯胺酚的配方，勿自行再加普拿疼。</p>
+            <div class="table-wrap"><table><thead><tr><th>產品</th><th>需要知道的成分差異</th></tr></thead><tbody><tr><td>日本百保能黃金 A 微粒</td><td>每包有二氫可待因磷酸鹽 8 mg、乙醯胺酚 300 mg，另含 guaifenesin、dl-methylephedrine、chlorpheniramine、咖啡因及 B2。</td></tr><tr><td>台灣上述感冒顆粒、錠與膠囊</td><td>均含乙醯胺酚及 dextromethorphan。原版感冒顆粒與感冒膠囊含 dl-methylephedrine，欣大正感冒顆粒及感冒錠未列。</td></tr><tr><td>台灣大正百保能止咳糖漿</td><td>含可待因磷酸鹽，未列乙醯胺酚。請按糖漿本身的仿單使用。</td></tr></tbody></table></div>
+            <p>感覺哪款「較有感」無法判斷哪款整體療效更好。用藥時先確認品名、劑型及當地仿單；已吃含乙醯胺酚的配方，勿自行再加普拿疼。</p>
           </section>
           <section>
             <h2>日本黃金 A 要注意什麼？</h2>
-            <p>- 日本原廠仿單列未滿 12 歲不可服用；哺乳期間應避免服用，服用期間不可哺乳。若正在哺乳，請先詢問可以繼續哺乳的替代藥品。 - 若需接受藥物尿液檢驗，依檢驗單位規定申報近期用藥並保留包裝。含二氫可待因的配方可能影響鴉片類篩檢；初篩有疑義時依程序確認。 - 自行從境外帶回、未在台取得許可或依法專案核准的產品，不在台灣藥害救濟所定合法藥物範圍。</p>
+            <p>日本原廠仿單列未滿 12 歲不可服用；哺乳期間應避免服用，服用期間不可哺乳。若正在哺乳，請先詢問可以繼續哺乳的替代藥品。</p>
+            <ul><li>若需接受藥物尿液檢驗，依檢驗單位規定申報近期用藥並保留包裝。含二氫可待因的配方可能影響鴉片類篩檢；初篩有疑義時依程序確認。</li><li>自行從境外帶回、未在台取得許可或依法專案核准的產品，不在台灣藥害救濟所定合法藥物範圍。</li></ul>
           </section>
 <section><h2>常見問題</h2>
 <h3>吃百保能尿很黃，是傷腎嗎？</h3><p>含維生素 B2 的配方，尿液變亮黃是常見現象，不代表傷腎。尿色一直異常、看到血尿或合併其他不舒服，請就醫。</p>
