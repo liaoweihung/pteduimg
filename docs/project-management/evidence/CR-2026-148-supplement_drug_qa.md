@@ -1,0 +1,12 @@
+# CR-2026-148 evidence
+- 範圍：新增系列 `supplement_drug_qa`「保健品與藥能一起吃嗎？」8 頁：bp_meds_anticoagulant_label、antibiotic_probiotic_timing、amlodipine_calcium_supplement、stomach_meds_probiotic、ppi_vitamin_b、bp_meds_fiber_timing、sleep_med_taper_supplements、contraceptive_pill_vitamin_c（民眾版、showFooter）。
+- 基準：`outputs/mgmt-before-20261204-supp.json`（與 CR-2026-149 同一次開工）。
+- 圖片：`AI_doc_exchange_v2/supplement_med_search_research_20261203/Topic/final_images/*.png`（1086×1448，不含 Logo），加黑色正式 Logo 轉 WebP。
+- 文字：同資料夾「保健品與用藥_網頁文字與SEO_AEO_2026-12-03.md」（2026-12-04 更新版）；藥師 2026-12-04 確認定稿。逐頁搜尋標籤放 card_content `keywords`，系列標籤放 cards.json `tags`。
+- 藥師 2026-12-04 指示：「民眾常這樣問」先當一般段落；修訂歸屬用「藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫」；NORVASC／NEXIUM 仿單來源以食藥署許可證網址呈現（021571、023225、023221）。
+- 系列分類 topics（travel_medication、chronic_conditions）、icon 💊、order 10.3 素材未指定，由網站作業暫定，待藥師確認。
+- 連帶變更的既有頁：見 CR-2026-149（推薦閱讀）。新頁待藥師複核。
+- 定稿後調整：卡 1「同時吃降血壓藥和伯基」、卡 5「吃耐適恩可以吃鈣片、鐵劑嗎」把開頭句改放 text 欄位（字句不變），卡 1 粗體句因此另起一行。
+- 檢查（2026-12-04）：增量建置通過；清冊新增 8 列、合併後提議零差異（卡 2、3、6、7、8 有純條列段落，text_status 為 partial）；check_site.py 僅既有 topics/acne.html 錯誤；變更追蹤通過；基準比對 new=0、worsened=0。卡 8 Logo 壓到出處框右下邊線、未蓋字，待藥師目視。
+- 系列 icon 依藥師 2026-12-04 指示改為 💬（分類與排序維持暫定值）。
+- 當場複核：8 頁（bp_meds_anticoagulant_label、antibiotic_probiotic_timing、amlodipine_calcium_supplement、stomach_meds_probiotic、ppi_vitamin_b、bp_meds_fiber_timing、sleep_med_taper_supplements、contraceptive_pill_vitamin_c）；複核者：藥局衛教助手製作者；日期：2026-12-04；依據：本 CR 的預覽版本（含卡 1、5 text 欄位調整後）。藥師原話：「emoji: 💬 ; reviewed ;」。頁面不顯示審閱狀態。複核後重跑檢查：清冊零差異、check_site 僅既有 acne 錯誤、變更追蹤通過、基準比對 new=0、worsened=0。

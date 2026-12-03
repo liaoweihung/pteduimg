@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-148",
+    "completed_at": "2026-12-04",
+    "request_type": "新增系列",
+    "series_id": "supplement_drug_qa",
+    "series_title": "保健品與藥能一起吃嗎？",
+    "card_count": 8,
+    "first_page_id": "bp_meds_anticoagulant_label",
+    "first_step_index": 0,
+    "first_image": "img/bp_meds_anticoagulant_label.webp"
+  },
+  {
     "request_id": "CR-2026-145",
     "completed_at": "2026-12-02",
     "request_type": "系列追加圖卡",

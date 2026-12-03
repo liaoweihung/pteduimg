@@ -5030,5 +5030,41 @@
       "img/adult_cold_brands_07.webp",
       "img/adult_cold_brands_08.webp"
     ]
+  },
+  "supplement_drug_qa": {
+    "title": "保健品與藥能一起吃嗎？",
+    "category": "public_education",
+    "topics": [
+      "travel_medication",
+      "chronic_conditions"
+    ],
+    "order": 10.3,
+    "hidden": false,
+    "icon": "💬",
+    "tags": [
+      "保健食品 藥 一起吃",
+      "保健品 藥 間隔",
+      "保健食品可以跟藥一起吃嗎",
+      "吃藥可以吃保健食品嗎",
+      "益生菌 抗生素",
+      "益生菌 藥 間隔",
+      "b群 藥",
+      "鈣片 藥",
+      "纖維粉 藥",
+      "抗凝血 保健品",
+      "褪黑激素 安眠藥",
+      "避孕藥 維他命"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/bp_meds_anticoagulant_label.webp",
+      "img/antibiotic_probiotic_timing.webp",
+      "img/amlodipine_calcium_supplement.webp",
+      "img/stomach_meds_probiotic.webp",
+      "img/ppi_vitamin_b.webp",
+      "img/bp_meds_fiber_timing.webp",
+      "img/sleep_med_taper_supplements.webp",
+      "img/contraceptive_pill_vitamin_c.webp"
+    ]
   }
 }

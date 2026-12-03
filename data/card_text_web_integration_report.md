@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：427
-- 失敗頁數：0
+- 成功加入文字頁數：430
+- 失敗頁數：5
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -432,3 +432,11 @@
 | adult_cold_brands | 納寧錠：第二代抗組織胺，流鼻水打噴嚏不易嗜睡 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_07.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_cold_brands | 歐治鼻噴鼻液 0.1%：通鼻噴劑只能短期用 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_brands_08.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | allergic_rhinitis | 鼻噴劑分兩種：救急 vs 每天用 | https://liaoweihung.github.io/pteduimg/cards/allergic_rhinitis_07.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| supplement_drug_qa | 保健品寫「服用抗凝血藥物者勿服」，我吃的降血壓藥算嗎？ | https://liaoweihung.github.io/pteduimg/cards/bp_meds_anticoagulant_label.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| supplement_drug_qa | 吃抗生素可以吃益生菌嗎？要等藥吃完嗎？ | https://liaoweihung.github.io/pteduimg/cards/antibiotic_probiotic_timing.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| supplement_drug_qa | 吃脈優可以吃鈣片嗎？ | https://liaoweihung.github.io/pteduimg/cards/amlodipine_calcium_supplement.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| supplement_drug_qa | 吃胃藥可以吃益生菌嗎？ | https://liaoweihung.github.io/pteduimg/cards/stomach_meds_probiotic.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| supplement_drug_qa | 長期吃胃藥（耐適恩），可以吃 B 群嗎？ | https://liaoweihung.github.io/pteduimg/cards/ppi_vitamin_b.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| supplement_drug_qa | 吃降血壓藥，纖維粉要隔多久？ | https://liaoweihung.github.io/pteduimg/cards/bp_meds_fiber_timing.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| supplement_drug_qa | 減安眠藥還是睡不好，可以加鎂、GABA、色胺酸嗎？ | https://liaoweihung.github.io/pteduimg/cards/sleep_med_taper_supplements.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| supplement_drug_qa | 吃事前避孕藥，可以吃維他命 C 嗎？ | https://liaoweihung.github.io/pteduimg/cards/contraceptive_pill_vitamin_c.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
