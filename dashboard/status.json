@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T13:14:46+08:00",
-  "baseline": "43b65354154f0fad09f5d71f43fab2530b45d516",
-  "scope": "網站來源快照；版本 43b65354",
+  "generatedAt": "2026-12-04T00:58:46+08:00",
+  "baseline": "178871d12f183f99d951c8c854b2a2aed842a931",
+  "scope": "網站來源快照；版本 178871d1",
   "counts": {
-    "cards": 535,
-    "series": 112,
-    "allSeries": 116,
+    "cards": 543,
+    "series": 113,
+    "allSeries": 117,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -13,7 +13,7 @@
     "tools": 7
   },
   "areas": {
-    "chronic_conditions": 10,
+    "chronic_conditions": 11,
     "skin_wound": 30,
     "acne": 6,
     "growth": 1,
@@ -26,7 +26,7 @@
     "heat_illness": 1,
     "throat": 2,
     "sleep": 2,
-    "travel_medication": 5,
+    "travel_medication": 6,
     "pregnancy": 3,
     "infant_care": 7,
     "sports_injury": 1
@@ -1208,6 +1208,17 @@
         "pharmacy_general",
         "ent"
       ]
+    },
+    {
+      "id": "supplement_drug_qa",
+      "title": "保健品與藥能一起吃嗎？",
+      "count": 8,
+      "hidden": false,
+      "areas": [
+        "travel_medication",
+        "chronic_conditions"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -1745,6 +1756,14 @@
       ]
     },
     {
+      "title": "吃脈優可以吃鈣片嗎？",
+      "path": "cards/amlodipine_calcium_supplement.html",
+      "series": "supplement_drug_qa",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "口角炎",
       "path": "cards/angular_cheilitis_01.html",
       "series": "angular_cheilitis",
@@ -1772,6 +1791,14 @@
         "text_status",
         "reference_status",
         "date_status"
+      ]
+    },
+    {
+      "title": "吃抗生素可以吃益生菌嗎？要等藥吃完嗎？",
+      "path": "cards/antibiotic_probiotic_timing.html",
+      "series": "supplement_drug_qa",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -1823,6 +1850,14 @@
         "text_status",
         "reference_status",
         "date_status"
+      ]
+    },
+    {
+      "title": "吃降血壓藥，纖維粉要隔多久？",
+      "path": "cards/bp_meds_fiber_timing.html",
+      "series": "supplement_drug_qa",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -2043,6 +2078,14 @@
         "reference_status",
         "date_status",
         "footer_status"
+      ]
+    },
+    {
+      "title": "吃事前避孕藥，可以吃維他命 C 嗎？",
+      "path": "cards/contraceptive_pill_vitamin_c.html",
+      "series": "supplement_drug_qa",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -3118,6 +3161,14 @@
       ]
     },
     {
+      "title": "減安眠藥還是睡不好，可以加鎂、GABA、色胺酸嗎？",
+      "path": "cards/sleep_med_taper_supplements.html",
+      "series": "supplement_drug_qa",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "小擦傷、割傷，先這樣處理",
       "path": "cards/slipped_fall_wound.html",
       "series": "fall_wound",
@@ -3527,29 +3578,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 427,
-      "missing": 108
+      "machine_pass": 430,
+      "missing": 108,
+      "partial": 5
     },
     "reference_status": {
       "missing": 185,
-      "machine_pass": 350
+      "machine_pass": 358
     },
     "date_status": {
       "missing": 184,
-      "machine_pass": 330,
+      "machine_pass": 338,
       "partial": 21
     },
     "footer_status": {
       "missing": 198,
-      "machine_pass": 337
+      "machine_pass": 345
     },
     "jsonld_status": {
-      "machine_pass": 535
+      "machine_pass": 543
     }
   },
   "sync": {
-    "pages": 539,
-    "fields": 984,
+    "pages": 547,
+    "fields": 987,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -3789,7 +3841,6 @@
       {
         "page": "Ped_abx_susp_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4353,6 +4404,12 @@
         ]
       },
       {
+        "page": "amlodipine_calcium_supplement",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "amorolfine",
         "fields": [
           "source_sha256",
@@ -4377,6 +4434,12 @@
         "page": "angular_cheilitis_03",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "antibiotic_probiotic_timing",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -4533,6 +4596,18 @@
         "page": "boy_height2",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "bp_meds_anticoagulant_label",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "bp_meds_fiber_timing",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -4898,16 +4973,20 @@
         ]
       },
       {
+        "page": "contraceptive_pill_vitamin_c",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "contraceptive_pills_how_to_take",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "contraceptive_pills_missed_dose",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5000,7 +5079,6 @@
       {
         "page": "diarrhea_drugs_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6450,6 +6528,12 @@
         ]
       },
       {
+        "page": "ppi_vitamin_b",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "pregnancy_minor_constipation",
         "fields": [
           "added_at",
@@ -6748,6 +6832,12 @@
         ]
       },
       {
+        "page": "sleep_med_taper_supplements",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "slipped_fall_wound",
         "fields": [
           "source_sha256",
@@ -6912,7 +7002,6 @@
       {
         "page": "stomach_medicine_ppi",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6927,6 +7016,12 @@
         "page": "stomach_medicine_timing_summary",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "stomach_meds_probiotic",
+        "fields": [
           "rules_sha256"
         ]
       },
