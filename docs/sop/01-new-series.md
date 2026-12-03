@@ -33,7 +33,9 @@
 
 ## 3. 圖片轉檔加 Logo
 
-- 檔名：英文小寫加底線，例如 `img/<系列ID>_01.webp`。頁 ID＝檔名去掉副檔名。
+- 檔名：用**能表達這張卡內容**的英文小寫加底線名稱，**不用流水號、不放日期**，例如 `img/contraceptive_pills_missed_dose.webp`、`img/stomach_medicine_ppi.webp`。同系列的卡可共用開頭字方便辨識（例如 `contraceptive_pills_…`）。藥品可用成分名或台灣常用品名的英文拼法。
+- 頁 ID＝檔名去掉副檔名，網址就是 `cards/<頁ID>.html`。**上線後不再改名**（改名會讓舊網址、收藏與搜尋排名失效）；卡片順序只由 `steps` 決定，插入或調整順序都不影響其他卡的檔名與網址。
+- 既有用流水號命名的頁（例如 `adult_cold_5`、`insomnia_card07`）維持原名，不補改。
 - 命名前用一行指令確認沒被用過：`git ls-files "img/<頁ID>.*" "cards/<頁ID>.html"`。有輸出就換一個名稱；不需要讀其他檔案。
 - 原始 PNG 不放進 repo。
 - 依右下角底色選 Logo：淺底用 `logo_black_transparent.png`，深底用 `logo_white_transparent.png`（都在 `docs/brand/assets/`）。
@@ -67,7 +69,7 @@ def convert(src, dst, color=None):  # color 可指定 "black" 或 "white"，預�
   "icon": "🌙",
   "tags": ["標籤1", "標籤2"],
   "showFooter": true,
-  "steps": ["img/<系列ID>_01.webp", "img/<系列ID>_02.webp"]
+  "steps": ["img/<頁ID一>.webp", "img/<頁ID二>.webp"]
 }
 ```
 
