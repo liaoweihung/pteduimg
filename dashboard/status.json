@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T00:58:46+08:00",
-  "baseline": "178871d12f183f99d951c8c854b2a2aed842a931",
-  "scope": "網站來源快照；版本 178871d1",
+  "generatedAt": "2026-12-04T11:08:44+08:00",
+  "baseline": "abce9be3c6f0e0a4ff24b039f116b8c23f271509",
+  "scope": "網站來源快照；版本 abce9be3",
   "counts": {
-    "cards": 543,
-    "series": 113,
-    "allSeries": 117,
+    "cards": 548,
+    "series": 114,
+    "allSeries": 118,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -26,7 +26,7 @@
     "heat_illness": 1,
     "throat": 2,
     "sleep": 2,
-    "travel_medication": 6,
+    "travel_medication": 7,
     "pregnancy": 3,
     "infant_care": 7,
     "sports_injury": 1
@@ -1219,6 +1219,16 @@
         "chronic_conditions"
       ],
       "departments": []
+    },
+    {
+      "id": "japan_meds_myths",
+      "title": "日本藥比較有效嗎？",
+      "count": 5,
+      "hidden": false,
+      "areas": [
+        "travel_medication"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -1228,8 +1238,7 @@
       "series": "travel_medication",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1238,8 +1247,7 @@
       "series": "travel_medication",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1248,8 +1256,7 @@
       "series": "travel_medication",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1258,8 +1265,7 @@
       "series": "travel_medication",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1268,8 +1274,7 @@
       "series": "travel_medication",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1278,8 +1283,7 @@
       "series": "travel_medication",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1288,8 +1292,7 @@
       "series": "travel_medication",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1298,8 +1301,7 @@
       "series": "travel_medication",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1308,8 +1310,7 @@
       "series": "travel_medication",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1318,8 +1319,7 @@
       "series": "travel_medication",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1756,6 +1756,14 @@
       ]
     },
     {
+      "title": "台灣和日本的合利他命一樣嗎？強效錠、金強效錠都是日本輸入",
+      "path": "cards/alinamin_taiwan_vs_japan.html",
+      "series": "japan_meds_myths",
+      "issues": [
+        "date_status"
+      ]
+    },
+    {
       "title": "吃脈優可以吃鈣片嗎？",
       "path": "cards/amlodipine_calcium_supplement.html",
       "series": "supplement_drug_qa",
@@ -2162,6 +2170,15 @@
       ]
     },
     {
+      "title": "EVE 比台灣止痛藥有效？成分拆開來看",
+      "path": "cards/eve_vs_taiwan_ibuprofen.html",
+      "series": "japan_meds_myths",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "步驟一：洗淨雙手",
       "path": "cards/eye_1.html",
       "series": "eye",
@@ -2392,6 +2409,31 @@
       "series": "wound_dressings",
       "issues": [
         "footer_status"
+      ]
+    },
+    {
+      "title": "日本感冒藥吃了比較快好？差在 Dihydrocodeine 這個成分",
+      "path": "cards/japan_cold_medicine_dihydrocodeine.html",
+      "series": "japan_meds_myths",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "從日本買藥回來，吃之前先看這 4 點",
+      "path": "cards/japan_meds_before_taking.html",
+      "series": "japan_meds_myths",
+      "issues": [
+        "date_status"
+      ]
+    },
+    {
+      "title": "日本買的藥真的比較有效嗎？分 3 種情況看",
+      "path": "cards/japan_meds_more_effective.html",
+      "series": "japan_meds_myths",
+      "issues": [
+        "date_status"
       ]
     },
     {
@@ -3578,84 +3620,76 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 430,
+      "machine_pass": 433,
       "missing": 108,
-      "partial": 5
+      "partial": 7
     },
     "reference_status": {
       "missing": 185,
-      "machine_pass": 358
+      "machine_pass": 363
     },
     "date_status": {
       "missing": 184,
       "machine_pass": 338,
-      "partial": 21
+      "partial": 26
     },
     "footer_status": {
-      "missing": 198,
-      "machine_pass": 345
+      "machine_pass": 360,
+      "missing": 188
     },
     "jsonld_status": {
-      "machine_pass": 543
+      "machine_pass": 548
     }
   },
   "sync": {
-    "pages": 547,
-    "fields": 987,
+    "pages": 552,
+    "fields": 983,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "02_how_much_medicine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "03_prescription_documents",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "04_controlled_medicines",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "05_carry_on_or_checked",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "06_liquid_insulin_needles",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "07_packaging_and_labels",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "08_japan_korea_singapore",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -3668,7 +3702,6 @@
       {
         "page": "10_common_questions",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4358,6 +4391,12 @@
         "page": "adult_diaper_pants_overview",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "alinamin_taiwan_vs_japan",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -5335,6 +5374,12 @@
         ]
       },
       {
+        "page": "eve_vs_taiwan_ibuprofen",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "excilor",
         "fields": [
           "source_sha256",
@@ -5795,6 +5840,24 @@
       },
       {
         "page": "intestinal_powder_03",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "japan_cold_medicine_dihydrocodeine",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "japan_meds_before_taking",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "japan_meds_more_effective",
         "fields": [
           "rules_sha256"
         ]
