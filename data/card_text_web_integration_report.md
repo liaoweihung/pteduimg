@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：433
-- 失敗頁數：7
+- 成功加入文字頁數：420
+- 失敗頁數：20
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -338,9 +338,9 @@
 | ear | 耳藥水滴幾滴？懸空滴入，瓶口不要碰到耳朵 | https://liaoweihung.github.io/pteduimg/cards/ear_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | ear | 點完耳藥水要按耳珠？輕壓幾下，幫助藥水流進耳道 | https://liaoweihung.github.io/pteduimg/cards/ear_5.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | ear | 點完耳藥水要躺多久？保持姿勢約 5 分鐘，兩耳要分開點 | https://liaoweihung.github.io/pteduimg/cards/ear_6.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| pediatric_cold_syrup | 舒痰液（Soltan）怎麼喝？兒童化痰藥水使用指南 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_soltan.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| pediatric_cold_syrup | 莫喀糖漿（Muco）怎麼喝？兒童化痰糖漿使用指南 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_muco.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| pediatric_cold_syrup | 息咳液（Sortuss）怎麼喝？兒童鎮咳祛痰藥水使用指南 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_sortuss.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_cold_syrup | 舒痰液（Soltan）怎麼喝？兒童化痰藥水使用指南 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_soltan.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pediatric_cold_syrup | 莫喀糖漿（Muco）怎麼喝？兒童化痰糖漿使用指南 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_muco.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pediatric_cold_syrup | 息咳液（Sortuss）怎麼喝？兒童鎮咳祛痰藥水使用指南 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_sortuss.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | drug_weight_gain | 吃藥會讓我變胖嗎？抗憂鬱藥、精神科用藥、神經痛藥要注意 | https://liaoweihung.github.io/pteduimg/cards/drug_weight_gain_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | drug_weight_gain | 類固醇、胰島素、避孕藥會讓人變胖嗎？5 類可能增重的藥物 | https://liaoweihung.github.io/pteduimg/cards/drug_weight_gain_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | drug_weight_gain | 吃藥變胖可以換藥嗎？和醫師討論調整用藥的方向 | https://liaoweihung.github.io/pteduimg/cards/drug_weight_gain_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -384,16 +384,16 @@
 | allergic_rhinitis | 口服抗組織胺能改善什麼？ | https://liaoweihung.github.io/pteduimg/cards/allergic_rhinitis_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | allergic_rhinitis | 去鼻塞噴劑，只能短期用 | https://liaoweihung.github.io/pteduimg/cards/allergic_rhinitis_05.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | allergic_rhinitis | 洗鼻用什麼水？何時要就醫？ | https://liaoweihung.github.io/pteduimg/cards/allergic_rhinitis_06.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| ped_abx | 安莫西林／萬博黴素兒童藥水怎麼泡？要冰幾天？Amoxicillin 用法與起疹警訊 | https://liaoweihung.github.io/pteduimg/cards/ped_abx_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| ped_abx | 優力黴素藥粉怎麼泡？幾 cc、要冰幾天？Cephalexin 兒童抗生素重點 | https://liaoweihung.github.io/pteduimg/cards/ped_abx_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| ped_abx | 日舒／菌巴達兒童藥水怎麼泡？加水 9 mL、不用冰保存與劑量重點 | https://liaoweihung.github.io/pteduimg/cards/ped_abx_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| ped_abx | 沙法克寧懸液劑怎麼喝？蠶豆症、未滿 2 個月禁忌與多喝水防曬重點 | https://liaoweihung.github.io/pteduimg/cards/ped_abx_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| ped_abx | 滅菌靈懸液用粉劑怎麼泡、怎麼滴？嬰兒鵝口瘡劑量、喝奶間隔與保存重點 | https://liaoweihung.github.io/pteduimg/cards/ped_abx_05.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| pediatric_cold_syrup | 停咳喜液／米瑞液怎麼喝？兒童止咳藥水濃度對照、劑量與注意事項 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_butamirate.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| pediatric_cold_syrup | 亞涕液／鼻福／通鼻液怎麼喝？兒童鼻塞藥水年齡限制、防重複用藥與睡前注意 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_triprolidine_pse.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| pediatric_cold_syrup | 舒安敏／喜驅敏內服液怎麼喝？與勝克敏濃度差一半別喝錯！兒童劑量與注意事項 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_levocetirizine.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| pediatric_cold_syrup | 利達敏寧／宜敏靜／敏福糖漿怎麼喝？體重 30 公斤分界、不嗜睡與停藥檢驗重點 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_loratadine.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| pediatric_gi_syrup | 兒童止吐藥水 Domperidone 怎麼喝？吐必止、平吐寧、胃利空的劑量原則與警訊 | https://liaoweihung.github.io/pteduimg/cards/ped_gi_domperidone.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| ped_abx | 安莫西林／萬博黴素兒童藥水怎麼泡？要冰幾天？Amoxicillin 用法與起疹警訊 | https://liaoweihung.github.io/pteduimg/cards/ped_abx_01.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| ped_abx | 優力黴素藥粉怎麼泡？幾 cc、要冰幾天？Cephalexin 兒童抗生素重點 | https://liaoweihung.github.io/pteduimg/cards/ped_abx_02.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| ped_abx | 日舒／菌巴達兒童藥水怎麼泡？加水 9 mL、不用冰保存與劑量重點 | https://liaoweihung.github.io/pteduimg/cards/ped_abx_03.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| ped_abx | 沙法克寧懸液劑怎麼喝？蠶豆症、未滿 2 個月禁忌與多喝水防曬重點 | https://liaoweihung.github.io/pteduimg/cards/ped_abx_04.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| ped_abx | 滅菌靈懸液用粉劑怎麼泡、怎麼滴？嬰兒鵝口瘡劑量、喝奶間隔與保存重點 | https://liaoweihung.github.io/pteduimg/cards/ped_abx_05.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pediatric_cold_syrup | 停咳喜液／米瑞液怎麼喝？兒童止咳藥水濃度對照、劑量與注意事項 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_butamirate.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pediatric_cold_syrup | 亞涕液／鼻福／通鼻液怎麼喝？兒童鼻塞藥水年齡限制、防重複用藥與睡前注意 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_triprolidine_pse.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pediatric_cold_syrup | 舒安敏／喜驅敏內服液怎麼喝？與勝克敏濃度差一半別喝錯！兒童劑量與注意事項 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_levocetirizine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pediatric_cold_syrup | 利達敏寧／宜敏靜／敏福糖漿怎麼喝？體重 30 公斤分界、不嗜睡與停藥檢驗重點 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_loratadine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pediatric_gi_syrup | 兒童止吐藥水 Domperidone 怎麼喝？吐必止、平吐寧、胃利空的劑量原則與警訊 | https://liaoweihung.github.io/pteduimg/cards/ped_gi_domperidone.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | flu_oseltamivir | 成人得流感，克流感怎麼吃？ | https://liaoweihung.github.io/pteduimg/cards/flu_oseltamivir_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | flu_oseltamivir | 孩子得流感，克流感吃多少？ | https://liaoweihung.github.io/pteduimg/cards/flu_oseltamivir_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | flu_oseltamivir | 克流感居家泡製：整瓶配至 50 mL、每次喝 5 mL | https://liaoweihung.github.io/pteduimg/cards/flu_oseltamivir_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
