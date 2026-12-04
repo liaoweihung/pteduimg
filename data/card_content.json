@@ -19871,7 +19871,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "ped_abx",
@@ -20024,7 +20024,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "ped_abx",
@@ -20182,7 +20182,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "ped_abx",
@@ -20318,7 +20318,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "ped_abx",
@@ -20478,7 +20478,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -20629,7 +20629,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -20765,7 +20765,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -20903,7 +20903,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -21054,7 +21054,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "pediatric_gi_syrup",
@@ -21203,7 +21203,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "ped_liquid",
