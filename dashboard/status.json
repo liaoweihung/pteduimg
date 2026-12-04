@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T11:10:56+08:00",
-  "baseline": "19dae5d70b756f1e4a0c8cb9fe8f8672803bc098",
-  "scope": "網站來源快照；版本 19dae5d7",
+  "generatedAt": "2026-12-04T13:09:32+08:00",
+  "baseline": "787603573297ba0867c2888e12c7d8d10919bc42",
+  "scope": "網站來源快照；版本 78760357",
   "counts": {
     "cards": 548,
     "series": 114,
@@ -2850,6 +2850,110 @@
       ]
     },
     {
+      "title": "安莫西林／萬博黴素兒童藥水怎麼泡？要冰幾天？Amoxicillin 用法與起疹警訊",
+      "path": "cards/ped_abx_01.html",
+      "series": "ped_abx",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "優力黴素藥粉怎麼泡？幾 cc、要冰幾天？Cephalexin 兒童抗生素重點",
+      "path": "cards/ped_abx_02.html",
+      "series": "ped_abx",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "日舒／菌巴達兒童藥水怎麼泡？加水 9 mL、不用冰保存與劑量重點",
+      "path": "cards/ped_abx_03.html",
+      "series": "ped_abx",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "沙法克寧懸液劑怎麼喝？蠶豆症、未滿 2 個月禁忌與多喝水防曬重點",
+      "path": "cards/ped_abx_04.html",
+      "series": "ped_abx",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "滅菌靈懸液用粉劑怎麼泡、怎麼滴？嬰兒鵝口瘡劑量、喝奶間隔與保存重點",
+      "path": "cards/ped_abx_05.html",
+      "series": "ped_abx",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "停咳喜液／米瑞液怎麼喝？兒童止咳藥水濃度對照、劑量與注意事項",
+      "path": "cards/ped_cold_butamirate.html",
+      "series": "pediatric_cold_syrup",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "舒安敏／喜驅敏內服液怎麼喝？與勝克敏濃度差一半別喝錯！兒童劑量與注意事項",
+      "path": "cards/ped_cold_levocetirizine.html",
+      "series": "pediatric_cold_syrup",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "利達敏寧／宜敏靜／敏福糖漿怎麼喝？體重 30 公斤分界、不嗜睡與停藥檢驗重點",
+      "path": "cards/ped_cold_loratadine.html",
+      "series": "pediatric_cold_syrup",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "莫喀糖漿（Muco）怎麼喝？兒童化痰糖漿使用指南",
+      "path": "cards/ped_cold_muco.html",
+      "series": "pediatric_cold_syrup",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "舒痰液（Soltan）怎麼喝？兒童化痰藥水使用指南",
+      "path": "cards/ped_cold_soltan.html",
+      "series": "pediatric_cold_syrup",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "息咳液（Sortuss）怎麼喝？兒童鎮咳祛痰藥水使用指南",
+      "path": "cards/ped_cold_sortuss.html",
+      "series": "pediatric_cold_syrup",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "亞涕液／鼻福／通鼻液怎麼喝？兒童鼻塞藥水年齡限制、防重複用藥與睡前注意",
+      "path": "cards/ped_cold_triprolidine_pse.html",
+      "series": "pediatric_cold_syrup",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "兒童止吐藥水 Domperidone 怎麼喝？吐必止、平吐寧、胃利空的劑量原則與警訊",
+      "path": "cards/ped_gi_domperidone.html",
+      "series": "pediatric_gi_syrup",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "縫合／術後傷口，回家怎麼照顧？",
       "path": "cards/postoperative_wound.html",
       "series": "postoperative_wound",
@@ -3594,9 +3698,9 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 433,
+      "machine_pass": 420,
       "missing": 108,
-      "partial": 7
+      "partial": 20
     },
     "reference_status": {
       "missing": 185,
