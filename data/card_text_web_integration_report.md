@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：430
-- 失敗頁數：5
+- 成功加入文字頁數：433
+- 失敗頁數：7
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -440,3 +440,8 @@
 | supplement_drug_qa | 吃降血壓藥，纖維粉要隔多久？ | https://liaoweihung.github.io/pteduimg/cards/bp_meds_fiber_timing.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | supplement_drug_qa | 減安眠藥還是睡不好，可以加鎂、GABA、色胺酸嗎？ | https://liaoweihung.github.io/pteduimg/cards/sleep_med_taper_supplements.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | supplement_drug_qa | 吃事前避孕藥，可以吃維他命 C 嗎？ | https://liaoweihung.github.io/pteduimg/cards/contraceptive_pill_vitamin_c.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| japan_meds_myths | 日本買的藥真的比較有效嗎？分 3 種情況看 | https://liaoweihung.github.io/pteduimg/cards/japan_meds_more_effective.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| japan_meds_myths | 日本感冒藥吃了比較快好？差在 Dihydrocodeine 這個成分 | https://liaoweihung.github.io/pteduimg/cards/japan_cold_medicine_dihydrocodeine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| japan_meds_myths | EVE 比台灣止痛藥有效？成分拆開來看 | https://liaoweihung.github.io/pteduimg/cards/eve_vs_taiwan_ibuprofen.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| japan_meds_myths | 台灣和日本的合利他命一樣嗎？強效錠、金強效錠都是日本輸入 | https://liaoweihung.github.io/pteduimg/cards/alinamin_taiwan_vs_japan.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| japan_meds_myths | 從日本買藥回來，吃之前先看這 4 點 | https://liaoweihung.github.io/pteduimg/cards/japan_meds_before_taking.html | 是 | 是 | 是 | 是 | 是 | 無 |

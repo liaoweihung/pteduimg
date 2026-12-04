@@ -2847,7 +2847,11 @@
       "img/08_japan_korea_singapore.png",
       "img/09_australia_usa_china.png",
       "img/10_common_questions.png"
-    ]
+    ],
+    "related_series": [
+      "japan_meds_myths"
+    ],
+    "showFooter": true
   },
   "motion_sickness_meds": {
     "title": "暈車/船/機藥",
@@ -3130,6 +3134,9 @@
     ],
     "steps": [
       "img/japan_otc_drug_classification.webp"
+    ],
+    "related_series": [
+      "japan_meds_myths"
     ]
   },
   "oral_patch_use": {
@@ -5151,6 +5158,9 @@
       "img/adult_cold_04.webp",
       "img/adult_cold_05.webp",
       "img/adult_cold_06.webp"
+    ],
+    "related_series": [
+      "japan_meds_myths"
     ]
   },
   "adult_cold_brands": {
@@ -5221,6 +5231,43 @@
       "img/bp_meds_fiber_timing.webp",
       "img/sleep_med_taper_supplements.webp",
       "img/contraceptive_pill_vitamin_c.webp"
+    ]
+  },
+  "japan_meds_myths": {
+    "title": "日本藥比較有效嗎？",
+    "category": "public_education",
+    "topics": [
+      "travel_medication"
+    ],
+    "order": 28.5,
+    "hidden": false,
+    "icon": "🇯🇵",
+    "tags": [
+      "日本藥比較有效嗎",
+      "日本的藥為什麼比較有效",
+      "日本感冒藥",
+      "大正百保能 日本 台灣",
+      "新露露",
+      "Dihydrocodeine",
+      "EVE 止痛藥",
+      "EVE 布洛芬",
+      "合利他命 日本 台灣",
+      "日本買的藥 怎麼吃",
+      "日本藥 帶回台灣",
+      "日本藥妝"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "adult_cold",
+      "japan_otc_drug_classification",
+      "travel_medication"
+    ],
+    "steps": [
+      "img/japan_meds_more_effective.webp",
+      "img/japan_cold_medicine_dihydrocodeine.webp",
+      "img/eve_vs_taiwan_ibuprofen.webp",
+      "img/alinamin_taiwan_vs_japan.webp",
+      "img/japan_meds_before_taking.webp"
     ]
   }
 }

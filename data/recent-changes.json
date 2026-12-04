@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-150",
+    "completed_at": "2026-12-04",
+    "request_type": "新增系列",
+    "series_id": "japan_meds_myths",
+    "series_title": "日本藥比較有效嗎？",
+    "card_count": 5,
+    "first_page_id": "japan_meds_more_effective",
+    "first_step_index": 0,
+    "first_image": "img/japan_meds_more_effective.webp"
+  },
+  {
     "request_id": "CR-2026-148",
     "completed_at": "2026-12-04",
     "request_type": "新增系列",

@@ -5085,7 +5085,13 @@
     "altText": "出國攜帶自用藥的基本原則與行前查詢提醒",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": false,
+    "related_links": [
+      {
+        "title": "從日本買藥回來，吃之前先看這 4 點",
+        "url": "../cards/japan_meds_before_taking.html"
+      }
+    ]
   },
   {
     "cardId": "travel_medication",
@@ -11355,6 +11361,14 @@
       {
         "title": "吃百保能後尿變亮黃？先看台日品名與劑型",
         "url": "../cards/adult_cold_03.html"
+      },
+      {
+        "title": "日本買的藥真的比較有效嗎？分 3 種情況看",
+        "url": "../cards/japan_meds_more_effective.html"
+      },
+      {
+        "title": "從日本買藥回來，吃之前先看這 4 點",
+        "url": "../cards/japan_meds_before_taking.html"
       }
     ]
   },
@@ -23758,6 +23772,10 @@
       {
         "title": "出國可以帶藥嗎？",
         "url": "../cards/01_can_i_bring_medicine.html"
+      },
+      {
+        "title": "日本感冒藥吃了比較快好？差在 Dihydrocodeine 這個成分",
+        "url": "../cards/japan_cold_medicine_dihydrocodeine.html"
       }
     ]
   },
@@ -24352,6 +24370,10 @@
       {
         "title": "感冒藥會影響事前避孕藥嗎？月經來可以吃嗎？",
         "url": "../cards/adult_cold_05.html"
+      },
+      {
+        "title": "EVE 比台灣止痛藥有效？成分拆開來看",
+        "url": "../cards/eve_vs_taiwan_ibuprofen.html"
       }
     ]
   },
@@ -26150,6 +26172,405 @@
       {
         "title": "感冒藥會影響事前避孕藥嗎？月經來可以吃嗎？",
         "url": "../cards/adult_cold_05.html"
+      }
+    ]
+  },
+  {
+    "cardId": "japan_meds_myths",
+    "image": "img/japan_meds_more_effective.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/japan_meds_more_effective.html",
+    "title": "日本買的藥真的比較有效嗎？分 3 種情況看",
+    "seoTitle": "日本的藥為什麼比較有效？EVE、大正百保能、合利他命台日差在哪｜藥局衛教助手",
+    "metaDescription": "日本藥「比較有效」分三種情況：日版大正百保能、EVE 多加了止咳或鎮靜成分，比較有感但副作用也多；合利他命強效錠、若元錠台灣賣的就是日本輸入，成分相同；EVE 的主成分布洛芬，台灣藥局就有每顆 400 mg 的。先看成分，不看產地。",
+    "summary": "覺得日本藥比較有效，通常是三種情況之一：成分真的不一樣、成分其實一模一樣、或台灣也買得到同成分的藥。先看盒子上的成分，不要只看產地。",
+    "sections": [
+      {
+        "heading": "為什麼日本感冒藥、止痛藥吃起來比較「有感」？",
+        "text": "有些日本版和台灣版配方不同。日版大正百保能黃金A 用 Dihydrocodeine（鴉片類止咳成分）止咳，台灣的感冒藥沒有核准含這個成分的品項。EVE A 錠除了布洛芬，還加了鎮靜成分 Allylisopropylacetylurea 和咖啡因。多加的成分讓人比較有感，但想睡、便祕等副作用也跟著來。"
+      },
+      {
+        "heading": "哪些日本藥其實和台灣一樣？",
+        "text": "合利他命強效錠（衛署藥輸字第025431號）、合利他命金強效錠（衛部藥輸字第027584號）、若元胃腸錠（衛署藥輸字第007216號）的許可證都是「輸」字，台灣賣的就是日本輸入的。成分相同，差別主要在價錢。"
+      },
+      {
+        "heading": "台灣買得到和 EVE 一樣的止痛成分嗎？",
+        "text": "可以。EVE 的主要止痛成分是布洛芬（ibuprofen），EVE A 錠每 2 顆含 150 mg。台灣藥局有每顆 400 mg 的布洛芬指示藥，例如力停疼百伏膜衣錠 400 毫克（衛部藥製字第062010號），劑量沒有比較低。"
+      }
+    ],
+    "altText": "日本買的藥真的比較有效嗎衛教圖卡：成分不一樣如日版大正百保能與 EVE、成分一模一樣如合利他命強效錠與若元錠、台灣也買得到如布洛芬每顆 400mg，結論先看成分不看產地",
+    "updatedAt": "2026-12-04",
+    "sourceCheckedAt": "2026-12-04",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "日本 PMDA 一般用醫藥品資料庫：パブロンゴールドA<錠>",
+        "url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/400059_K1506000007_07_01"
+      },
+      {
+        "title": "日本 PMDA：イブA錠 同成分品",
+        "url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/270029_J1001000191_04_01"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "日本藥比台灣藥好嗎？",
+        "answer": "不能用產地判斷。同一個成分，在日本買和在台灣買效果一樣；感覺不同時，多半是配方不一樣。"
+      },
+      {
+        "question": "日本買的藥出問題，有藥害救濟嗎？",
+        "answer": "沒有。自行從國外帶回、沒有台灣許可證的藥品，不在藥害救濟範圍內。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "日本感冒藥吃了比較快好？差在 Dihydrocodeine 這個成分",
+        "url": "../cards/japan_cold_medicine_dihydrocodeine.html"
+      },
+      {
+        "title": "EVE 比台灣止痛藥有效？成分拆開來看",
+        "url": "../cards/eve_vs_taiwan_ibuprofen.html"
+      },
+      {
+        "title": "台灣和日本的合利他命一樣嗎？強效錠、金強效錠都是日本輸入",
+        "url": "../cards/alinamin_taiwan_vs_japan.html"
+      },
+      {
+        "title": "從日本買藥回來，吃之前先看這 4 點",
+        "url": "../cards/japan_meds_before_taking.html"
+      },
+      {
+        "title": "日本藥品怎麼分級？第一、二、三類差在哪？",
+        "url": "../cards/japan_otc_drug_classification.html"
+      }
+    ]
+  },
+  {
+    "cardId": "japan_meds_myths",
+    "image": "img/japan_cold_medicine_dihydrocodeine.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/japan_cold_medicine_dihydrocodeine.html",
+    "title": "日本感冒藥吃了比較快好？差在 Dihydrocodeine 這個成分",
+    "seoTitle": "日本感冒藥為什麼比較有效？大正百保能黃金A、新露露台日成分差異｜藥局衛教助手",
+    "metaDescription": "日版大正百保能黃金A 用 Dihydrocodeine（鴉片類止咳藥）止咳，台灣大正百保能感冒藥用右美沙芬。新露露A黃金s 有 Dihydrocodeine，新露露A黃金DXα 沒有。止咳比較強，但可能想睡、便祕、噁心，驗尿可能驗出鴉片類陽性。不要再加普拿疼、不要給小孩吃。",
+    "summary": "很多人覺得日本感冒藥止咳比較快，常見原因是日版用了 Dihydrocodeine（鴉片類止咳成分）。台灣的大正百保能感冒藥改用右美沙芬。不過同一個牌子不同款也不一樣，要看盒子上的成分。",
+    "sections": [
+      {
+        "heading": "日版和台灣大正百保能差在哪？",
+        "textAfterBlocks": true,
+        "text": "尿變黃、台日版詳細成分，請看「吃百保能後尿變亮黃？」那一頁。",
+        "blocks": [
+          {
+            "items": [
+              "**日版百保能黃金A**：止咳成分是 Dihydrocodeine，另含乙醯胺酚、dl-甲基麻黃鹼、氯苯那敏、咖啡因、維生素 B2 等。",
+              "**台灣大正百保能感冒顆粒、感冒膠囊、感冒錠、欣大正感冒顆粒**：止咳成分都是右美沙芬（dextromethorphan）。",
+              "台灣目前沒有任何有效許可證的藥品含 Dihydrocodeine。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "日本新露露都有 Dihydrocodeine 嗎？",
+        "text": "不是。新露露A黃金s 每 9 錠含 Dihydrocodeine 24 mg；新露露A黃金DXα 沒有，止咳用右美沙芬。同一個牌子，不同款成分就不同，買之前看盒子上的成分。"
+      },
+      {
+        "heading": "含 Dihydrocodeine 的感冒藥要注意什麼？",
+        "blocks": [
+          {
+            "items": [
+              "可能想睡、便祕、噁心。",
+              "要做藥物尿液檢驗時，可能驗出鴉片類陽性；依規定申報近期用藥並保留包裝。",
+              "日本已把含 Dihydrocodeine 等成分的成藥列為防濫用藥品，購買時會確認年齡、購買數量與用途。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "吃日本感冒藥之前注意什麼？",
+        "blocks": [
+          {
+            "items": [
+              "日本綜合感冒藥多含乙醯胺酚，不要再加吃普拿疼。",
+              "大人的日本感冒藥不要給小孩吃。",
+              "會想睡，吃了不要開車。",
+              "吃了幾天沒改善，或越咳越嚴重，去看醫師。"
+            ]
+          }
+        ]
+      }
+    ],
+    "altText": "日本感冒藥成分比較衛教圖卡：日版大正百保能黃金A 含 Dihydrocodeine、台灣大正百保能感冒藥用右美沙芬、新露露A黃金s 有 Dihydrocodeine 而黃金DXα 沒有、副作用想睡便祕噁心驗尿陽性、吃之前注意不加普拿疼不給小孩不開車",
+    "updatedAt": "2026-12-04",
+    "sourceCheckedAt": "2026-12-04",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "日本 PMDA：パブロンゴールドA<錠>",
+        "url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/400059_K1506000007_07_01"
+      },
+      {
+        "title": "日本 PMDA：新ルルAゴールドs",
+        "url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/430549_J1501000132_07_01"
+      },
+      {
+        "title": "日本 PMDA：新ルルAゴールドDXα",
+        "url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/430549_J2101000050_05_01"
+      },
+      {
+        "title": "日本厚生勞動省：濫用等のおそれのある医薬品",
+        "url": "https://www.mhlw.go.jp/content/11125000/001222768.pdf"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "日本感冒藥可以和台灣感冒藥一起吃嗎？",
+        "answer": "不要。兩邊的綜合感冒藥都可能含乙醯胺酚和抗組織胺，一起吃容易重複。"
+      },
+      {
+        "question": "台灣有含可待因的藥嗎？",
+        "answer": "有少數低劑量的指示藥，例如大正百保能止咳糖漿含可待因磷酸鹽；但沒有含 Dihydrocodeine 的藥品。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "吃百保能後尿變亮黃？先看台日品名與劑型",
+        "url": "../cards/adult_cold_03.html"
+      },
+      {
+        "title": "感冒吃普拿疼有用嗎？普拿疼、伏冒、斯斯怎麼看成分",
+        "url": "../cards/adult_cold_01.html"
+      },
+      {
+        "title": "EVE 比台灣止痛藥有效？成分拆開來看",
+        "url": "../cards/eve_vs_taiwan_ibuprofen.html"
+      },
+      {
+        "title": "從日本買藥回來，吃之前先看這 4 點",
+        "url": "../cards/japan_meds_before_taking.html"
+      }
+    ]
+  },
+  {
+    "cardId": "japan_meds_myths",
+    "image": "img/eve_vs_taiwan_ibuprofen.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/eve_vs_taiwan_ibuprofen.html",
+    "title": "EVE 比台灣止痛藥有效？成分拆開來看",
+    "seoTitle": "EVE 止痛藥為什麼比較有效？EVE A 錠成分與台灣布洛芬 400mg 比較｜藥局衛教助手",
+    "metaDescription": "EVE A 錠每 2 顆含布洛芬 150 mg、鎮靜成分 Allylisopropylacetylurea 60 mg、咖啡因 80 mg。台灣布洛芬指示藥有每顆 400 mg 的，劑量沒有比較低。EVE 比較有感，是因為多加了鎮靜劑和咖啡因；吃了不要開車、喝酒，15 歲以下、預產期前 12 週內不要吃。",
+    "summary": "EVE 的主要止痛成分就是布洛芬（ibuprofen），每 2 顆只有 150 mg。它比較「有感」，是因為另外加了鎮靜成分和咖啡因，不是布洛芬比較多。台灣藥局有每顆 400 mg 的布洛芬。",
+    "sections": [
+      {
+        "heading": "EVE A 錠有什麼成分？",
+        "text": "每 2 顆含：",
+        "blocks": [
+          {
+            "items": [
+              "布洛芬 150 mg：主要止痛成分",
+              "Allylisopropylacetylurea 60 mg：鎮靜成分，會想睡",
+              "無水咖啡因 80 mg：加強止痛效果"
+            ]
+          },
+          "EVE A 錠 EX 每次的布洛芬是 200 mg，同樣含鎮靜成分和咖啡因。"
+        ]
+      },
+      {
+        "heading": "台灣有一樣的止痛藥嗎？",
+        "text": "台灣藥局有很多單方布洛芬指示藥，有每顆 200 mg 和 400 mg 的，例如力停疼百伏膜衣錠 400 毫克（衛部藥製字第062010號，適應症註明僅用於成人）。用法用量以各自仿單為準。"
+      },
+      {
+        "heading": "吃 EVE 要注意什麼？",
+        "blocks": [
+          {
+            "items": [
+              "吃了不要開車、不要喝酒。",
+              "15 歲以下、預產期前 12 週內不要吃。",
+              "有胃潰瘍、胃不好，先問藥師。",
+              "不要和其他止痛藥、感冒藥一起吃（例如台灣的布洛芬，會重複）。",
+              "痛一開始就吃，效果比較好。"
+            ]
+          }
+        ]
+      }
+    ],
+    "altText": "EVE 與台灣布洛芬止痛藥比較衛教圖卡：EVE A 錠每 2 顆布洛芬 150mg 加 Allylisopropylacetylurea 60mg 加咖啡因 80mg、台灣力停疼百伏膜衣錠每顆 400mg、EVE 比較有感是因為多了鎮靜劑和咖啡因、注意事項",
+    "updatedAt": "2026-12-04",
+    "sourceCheckedAt": "2026-12-04",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "日本 PMDA：イブA錠 同成分品（2 錠中成分）",
+        "url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/270029_J1001000191_04_01"
+      },
+      {
+        "title": "日本 PMDA：イブA錠EX",
+        "url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/170039_K1406000029_05_01"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "EVE 的鎮靜成分在台灣是禁藥嗎？",
+        "answer": "不是。台灣也有核准含 Allylisopropylacetylurea 的止痛指示藥，但都是和乙醯胺酚搭配，沒有和布洛芬搭配的。這個成分會想睡，吃了不要開車。"
+      },
+      {
+        "question": "EVE 可以和布洛芬一起吃嗎？",
+        "answer": "不行。EVE 的主成分就是布洛芬，一起吃會過量。"
+      },
+      {
+        "question": "頭痛常常要吃止痛藥怎麼辦？",
+        "answer": "一個月吃止痛藥很多天，可能反而造成藥物過度使用頭痛，請到神經內科評估。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "舒抑痛止痛錠：單方 Ibuprofen 消炎止痛",
+        "url": "../cards/adult_cold_brands_02.html"
+      },
+      {
+        "title": "日本感冒藥吃了比較快好？差在 Dihydrocodeine 這個成分",
+        "url": "../cards/japan_cold_medicine_dihydrocodeine.html"
+      },
+      {
+        "title": "從日本買藥回來，吃之前先看這 4 點",
+        "url": "../cards/japan_meds_before_taking.html"
+      }
+    ]
+  },
+  {
+    "cardId": "japan_meds_myths",
+    "image": "img/alinamin_taiwan_vs_japan.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/alinamin_taiwan_vs_japan.html",
+    "title": "台灣和日本的合利他命一樣嗎？強效錠、金強效錠都是日本輸入",
+    "seoTitle": "日本買的合利他命比較有效？台灣 EX PLUS 強效錠、金強效錠和日本差在哪｜藥局衛教助手",
+    "metaDescription": "台灣的合利他命強效錠就是日本 EX PLUS、金強效錠就是日本 MEDICAL GOLD，都是日本輸入、成分相同。日本盒子寫的是 3 顆的總量，台灣寫 1 顆的量，所以數字差 3 倍。強效錠主成分沒有 B2，尿比較不黃；金強效錠有葉酸，尿可能變黃。真正的差別是價錢。",
+    "summary": "台灣賣的合利他命強效錠和金強效錠，許可證都是「輸」字，就是日本輸入的。成分相同，看起來劑量不同是因為標示方式不同，真正的差別是價錢。",
+    "sections": [
+      {
+        "heading": "台灣合利他命和日本哪一款一樣？",
+        "textAfterBlocks": true,
+        "text": "兩款都是日本輸入。日本另有 EX PLUS α 等款式，成分不同，不要混為一談。",
+        "blocks": [
+          {
+            "items": [
+              "合利他命強效錠（衛署藥輸字第025431號）＝ 日本 アリナミンEXプラス",
+              "合利他命金強效錠（衛部藥輸字第027584號）＝ 日本 アリナミンメディカルゴールド"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "為什麼日本盒子上的劑量看起來比較高？",
+        "text": "日本說明書寫的是「3 錠中」（一天最多的量）的含量，台灣盒子寫的是每 1 顆的量，所以數字差 3 倍，實際上一樣。"
+      },
+      {
+        "heading": "為什麼有人說日本的吃了尿不黃，是吸收比較好？",
+        "text": "尿黃不黃看成分，不是看吸收。強效錠的主成分沒有維生素 B2，尿比較不黃；金強效錠含葉酸，日本說明書寫尿可能變黃，屬正常。"
+      }
+    ],
+    "altText": "台灣和日本合利他命成分比較衛教圖卡：合利他命強效錠等於日本 EX PLUS、金強效錠等於日本 MEDICAL GOLD、日本標 3 顆總量台灣標 1 顆、強效錠尿較不黃金強效錠有葉酸尿可能變黃、真正差別是價錢",
+    "updatedAt": "2026-12-04",
+    "sourceCheckedAt": "2026-12-04",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "アリナミン製薬：アリナミンEXプラス 說明文書",
+        "url": "https://alinamin-kenko.jp/products/upload/al_ex/exp_al_ex.pdf"
+      },
+      {
+        "title": "日本 PMDA：アリナミンメディカルゴールド",
+        "url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/430974_J2201000017_01_01"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "合利他命一天可以吃幾顆？",
+        "answer": "依手上那盒的說明書。台灣的合利他命屬指示藥，使用前看清楚用法與注意事項。"
+      },
+      {
+        "question": "吃合利他命還要吃 B 群嗎？",
+        "answer": "成分會重疊，一起吃之前先問藥師。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "從日本買藥回來，吃之前先看這 4 點",
+        "url": "../cards/japan_meds_before_taking.html"
+      }
+    ]
+  },
+  {
+    "cardId": "japan_meds_myths",
+    "image": "img/japan_meds_before_taking.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/japan_meds_before_taking.html",
+    "title": "從日本買藥回來，吃之前先看這 4 點",
+    "seoTitle": "日本買的藥怎麼吃比較安全？看成分、不重複、不給小孩、藥害救濟｜藥局衛教助手",
+    "metaDescription": "從日本買藥回來，吃之前先看 4 點：看不懂日文成分拿去問藥師；日本感冒藥多含乙醯胺酚，不要再加普拿疼；大人的日本感冒藥、止痛藥不給小孩吃；國外買的藥不適用台灣藥害救濟。帶回台灣每種最多 12 盒，合計 36 盒，只能自用。",
+    "summary": "日本藥妝店買的藥，吃之前先看 4 點：看成分、不重複、不給小孩、出事沒保障。帶回台灣也有數量限制，而且只能自用。",
+    "sections": [
+      {
+        "heading": "看不懂日文成分怎麼辦？",
+        "text": "把盒子或說明書拿給藥師看。日本藥盒上的「成分」欄會列出每個有效成分，藥師可以幫你對照台灣的藥。"
+      },
+      {
+        "heading": "為什麼不能再加普拿疼？",
+        "text": "日本綜合感冒藥多數含乙醯胺酚（アセトアミノフェン）。再加普拿疼或台灣的綜合感冒藥，容易重複吃到同一個成分，超過一天的上限。"
+      },
+      {
+        "heading": "日本感冒藥可以給小孩吃嗎？",
+        "text": "大人的日本感冒藥、止痛藥不要給小孩吃。很多日本成人藥有年齡限制（例如 EVE 15 歲以下不能吃、百保能黃金A 12 歲以下不能吃）。小孩要用兒童專用的藥，劑量依年齡體重。"
+      },
+      {
+        "heading": "日本買的藥出問題，可以申請藥害救濟嗎？",
+        "text": "不行。自行從國外帶回、沒有台灣許可證的藥品，不在台灣藥害救濟的範圍內。"
+      },
+      {
+        "heading": "日本的藥可以帶多少回台灣？",
+        "text": "自用的非處方藥，每種最多 12 盒（瓶），合計不超過 36 盒，只能自用，不能轉賣或代購。"
+      }
+    ],
+    "altText": "從日本帶藥回台必看 4 點衛教圖卡：看成分看不懂日文問藥師、不重複不要再加普拿疼、不給小孩吃大人的日本藥、國外買的藥不適用藥害救濟、帶回台灣每種 12 盒合計 36 盒只能自用",
+    "updatedAt": "2026-12-04",
+    "sourceCheckedAt": "2026-12-04",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "日本 PMDA：イブA錠 同成分品（15 歲未滿不可服用）",
+        "url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/270029_J1001000191_04_01"
+      },
+      {
+        "title": "日本 PMDA：パブロンゴールドA<錠>（12 歲未滿不可服用）",
+        "url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/400059_K1506000007_07_01"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "faq": [
+      {
+        "question": "可以幫親友從日本帶藥嗎？",
+        "answer": "只限自用。幫別人代購、轉賣可能違法。"
+      },
+      {
+        "question": "日本成藥的第一類、第二類是什麼意思？",
+        "answer": "是日本依副作用風險做的分級，不代表藥效強弱。詳細請看「日本藥品怎麼分級」那一頁。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "日本藥品怎麼分級？第一、二、三類差在哪？",
+        "url": "../cards/japan_otc_drug_classification.html"
+      },
+      {
+        "title": "出國可以帶藥嗎？",
+        "url": "../cards/01_can_i_bring_medicine.html"
+      },
+      {
+        "title": "兒科用藥總整理",
+        "url": "../topics/pediatric-medicine.html"
       }
     ]
   }

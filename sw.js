@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-v223b8bd31f3b345afe2f531b';
+const CACHE_NAME = 'pwa-cache-v4bc3535d3ce16f16bdf1c154';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -170,6 +170,7 @@ const urlsToCache = [
   "./img/adult_diaper_pants_first.webp",
   "./img/adult_diaper_pants_last.webp",
   "./img/adult_diaper_pants_overview.webp",
+  "./img/alinamin_taiwan_vs_japan.webp",
   "./img/allergic_rhinitis_01.webp",
   "./img/allergic_rhinitis_02.webp",
   "./img/allergic_rhinitis_03.webp",
@@ -315,6 +316,7 @@ const urlsToCache = [
   "./img/enema_step_6.webp",
   "./img/enema_step_7.webp",
   "./img/enema_steps.webp",
+  "./img/eve_vs_taiwan_ibuprofen.webp",
   "./img/excilor.webp",
   "./img/eye_1.png",
   "./img/eye_2.png",
@@ -383,6 +385,9 @@ const urlsToCache = [
   "./img/insomnia_card13.webp",
   "./img/insomnia_card14.webp",
   "./img/intestinal_powder_03.webp",
+  "./img/japan_cold_medicine_dihydrocodeine.webp",
+  "./img/japan_meds_before_taking.webp",
+  "./img/japan_meds_more_effective.webp",
   "./img/japan_otc_drug_classification.webp",
   "./img/jin_huang_san.webp",
   "./img/jinchuang_ointment.webp",
@@ -1153,6 +1158,11 @@ const urlsToCache = [
   "./cards/bp_meds_fiber_timing.html",
   "./cards/sleep_med_taper_supplements.html",
   "./cards/contraceptive_pill_vitamin_c.html",
+  "./cards/japan_meds_more_effective.html",
+  "./cards/japan_cold_medicine_dihydrocodeine.html",
+  "./cards/eve_vs_taiwan_ibuprofen.html",
+  "./cards/alinamin_taiwan_vs_japan.html",
+  "./cards/japan_meds_before_taking.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
