@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T11:08:44+08:00",
-  "baseline": "abce9be3c6f0e0a4ff24b039f116b8c23f271509",
-  "scope": "網站來源快照；版本 abce9be3",
+  "generatedAt": "2026-12-04T11:10:56+08:00",
+  "baseline": "19dae5d70b756f1e4a0c8cb9fe8f8672803bc098",
+  "scope": "網站來源快照；版本 19dae5d7",
   "counts": {
     "cards": 548,
     "series": 114,
@@ -1756,14 +1756,6 @@
       ]
     },
     {
-      "title": "台灣和日本的合利他命一樣嗎？強效錠、金強效錠都是日本輸入",
-      "path": "cards/alinamin_taiwan_vs_japan.html",
-      "series": "japan_meds_myths",
-      "issues": [
-        "date_status"
-      ]
-    },
-    {
       "title": "吃脈優可以吃鈣片嗎？",
       "path": "cards/amlodipine_calcium_supplement.html",
       "series": "supplement_drug_qa",
@@ -2174,8 +2166,7 @@
       "path": "cards/eve_vs_taiwan_ibuprofen.html",
       "series": "japan_meds_myths",
       "issues": [
-        "text_status",
-        "date_status"
+        "text_status"
       ]
     },
     {
@@ -2416,24 +2407,7 @@
       "path": "cards/japan_cold_medicine_dihydrocodeine.html",
       "series": "japan_meds_myths",
       "issues": [
-        "text_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "從日本買藥回來，吃之前先看這 4 點",
-      "path": "cards/japan_meds_before_taking.html",
-      "series": "japan_meds_myths",
-      "issues": [
-        "date_status"
-      ]
-    },
-    {
-      "title": "日本買的藥真的比較有效嗎？分 3 種情況看",
-      "path": "cards/japan_meds_more_effective.html",
-      "series": "japan_meds_myths",
-      "issues": [
-        "date_status"
+        "text_status"
       ]
     },
     {
@@ -3630,8 +3604,8 @@
     },
     "date_status": {
       "missing": 184,
-      "machine_pass": 338,
-      "partial": 26
+      "machine_pass": 343,
+      "partial": 21
     },
     "footer_status": {
       "machine_pass": 360,
