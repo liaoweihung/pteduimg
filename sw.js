@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-vf3f07a2be553246b3205a28e';
+const CACHE_NAME = 'pwa-cache-vc2d47d33a152d27f78f03649';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -1208,6 +1208,7 @@ const revisedImageUrls = [
   "./img/bruising_care_2.webp",
   "./img/bruising_care_3.webp",
   "./img/bruising_care_4.webp",
+  "./img/ped_cold_cetirizine.webp",
   "./img/ped_cold_secorine.webp",
   "./img/insomnia_card01.webp",
   "./img/insomnia_card02.webp",
