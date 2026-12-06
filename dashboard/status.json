@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T23:37:30+08:00",
-  "baseline": "8167f7e2d4bcbfb0e3e2ffb9710edc60a21add61",
-  "scope": "網站來源快照；版本 8167f7e2",
+  "generatedAt": "2026-12-06T08:46:22+08:00",
+  "baseline": "aa0c778c7bd419632cbfa7313365c1bee3812ff6",
+  "scope": "網站來源快照；版本 aa0c778c",
   "counts": {
     "cards": 548,
     "series": 114,
@@ -3293,8 +3293,7 @@
       "path": "cards/slipped_fall_wound.html",
       "series": "fall_wound",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3597,8 +3596,7 @@
       "path": "cards/wound_4_soln.html",
       "series": "fall_wound",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3624,8 +3622,7 @@
       "path": "cards/wound_healing_signs.html",
       "series": "fall_wound",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3633,17 +3630,7 @@
       "path": "cards/wound_oint.html",
       "series": "fall_wound",
       "issues": [
-        "date_status",
-        "footer_status"
-      ]
-    },
-    {
-      "title": "受傷後，需要評估破傷風嗎？",
-      "path": "cards/wound_tetanus.html",
-      "series": "fall_wound",
-      "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3651,8 +3638,7 @@
       "path": "cards/wound_when_to_seek_care.html",
       "series": "fall_wound",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3708,12 +3694,12 @@
     },
     "date_status": {
       "missing": 184,
-      "machine_pass": 343,
-      "partial": 21
+      "machine_pass": 344,
+      "partial": 20
     },
     "footer_status": {
-      "machine_pass": 360,
-      "missing": 188
+      "machine_pass": 366,
+      "missing": 182
     },
     "jsonld_status": {
       "machine_pass": 548
@@ -3721,7 +3707,7 @@
   },
   "sync": {
     "pages": 552,
-    "fields": 983,
+    "fields": 974,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -5784,7 +5770,6 @@
       {
         "page": "idofen_suspension",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6165,7 +6150,6 @@
       {
         "page": "macsafe_suspension",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6287,7 +6271,6 @@
       {
         "page": "notice_ped_fever_reducer",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6981,7 +6964,6 @@
       {
         "page": "slipped_fall_wound",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7399,7 +7381,6 @@
       {
         "page": "wound_4_soln",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7420,28 +7401,24 @@
       {
         "page": "wound_healing_signs",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "wound_oint",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "wound_tetanus",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "wound_when_to_seek_care",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
