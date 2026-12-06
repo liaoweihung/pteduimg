@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T08:46:22+08:00",
-  "baseline": "aa0c778c7bd419632cbfa7313365c1bee3812ff6",
-  "scope": "網站來源快照；版本 aa0c778c",
+  "generatedAt": "2026-12-06T11:19:03+08:00",
+  "baseline": "7fe759df562c325b90a219f211455c81b1504632",
+  "scope": "網站來源快照；版本 7fe759df",
   "counts": {
     "cards": 548,
     "series": 114,
@@ -3707,7 +3707,7 @@
   },
   "sync": {
     "pages": 552,
-    "fields": 974,
+    "fields": 980,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -6169,18 +6169,24 @@
       {
         "page": "motion_sickness_meds_1",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "motion_sickness_meds_2",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "motion_sickness_meds_3",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
