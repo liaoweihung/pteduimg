@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T11:30:07+08:00",
-  "baseline": "3da0f2f4bbdcc8c23a7fd797e149160f9e7748ab",
-  "scope": "網站來源快照；版本 3da0f2f4",
+  "generatedAt": "2026-12-06T11:34:53+08:00",
+  "baseline": "2229e64f1f06a26a1bc0369a357690957b24909c",
+  "scope": "網站來源快照；版本 2229e64f",
   "counts": {
     "cards": 548,
     "series": 114,
@@ -3731,7 +3731,7 @@
   },
   "sync": {
     "pages": 552,
-    "fields": 1030,
+    "fields": 1011,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4533,8 +4533,6 @@
       {
         "page": "amlodipine_calcium_supplement",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4569,8 +4567,6 @@
       {
         "page": "antibiotic_probiotic_timing",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4735,17 +4731,12 @@
       {
         "page": "bp_meds_anticoagulant_label",
         "fields": [
-          "text_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bp_meds_fiber_timing",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5113,8 +5104,6 @@
       {
         "page": "contraceptive_pill_vitamin_c",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6713,9 +6702,6 @@
       {
         "page": "ppi_vitamin_b",
         "fields": [
-          "text_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7020,8 +7006,6 @@
       {
         "page": "sleep_med_taper_supplements",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7220,9 +7204,6 @@
       {
         "page": "stomach_meds_probiotic",
         "fields": [
-          "text_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
