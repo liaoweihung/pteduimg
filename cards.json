@@ -642,6 +642,7 @@
   },
   "fall_wound": {
     "title": "小傷口怎麼處理？",
+    "showFooter": true,
     "category": "public_education",
     "topics": [
       "skin_wound"
