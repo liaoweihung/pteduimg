@@ -555,6 +555,10 @@
       "胃幽門螺旋桿菌檢查原理",
       "胃幽門螺旋桿菌",
       "治療"
+    ],
+    "related_series": [
+      "stomach_medicine",
+      "supplement_drug_qa"
     ]
   },
   "Hantaviridae": {
@@ -2246,7 +2250,11 @@
       "img/lecotin_solution.webp"
     ],
     "related_series": [
-      "diarrhea_drugs"
+      "diarrhea_care",
+      "diarrhea_drugs",
+      "smecta_diarrhea",
+      "probiotic_powder",
+      "constipation_medicines"
     ],
     "favorite_keys": [
       "pediatric_gi_syrup-0",
@@ -2307,7 +2315,10 @@
       "img/smecta_3.webp"
     ],
     "related_series": [
-      "diarrhea_drugs"
+      "diarrhea_care",
+      "diarrhea_drugs",
+      "pediatric_gi_syrup",
+      "probiotic_powder"
     ],
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
@@ -4069,6 +4080,11 @@
       "stomach_medicine-4",
       "stomach_medicine-5",
       "stomach_medicine-6"
+    ],
+    "related_series": [
+      "supplement_drug_qa",
+      "Hpylori_exam",
+      "constipation_medicines"
     ]
   },
   "constipation_medicines": {
@@ -4222,7 +4238,10 @@
     ],
     "related_series": [
       "pregnancy_minor_ailments",
-      "diarrhea_drugs"
+      "diarrhea_drugs",
+      "smecta_diarrhea",
+      "pediatric_gi_syrup",
+      "probiotic_powder"
     ]
   },
   "diarrhea_drugs": {
@@ -4277,7 +4296,8 @@
     "related_series": [
       "diarrhea_care",
       "smecta_diarrhea",
-      "pediatric_gi_syrup"
+      "pediatric_gi_syrup",
+      "probiotic_powder"
     ]
   },
   "breastfeeding_minor_ailments": {
@@ -5123,6 +5143,13 @@
       "img/miyarisan_bm_01.webp",
       "img/biofermin_r_02.webp",
       "img/intestinal_powder_03.webp"
+    ],
+    "related_series": [
+      "diarrhea_care",
+      "diarrhea_drugs",
+      "smecta_diarrhea",
+      "pediatric_gi_syrup",
+      "supplement_drug_qa"
     ]
   },
   "adult_cold": {
