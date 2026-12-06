@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T11:19:03+08:00",
-  "baseline": "7fe759df562c325b90a219f211455c81b1504632",
-  "scope": "網站來源快照；版本 7fe759df",
+  "generatedAt": "2026-12-06T11:30:07+08:00",
+  "baseline": "3da0f2f4bbdcc8c23a7fd797e149160f9e7748ab",
+  "scope": "網站來源快照；版本 3da0f2f4",
   "counts": {
     "cards": 548,
     "series": 114,
@@ -1853,6 +1853,14 @@
       ]
     },
     {
+      "title": "保健品寫「服用抗凝血藥物者勿服」，我吃的降血壓藥算嗎？",
+      "path": "cards/bp_meds_anticoagulant_label.html",
+      "series": "supplement_drug_qa",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "吃降血壓藥，纖維粉要隔多久？",
       "path": "cards/bp_meds_fiber_timing.html",
       "series": "supplement_drug_qa",
@@ -2963,6 +2971,14 @@
       ]
     },
     {
+      "title": "長期吃胃藥（耐適恩），可以吃 B 群嗎？",
+      "path": "cards/ppi_vitamin_b.html",
+      "series": "supplement_drug_qa",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "懷孕期間便秘可以用什麼？",
       "path": "cards/pregnancy_minor_constipation.html",
       "series": "pregnancy_minor_ailments",
@@ -3294,6 +3310,14 @@
       "series": "fall_wound",
       "issues": [
         "date_status"
+      ]
+    },
+    {
+      "title": "吃胃藥可以吃益生菌嗎？",
+      "path": "cards/stomach_meds_probiotic.html",
+      "series": "supplement_drug_qa",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -3684,9 +3708,9 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 420,
+      "machine_pass": 417,
       "missing": 108,
-      "partial": 20
+      "partial": 23
     },
     "reference_status": {
       "missing": 185,
@@ -3707,7 +3731,7 @@
   },
   "sync": {
     "pages": 552,
-    "fields": 980,
+    "fields": 1030,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4509,6 +4533,8 @@
       {
         "page": "amlodipine_calcium_supplement",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4543,6 +4569,8 @@
       {
         "page": "antibiotic_probiotic_timing",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4685,6 +4713,8 @@
       {
         "page": "biofermin_r_02",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4705,12 +4735,17 @@
       {
         "page": "bp_meds_anticoagulant_label",
         "fields": [
+          "text_status",
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bp_meds_fiber_timing",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5078,6 +5113,8 @@
       {
         "page": "contraceptive_pill_vitamin_c",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5182,6 +5219,7 @@
       {
         "page": "diarrhea_drugs_1",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5209,6 +5247,7 @@
       {
         "page": "diarrhea_drugs_5",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5904,6 +5943,8 @@
       {
         "page": "intestinal_powder_03",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6053,6 +6094,8 @@
       {
         "page": "lactulose_constipation",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6130,6 +6173,8 @@
       {
         "page": "lecotin_solution",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6163,6 +6208,8 @@
       {
         "page": "miyarisan_bm_01",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6611,18 +6658,24 @@
       {
         "page": "ped_diarrhea_hidrasec",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_gi_domperidone",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_gi_pecolin_suspension",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6660,6 +6713,9 @@
       {
         "page": "ppi_vitamin_b",
         "fields": [
+          "text_status",
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6964,6 +7020,8 @@
       {
         "page": "sleep_med_taper_supplements",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6976,6 +7034,7 @@
       {
         "page": "smecta_1",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6983,6 +7042,7 @@
       {
         "page": "smecta_2",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6990,6 +7050,7 @@
       {
         "page": "smecta_3",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7103,6 +7164,7 @@
       {
         "page": "stomach_medicine_alginate",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7110,6 +7172,7 @@
       {
         "page": "stomach_medicine_antacid",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7117,6 +7180,7 @@
       {
         "page": "stomach_medicine_guide",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7124,6 +7188,7 @@
       {
         "page": "stomach_medicine_h2_blocker",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7131,12 +7196,15 @@
       {
         "page": "stomach_medicine_ppi",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_sucralfate",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7144,6 +7212,7 @@
       {
         "page": "stomach_medicine_timing_summary",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7151,6 +7220,9 @@
       {
         "page": "stomach_meds_probiotic",
         "fields": [
+          "text_status",
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7381,6 +7453,8 @@
       {
         "page": "wempty_suspension",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
