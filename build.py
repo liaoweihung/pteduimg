@@ -569,6 +569,27 @@ def render_article_inline(text):
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", esc(text))
 
 
+SECTION_LINK_RE = re.compile(r"\[([^\[\]]+)\]\(([^()\s]+)\)")
+
+
+def render_section_text(text):
+    """Escape section text; turn [label](url) into links (http/https or site-relative only)."""
+    parts = []
+    last = 0
+    for match in SECTION_LINK_RE.finditer(text):
+        label, url = match.group(1), match.group(2)
+        external = url.startswith(("http://", "https://"))
+        relative = not external and ":" not in url.split("/", 1)[0] and not url.startswith("//")
+        if not (external or relative):
+            continue
+        parts.append(esc(text[last:match.start()]))
+        rel = "nofollow noopener" if external else "noopener"
+        parts.append(f'<a href="{esc(url)}" target="_blank" rel="{rel}">{esc(label)}</a>')
+        last = match.end()
+    parts.append(esc(text[last:]))
+    return "".join(parts)
+
+
 def render_table_block(table):
     if not isinstance(table, dict):
         return ""
@@ -619,7 +640,7 @@ def render_card_text_content(card_content, h1, category_label, step_number, tota
             continue
         paragraphs = []
         if text:
-            paragraph = f"<strong>{esc(text)}</strong>" if section.get("emphasize") else esc(text)
+            paragraph = f"<strong>{render_section_text(text)}</strong>" if section.get("emphasize") else render_section_text(text)
             paragraphs.append(f"<p>{paragraph}</p>")
         extra_parts = []
         if section.get("table"):
@@ -1908,8 +1929,8 @@ def build_card_text_integration_report(card_content_index, source_root=None):
             and all(
                 f"<h2>{esc(normalize_text(section.get('heading')))}</h2>" in page_html
                 and (
-                    f"<p>{esc(normalize_text(section.get('text')))}</p>" in page_html
-                    or f"<p><strong>{esc(normalize_text(section.get('text')))}</strong></p>" in page_html
+                    f"<p>{render_section_text(normalize_text(section.get('text')))}</p>" in page_html
+                    or f"<p><strong>{render_section_text(normalize_text(section.get('text')))}</strong></p>" in page_html
                 )
                 for section in sections
             )

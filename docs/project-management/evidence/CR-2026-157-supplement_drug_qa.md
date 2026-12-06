@@ -1,0 +1,15 @@
+# CR-2026-157 supplement_drug_qa 出處更正與原問連結
+
+- 範圍：supplement_drug_qa 8 頁（bp_meds_anticoagulant_label、antibiotic_probiotic_timing、amlodipine_calcium_supplement、stomach_meds_probiotic、ppi_vitamin_b、bp_meds_fiber_timing、sleep_med_taper_supplements、contraceptive_pill_vitamin_c）的「民眾常這樣問」加出處連結；bp_meds_fiber_timing 改為「2025-09-29 提問（2025-10-02 回覆）」、sleep_med_taper_supplements 改為「2025-07-24 提問」，並在 ASAM 指引後加全文 PDF。出處更正，醫療內容未變，updatedAt／sourceCheckedAt 不動。
+- 基準檔：outputs/mgmt-before-20261206-1103.json
+- 素材：supplement_med_search_research_20261203/Topic/參考資料（藥師 2026-12-06 指令指定）。公開截圖 7 張原 JPG、原檔名放 img/sources/supplement_drug_qa/（不轉檔、不加 Logo）；其餘整頁／YouTube 截圖與各組來源紀錄.md（不含 02、09）存 docs/project-management/evidence/sources/supplement_drug_qa/，不連到網頁。
+- build.py（藥師 2026-12-06 核准方案 1）：原因是區段 text 只經 esc()，無法放連結。新增 SECTION_LINK_RE 與 render_section_text()（第 572–592 行，21 行），把 `[文字](網址)` 轉成連結：只接受 http(s):// 與站內相對路徑，其他（javascript:、data:、//）維持一般文字；文字與網址都 esc()；外部連結 target=_blank rel="nofollow noopener"，站內 rel="noopener"；不處理 **。第 643 行區段段落改用此函式；第 1932–1933 行文字整合自檢同步改用。其他頁無此語法，HTML 不受影響。
+- 藥師複核：8 頁，複核者「藥局衛教助手製作者」，2026-12-06，依據本 CR 版本；藥師原話：「藥師已在本指令中確認此修正（2026-12-06），請依作業卡 7 一併登記本次修改各頁的藥師複核」。不顯示審閱狀態。
+- 建置：增量建置因 build.py 變更被拒絕，藥師 2026-12-06 同意改跑完整建置；552 頁產生，只有本系列 8 頁 HTML 與 sw.js 變動（整合報告 20 failures 為既有，報告檔無變動）。
+- 清冊：8 頁 --apply-machine 後填複核欄位（依據本 CR evidence、2026-12-06、reviewed_content_sha256＝新 content_sha256），--propose 零差異。build.py 屬 RULE_FILES，另有 154 頁（舊版規則指紋）出現 rules_sha256 漂移，照 CR-2026-144 前例限頁 --apply-machine，只改 rules_sha256（154）與 checked_at（123）。
+- 已知限制：8 頁 text_status 為 partial（原本 3 頁 machine_pass）。原因是 scripts/check_project_management.py 用資料原文（含 [文字](網址)）比對頁面可見文字；修正需改 scripts/，未經同意未改。基準比對未列為退步。
+- 結果：check_site.py 僅既有 topics/acne.html 錯誤；變更追蹤通過；基準比對 new=0、worsened=0。
+- 內部存檔清單（docs/project-management/evidence/sources/supplement_drug_qa/，18 檔）：01_Cexime_來源紀錄.md、01_Cexime_長庚用藥諮詢整頁_2025-08-28.jpg、03_耐適恩_欣表飛鳴_KingNet整頁_2014-10-02.jpg、03_耐適恩_欣表飛鳴_來源紀錄.md、03_胃藥益生菌_KingNet整頁_2021-02-03.jpg、03_胃藥益生菌_來源紀錄.md、04_耐適恩_克補B群_YouTube原問_2026-12-03.png、04_耐適恩_克補B群_來源紀錄.md、05_得安穩_抗凝血警語_YouTube原問與回覆_2026-12-03.png、05_得安穩_抗凝血警語_來源紀錄.md、06_脈優_補鈣粉_YouTube原問_2026-12-03.png、06_脈優_補鈣粉_來源紀錄.md、07_脈優_纖維粉_來源紀錄.md、07_脈優_纖維粉_長庚整頁_2025-09-29.jpg、08_利福全_助眠品_來源紀錄.md、08_利福全_助眠品_長庚整頁_2025-07-24.jpg、10_避孕藥_維他命C_來源紀錄.md、10_避孕藥_維他命C_長庚整頁_2025-04-22.jpg
+- 公開截圖清單（img/sources/supplement_drug_qa/，7 檔）：01_Cexime_長庚原問與回覆_2025-08-28.jpg、03_胃藥益生菌_KingNet患者原問_2021-02-03.jpg、07_脈優_纖維粉_長庚原問與回覆_2025-09-29.jpg、08_利福全_助眠品_長庚原問與回覆_2025-07-24.jpg、08_利福全_助眠品_長庚問答補圖_2025-07-24.jpg、10_避孕藥_維他命C_長庚原問與回覆_2025-04-22.jpg、10_避孕藥_維他命C_長庚回覆補圖_2025-04-22.jpg
+- 發布前重新同步：其他工作的提交 3da0f2f（胃藥／兒科腸胃 SEO，未登記 CR）把本 CR 的 data/card_content.json 修改與 8 頁 HTML 一併提交推送，但未含 build.py、CR、清冊、evidence 與截圖。本次同步至 5d3935b 後完整建置，HTML 與已推送版本一致（只有 sw.js 變），8 頁 --propose 零差異。
+- 基準比對：原始基準 outputs/mgmt-before-20261206-1103.json 顯示 new=37，全部是 3da0f2f 與 7fe759d 改到的 24 頁（胃藥、腸胃、暈車藥）的 content_sha256／source_sha256 漂移，非本 CR 頁面；另以 5d3935b 乾淨版本存基準 outputs/mgmt-before-head-5d3935b.json 比對：new=0、worsened=0、resolved=19。那 24 頁的清冊與複核狀態需由該工作補登。
