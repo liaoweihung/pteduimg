@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T01:47:24+08:00",
-  "baseline": "24b2e0a064dcf6184dfabbc1608cf9fbc1cbf7e5",
-  "scope": "網站來源快照；版本 24b2e0a0",
+  "generatedAt": "2026-12-08T01:52:21+08:00",
+  "baseline": "6427d95f7e4818364659c1fc2c3d9329ffc5e173",
+  "scope": "網站來源快照；版本 6427d95f",
   "counts": {
     "cards": 572,
     "series": 118,
@@ -3973,65 +3973,75 @@
   },
   "sync": {
     "pages": 576,
-    "fields": 982,
+    "fields": 1143,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "02_how_much_medicine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "03_prescription_documents",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "04_controlled_medicines",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "05_carry_on_or_checked",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "06_liquid_insulin_needles",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "07_packaging_and_labels",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "08_japan_korea_singapore",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "09_australia_usa_china",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "10_common_questions",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4204,6 +4214,7 @@
       {
         "page": "Ped_abx_susp_1",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4529,6 +4540,7 @@
       {
         "page": "actein_acetylcysteine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4549,84 +4561,98 @@
       {
         "page": "adult_cold_01",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_02",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_03",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_04",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_05",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_06",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_01",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_02",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_03",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_04",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_05",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_06",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_07",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_08",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4731,6 +4757,7 @@
       {
         "page": "alinamin_taiwan_vs_japan",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4779,6 +4806,7 @@
       {
         "page": "amlodipine_calcium_supplement",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4813,12 +4841,14 @@
       {
         "page": "antibiotic_probiotic_timing",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "antiphen",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4955,30 +4985,35 @@
       {
         "page": "biofermin_r_02",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bloating_food",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bloating_from_medicines",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bloating_medicines",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bloating_what_to_do",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4999,12 +5034,14 @@
       {
         "page": "bp_meds_anticoagulant_label",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bp_meds_fiber_timing",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5074,6 +5111,7 @@
       {
         "page": "brown_mixture",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5240,6 +5278,7 @@
       {
         "page": "chuanbei_pipa_gao",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5365,6 +5404,7 @@
       {
         "page": "constipation_types",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5378,24 +5418,28 @@
       {
         "page": "contact_lens_eye_drops_2",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "contraceptive_pill_vitamin_c",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "contraceptive_pills_how_to_take",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "contraceptive_pills_missed_dose",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5446,66 +5490,77 @@
       {
         "page": "diarrhea_care_1",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_2",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_3",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_4",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_5",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_6",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_1",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_2",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_3",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_4",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_5",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5519,30 +5574,35 @@
       {
         "page": "drug_weight_gain_1",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "drug_weight_gain_2",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "drug_weight_gain_3",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "drug_weight_gain_4",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "drug_weight_gain_5",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5737,6 +5797,7 @@
       {
         "page": "eve_vs_taiwan_ibuprofen",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5862,24 +5923,28 @@
       {
         "page": "flu_oseltamivir_01",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "flu_oseltamivir_02",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "flu_oseltamivir_03",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "forlax_macrogol",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5893,36 +5958,42 @@
       {
         "page": "gastroenteritis_contagious",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "gastroenteritis_how_long",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "gastroenteritis_medicines",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "gastroenteritis_see_doctor",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "gastroenteritis_vomiting_cant_drink",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "gastroenteritis_what_to_eat",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6053,36 +6124,42 @@
       {
         "page": "hemorrhoids_bleeding",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hemorrhoids_cancer_worry",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hemorrhoids_medicines",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hemorrhoids_ointment_how_to",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hemorrhoids_suppository_how_to",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hemorrhoids_what_to_do",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6131,12 +6208,14 @@
       {
         "page": "ibuprofen_sol",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "idofen_suspension",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6271,30 +6350,35 @@
       {
         "page": "intestinal_powder_03",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "japan_cold_medicine_dihydrocodeine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "japan_meds_before_taking",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "japan_meds_more_effective",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "japan_otc_drug_classification",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6420,6 +6504,7 @@
       {
         "page": "lactulose_constipation",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6461,42 +6546,49 @@
       {
         "page": "laxative_bulk",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "laxative_comparison",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "laxative_duration",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "laxative_osmotic",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "laxative_saline",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "laxative_stimulant",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "lecotin_solution",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6517,6 +6609,7 @@
       {
         "page": "macsafe_suspension",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6530,6 +6623,7 @@
       {
         "page": "miyarisan_bm_01",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6644,6 +6738,7 @@
       {
         "page": "norovirus_what_to_do",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6656,6 +6751,7 @@
       {
         "page": "ohta_isan",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6846,192 +6942,224 @@
       {
         "page": "peace_tablets_adult",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_abx_01",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_abx_02",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_abx_03",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_abx_04",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_abx_05",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_asthma_meptin_liquid",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_butamirate",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cetirizine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cough_mixture",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cypromin",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_exdila_liquid",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_guaphen_syrup",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_koko_sou_syrup",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_levocetirizine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_loratadine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_mintapp_syrup",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_muco",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_musco_solution",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_nocough_syrup",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_peace_syrup",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_secorine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_soltan",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_sortuss",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_triprolidine_pse",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_diarrhea_hidrasec",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_gi_domperidone",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_gi_pecolin_suspension",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_myopia_atropine_01",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_myopia_atropine_02",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_myopia_atropine_03",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_myopia_atropine_04",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7045,6 +7173,7 @@
       {
         "page": "ppi_vitamin_b",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7272,6 +7401,7 @@
       {
         "page": "ryukakusan_cough",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7355,90 +7485,105 @@
       {
         "page": "sleep_med_taper_supplements",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "slipped_fall_wound",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smecta_1",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smecta_2",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smecta_3",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_01",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_02",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_03",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_04",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_05",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_06",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_07",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_08",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_09",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_10",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7464,6 +7609,7 @@
       {
         "page": "spiz_01",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7491,54 +7637,63 @@
       {
         "page": "stomach_medicine_alginate",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_antacid",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_guide",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_h2_blocker",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_ppi",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_sucralfate",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_timing_summary",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_meds_probiotic",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "strepsils_dry_cough",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7769,12 +7924,14 @@
       {
         "page": "wempty_suspension",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "wound_4_soln",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7795,24 +7952,28 @@
       {
         "page": "wound_healing_signs",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "wound_oint",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "wound_tetanus",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "wound_when_to_seek_care",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
