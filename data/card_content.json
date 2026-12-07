@@ -27112,10 +27112,6 @@
         "blocks": [
           "**不要為了吃保健品自己停掉阿斯匹靈或抗凝血藥。**"
         ]
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "「請問得安穩是抗凝血藥物嗎？因為很多健康食品都會標示『服用抗凝血藥物者勿服用』」（YouTube 藥師頻道留言；[原留言](https://www.youtube.com/watch?v=yU-gZU5Rxr4&lc=UgwC3ODjUPyfbzi-sBZ4AaABAg)）；「目前每晚服用 1 顆高血壓藥（Amlodipine 5mg）…芯立強膠囊算是抗凝血劑嗎？」（KingNet #192104）"
       }
     ],
     "altText": "保健品寫服用抗凝血藥物者勿服我吃的降血壓藥算嗎衛教圖卡：一般降血壓藥脈優得安穩康肯不算，抗血小板藥阿斯匹靈伯基保栓通與抗凝血藥華法林拜瑞妥里先安才算，帶整疊藥袋和保健品外盒給藥師看",
@@ -27134,7 +27130,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "faq": [
       {
         "question": "得安穩是抗凝血藥嗎？",
@@ -27196,10 +27192,6 @@
             ]
           }
         ]
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "PTT Pharmacy「抗生素和益生菌同時服用?」；PTT BabyMother「吃抗生素時補充的益生菌?」；長庚用藥諮詢 2025-08-28（[查看原問與回覆截圖](../img/sources/supplement_drug_qa/01_Cexime_長庚原問與回覆_2025-08-28.jpg)）「拿到 Cexime 五天份，本身有在吃益生菌…可以一起服用嗎？」；Google 自動完成「益生菌 抗生素」「益生菌 藥 間隔」"
       }
     ],
     "altText": "吃抗生素可以吃益生菌嗎衛教圖卡：可以不用等吃完，一般益生菌和抗生素隔 2 小時用溫涼水，標示可和抗生素一起用的整腸劑照說明吃，抗生素照醫師指示吃完，水瀉不止血便發燒要就醫",
@@ -27218,7 +27210,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "faq": [
       {
         "question": "抗生素和益生菌可以同時服用嗎？",
@@ -27291,10 +27283,6 @@
             ]
           }
         ]
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "「吃脈優跟補鈣粉會有交互作用嗎？」「脈優是鈣離子通道抑制劑、是否吃了會造成低鈣離子」「服用脈優…出現骨密流失…可否服用維他命D+鈣片嗎？」「請問脈優和脂脈優是一樣的東西嗎？」（YouTube 藥師頻道脈優影片留言；[原留言](https://www.youtube.com/watch?v=vShFiXuaGuU&lc=UgxMVdhoeZo6Y2liCoF4AaABAg)）"
       }
     ],
     "altText": "吃脈優可以吃鈣片嗎衛教圖卡：可以一般可同日吃，脈優作用在血管細胞的鈣通道讓血管放鬆血壓下降不會降低血鈣，抽血發現血鈣偏低要回診找原因，鈣片是複方或同時吃其他藥請核對成分",
@@ -27309,7 +27297,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "faq": [
       {
         "question": "吃脈優跟補鈣粉會有交互作用嗎？",
@@ -27359,10 +27347,6 @@
       {
         "heading": "這次也有開抗生素呢？",
         "text": "益生菌要和抗生素錯開約 2 小時，詳見「吃抗生素可以吃益生菌嗎？」。"
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "「服用耐適恩後數小時可以另外服用保健藥物比方說葉黃素、綜合維他命、益生菌之類嗎？」（YouTube 藥師頻道留言）；「不知道益生菌是否能跟這次醫生開的藥（胃藥）一起服用？擔心停止之後會不會便秘」（KingNet #191578；[原問](https://www.kingnet.com.tw/inquiry/single?accessKey=eea91ca43a1c9d367806eb2c250f280f&inquiryId=191578)、[截圖](../img/sources/supplement_drug_qa/03_胃藥益生菌_KingNet患者原問_2021-02-03.jpg)）"
       }
     ],
     "altText": "吃胃藥可以吃益生菌嗎衛教圖卡：可以一般胃藥不必停益生菌，耐適恩等制酸抑酸藥仿單沒有列出和益生菌的交互作用，這次也有開抗生素時益生菌要和抗生素隔 2 小時",
@@ -27377,7 +27361,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "faq": [
       {
         "question": "服用耐適恩後，可以另外吃益生菌嗎？",
@@ -27440,10 +27424,6 @@
           },
           "拿產品給藥師看，確認成分與吃法。"
         ]
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "「每天吃一顆 40mg 耐適恩跟 1 顆克補 B 群，這樣可以嗎？」「請問服藥期間可以補充鈣片嗎？會不會反而造成身體負擔？」（YouTube 藥師頻道耐適恩影片留言；[原留言](https://www.youtube.com/watch?v=PbQP66SvwvM&lc=Ugy9biCLgFopQqaxxb54AaABAg.9ZRJpdHfUed9qnJdg8aFEy)）"
       }
     ],
     "altText": "長期吃胃藥耐適恩可以吃 B 群嗎衛教圖卡：可以一般 B 群可同日吃，耐適恩長期使用需留意食物中維生素 B12 吸收不等於 B 群不能吃，含鐵鈣的綜合維他命胃酸少時吸收可能較差請拿產品給藥師看",
@@ -27466,7 +27446,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "faq": [
       {
         "question": "每天吃一顆 40 mg 耐適恩跟一顆 B 群，這樣可以嗎？",
@@ -27519,10 +27499,6 @@
             ]
           }
         ]
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "長庚用藥諮詢 2025-09-29 提問（2025-10-02 回覆；[查看原問與回覆截圖](../img/sources/supplement_drug_qa/07_脈優_纖維粉_長庚原問與回覆_2025-09-29.jpg)），民眾說孩子買的纖維粉強調飯前吃，自己固定早餐後吃脈優，想知道兩者要隔多久。"
       }
     ],
     "altText": "吃降血壓藥纖維粉要隔多久衛教圖卡：建議和藥錯開約 2 小時，纖維可能減少部分藥物吸收，早餐前後隔不到 2 小時纖維粉另排時段，有其他藥也要一起核對，腎臟病吞嚥困難者先問醫師",
@@ -27537,7 +27513,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "faq": [
       {
         "question": "早餐後吃脈優，飯前吃纖維粉要隔多久？",
@@ -27594,10 +27570,6 @@
       {
         "heading": "褪黑激素可以和安眠藥一起吃嗎？",
         "text": "先問開藥的醫師。台灣的褪黑激素依藥品管理，不是一般保健食品。"
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "KingNet 標題「褪黑激素可以跟安眠藥一起吃嗎？」（#128891）、「服用身心科藥物可以同時吃GABA、褪黑激素等保健食品嗎？」（#171888）；長庚用藥諮詢 2025-07-24 提問（利福全減量、早醒淺眠，考慮鎂、GABA、色胺酸；[查看原問與回覆截圖](../img/sources/supplement_drug_qa/08_利福全_助眠品_長庚原問與回覆_2025-07-24.jpg)、[補圖](../img/sources/supplement_drug_qa/08_利福全_助眠品_長庚問答補圖_2025-07-24.jpg)）；YouTube「請問目前有在服用利福全也可以再另外服用生物素嗎？」"
       }
     ],
     "altText": "減安眠藥還是睡不好可以加鎂 GABA 色胺酸嗎衛教圖卡：先不要自行加用，睡不好可能與減量步調有關，記錄睡著時間夜醒次數總睡眠時間後回診討論是否放慢減量",
@@ -27616,7 +27588,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "faq": [
       {
         "question": "吃利福全，可以另外吃生物素嗎？",
@@ -27666,10 +27638,6 @@
       {
         "heading": "吃複方保健品怎麼辦？",
         "text": "看背面成分。含聖約翰草的不要自行使用；其他成分不確定，帶外盒問藥師。"
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "長庚用藥諮詢 2025-04-22（事前避孕藥和維他命 C 是否要間隔；[查看原問與回覆截圖](../img/sources/supplement_drug_qa/10_避孕藥_維他命C_長庚原問與回覆_2025-04-22.jpg)、[補圖](../img/sources/supplement_drug_qa/10_避孕藥_維他命C_長庚回覆補圖_2025-04-22.jpg)）；長庚「目前想吃事前避孕藥…是否能正常補充保健食品（維生素 C、B、D 等）」；YouTube「吃悅己的同時可以服用魚油嗎？」"
       }
     ],
     "altText": "吃事前避孕藥可以吃維他命 C 嗎衛教圖卡：可以不會影響避孕效果不必刻意間隔，真正會影響避孕藥的是聖約翰草以及持續嘔吐腹瀉，吃複方保健品還要核對其他成分",
@@ -27688,7 +27656,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "faq": [
       {
         "question": "事前避孕藥和維他命 C 要隔多久？",
@@ -29352,10 +29320,6 @@
       {
         "heading": "寶寶腸胃炎可以喝奶嗎？",
         "text": "可以。喝母奶的繼續餵，喝配方奶的照平常濃度泡，不要稀釋，也不要自己換成無乳糖奶粉（見「腹瀉怎麼辦」系列未滿 3 歲篇）。"
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "PTT Doctor-Info 2019-12-09〈[請益] 關於腸胃炎吃東西〉（[查看原問截圖](../img/sources/gastroenteritis/ptt_doctorinfo_20191209_gi_eating_dilemma.png)）。"
       }
     ],
     "faq": [
@@ -29552,10 +29516,6 @@
       {
         "heading": "什麼時候要看醫生？",
         "text": "吐超過 2 天、拉超過 7 天要看醫生；其他要就醫的情況見第 7 張。"
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "PTT Doctor-Info 2022-12-27〈[問題] 細菌型/病毒型 腸胃炎 差在哪?〉（[查看原問截圖](../img/sources/gastroenteritis/ptt_doctorinfo_20221227_bacterial_vs_viral_gi.png)）。"
       }
     ],
     "faq": [
@@ -29652,10 +29612,6 @@
       {
         "heading": "藥要吃完嗎？",
         "text": "止瀉藥、止吐藥症狀好了就可以停，不用吃完；抗生素照醫囑吃完。"
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "PTT BabyMother 2023-03-20〈[寶寶] 6M寶寶中諾羅〉（[查看原問截圖](../img/sources/gastroenteritis/ptt_babymother_20230320_6m_noro_antidiarrheal_probiotic.png)）。"
       }
     ],
     "faq": [
@@ -29922,10 +29878,6 @@
       {
         "heading": "諾羅病毒和輪狀病毒有什麼不同？",
         "text": "兩者都會引起病毒性腸胃炎。輪狀病毒多見於嬰幼兒，有口服疫苗可以預防；諾羅病毒任何年齡都會感染，目前沒有疫苗。"
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "PTT BabyMother 2026-03-29〈[心得] 全家腸胃炎該怎麼辦〉（[查看原問截圖](../img/sources/gastroenteritis/ptt_babymother_20260329_family_gi_isolation.png)）。"
       }
     ],
     "faq": [
@@ -30048,10 +30000,6 @@
       {
         "heading": "大便有血或黏液是什麼原因？",
         "text": "可能是細菌感染（例如沙門氏菌），要看醫生，不要自己吃止瀉藥。"
-      },
-      {
-        "heading": "民眾常這樣問",
-        "text": "PTT BabyMother 2023-08-19〈[寶寶] 請問腸胃炎會影響排尿嗎〉（[查看原問截圖](../img/sources/gastroenteritis/ptt_babymother_20230819_gi_urine_output.png)）。"
       }
     ],
     "faq": [
