@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-06T11:34:53+08:00",
-  "baseline": "2229e64f1f06a26a1bc0369a357690957b24909c",
-  "scope": "網站來源快照；版本 2229e64f",
+  "generatedAt": "2026-12-07T10:51:06+08:00",
+  "baseline": "9bb93b7b7dac6bf6e392e5b5fb35d1197556a389",
+  "scope": "網站來源快照；版本 9bb93b7b",
   "counts": {
-    "cards": 548,
-    "series": 114,
-    "allSeries": 118,
+    "cards": 553,
+    "series": 115,
+    "allSeries": 119,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -19,7 +19,7 @@
     "growth": 1,
     "infectious_diseases": 4,
     "eyes": 4,
-    "gastrointestinal": 8,
+    "gastrointestinal": 9,
     "oral_health": 5,
     "insect_repellent": 2,
     "elimination_care": 5,
@@ -1229,6 +1229,16 @@
         "travel_medication"
       ],
       "departments": []
+    },
+    {
+      "id": "adult_bloating",
+      "title": "脹氣怎麼辦？",
+      "count": 5,
+      "hidden": false,
+      "areas": [
+        "gastrointestinal"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -1840,6 +1850,40 @@
       "series": "artificial_tears",
       "issues": [
         "footer_status"
+      ]
+    },
+    {
+      "title": "脹氣時，下一餐吃什麼？哪些食物容易脹氣",
+      "path": "cards/bloating_food.html",
+      "series": "adult_bloating",
+      "issues": [
+        "date_status"
+      ]
+    },
+    {
+      "title": "吃藥後開始脹氣，要停藥嗎？先問藥師",
+      "path": "cards/bloating_from_medicines.html",
+      "series": "adult_bloating",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪",
+      "path": "cards/bloating_medicines.html",
+      "series": "adult_bloating",
+      "issues": [
+        "date_status"
+      ]
+    },
+    {
+      "title": "為什麼容易脹氣？怎麼辦？什麼時候要看醫生",
+      "path": "cards/bloating_what_to_do.html",
+      "series": "adult_bloating",
+      "issues": [
+        "text_status",
+        "date_status"
       ]
     },
     {
@@ -2642,6 +2686,15 @@
       "issues": [
         "text_status",
         "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "常脹氣，可以每天吃太田胃散嗎？空腹能吃嗎、誰要先問醫師",
+      "path": "cards/ohta_isan.html",
+      "series": "adult_bloating",
+      "issues": [
+        "text_status",
         "date_status"
       ]
     },
@@ -3708,30 +3761,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 417,
+      "machine_pass": 419,
       "missing": 108,
-      "partial": 23
+      "partial": 26
     },
     "reference_status": {
       "missing": 185,
-      "machine_pass": 363
+      "machine_pass": 368
     },
     "date_status": {
       "missing": 184,
       "machine_pass": 344,
-      "partial": 20
+      "partial": 25
     },
     "footer_status": {
-      "machine_pass": 366,
+      "machine_pass": 371,
       "missing": 182
     },
     "jsonld_status": {
-      "machine_pass": 548
+      "machine_pass": 553
     }
   },
   "sync": {
-    "pages": 552,
-    "fields": 1011,
+    "pages": 557,
+    "fields": 989,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4709,8 +4762,30 @@
       {
         "page": "biofermin_r_02",
         "fields": [
-          "content_sha256",
-          "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "bloating_food",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "bloating_from_medicines",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "bloating_medicines",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "bloating_what_to_do",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -5166,42 +5241,36 @@
       {
         "page": "diarrhea_care_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_5",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_6",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5236,7 +5305,6 @@
       {
         "page": "diarrhea_drugs_5",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5932,8 +6000,6 @@
       {
         "page": "intestinal_powder_03",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6197,8 +6263,6 @@
       {
         "page": "miyarisan_bm_01",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6312,6 +6376,12 @@
       },
       {
         "page": "notice_ped_fever_reducer",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "ohta_isan",
         "fields": [
           "rules_sha256"
         ]
@@ -7148,56 +7218,42 @@
       {
         "page": "stomach_medicine_alginate",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_antacid",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_guide",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_h2_blocker",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_ppi",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_sucralfate",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_timing_summary",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
