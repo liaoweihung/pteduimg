@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-vba6f0bd119580887106f88ac';
+const CACHE_NAME = 'pwa-cache-v70b68d42dad651637cc72a34';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -140,6 +140,7 @@ const urlsToCache = [
   "./img/acne_topicals_10_pairing.webp",
   "./img/acne_topicals_11_routine.webp",
   "./img/acne_topicals_12_irritation.webp",
+  "./img/actein_acetylcysteine.webp",
   "./img/add_to_desktop_android.webp",
   "./img/add_to_desktop_ios.webp",
   "./img/adult_cold_01.webp",
@@ -223,6 +224,7 @@ const urlsToCache = [
   "./img/breastfeeding_minor_itch.webp",
   "./img/breastfeeding_minor_reflux.webp",
   "./img/breastfeeding_minor_rhinitis.webp",
+  "./img/brown_mixture.webp",
   "./img/bruise_be_gone.webp",
   "./img/bruising_care_1.webp",
   "./img/bruising_care_2.webp",
@@ -246,6 +248,7 @@ const urlsToCache = [
   "./img/child_medicine_feeding_05.webp",
   "./img/child_medicine_feeding_06.webp",
   "./img/chomolyn_cromolyn_eye_drops.webp",
+  "./img/chuanbei_pipa_gao.webp",
   "./img/comedo.webp",
   "./img/common_skin_redness_causes.webp",
   "./img/compression_stockings_benefits.webp",
@@ -485,6 +488,7 @@ const urlsToCache = [
   "./img/paste_prep_2.webp",
   "./img/paste_prep_3.webp",
   "./img/paste_prep_4.webp",
+  "./img/peace_tablets_adult.webp",
   "./img/ped_abx_01.webp",
   "./img/ped_abx_02.webp",
   "./img/ped_abx_03.webp",
@@ -545,6 +549,7 @@ const urlsToCache = [
   "./img/rec_8.png",
   "./img/rosacea_skin_care.webp",
   "./img/rosacea_vs_acne_clues.webp",
+  "./img/ryukakusan_cough.webp",
   "./img/scar_remove.webp",
   "./img/scar_remove_detail.webp",
   "./img/silicone_scar_duration_care.webp",
@@ -586,6 +591,7 @@ const urlsToCache = [
   "./img/stomach_medicine_sucralfate.webp",
   "./img/stomach_medicine_timing_summary.webp",
   "./img/stomach_meds_probiotic.webp",
+  "./img/strepsils_dry_cough.webp",
   "./img/stretch_marks.webp",
   "./img/terbinafine_7_days.webp",
   "./img/terbinafine_daily_cream.webp",
@@ -1199,6 +1205,12 @@ const urlsToCache = [
   "./cards/gastroenteritis_contagious.html",
   "./cards/norovirus_what_to_do.html",
   "./cards/gastroenteritis_see_doctor.html",
+  "./cards/actein_acetylcysteine.html",
+  "./cards/ryukakusan_cough.html",
+  "./cards/chuanbei_pipa_gao.html",
+  "./cards/peace_tablets_adult.html",
+  "./cards/brown_mixture.html",
+  "./cards/strepsils_dry_cough.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",

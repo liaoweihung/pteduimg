@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：424
-- 失敗頁數：34
+- 失敗頁數：40
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -463,3 +463,9 @@
 | gastroenteritis | 腸胃炎會傳染嗎？要請假幾天？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_contagious.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | gastroenteritis | 得了諾羅病毒怎麼辦？傳染多久、漂白水怎麼消毒？ | https://liaoweihung.github.io/pteduimg/cards/norovirus_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | gastroenteritis | 腸胃炎要看醫生嗎？什麼時候要掛急診？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_see_doctor.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_drugs | 愛克痰（小鳥粉）：化痰藥，讓濃痰變稀、比較好咳出來 | https://liaoweihung.github.io/pteduimg/cards/actein_acetylcysteine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_drugs | 龍角散：含在嘴裡、不用配水，舒緩咳嗽、痰卡喉嚨 | https://liaoweihung.github.io/pteduimg/cards/ryukakusan_cough.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_drugs | 川貝枇杷膏：有藥證的是中藥成藥，看包裝上的「衛署成製」字號 | https://liaoweihung.github.io/pteduimg/cards/chuanbei_pipa_gao.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_drugs | 鼻福錠：不是止咳藥，是改善鼻水鼻塞——鼻涕倒流引起的咳嗽會跟著改善 | https://liaoweihung.github.io/pteduimg/cards/peace_tablets_adult.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_drugs | 甘草止咳水會上癮嗎？照醫師開的量短期喝，不要自己加量或長期喝 | https://liaoweihung.github.io/pteduimg/cards/brown_mixture.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_drugs | 舒立效咳消配方：止乾咳的口含錠，有痰的咳嗽不適合 | https://liaoweihung.github.io/pteduimg/cards/strepsils_dry_cough.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

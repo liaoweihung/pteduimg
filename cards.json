@@ -2147,7 +2147,10 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "related_series": [
+      "cough_drugs"
+    ]
   },
   "pediatric_gi_syrup": {
     "title": "兒科腸胃藥水",
@@ -5199,7 +5202,8 @@
       "img/adult_cold_06.webp"
     ],
     "related_series": [
-      "japan_meds_myths"
+      "japan_meds_myths",
+      "cough_drugs"
     ]
   },
   "adult_cold_brands": {
@@ -5234,6 +5238,9 @@
       "img/adult_cold_brands_06.webp",
       "img/adult_cold_brands_07.webp",
       "img/adult_cold_brands_08.webp"
+    ],
+    "related_series": [
+      "cough_drugs"
     ]
   },
   "supplement_drug_qa": {
@@ -5467,5 +5474,44 @@
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
     }
+  },
+  "cough_drugs": {
+    "title": "咳嗽藥品介紹（成人）",
+    "category": "pharmacist_product",
+    "departments": [
+      "pharmacy_general",
+      "ent",
+      "chest_medicine_smoking_cessation"
+    ],
+    "order": 17.3,
+    "hidden": false,
+    "icon": "💊",
+    "tags": [
+      "咳嗽藥品介紹",
+      "愛克痰",
+      "小鳥粉",
+      "龍角散",
+      "川貝枇杷膏",
+      "鼻福錠",
+      "甘草止咳水",
+      "黑藥水",
+      "舒立效咳消配方",
+      "止咳藥",
+      "化痰藥"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/actein_acetylcysteine.webp",
+      "img/ryukakusan_cough.webp",
+      "img/chuanbei_pipa_gao.webp",
+      "img/peace_tablets_adult.webp",
+      "img/brown_mixture.webp",
+      "img/strepsils_dry_cough.webp"
+    ],
+    "related_series": [
+      "adult_cold_brands",
+      "adult_cold",
+      "pediatric_cold_syrup"
+    ]
   }
 }
