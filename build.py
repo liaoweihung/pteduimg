@@ -693,7 +693,7 @@ def render_card_text_content(card_content, h1, category_label, step_number, tota
             if value:
                 editorial_parts.append(f"{label}：{value}")
         editorial = '\n        <p class="meta">' + esc(" ｜ ".join(editorial_parts)) + '</p>'
-    details_open = " open" if card_content.get("expandText") else ""
+    details_open = "" if card_content.get("expandText") is False else " open"
     heading = (
         f"<h1>{esc(h1)}</h1>\n"
         f"        <p class=\"meta\">{esc(category_label)} · {step_number}/{total}</p>"
@@ -795,9 +795,6 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
         cards = read_cards()
     if manual_cards is None:
         manual_cards = read_manual_cards()
-    # Opt-in only: preserve every other series' output and the medical source record.
-    if pilot and card_content:
-        card_content = {**card_content, "expandText": False}
     steps = card.get("steps") or []
     total = len(steps)
     step_number = step_index + 1
