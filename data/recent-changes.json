@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-159",
+    "completed_at": "2026-12-07",
+    "request_type": "新增系列",
+    "series_id": "hemorrhoids",
+    "series_title": "痔瘡怎麼辦？",
+    "card_count": 6,
+    "first_page_id": "hemorrhoids_what_to_do",
+    "first_step_index": 0,
+    "first_image": "img/hemorrhoids_what_to_do.webp"
+  },
+  {
     "request_id": "CR-2026-158",
     "completed_at": "2026-12-07",
     "request_type": "新增系列",

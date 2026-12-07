@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-v10b1e9672a52e4f93751d403';
+const CACHE_NAME = 'pwa-cache-va75041eff7be1b40da385a7f';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -361,6 +361,12 @@ const urlsToCache = [
   "./img/hem_oint_6.png",
   "./img/hemorr_sitbath_1.png",
   "./img/hemorr_sitbath_2.png",
+  "./img/hemorrhoids_bleeding.webp",
+  "./img/hemorrhoids_cancer_worry.webp",
+  "./img/hemorrhoids_medicines.webp",
+  "./img/hemorrhoids_ointment_how_to.webp",
+  "./img/hemorrhoids_suppository_how_to.webp",
+  "./img/hemorrhoids_what_to_do.webp",
   "./img/high_protein_supplement.webp",
   "./img/hives_s.webp",
   "./img/hk_foot.webp",
@@ -1173,6 +1179,12 @@ const urlsToCache = [
   "./cards/bloating_food.html",
   "./cards/bloating_from_medicines.html",
   "./cards/ohta_isan.html",
+  "./cards/hemorrhoids_what_to_do.html",
+  "./cards/hemorrhoids_bleeding.html",
+  "./cards/hemorrhoids_cancer_worry.html",
+  "./cards/hemorrhoids_medicines.html",
+  "./cards/hemorrhoids_ointment_how_to.html",
+  "./cards/hemorrhoids_suppository_how_to.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",

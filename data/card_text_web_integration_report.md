@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：422
-- 失敗頁數：23
+- 成功加入文字頁數：423
+- 失敗頁數：28
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -450,3 +450,9 @@
 | adult_bloating | 脹氣時，下一餐吃什麼？哪些食物容易脹氣 | https://liaoweihung.github.io/pteduimg/cards/bloating_food.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_bloating | 吃藥後開始脹氣，要停藥嗎？先問藥師 | https://liaoweihung.github.io/pteduimg/cards/bloating_from_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | adult_bloating | 常脹氣，可以每天吃太田胃散嗎？空腹能吃嗎、誰要先問醫師 | https://liaoweihung.github.io/pteduimg/cards/ohta_isan.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 痔瘡怎麼辦？會自己好嗎？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 痔瘡流血要看醫生嗎？看什麼科？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_bleeding.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 痔瘡會變成癌症嗎？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_cancer_worry.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| hemorrhoids | 痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪 | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 痔瘡藥膏怎麼擦？外痔、內痔不一樣 | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_ointment_how_to.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 痔瘡塞劑怎麼塞？塞約 1～2 指節深 | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_suppository_how_to.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

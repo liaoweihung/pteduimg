@@ -18501,6 +18501,14 @@
       {
         "title": "懷孕期間便秘可以用什麼？",
         "url": "../cards/pregnancy_minor_constipation.html"
+      },
+      {
+        "title": "痔瘡怎麼辦？會自己好嗎？",
+        "url": "../cards/hemorrhoids_what_to_do.html"
+      },
+      {
+        "title": "痔瘡流血要看醫生嗎？看什麼科？",
+        "url": "../cards/hemorrhoids_bleeding.html"
       }
     ],
     "updatedAt": "2026-11-22",
@@ -18590,6 +18598,14 @@
       {
         "title": "便祕藥怎麼選？四大類瀉劑比較",
         "url": "../cards/laxative_comparison.html"
+      },
+      {
+        "title": "痔瘡怎麼辦？會自己好嗎？",
+        "url": "../cards/hemorrhoids_what_to_do.html"
+      },
+      {
+        "title": "痔瘡流血要看醫生嗎？看什麼科？",
+        "url": "../cards/hemorrhoids_bleeding.html"
       }
     ],
     "updatedAt": "2026-11-22",
@@ -28636,5 +28652,578 @@
         "url": "../cards/japan_meds_more_effective.html"
       }
     ]
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_what_to_do.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_what_to_do.html",
+    "title": "痔瘡怎麼辦？會自己好嗎？",
+    "seoTitle": "痔瘡會自己好嗎？內痔外痔症狀、多久會好、在家怎麼照顧｜藥局衛教助手",
+    "metaDescription": "輕微痔瘡照顧好，通常約 1 週會緩解，但痔瘡本身不會消失，便祕、久坐會再發。內痔通常不痛、大便後有鮮紅色的血；外痔是肛門口腫痛、摸得到一顆。在家讓大便變軟、不用力解便、溫水坐浴，必要時短期用痔瘡藥膏或塞劑。",
+    "altText": "痔瘡怎麼辦會自己好嗎衛教圖卡：內痔通常不痛大便後鮮紅色血、外痔肛門口腫痛摸得到一顆、輕微約 1 週緩解但會再發、在家多喝水吃蔬果不用力解便溫水坐浴短期用藥、照顧 1 週沒改善或血多黑便劇痛推不回去要看大腸直腸外科",
+    "summary": "輕微的痔瘡發作，照顧好通常約 1 週會緩解；但痔瘡本身不會消失，便祕、久坐時容易再發。先分清楚是內痔還是外痔，在家讓大便變軟、避免用力，照顧 1 週沒改善再看醫生。",
+    "sections": [
+      {
+        "heading": "內痔和外痔怎麼分？",
+        "blocks": [
+          {
+            "items": [
+              "內痔：長在肛門裡面，通常不痛。常見症狀是大便後衛生紙或馬桶有鮮紅色的血，或排便時有東西掉出來。",
+              "外痔：長在肛門口外面，會腫、痛、癢，摸得到一顆。",
+              "突然很痛、摸到硬硬的一顆，可能是外痔裡面形成血塊（血栓性外痔），建議盡快給醫生看。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "痔瘡會自己好嗎？多久會好？",
+        "text": "輕微的腫痛、少量流血，照顧好通常幾天到 1 週會緩解。不過痔瘡是肛門口本來就有的血管肉墊腫起來、往下掉，緩解不代表消失，便祕、久坐又會再發。",
+        "blocks": [
+          "內痔依掉出來的程度分 4 級：",
+          {
+            "items": [
+              "1 級：不會掉出來",
+              "2 級：排便時會掉出來，但自己縮回去",
+              "3 級：要用手推回去",
+              "4 級：推不回去"
+            ]
+          },
+          "3、4 級藥物多只能緩解症狀，要和醫師討論治療方式。"
+        ]
+      },
+      {
+        "heading": "在家怎麼照顧痔瘡？",
+        "blocks": [
+          {
+            "items": [
+              "多喝水、多吃蔬菜水果，讓大便變軟；必要時用軟便藥。",
+              "不要用力解便，不要在馬桶上滑手機、坐太久。",
+              "溫水坐浴（做法見「痔瘡坐浴」）。",
+              "擦拭時用衛生紙輕輕按乾，不要用力搓。",
+              "避免久坐、久站。",
+              "痔瘡藥膏、塞劑可以短期緩解（見本系列第 4 張）。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "什麼時候要看醫生？",
+        "blocks": [
+          {
+            "items": [
+              "在家照顧 1 週還沒改善",
+              "流血量多、黑便，或血混在大便裡",
+              "頭暈、臉色蒼白",
+              "大便習慣改變、體重變輕",
+              "突然劇痛，或掉出來推不回去"
+            ]
+          },
+          "科別以大腸直腸外科為主（流血與科別見第 2 張）。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "痔瘡不處理會怎樣？",
+        "answer": "輕微的痔瘡很常見，症狀緩解後不一定要處理；但常常復發、越掉越出來，或一直流血，要給醫師評估。"
+      },
+      {
+        "question": "痔瘡一定要開刀嗎？",
+        "answer": "不一定。多數輕微痔瘡靠飲食、排便習慣和短期用藥就能緩解；掉出來推不回去、反覆出血等情況，再由醫師評估是否需要處理。"
+      }
+    ],
+    "references": [
+      {
+        "title": "NIDDK Hemorrhoids",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids"
+      },
+      {
+        "title": "Mayo Clinic Hemorrhoids",
+        "url": "https://www.mayoclinic.org/diseases-conditions/hemorrhoids/diagnosis-treatment/drc-20360280"
+      },
+      {
+        "title": "臺北醫學大學附設醫院 痔瘡及術後照護",
+        "url": "https://www.tmuh.org.tw/UploadFile/HE/M558.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "痔瘡流血要看醫生嗎？看什麼科？",
+        "url": "../cards/hemorrhoids_bleeding.html"
+      },
+      {
+        "title": "痔瘡會變成癌症嗎？",
+        "url": "../cards/hemorrhoids_cancer_worry.html"
+      },
+      {
+        "title": "痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪",
+        "url": "../cards/hemorrhoids_medicines.html"
+      },
+      {
+        "title": "痔瘡坐浴怎麼做？4 步驟",
+        "url": "../cards/hemorr_sitbath_1.html"
+      },
+      {
+        "title": "痔瘡溫水坐浴一天幾次？",
+        "url": "../cards/hemorr_sitbath_2.html"
+      },
+      {
+        "title": "排便不順，可以怎麼做？（便祕用藥）",
+        "url": "../cards/constipation_types.html"
+      },
+      {
+        "title": "懷孕期間便秘可以用什麼？",
+        "url": "../cards/pregnancy_minor_constipation.html"
+      },
+      {
+        "title": "哺乳期間便祕可以用什麼？",
+        "url": "../cards/breastfeeding_minor_constipation.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_bleeding.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_bleeding.html",
+    "title": "痔瘡流血要看醫生嗎？看什麼科？",
+    "seoTitle": "痔瘡流血要看醫生嗎？流血不痛、看哪一科、什麼時候要就醫｜藥局衛教助手",
+    "metaDescription": "痔瘡流血常見是鮮紅色、在衛生紙上或滴進馬桶、大便完就停；偶爾少量可以先讓大便變軟、坐浴觀察。血量多止不住、暗紅或黑便、血混在大便裡、大便習慣改變、體重變輕、頭暈蒼白要看醫生。看大腸直腸外科，也可以先看一般外科或家醫科；懷孕中先問產檢醫師。",
+    "altText": "痔瘡流血要看醫生嗎衛教圖卡：常見是鮮紅色在衛生紙上大便完就停偶爾少量可先觀察、血量多暗紅黑便血混在大便裡大便習慣改變體重變輕頭暈要看醫生、看大腸直腸外科或一般外科家醫科、懷孕中先問產檢醫師",
+    "summary": "痔瘡流血通常是鮮紅色、在衛生紙上或滴進馬桶，大便完就停。偶爾少量可以先讓大便變軟、坐浴，觀察看看；血量多、顏色暗、混在大便裡，或伴隨其他變化，就要看醫生。",
+    "sections": [
+      {
+        "heading": "痔瘡流血通常長什麼樣子？",
+        "blocks": [
+          {
+            "items": [
+              "鮮紅色，在衛生紙上或滴進馬桶",
+              "大便完就停",
+              "內痔流血通常不痛"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "什麼樣的流血要看醫生？",
+        "blocks": [
+          {
+            "items": [
+              "血量多、止不住，或天天流",
+              "暗紅色、黑便，或血和大便混在一起",
+              "大便習慣改變、體重變輕",
+              "頭暈、臉色蒼白"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "排便很痛又流血，是痔瘡嗎？",
+        "text": "不一定。排便時很痛、又有鮮血，也可能是肛裂（肛門口的小裂傷）。分不清楚時給醫師看。"
+      },
+      {
+        "heading": "痔瘡看什麼科？",
+        "blocks": [
+          {
+            "items": [
+              "大腸直腸外科（直腸外科）：處理痔瘡本身，包括檢查、用藥和手術。",
+              "一般外科、家醫科：附近沒有大腸直腸外科，可以先看。",
+              "肝膽腸胃科：常做胃鏡、大腸鏡等內視鏡檢查，醫師需要找出血原因時可能安排。",
+              "懷孕中：先問產檢醫師。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "痔瘡流血不痛，還要看醫生嗎？",
+        "answer": "內痔流血本來就常常不痛。偶爾少量可以先觀察；出現上面「要看醫生」的情況，就去看醫生。"
+      },
+      {
+        "question": "痔瘡流血可以坐浴嗎？",
+        "answer": "可以，溫水坐浴可以減輕不舒服。流血量多或止不住，先看醫生。"
+      }
+    ],
+    "references": [
+      {
+        "title": "NIDDK Symptoms & Causes of Hemorrhoids",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/symptoms-causes"
+      },
+      {
+        "title": "NCBI InformedHealth Hemorrhoids",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK279467/"
+      },
+      {
+        "title": "Harvard Health「A pain in the rear」",
+        "url": "https://www.health.harvard.edu/diseases-and-conditions/a-pain-in-the-rear"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "痔瘡會變成癌症嗎？",
+        "url": "../cards/hemorrhoids_cancer_worry.html"
+      },
+      {
+        "title": "痔瘡坐浴怎麼做？4 步驟",
+        "url": "../cards/hemorr_sitbath_1.html"
+      },
+      {
+        "title": "痔瘡溫水坐浴一天幾次？",
+        "url": "../cards/hemorr_sitbath_2.html"
+      },
+      {
+        "title": "懷孕期間便秘可以用什麼？",
+        "url": "../cards/pregnancy_minor_constipation.html"
+      },
+      {
+        "title": "哺乳期間便祕可以用什麼？",
+        "url": "../cards/breastfeeding_minor_constipation.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_cancer_worry.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_cancer_worry.html",
+    "title": "痔瘡會變成癌症嗎？",
+    "seoTitle": "痔瘡會變成大腸癌嗎？痔瘡流血和腸道疾病怎麼分、免費糞便潛血檢查｜藥局衛教助手",
+    "metaDescription": "痔瘡是肛門口的血管肉墊腫起來，不會變成癌症。但痔瘡和腸道的病都可能讓大便有血，光用看的分不出來。國健署補助 45～74 歲，及 40～44 歲家人有大腸癌的民眾，每 2 年 1 次免費糞便潛血檢查；流血和平常不一樣，給醫生看看。",
+    "altText": "痔瘡會變成癌症嗎衛教圖卡：不會痔瘡是血管肉墊腫起來、痔瘡和腸道的病都可能讓大便有血光看分不出來、45 到 74 歲每 2 年 1 次免費糞便潛血檢查、40 到 44 歲家人有大腸癌也可以免費做、流血和平常不一樣給醫生看、篩檢資格國民健康署查詢日期 2026/12/07",
+    "summary": "痔瘡不會變成癌症。要注意的是，痔瘡和腸道的病都可能讓大便有血，光用看的分不出來。符合資格的人定期做免費糞便潛血檢查，流血和平常不一樣就給醫生看，比較安心。",
+    "sections": [
+      {
+        "heading": "痔瘡會變成大腸癌嗎？",
+        "text": "不會。痔瘡是肛門口本來就有的血管肉墊腫起來，和癌細胞的變化無關。"
+      },
+      {
+        "heading": "那為什麼流血還是要注意？",
+        "text": "痔瘡、腸道息肉或大腸癌，都可能讓大便有血。大部分是痔瘡，但光用看的分不出來。如果流血和平常不一樣，例如顏色變暗、血混在大便裡、大便習慣改變或體重變輕，給醫生看看（見第 2 張）。"
+      },
+      {
+        "heading": "誰可以做免費的大腸癌篩檢？",
+        "text": "國民健康署補助每 2 年 1 次免費糞便潛血檢查：",
+        "blocks": [
+          {
+            "items": [
+              "45～74 歲民眾",
+              "40～44 歲，且父母、子女或兄弟姊妹曾得過大腸癌的民眾"
+            ]
+          },
+          "帶健保卡到健保特約醫療院所領採便管，在家採檢後送回。可在國健署「全國癌症篩檢活動暨醫療院所資訊查詢」網站找附近的院所。",
+          "（篩檢資格查詢日期：2026-12-07，以國健署最新公告為準）"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "有痔瘡可以做糞便潛血檢查嗎？",
+        "answer": "可以。符合資格就照常做，結果怎麼處理依醫師說明。"
+      }
+    ],
+    "references": [
+      {
+        "title": "國民健康署 公費健檢：大腸癌篩檢(定量免疫)",
+        "url": "https://www.hpa.gov.tw/Pages/List.aspx?nodeid=190"
+      },
+      {
+        "title": "國民健康署 常見問答：誰需要接受大腸癌篩檢？",
+        "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5053&pid=20022"
+      },
+      {
+        "title": "國民健康署 全國癌症篩檢活動暨醫療院所資訊查詢",
+        "url": "https://escreening.hpa.gov.tw/Home"
+      },
+      {
+        "title": "Keck Medicine of USC：Is It Hemorrhoids or Colon Cancer?",
+        "url": "https://www.keckmedicine.org/blog/is-it-hemorrhoids-or-colon-cancer/"
+      },
+      {
+        "title": "Cleveland Clinic：Hemorrhoids vs. Anal Cancer",
+        "url": "https://health.clevelandclinic.org/anus-cancer-vs-hemorrhoids"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "痔瘡流血要看醫生嗎？看什麼科？",
+        "url": "../cards/hemorrhoids_bleeding.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_medicines.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_medicines.html",
+    "title": "痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪",
+    "seoTitle": "痔瘡藥膏推薦怎麼選？喜癒痔、不含類固醇、痔瘡塞劑、口服痔瘡藥 Diosmin｜藥局衛教助手",
+    "metaDescription": "外痔、肛門口痛癢用藥膏；內痔、裡面流血用塞劑或注入軟膏；口服藥輔助消腫。藥局的痔瘡藥膏、塞劑多是綜合配方，含止痛的 Lidocaine、消腫止癢的類固醇、保護的氧化鋅，例如喜癒痔；不想用類固醇有賀莫痔。口服 Diosmin 500 毫克（艾歐復隆、淨脈舒）平常 1 天 2 次，急性發作前 4 天 1 天 3 次。",
+    "altText": "痔瘡藥怎麼選衛教圖卡：外痔用藥膏內痔用塞劑或注入軟膏口服藥輔助消腫、藥膏塞劑常見成分 Lidocaine 類固醇氧化鋅例喜癒痔軟膏栓劑、不含類固醇例賀莫痔痔瘡乳膏、口服 Diosmin 500 毫克例艾歐復隆淨脈舒平常 1 天 2 次急性發作前 4 天 1 天 3 次後 3 天 1 天 2 次、照說明書短期用 1 週沒改善看醫生",
+    "summary": "先看痔瘡在哪裡：外痔、肛門口痛癢用藥膏；內痔、裡面流血用塞劑或注入軟膏；口服藥是輔助消腫。藥局的痔瘡藥膏、塞劑大多是綜合配方，多數含類固醇；也有不含類固醇的選擇。",
+    "sections": [
+      {
+        "heading": "痔瘡藥膏、塞劑、口服藥怎麼選？",
+        "blocks": [
+          {
+            "items": [
+              "外痔、肛門口痛癢：藥膏",
+              "內痔、裡面流血：塞劑，或附注入管的軟膏",
+              "口服藥：輔助消腫，搭配外用藥"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "痔瘡藥膏、塞劑裡有什麼成分？",
+        "text": "藥局買得到的痔瘡藥膏、塞劑大多是綜合配方：",
+        "blocks": [
+          {
+            "items": [
+              "止痛止癢：Lidocaine 等局部麻醉成分",
+              "消腫止癢：類固醇，例如 Hydrocortisone",
+              "保護收斂：氧化鋅",
+              "少數加了血管收縮成分（Phenylephrine）"
+            ]
+          },
+          "例如喜癒痔軟膏、喜癒痔栓劑，含 Hydrocortisone、Lidocaine、氧化鋅、醋酸鋁，屬指示藥。"
+        ]
+      },
+      {
+        "heading": "不想用類固醇，有什麼痔瘡藥？",
+        "text": "有，但選擇較少。例如賀莫痔痔瘡乳膏，成分只有局部麻醉的 Pramoxine，用來緩解痔瘡疼痛、灼熱、搔癢。"
+      },
+      {
+        "heading": "口服痔瘡藥有效嗎？怎麼吃？",
+        "text": "Diosmin 500 毫克（例如艾歐復隆、淨脈舒，屬指示藥）可以緩解痔瘡症狀，搭配外用藥使用。依仿單，隨餐吃：",
+        "blocks": [
+          {
+            "items": [
+              "平常：1 天 2 次，每次 1 錠（午餐、晚餐各 1 錠）",
+              "急性發作：前 4 天 1 天 3 次，每次 1 錠；接下來 3 天 1 天 2 次，每次 1 錠"
+            ]
+          },
+          "急性發作用藥後沒有很快改善，要給醫師檢查。艾歐復隆含乳糖，有半乳糖不耐症等罕見遺傳問題的人不要吃。",
+          "達促朗（Daflon）膜衣錠是處方藥，咀嚼錠是指示藥。"
+        ]
+      },
+      {
+        "heading": "用痔瘡藥要注意什麼？",
+        "blocks": [
+          {
+            "items": [
+              "照說明書，短期使用；1 週沒改善，看醫生。",
+              "含類固醇的藥用太久，可能讓皮膚變薄。",
+              "含血管收縮成分（Phenylephrine）的痔瘡藥，高血壓、心臟病的人先問藥師。",
+              "懷孕、哺乳先問醫師或藥師。",
+              "樂癒痔軟膏和喜癒痔名字很像，但樂癒痔是處方藥，要醫師開立。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "痔瘡可以擦凡士林或曼秀雷敦嗎？",
+        "answer": "凡士林只能潤滑、保護，不能消腫止痛。曼秀雷敦不是痔瘡藥，不建議擦在肛門。要緩解痔瘡症狀，用痔瘡專用藥膏。"
+      },
+      {
+        "question": "痔瘡藥膏和塞劑可以一起用嗎？",
+        "answer": "有些人外痔和內痔同時有症狀，用之前先問藥師，避免重複用到同樣的成分。"
+      }
+    ],
+    "references": [
+      {
+        "title": "衛福部食藥署藥品許可證資料（2026-11-17 下載，程式篩選有效許可證）"
+      },
+      {
+        "title": "食藥署仿單平台（2026-12-07 查閱）：艾歐復隆、淨脈舒用法用量"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "痔瘡藥膏怎麼擦？外痔、內痔不一樣",
+        "url": "../cards/hemorrhoids_ointment_how_to.html"
+      },
+      {
+        "title": "痔瘡塞劑怎麼塞？塞約 1～2 指節深",
+        "url": "../cards/hemorrhoids_suppository_how_to.html"
+      },
+      {
+        "title": "Diosmin 500 mg（單方）使用方式",
+        "url": "../cards/diosmin_use.html"
+      },
+      {
+        "title": "MPFF（複方）使用方式",
+        "url": "../cards/mpff_use.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_ointment_how_to.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_ointment_how_to.html",
+    "title": "痔瘡藥膏怎麼擦？外痔、內痔不一樣",
+    "seoTitle": "痔瘡藥膏怎麼擦？一天擦幾次、擦多久、內痔注入管怎麼用｜藥局衛教助手",
+    "metaDescription": "痔瘡藥膏最好排便後擦，先用溫水洗淨、輕輕按乾、洗手。外痔擠一點薄薄塗在腫痛處；內痔用附的注入管，套上管口慢慢插進肛門輕擠藥膏。早、晚和排便後擦，1 天最多 3 次；含類固醇的最多連續 7 天，7 天沒改善看醫生。",
+    "altText": "痔瘡藥膏怎麼擦衛教圖卡：擦藥前排便後溫水洗淨按乾洗手、外痔薄薄塗在腫痛處、內痔用附的注入管套上管口插進肛門輕擠藥膏、早晚和排便後 1 天最多 3 次、含類固醇最多連續 7 天、7 天沒改善看醫生",
+    "summary": "痔瘡藥膏最好在排便、清洗後擦。外痔直接薄塗在外面，內痔用藥膏附的注入管擠進肛門。早、晚和排便後擦，1 天最多 3 次；含類固醇的最多連續 7 天。",
+    "sections": [
+      {
+        "heading": "擦痔瘡藥膏前要做什麼？",
+        "blocks": [
+          {
+            "items": [
+              "最好排便後擦",
+              "用溫水洗淨，衛生紙輕輕按乾",
+              "洗手"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "外痔的藥膏怎麼擦？",
+        "text": "擠一點，薄薄塗在腫痛的地方。擦完保持透氣，不要用保鮮膜或紗布密封。不要擦在破皮、潰爛的地方。"
+      },
+      {
+        "heading": "內痔的藥膏怎麼擦？",
+        "text": "用藥膏附的注入管：套上管口，慢慢插進肛門，輕擠藥膏，再抽出來。注入管的組裝與步驟請看「痔瘡軟膏注入管」圖解。注入管用完怎麼清潔，依產品說明書。"
+      },
+      {
+        "heading": "痔瘡藥膏一天擦幾次？擦多久？",
+        "blocks": [
+          {
+            "items": [
+              "早、晚和排便後，1 天最多 3 次。不同產品次數不同，照手上那盒的說明書（例如喜癒痔軟膏：早、晚和排便後各 1 次；賀莫痔痔瘡乳膏：每日不超過 3 次）。",
+              "含類固醇的：最多連續 7 天。",
+              "7 天沒改善，看醫生。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "痔瘡藥膏擦了會好嗎？",
+        "answer": "可以緩解腫痛和搔癢，但不會讓痔瘡消失。還是要搭配讓大便變軟、不用力解便。"
+      },
+      {
+        "question": "小孩、孕婦可以擦痔瘡藥膏嗎？",
+        "answer": "12 歲以下、孕婦、哺乳的人，使用前先問醫師或藥師。"
+      }
+    ],
+    "references": [
+      {
+        "title": "食藥署仿單平台：喜癒痔軟膏、賀莫痔痔瘡乳膏用法用量與注意事項"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "痔瘡塞劑怎麼塞？塞約 1～2 指節深",
+        "url": "../cards/hemorrhoids_suppository_how_to.html"
+      },
+      {
+        "title": "痔瘡軟膏注入管的組裝與使用圖解",
+        "url": "../cards/hem_oint_1.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_suppository_how_to.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_suppository_how_to.html",
+    "title": "痔瘡塞劑怎麼塞？塞約 1～2 指節深",
+    "seoTitle": "痔瘡塞劑怎麼用？塞多深、多久可以大便、一天幾次、變軟怎麼辦｜藥局衛教助手",
+    "metaDescription": "痔瘡塞劑排便後塞最好，早、晚和排便後，1 天最多 3 次。洗手拆殼、尖端沾點水，側躺上腳彎起來，尖的那頭先進，塞入約 1～2 指節深，夾緊屁股 1 分鐘再躺 15 分鐘。除非是為了通便，否則儘量忍住 1 小時內不要排便。變軟冷藏或泡冷水約 10 分鐘，變形不要用。",
+    "altText": "痔瘡塞劑怎麼塞衛教圖卡：排便後塞早晚和排便後 1 天最多 3 次、洗手拆殼尖端沾水、側躺上腳彎起、尖端先進塞入約 1 到 2 指節深、夾緊 1 分鐘再躺 15 分鐘、除非通便否則 1 小時內不要排便、變軟冷藏或泡冷水約 10 分鐘變形不要用、1 週沒改善看醫生",
+    "summary": "痔瘡塞劑最好在排便後塞。側躺、尖的那頭先進，塞入約 1～2 指節深，夾緊 1 分鐘再躺 15 分鐘。除非是為了通便，否則儘量忍住 1 小時內不要排便。",
+    "sections": [
+      {
+        "heading": "痔瘡塞劑什麼時候塞？一天幾次？",
+        "text": "排便後塞最好。早、晚和排便後，1 天最多 3 次；不同產品依說明書。"
+      },
+      {
+        "heading": "痔瘡塞劑怎麼塞？塞多深？",
+        "blocks": [
+          {
+            "items": [
+              "1. 洗手，拆掉外殼，尖端沾點水。潤滑用水或水性潤滑劑，不要用凡士林。",
+              "2. 側躺，下面的腳伸直、上面的腳彎起來。",
+              "3. 尖的那頭先進，塞入約 1～2 指節深。",
+              "4. 夾緊屁股 1 分鐘，再躺 15 分鐘。"
+            ]
+          },
+          "完整步驟圖解請看「肛門塞劑怎麼用」。"
+        ]
+      },
+      {
+        "heading": "塞完多久可以大便？",
+        "text": "除非是為了通便，否則請儘量忍住 1 小時內不要排便。"
+      },
+      {
+        "heading": "塞劑變軟了怎麼辦？",
+        "text": "連同包裝放入冰箱冷藏或浸泡在冷水中約 10 分鐘，硬化後再使用。變形就不要用。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "塞完有東西流出來正常嗎？",
+        "answer": "可能有輕微搔癢或黏黏的液體流出，通常不嚴重；持續刺痛、肚子痛或過敏，停用並問醫師。"
+      },
+      {
+        "question": "痔瘡塞劑要用多久？",
+        "answer": "照說明書短期使用；1 週沒改善，看醫生。含類固醇的塞劑不要大量、長期使用。"
+      },
+      {
+        "question": "小孩、孕婦可以用痔瘡塞劑嗎？",
+        "answer": "3 歲以下要先給醫師看；兒童、孕婦、哺乳的人使用前先問醫師或藥師。"
+      }
+    ],
+    "references": [
+      {
+        "title": "食藥署仿單平台：喜癒痔栓劑用法用量與注意事項"
+      },
+      {
+        "title": "臺北市立聯合醫院 痔瘡栓劑用藥指導單張",
+        "url": "https://www-ws.gov.taipei/001/Upload/446/relfile/22055/9101903/27f1c2ed-597a-4004-b652-89d3bcbe14db.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "痔瘡藥膏怎麼擦？外痔、內痔不一樣",
+        "url": "../cards/hemorrhoids_ointment_how_to.html"
+      },
+      {
+        "title": "肛門塞劑步驟圖解",
+        "url": "../cards/rec_1.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
   }
 ]

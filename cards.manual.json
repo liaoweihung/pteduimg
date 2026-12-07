@@ -3392,7 +3392,8 @@
     "related_series": [
       "hem_oint",
       "constipation_medicines",
-      "pregnancy_minor_ailments"
+      "pregnancy_minor_ailments",
+      "hemorrhoids"
     ],
     "showFooter": true
   },
@@ -5182,6 +5183,53 @@
       "img/bloating_food.webp",
       "img/bloating_from_medicines.webp",
       "img/ohta_isan.webp"
+    ]
+  },
+  "hemorrhoids": {
+    "title": "痔瘡怎麼辦？",
+    "category": "public_education",
+    "topics": [
+      "gastrointestinal"
+    ],
+    "order": 0.08,
+    "hidden": false,
+    "icon": "💊",
+    "tags": [
+      "痔瘡",
+      "痔瘡怎麼辦",
+      "內痔",
+      "外痔",
+      "痔瘡會自己好嗎",
+      "痔瘡流血",
+      "痔瘡看什麼科",
+      "痔瘡會變癌症嗎",
+      "大腸癌篩檢",
+      "痔瘡藥",
+      "痔瘡藥膏",
+      "不含類固醇痔瘡藥",
+      "喜癒痔",
+      "賀莫痔",
+      "Diosmin",
+      "艾歐復隆",
+      "淨脈舒",
+      "痔瘡藥膏怎麼擦",
+      "痔瘡塞劑",
+      "痔瘡塞劑怎麼用"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "hemorr_sitbath",
+      "constipation_medicines",
+      "pregnancy_minor_ailments",
+      "breastfeeding_minor_ailments"
+    ],
+    "steps": [
+      "img/hemorrhoids_what_to_do.webp",
+      "img/hemorrhoids_bleeding.webp",
+      "img/hemorrhoids_cancer_worry.webp",
+      "img/hemorrhoids_medicines.webp",
+      "img/hemorrhoids_ointment_how_to.webp",
+      "img/hemorrhoids_suppository_how_to.webp"
     ]
   }
 }
