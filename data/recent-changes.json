@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-160",
+    "completed_at": "2026-12-07",
+    "request_type": "新增系列",
+    "series_id": "gastroenteritis",
+    "series_title": "腸胃炎、諾羅病毒怎麼辦？",
+    "card_count": 7,
+    "first_page_id": "gastroenteritis_what_to_eat",
+    "first_step_index": 0,
+    "first_image": "img/gastroenteritis_what_to_eat.webp"
+  },
+  {
     "request_id": "CR-2026-159",
     "completed_at": "2026-12-07",
     "request_type": "新增系列",

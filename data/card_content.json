@@ -9752,6 +9752,10 @@
       {
         "title": "小孩拉肚子怎麼辦？補水與飲食照顧",
         "url": "../cards/diarrhea_care_3.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ],
     "metaDescription": "2 歲以上兒童與成人急性腹瀉常用處方藥「舒腹達（Smecta 3 g／包）」是什麼？整理兒童每日 2–3 包分 3 次服用原則、未滿 2 歲避免使用界線，以及兒童務必併用口服補液鹽（ORS）提醒。",
@@ -9838,6 +9842,10 @@
       {
         "title": "小孩拉肚子怎麼辦？補水與飲食照顧",
         "url": "../cards/diarrhea_care_3.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ]
   },
@@ -9925,6 +9933,10 @@
       {
         "title": "小兒體重劑量計算機",
         "url": "../ped-dose-calculator.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ]
   },
@@ -10889,6 +10901,10 @@
       {
         "title": "常見止瀉藥怎麼選？正露丸、暮帝納斯、高克痢、Loperamide 用法與注意事項",
         "url": "../cards/diarrhea_drugs_1.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ],
     "metaDescription": "兒童急性腹瀉處方藥「瀉必寧 Hidrasec（Racecadotril）」怎麼吃？整理每次 1.5 mg/kg、每日 3 次劑量原則、顆粒拌水或食物方式、兩次正常排便即停藥與最長 5 天療程，以及併用 ORS 補水提醒。",
@@ -13346,6 +13362,10 @@
       {
         "title": "常見止瀉藥怎麼選？正露丸、暮帝納斯、高克痢、Loperamide 用法與注意事項",
         "url": "../cards/diarrhea_drugs_1.html"
+      },
+      {
+        "title": "得了諾羅病毒怎麼辦？傳染多久、漂白水怎麼消毒？",
+        "url": "../cards/norovirus_what_to_do.html"
       }
     ]
   },
@@ -13406,6 +13426,10 @@
       {
         "title": "為什麼容易脹氣？怎麼辦？什麼時候要看醫生",
         "url": "../cards/bloating_what_to_do.html"
+      },
+      {
+        "title": "腸胃炎要看醫生嗎？什麼時候要掛急診？",
+        "url": "../cards/gastroenteritis_see_doctor.html"
       }
     ]
   },
@@ -13519,7 +13543,13 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "related_links": [
+      {
+        "title": "腸胃炎要看醫生嗎？什麼時候要掛急診？",
+        "url": "../cards/gastroenteritis_see_doctor.html"
+      }
+    ]
   },
   {
     "cardId": "diarrhea_care",
@@ -13642,6 +13672,10 @@
       {
         "title": "瀉必寧 Hidrasec 怎麼吃？兒童劑量、服用方法與注意事項",
         "url": "../cards/ped_diarrhea_hidrasec.html"
+      },
+      {
+        "title": "腸胃炎要看醫生嗎？什麼時候要掛急診？",
+        "url": "../cards/gastroenteritis_see_doctor.html"
       }
     ],
     "topic_hub": {
@@ -13774,6 +13808,10 @@
       {
         "title": "吃抗生素可以吃益生菌嗎？要等藥吃完嗎？",
         "url": "../cards/antibiotic_probiotic_timing.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ]
   },
@@ -13870,6 +13908,10 @@
       {
         "title": "成人腹瀉怎麼辦？補水、飲食與居家照顧",
         "url": "../cards/diarrhea_care_1.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ]
   },
@@ -13966,6 +14008,10 @@
       {
         "title": "成人腹瀉怎麼辦？補水、飲食與居家照顧",
         "url": "../cards/diarrhea_care_1.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ]
   },
@@ -14058,6 +14104,10 @@
       {
         "title": "舒腹達是什麼？用途與兒童劑量",
         "url": "../cards/smecta_1.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ]
   },
@@ -14166,6 +14216,10 @@
       {
         "title": "吃藥後開始脹氣，要停藥嗎？先問藥師",
         "url": "../cards/bloating_from_medicines.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ]
   },
@@ -15862,6 +15916,10 @@
       {
         "title": "舒腹達是什麼？用途與兒童劑量",
         "url": "../cards/smecta_1.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ],
     "metaDescription": "兒童與成人急性腹瀉指示藥「高克痢懸乳液（Pecolin，高嶺土＋果膠）」怎麼喝？說明 3 歲以上劑量、拉肚子後才喝、至少間隔 4 小時、與其他藥隔 2 小時，以及未滿 3 歲先就醫等警訊。",
@@ -18776,6 +18834,10 @@
       {
         "title": "舒抑痛口服懸液：兒童退燒劑量",
         "url": "../cards/idofen_suspension.html"
+      },
+      {
+        "title": "得了諾羅病毒怎麼辦？傳染多久、漂白水怎麼消毒？",
+        "url": "../cards/norovirus_what_to_do.html"
       }
     ],
     "updatedAt": "2026-11-22",
@@ -21853,10 +21915,14 @@
       {
         "title": "兒科用藥總整理",
         "url": "https://liaoweihung.github.io/pteduimg/topics/pediatric-medicine.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "metaDescription": "兒童腸胃炎嘔吐常用的 Domperidone 止吐藥水（胃利空、吐必止、平吐寧 1 mg/mL）怎麼喝？說明飯前 15–30 分搖勻服用、最多不超過 7 天療程原則、藥物交互作用與 EPS 紅旗警訊。",
     "faq": [
       {
@@ -23500,6 +23566,10 @@
       {
         "title": "舒腹達是什麼？用途與兒童劑量",
         "url": "../cards/smecta_1.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ],
     "matchConfidence": "high",
@@ -24764,6 +24834,10 @@
       {
         "title": "吃胃藥可以吃益生菌嗎？",
         "url": "../cards/stomach_meds_probiotic.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
       }
     ]
   },
@@ -29218,6 +29292,800 @@
       {
         "title": "肛門塞劑步驟圖解",
         "url": "../cards/rec_1.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "gastroenteritis",
+    "image": "img/gastroenteritis_what_to_eat.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_what_to_eat.html",
+    "title": "腸胃炎吃什麼？可以吃香蕉、喝豆漿嗎？",
+    "seoTitle": "腸胃炎吃什麼？可以吃香蕉、喝豆漿、牛奶、咖啡嗎？腸胃型感冒飲食整理｜藥局衛教助手",
+    "metaDescription": "腸胃炎不用餓肚子，不吐了就可以吃，少量多餐。可以吃白粥、白飯、麵條、吐司、饅頭、香蕉、蘋果、蒸蛋、雞肉、清湯；牛奶、豆漿、優格先少量試試；油炸、辛辣、甜飲料、咖啡、濃茶、酒先不要。補水以口服電解質液最好，運動飲料不能取代電解質液。",
+    "altText": "腸胃炎吃什麼衛教圖卡：不用餓肚子不吐了就可以吃少量多餐、可以吃白粥白飯麵條吐司饅頭香蕉蘋果蒸蛋雞肉清湯、牛奶豆漿優格先少量試試喝了拉更多就先停幾天、油炸辛辣重口味甜飲料咖啡濃茶酒先不要、口服電解質液最好運動飲料不能取代、拉肚子停了再慢慢回到平常飲食",
+    "summary": "腸胃炎不用整天禁食，不吐了就可以開始吃，少量多餐。先吃白粥、吐司、香蕉、蒸蛋這類清淡的食物；牛奶、豆漿、優格先少量試試；油炸、辛辣、甜飲料、咖啡、酒先不要。補水最好用口服電解質液。",
+    "sections": [
+      {
+        "heading": "腸胃炎可以吃什麼？",
+        "text": "不吐了就可以吃，少量多餐，吃得下多少就吃多少：",
+        "blocks": [
+          {
+            "items": [
+              "主食：白粥、白飯、麵條、吐司、饅頭",
+              "水果：香蕉、蘋果",
+              "蛋白質：蒸蛋、雞肉",
+              "湯：清湯"
+            ]
+          },
+          "吃了不舒服就先停一下，休息後再少量吃。"
+        ]
+      },
+      {
+        "heading": "腸胃炎可以吃香蕉嗎？",
+        "text": "可以。香蕉軟、好消化，是腸胃炎期間常見的選擇。蘋果也可以。"
+      },
+      {
+        "heading": "腸胃炎可以喝豆漿、牛奶、吃優格嗎？",
+        "text": "可以先少量試試。有些人腸胃炎期間喝了牛奶、豆漿會拉得更多，這時候就先停幾天，等拉肚子停了再慢慢喝。"
+      },
+      {
+        "heading": "腸胃炎什麼東西先不要吃？",
+        "text": "油炸、辛辣、重口味的食物，以及甜飲料、咖啡、濃茶、酒，容易刺激腸胃或讓拉肚子更嚴重，先不要。"
+      },
+      {
+        "heading": "腸胃炎喝什麼？運動飲料可以嗎？",
+        "text": "口服電解質液最好，小口慢慢喝。運動飲料的糖太多、鹽分太少，稀釋後也不等於電解質液，不能取代電解質液；小朋友請用電解質液補水（用量見「腹瀉怎麼辦」系列）。"
+      },
+      {
+        "heading": "腸胃炎多久可以正常吃？",
+        "text": "拉肚子停了，再慢慢回到平常飲食。不要一好轉就大吃大喝；常見有人好一天就吃蛋餅配奶茶，結果又拉好幾天。咖啡、牛奶等症狀停了幾天再少量開始。"
+      },
+      {
+        "heading": "外食、超商可以買什麼？",
+        "text": "白粥、白飯糰（避開油炸或重口味的餡）、吐司、饅頭、香蕉、蒸蛋、清湯麵都可以。"
+      },
+      {
+        "heading": "寶寶腸胃炎可以喝奶嗎？",
+        "text": "可以。喝母奶的繼續餵，喝配方奶的照平常濃度泡，不要稀釋，也不要自己換成無乳糖奶粉（見「腹瀉怎麼辦」系列未滿 3 歲篇）。"
+      },
+      {
+        "heading": "民眾常這樣問",
+        "text": "PTT Doctor-Info 2019-12-09〈[請益] 關於腸胃炎吃東西〉（[查看原問截圖](../img/sources/gastroenteritis/ptt_doctorinfo_20191209_gi_eating_dilemma.png)）。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "腸胃炎要禁食嗎？",
+        "answer": "不用。一直吐的時候先休息、小口補水；不吐了就可以開始吃，少量多餐。"
+      },
+      {
+        "question": "腸胃炎吃什麼比較快好？",
+        "answer": "沒有特定食物能讓腸胃炎好得比較快。補足水分、吃清淡好消化的食物、好好休息，就是最好的照顧。"
+      }
+    ],
+    "references": [
+      {
+        "title": "NHS Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "MSD Manual Oral Rehydration Therapy",
+        "url": "https://www.msdmanuals.com/professional/pediatrics/dehydration-and-fluid-therapy-in-children/oral-rehydration-therapy"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？",
+        "url": "../cards/gastroenteritis_vomiting_cant_drink.html"
+      },
+      {
+        "title": "腸胃炎要看醫生嗎？什麼時候要掛急診？",
+        "url": "../cards/gastroenteritis_see_doctor.html"
+      },
+      {
+        "title": "成人腹瀉怎麼辦？補水、飲食與居家照顧",
+        "url": "../cards/diarrhea_care_1.html"
+      },
+      {
+        "title": "小孩拉肚子怎麼辦？補水與飲食照顧",
+        "url": "../cards/diarrhea_care_3.html"
+      },
+      {
+        "title": "寶寶拉肚子奶要停嗎？母乳、配方奶與副食品照顧",
+        "url": "../cards/diarrhea_care_5.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "gastroenteritis",
+    "image": "img/gastroenteritis_vomiting_cant_drink.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_vomiting_cant_drink.html",
+    "title": "腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？",
+    "seoTitle": "腸胃炎一直吐、吃什麼吐什麼怎麼辦？喝水也吐怎麼補水、寶寶可以喝奶嗎｜藥局衛教助手",
+    "metaDescription": "腸胃炎吃什麼吐什麼，先休息 10～15 分鐘，再每 5 分鐘喝 1 小口（約 1 茶匙）口服電解質液；半小時都沒吐再慢慢喝多一點，不吐了再吃清淡的東西。寶寶喝母奶繼續餵、配方奶照平常濃度泡，少量多次。吃藥後馬上吐掉先不要自己補吃，問藥師；喝了還是一直吐、尿很少要看醫生。",
+    "altText": "腸胃炎吃什麼吐什麼連水都喝不下怎麼辦衛教圖卡：吐完休息 10 到 15 分鐘、每 5 分鐘喝 1 小口約 1 茶匙口服電解質液最好、半小時沒吐再慢慢喝多一點、不吐了開始吃清淡的東西、一大口灌下去容易再吐、寶寶喝母奶繼續餵配方奶照平常濃度泡少量多次、吃藥後馬上吐掉先不要自己補吃問藥師、喝了還是一直吐尿很少要看醫生",
+    "summary": "腸胃炎一直吐的時候，不要一大口灌水。吐完先休息 10～15 分鐘，再每 5 分鐘喝 1 小口（約 1 茶匙），口服電解質液最好；半小時都沒吐，再慢慢喝多一點。",
+    "sections": [
+      {
+        "heading": "腸胃炎一直吐，怎麼補水？",
+        "blocks": [
+          {
+            "items": [
+              "1. 吐完先休息 10～15 分鐘。",
+              "2. 每 5 分鐘喝 1 小口（約 1 茶匙，5 毫升），口服電解質液最好。可以用湯匙、餵藥針筒或小杯子。",
+              "3. 半小時都沒吐，再慢慢喝多一點。",
+              "4. 不吐了，開始吃清淡的東西（見第 1 張）。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "為什麼不能一次喝一大口？",
+        "text": "胃還很敏感，一大口灌下去很容易又吐出來，反而喝不進水。小口、多次，累積起來的量比較多。"
+      },
+      {
+        "heading": "寶寶腸胃炎可以喝奶嗎？",
+        "text": "可以。",
+        "blocks": [
+          {
+            "items": [
+              "喝母奶：繼續餵，少量多次。",
+              "喝配方奶：照平常濃度泡，少量多次；不要稀釋，也不要自己換無乳糖奶粉。"
+            ]
+          },
+          "寶寶的補水量與脫水判斷，請看「腹瀉怎麼辦」系列未滿 3 歲篇。"
+        ]
+      },
+      {
+        "heading": "吃藥後馬上吐出來，要補吃嗎？",
+        "text": "先不要自己補吃，問藥師。不同藥品、吐出來的時間不同，處理方式也不同。小朋友的止吐藥水吃了又吐，一般不建議自行補服（見 Domperidone 止吐藥水頁）。吞藥時可以配一小口水。"
+      },
+      {
+        "heading": "什麼時候要看醫生？",
+        "text": "小口慢慢喝了還是一直吐、喝不進水，或尿很少（大人超過 8 小時沒尿、寶寶尿布 6～8 小時沒濕），要看醫生（見第 7 張）。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "被醫生交代先不要吃喝，吞藥可以喝水嗎？",
+        "answer": "可以配一小口水吞藥。如果醫生有特別交代禁食禁水，先問清楚原因與時間。"
+      },
+      {
+        "question": "一直吐可以喝運動飲料嗎？",
+        "answer": "口服電解質液比較好。運動飲料不能取代電解質液。"
+      }
+    ],
+    "references": [
+      {
+        "title": "MSD Manual Oral Rehydration Therapy（每 5 分鐘 5 毫升起）",
+        "url": "https://www.msdmanuals.com/professional/pediatrics/dehydration-and-fluid-therapy-in-children/oral-rehydration-therapy"
+      },
+      {
+        "title": "WHO rehydration plan（MSF 指引附錄）",
+        "url": "https://medicalguidelines.msf.org/viewport/mme/english/appendix-14-plan-rehydration-who-32408338.html"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "腸胃炎吃什麼？可以吃香蕉、喝豆漿嗎？",
+        "url": "../cards/gastroenteritis_what_to_eat.html"
+      },
+      {
+        "title": "腸胃炎要看醫生嗎？什麼時候要掛急診？",
+        "url": "../cards/gastroenteritis_see_doctor.html"
+      },
+      {
+        "title": "寶寶拉肚子奶要停嗎？母乳、配方奶與副食品照顧",
+        "url": "../cards/diarrhea_care_5.html"
+      },
+      {
+        "title": "Domperidone 止吐藥水（兒童劑量與注意事項）",
+        "url": "../cards/ped_gi_domperidone.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "gastroenteritis",
+    "image": "img/gastroenteritis_how_long.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_how_long.html",
+    "title": "腸胃炎（腸胃型感冒）多久會好？會發燒嗎？",
+    "seoTitle": "腸胃炎多久會好？會自己好嗎、會發燒嗎？腸胃型感冒和病毒性腸胃炎一樣嗎｜藥局衛教助手",
+    "metaDescription": "腸胃炎大多是病毒引起，會自己好；民眾說的腸胃型感冒，大多就是病毒性腸胃炎。吐通常 1～2 天就停，拉肚子通常 5～7 天內停，小朋友可能拖久一點。可能會發燒，通常 1～2 天。最重要是補水、休息；吐超過 2 天、拉超過 7 天要看醫生。",
+    "altText": "腸胃炎腸胃型感冒多久會好會發燒嗎衛教圖卡：大多是病毒引起會自己好、腸胃型感冒大多就是病毒性腸胃炎、吐通常 1 到 2 天就停、拉肚子通常 5 到 7 天內停、小朋友可能拖久一點、可能發燒通常 1 到 2 天、最重要是補水休息、吐超過 2 天拉超過 7 天看醫生",
+    "summary": "腸胃炎大多是病毒引起，會自己好。吐通常 1～2 天就停，拉肚子通常 5～7 天內停；可能會發燒，通常 1～2 天。這段時間最重要的是補水和休息。",
+    "sections": [
+      {
+        "heading": "腸胃炎會自己好嗎？",
+        "text": "會。腸胃炎大多是病毒引起，身體會自己把病毒清掉。藥是讓人舒服一點，不是讓病好得比較快。"
+      },
+      {
+        "heading": "腸胃型感冒和腸胃炎一樣嗎？",
+        "text": "民眾說的「腸胃型感冒」，大多就是病毒性腸胃炎，常見的病毒是諾羅病毒、輪狀病毒。它和流感不同，主要症狀是吐、拉肚子、肚子痛。"
+      },
+      {
+        "heading": "腸胃炎多久會好？",
+        "blocks": [
+          {
+            "items": [
+              "吐：通常 1～2 天就停。",
+              "拉肚子：通常 5～7 天內停。",
+              "小朋友：可能拖久一點，但會一天比一天好。"
+            ]
+          },
+          "症狀停了以後，大便可能還會不成形一陣子，慢慢會恢復。"
+        ]
+      },
+      {
+        "heading": "腸胃炎會發燒嗎？",
+        "text": "可能會，通常是 1～2 天的發燒。高燒不退、反覆發燒，要看醫生。"
+      },
+      {
+        "heading": "病毒性和細菌性腸胃炎差在哪？",
+        "blocks": [
+          {
+            "items": [
+              "病毒性：最常見，例如諾羅、輪狀病毒，容易人傳人，大多幾天內會好。",
+              "細菌性：例如沙門氏菌，常和吃到不潔的食物有關，比較常有高燒、血便或黏液便，要看醫生。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "腸胃炎要休息幾天？",
+        "text": "還在吐、一直跑廁所就先在家休息；要不要請假、什麼時候回去上學上班，見第 5 張。"
+      },
+      {
+        "heading": "什麼時候要看醫生？",
+        "text": "吐超過 2 天、拉超過 7 天要看醫生；其他要就醫的情況見第 7 張。"
+      },
+      {
+        "heading": "民眾常這樣問",
+        "text": "PTT Doctor-Info 2022-12-27〈[問題] 細菌型/病毒型 腸胃炎 差在哪?〉（[查看原問截圖](../img/sources/gastroenteritis/ptt_doctorinfo_20221227_bacterial_vs_viral_gi.png)）。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "腸胃炎會頭痛、頭暈嗎？",
+        "answer": "可能會。腸胃炎可能合併頭痛、肌肉痠痛；頭暈常和脫水有關，要記得補水。頭暈到站不穩、尿很少，要看醫生。"
+      },
+      {
+        "question": "怎麼知道腸胃炎好了？",
+        "answer": "不吐、不拉、精神和食慾慢慢回來，就是在好轉；大便完全恢復正常可能要再多幾天。"
+      }
+    ],
+    "references": [
+      {
+        "title": "NHS Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "NHS Gastroenteritis",
+        "url": "https://www.nhs.uk/conditions/gastroenteritis/"
+      },
+      {
+        "title": "衛福部（疾管署新聞）諾羅病毒潛伏期與病程",
+        "url": "https://mohw.gov.tw/cp-2704-81923-1.html"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "腸胃炎會傳染嗎？要請假幾天？",
+        "url": "../cards/gastroenteritis_contagious.html"
+      },
+      {
+        "title": "腸胃炎要看醫生嗎？什麼時候要掛急診？",
+        "url": "../cards/gastroenteritis_see_doctor.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "gastroenteritis",
+    "image": "img/gastroenteritis_medicines.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_medicines.html",
+    "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+    "seoTitle": "腸胃炎吃什麼藥？藥局可以買止瀉藥、益生菌、電解質嗎？醫生為什麼不開止瀉藥｜藥局衛教助手",
+    "metaDescription": "腸胃炎第一優先是補水，藥局可買口服電解質液，例如滋爾健顆粒、康富力顆粒。大人沒發燒、沒血便才可以短期吃止瀉藥，例如痢得停膠囊（Loperamide），吃 2 天沒改善看醫生。益生菌可以吃但不是必須，例如妙利散。止吐藥要醫生開，病毒性腸胃炎用不到抗生素；小朋友止瀉藥、止吐藥不要自己買。",
+    "altText": "腸胃炎要吃什麼藥衛教圖卡：第一優先補水口服電解質液例滋爾健顆粒康富力顆粒、大人止瀉藥沒發燒沒血便才短期吃例痢得停膠囊 Loperamide 吃 2 天沒改善看醫生、益生菌可以吃但不是必須例妙利散、止吐藥要醫生開、抗生素病毒性腸胃炎用不到醫生有開要照醫囑吃完、小朋友止瀉藥止吐藥不要自己買先問醫師或藥師",
+    "summary": "腸胃炎最重要的「藥」是口服電解質液。大人沒發燒、沒血便，才可以短期吃止瀉藥；益生菌可以吃但不是必須；止吐藥要醫生開；病毒性腸胃炎用不到抗生素。小朋友的止瀉藥、止吐藥不要自己買。",
+    "sections": [
+      {
+        "heading": "腸胃炎第一優先吃什麼？",
+        "blocks": [
+          "補水。口服電解質液補回流失的水分和電解質，是腸胃炎最重要的照顧。藥局買得到的口服電解質（指示藥），例如滋爾健顆粒、康富力顆粒，依包裝泡，小口慢慢喝。",
+          "藥局也有一些「電解質補充液」屬於食品，選購時看清楚包裝，或問藥師。"
+        ]
+      },
+      {
+        "heading": "腸胃炎可以吃止瀉藥嗎？",
+        "text": "大人沒發燒、沒血便，才可以短期吃。例如痢得停膠囊（Loperamide，指示藥）。",
+        "blocks": [
+          {
+            "items": [
+              "大便變硬或 24 小時沒排便就停，吃太多會便祕。",
+              "吃 2 天沒改善，看醫生。",
+              "有發燒、血便、肚子劇痛或很脹，不要自己吃止瀉藥。"
+            ]
+          },
+          "台灣多數 Loperamide 產品須醫師處方，只有部分是指示藥。其他止瀉藥的成分與用法，見「常見腹瀉藥物」頁。"
+        ]
+      },
+      {
+        "heading": "醫生為什麼沒開止瀉藥？",
+        "text": "病毒性腸胃炎靠身體自己把病毒清掉，止瀉藥只減少跑廁所的次數，不會讓病好得比較快。有發燒、血便時，止瀉藥可能讓細菌在腸道停留更久。所以醫生常以補水為主，不一定開止瀉藥。"
+      },
+      {
+        "heading": "腸胃炎可以吃益生菌嗎？",
+        "text": "可以吃，但不是必須，也不用特地換牌子。藥局買得到的益生菌指示藥，例如妙利散（適應症：緩解輕度腹瀉、腹痛及便秘、整腸）。益生菌不能取代補水。寶寶平常吃的益生菌滴劑（例如寶乖亞）是食品，不是藥品。"
+      },
+      {
+        "heading": "腸胃炎可以吃止吐藥嗎？",
+        "text": "止吐藥要醫生開，藥局不能自己買。吃了又吐出來，先不要自己補吃，問藥師。"
+      },
+      {
+        "heading": "腸胃炎要吃抗生素嗎？",
+        "text": "病毒性腸胃炎用不到抗生素。醫生判斷是細菌感染有開抗生素，要照醫囑吃完。"
+      },
+      {
+        "heading": "小朋友腸胃炎可以吃藥嗎？",
+        "text": "止瀉藥、止吐藥不要自己買，先問醫師或藥師。小朋友最重要的是補水和觀察有沒有脫水。兒童藥水的用法，見兒科腸胃藥水系列。"
+      },
+      {
+        "heading": "藥要吃完嗎？",
+        "text": "止瀉藥、止吐藥症狀好了就可以停，不用吃完；抗生素照醫囑吃完。"
+      },
+      {
+        "heading": "民眾常這樣問",
+        "text": "PTT BabyMother 2023-03-20〈[寶寶] 6M寶寶中諾羅〉（[查看原問截圖](../img/sources/gastroenteritis/ptt_babymother_20230320_6m_noro_antidiarrheal_probiotic.png)）。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "舒腹達、舒腹寧可以在藥局買嗎？",
+        "answer": "舒腹寧是指示藥，只限成人輕微或中度急性腹瀉；舒腹達是處方藥。用法見舒腹達系列。"
+      },
+      {
+        "question": "吃了腸胃藥大便變黑或墨綠色正常嗎？",
+        "answer": "含鉍的止瀉藥可能讓大便顏色變深；但黑色柏油便，或伴隨頭暈、無力，要看醫生（見「常見腹瀉藥物」頁）。"
+      }
+    ],
+    "references": [
+      {
+        "title": "衛福部食藥署藥品許可證資料（2026-11-17 下載，程式篩選有效許可證）"
+      },
+      {
+        "title": "NHS Diarrhoea and vomiting（不要給 12 歲以下兒童止瀉藥）",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "IDSA 感染性腹瀉指引",
+        "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "腸胃炎要看醫生嗎？什麼時候要掛急診？",
+        "url": "../cards/gastroenteritis_see_doctor.html"
+      },
+      {
+        "title": "常見止瀉藥怎麼選？",
+        "url": "../cards/diarrhea_drugs_1.html"
+      },
+      {
+        "title": "正露丸、暮帝納斯：熟悉的名字，成分不同",
+        "url": "../cards/diarrhea_drugs_2.html"
+      },
+      {
+        "title": "黃連素類複方：看清楚的不只是黃連素",
+        "url": "../cards/diarrhea_drugs_3.html"
+      },
+      {
+        "title": "高克痢怎麼用？",
+        "url": "../cards/diarrhea_drugs_4.html"
+      },
+      {
+        "title": "Loperamide：減少跑廁所，但要用對情況",
+        "url": "../cards/diarrhea_drugs_5.html"
+      },
+      {
+        "title": "舒腹達是什麼？用途與兒童劑量",
+        "url": "../cards/smecta_1.html"
+      },
+      {
+        "title": "舒腹達怎麼泡？正確使用 4 步驟",
+        "url": "../cards/smecta_2.html"
+      },
+      {
+        "title": "兒童腹瀉怎麼辦？補水與舒腹達注意事項",
+        "url": "../cards/smecta_3.html"
+      },
+      {
+        "title": "妙利散 BM・表飛鳴－樂散",
+        "url": "../cards/miyarisan_bm_01.html"
+      },
+      {
+        "title": "Domperidone 止吐藥水",
+        "url": "../cards/ped_gi_domperidone.html"
+      },
+      {
+        "title": "瀉必寧 Hidrasec 怎麼吃？兒童劑量、服用方法與注意事項",
+        "url": "../cards/ped_diarrhea_hidrasec.html"
+      },
+      {
+        "title": "高克痢懸乳液怎麼喝？兒童劑量、間隔與停藥時機",
+        "url": "../cards/ped_gi_pecolin_suspension.html"
+      },
+      {
+        "title": "痢克停液怎麼喝？Loperamide 兒童仿單劑量、禁忌與注意事項",
+        "url": "../cards/lecotin_solution.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "gastroenteritis",
+    "image": "img/gastroenteritis_contagious.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_contagious.html",
+    "title": "腸胃炎會傳染嗎？要請假幾天？",
+    "seoTitle": "腸胃炎會傳染嗎？多久不會傳染、要請假幾天、可以上班上課嗎｜藥局衛教助手",
+    "metaDescription": "病毒性腸胃炎會傳染，嘔吐物、大便裡都有病毒，沒洗乾淨的手、共用餐具會傳出去；吃壞肚子、食物中毒通常是吃到同一批食物，比較少人傳人。要不要請假視情況而定：還在吐、一直跑廁所先在家休息；症狀變輕依學校、公司規定；做餐飲、照顧小孩或長輩，不吐不拉之後 48 小時再回去。",
+    "altText": "腸胃炎會傳染嗎要請假幾天衛教圖卡：病毒性腸胃炎會傳染嘔吐物大便都有病毒沒洗乾淨的手共用餐具會傳出去、吃壞肚子食物中毒通常是吃到同一批食物比較少人傳人、要請假嗎視情況而定還在吐一直跑廁所先在家休息症狀變輕依學校公司規定做餐飲照顧小孩或長輩不吐不拉之後 48 小時再回去、回去時用肥皂洗手先不要幫別人準備食物",
+    "summary": "病毒性腸胃炎會傳染，嘔吐物、大便和沒洗乾淨的手都會傳出去；食物中毒則比較少人傳人。要不要請假視情況而定：還在吐、一直跑廁所先在家休息，症狀變輕依學校、公司規定。",
+    "sections": [
+      {
+        "heading": "腸胃炎會傳染嗎？",
+        "text": "病毒性腸胃炎會傳染。嘔吐物、大便裡都有病毒，沒洗乾淨的手、共用餐具會傳出去；吐的時候，飛沫也可能傳染。最容易傳染的時間，是有症狀時到症狀停止後約 2 天。"
+      },
+      {
+        "heading": "吃壞肚子、食物中毒會傳染嗎？",
+        "text": "通常是吃到同一批食物，比較少人傳人。但照顧病人時還是要洗手。"
+      },
+      {
+        "heading": "腸胃炎要請假嗎？可以上班、上課嗎？",
+        "text": "視情況而定：",
+        "blocks": [
+          {
+            "items": [
+              "還在吐、一直跑廁所：先在家休息。",
+              "症狀變輕了：依學校、公司規定。",
+              "做餐飲、照顧小孩或長輩：不吐、不拉之後 48 小時再回去（疾管署對餐飲從業人員的建議）。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "回去上學、上班要注意什麼？",
+        "blocks": [
+          {
+            "items": [
+              "用肥皂洗手，尤其上完廁所、吃東西前。酒精乾洗手對諾羅病毒效果不好。",
+              "先不要幫別人準備食物。",
+              "毛巾、餐具分開。",
+              "需要外出時可以戴口罩。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "家裡有人吐了怎麼辦？",
+        "text": "嘔吐物要用稀釋漂白水處理，泡法見第 6 張。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "大人、小孩、寶寶腸胃炎都會傳染嗎？",
+        "answer": "病毒性腸胃炎不分年齡都會傳染。照顧寶寶、換尿布後要用肥皂洗手。"
+      },
+      {
+        "question": "腸胃炎好了可以去游泳嗎？",
+        "answer": "建議症狀停止後 2 週內先不要去游泳池（NHS 建議）。"
+      }
+    ],
+    "references": [
+      {
+        "title": "衛福部（疾管署新聞）症狀解除至少 48 小時後再恢復工作、外出戴口罩",
+        "url": "https://mohw.gov.tw/cp-16-46750-1.html"
+      },
+      {
+        "title": "NHS Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "nidirect Diarrhoea and vomiting",
+        "url": "https://nidirect.gov.uk/articles/diarrhoea-and-vomiting-gastroenteritis"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "得了諾羅病毒怎麼辦？傳染多久、漂白水怎麼消毒？",
+        "url": "../cards/norovirus_what_to_do.html"
+      },
+      {
+        "title": "洗手 5 時機：預防腸病毒，什麼時候一定要洗手？",
+        "url": "../cards/Wash_hands_five_steps.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "gastroenteritis",
+    "image": "img/norovirus_what_to_do.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/norovirus_what_to_do.html",
+    "title": "得了諾羅病毒怎麼辦？傳染多久、漂白水怎麼消毒？",
+    "seoTitle": "諾羅病毒症狀、傳染多久？可以上班上課嗎、漂白水比例怎麼泡、嘔吐物怎麼清｜藥局衛教助手",
+    "metaDescription": "諾羅病毒會突然噁心、一直吐、水瀉，可能發燒、肌肉痠痛，多數 1～3 天好轉。傳染力很強，疾管署建議不吐不拉之後再等 48 小時才上學、上班；酒精乾洗手沒效，要用肥皂洗手。漂白水：嘔吐物、大便用 1 公升水加漂白水 100 c.c.，馬桶、門把、地板用 1 公升水加 20 c.c.，當天泡當天用完。",
+    "altText": "得了諾羅病毒怎麼辦衛教圖卡：突然噁心一直吐水瀉可能發燒肌肉痠痛多數 1 到 3 天好轉、傳染力很強不吐不拉之後再等 48 小時才上學上班疾管署建議、酒精乾洗手沒效要用肥皂洗手、漂白水嘔吐物大便 1 公升水加 100 c.c. 馬桶門把地板 1 公升水加 20 c.c. 免洗湯匙 1 瓢約 20 c.c. 當天泡當天用完、清嘔吐物戴口罩手套倒漂白水紙巾蓋住吸乾由外往內擦 30 分鐘後清水擦乾淨洗手、得過還是可能再得目前沒有疫苗、資料來源衛生福利部疾病管制署",
+    "summary": "諾羅病毒會突然狂吐、水瀉，多數 1～3 天好轉，但傳染力很強。疾管署建議不吐、不拉之後再等 48 小時，才上學、上班。酒精乾洗手沒效，要用肥皂洗手；嘔吐物和環境要用稀釋漂白水消毒。",
+    "sections": [
+      {
+        "heading": "諾羅病毒有什麼症狀？",
+        "text": "突然噁心、一直吐、水瀉，也可能發燒、頭痛、肚子絞痛、肌肉痠痛。幼童嘔吐比較明顯。多數 1～3 天好轉；依疾管署資料，病程約 1～10 天，5 歲以下幼兒、老人、免疫力較差的人症狀會比較嚴重。"
+      },
+      {
+        "heading": "諾羅病毒潛伏期多久？",
+        "text": "約 10～50 小時，通常感染後 1～2 天發作。"
+      },
+      {
+        "heading": "諾羅病毒怎麼傳染？",
+        "blocks": [
+          {
+            "items": [
+              "吃到被病毒污染的食物或水（生蠔等貝類要煮熟）",
+              "手碰到被污染的東西，再碰口、鼻、眼睛",
+              "吸入病人嘔吐時產生的飛沫"
+            ]
+          },
+          "很少量的病毒就能讓人生病，所以全家很容易輪流中。"
+        ]
+      },
+      {
+        "heading": "諾羅病毒傳染多久？可以上班、上課嗎？",
+        "text": "疾管署建議：不吐、不拉之後再等 48 小時，才上學、上班。尤其廚師、餐飲業者，症狀解除至少 48 小時後才可上班。這段時間不要去醫院、安養機構探病。"
+      },
+      {
+        "heading": "酒精可以消毒諾羅病毒嗎？",
+        "text": "不行。酒精、乾洗手液對諾羅病毒沒有消毒效果，要用肥皂洗手，環境用稀釋漂白水。"
+      },
+      {
+        "heading": "諾羅病毒漂白水比例怎麼泡？",
+        "text": "以市售家用漂白水（次氯酸鈉約 5%）計算：",
+        "blocks": [
+          {
+            "table": {
+              "headers": [
+                "用途",
+                "小量",
+                "大量"
+              ],
+              "rows": [
+                [
+                  "嘔吐物、大便（5,000 ppm）",
+                  "1 公升水＋漂白水 100 c.c.",
+                  "10 公升水＋漂白水 1,000 c.c."
+                ],
+                [
+                  "馬桶、門把、地板（1,000 ppm）",
+                  "1 公升水＋漂白水 20 c.c.",
+                  "10 公升水＋漂白水 200 c.c."
+                ]
+              ]
+            }
+          },
+          "免洗湯匙 1 瓢約 20 c.c.。稀釋漂白水當天泡、當天用完，加蓋、避免陽光照射，沒用完的 24 小時後丟掉。"
+        ]
+      },
+      {
+        "heading": "嘔吐物怎麼清？",
+        "blocks": [
+          {
+            "items": [
+              "1. 戴口罩、手套，請其他人先離開。",
+              "2. 把稀釋漂白水倒在嘔吐物上，用紙巾蓋住吸乾，裝袋丟掉。",
+              "3. 由外往內擦拭，30 分鐘後再用清水擦乾淨。",
+              "4. 用肥皂洗手。"
+            ]
+          },
+          "被弄髒的衣物、床單要立刻更換清洗。"
+        ]
+      },
+      {
+        "heading": "得過諾羅病毒還會再得嗎？",
+        "text": "會。諾羅病毒型別很多，得過一次不代表不會再得，目前也沒有疫苗。"
+      },
+      {
+        "heading": "諾羅病毒和輪狀病毒有什麼不同？",
+        "text": "兩者都會引起病毒性腸胃炎。輪狀病毒多見於嬰幼兒，有口服疫苗可以預防；諾羅病毒任何年齡都會感染，目前沒有疫苗。"
+      },
+      {
+        "heading": "民眾常這樣問",
+        "text": "PTT BabyMother 2026-03-29〈[心得] 全家腸胃炎該怎麼辦〉（[查看原問截圖](../img/sources/gastroenteritis/ptt_babymother_20260329_family_gi_isolation.png)）。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "諾羅病毒要驗嗎？",
+        "answer": "多數人不用特別檢驗，照顧方式都一樣：補水、休息、清潔消毒。學校、機構出現群聚時，由衛生單位處理採檢與通報。"
+      },
+      {
+        "question": "諾羅病毒吃什麼？",
+        "answer": "和一般腸胃炎一樣，見第 1 張；一直吐怎麼補水，見第 2 張。"
+      }
+    ],
+    "references": [
+      {
+        "title": "疾管署 諾羅病毒腹瀉群聚相關機構與族群防治重點",
+        "url": "https://www.cdc.gov.tw/uploads/files/73d5e92a-697e-4753-a3ad-fa1bdff0c2a9.pdf"
+      },
+      {
+        "title": "疾管署 諾羅病毒衛教（酒精無消毒功能、漂白水泡製方式）",
+        "url": "https://www.cdc.gov.tw/Uploads/files/201502/3542e87b-dc14-4857-bd0e-65ad55db6097.pdf"
+      },
+      {
+        "title": "衛福部（疾管署新聞）漂白水 1,000／5,000 ppm、當天配製",
+        "url": "https://mohw.gov.tw/cp-16-85645-1.html"
+      },
+      {
+        "title": "衛福部（疾管署新聞）潛伏期與病程",
+        "url": "https://mohw.gov.tw/cp-2704-81923-1.html"
+      },
+      {
+        "title": "疾管署 諾羅病毒 Q&A",
+        "url": "https://www.cdc.gov.tw/Category/QAPage/4ieUoH6YQg_XCy_6X6oYzQ"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "腸胃炎會傳染嗎？要請假幾天？",
+        "url": "../cards/gastroenteritis_contagious.html"
+      },
+      {
+        "title": "腸胃炎吃什麼？可以吃香蕉、喝豆漿嗎？",
+        "url": "../cards/gastroenteritis_what_to_eat.html"
+      },
+      {
+        "title": "腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？",
+        "url": "../cards/gastroenteritis_vomiting_cant_drink.html"
+      },
+      {
+        "title": "洗手 5 時機：預防腸病毒，什麼時候一定要洗手？",
+        "url": "../cards/Wash_hands_five_steps.html"
+      },
+      {
+        "title": "預防腸病毒怎麼做？洗手、漂白水消毒與重症前兆（含 500 ppm 漂白水濃度說明）",
+        "url": "../cards/Prevent_Enterovirus.html"
+      }
+    ],
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "gastroenteritis",
+    "image": "img/gastroenteritis_see_doctor.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_see_doctor.html",
+    "title": "腸胃炎要看醫生嗎？什麼時候要掛急診？",
+    "seoTitle": "腸胃炎要看醫生嗎？看哪一科、什麼時候要掛急診、會要住院嗎｜藥局衛教助手",
+    "metaDescription": "腸胃炎多數在家照顧就會好。大人一直吐喝不進水、吐超過 2 天或拉超過 7 天、大便有血或黑便、尿很少頭暈站不穩、肚子很痛或高燒不退要看醫生；懷孕、老人、有慢性病的人早點看。小孩尿布 6～8 小時沒濕、哭沒眼淚、精神差叫不太醒、吐綠色、3 個月以下發燒要就醫。大人看家醫科、腸胃內科，小孩看小兒科。",
+    "altText": "腸胃炎要看醫生嗎什麼時候要掛急診衛教圖卡：多數在家照顧就會好、大人一直吐喝不進水吐超過 2 天拉超過 7 天大便有血黑便尿很少頭暈站不穩肚子很痛高燒不退懷孕老人慢性病早點看、小孩一直吐喝不進水尿布 6 到 8 小時沒濕哭沒眼淚嘴唇乾精神差叫不太醒大便有血吐出綠色 3 個月以下發燒、大人看家醫科腸胃內科小孩看小兒科、精神很差喝不進水半夜看急診",
+    "summary": "腸胃炎多數在家照顧就會好。一直吐喝不進水、尿很少、大便有血、精神很差，或拖太久沒好，就要看醫生；精神很差、喝不進水或半夜發生，直接看急診。",
+    "sections": [
+      {
+        "heading": "腸胃炎要看醫生嗎？",
+        "text": "多數在家補水、休息就會好。有下面的情況，就去看醫生。"
+      },
+      {
+        "heading": "大人腸胃炎什麼時候要看醫生？",
+        "blocks": [
+          {
+            "items": [
+              "一直吐，喝不進水",
+              "吐超過 2 天、拉超過 7 天",
+              "大便有血、黑便",
+              "尿很少（超過 8 小時沒尿）、頭暈站不穩",
+              "肚子很痛，或高燒不退、反覆發燒",
+              "懷孕、老人、有慢性病（例如腎臟病、糖尿病，或在吃利尿劑、降血壓藥）的人，比較容易脫水，早點看"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "小孩腸胃炎什麼時候要看醫生？",
+        "blocks": [
+          {
+            "items": [
+              "一直吐，喝不進水",
+              "尿布 6～8 小時沒濕、尿很少",
+              "哭沒眼淚、嘴唇乾",
+              "精神差、一直想睡、叫不太醒",
+              "大便有血、吐出綠色的東西",
+              "3 個月以下發燒"
+            ]
+          },
+          "單純拉肚子的脫水判斷，見「腹瀉怎麼辦」系列的兒童與嬰兒就醫警訊。"
+        ]
+      },
+      {
+        "heading": "腸胃炎看哪一科？",
+        "blocks": [
+          {
+            "items": [
+              "大人：家醫科、腸胃內科",
+              "小孩：小兒科",
+              "精神很差、喝不進水、半夜：急診"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "大便有血或黏液是什麼原因？",
+        "text": "可能是細菌感染（例如沙門氏菌），要看醫生，不要自己吃止瀉藥。"
+      },
+      {
+        "heading": "民眾常這樣問",
+        "text": "PTT BabyMother 2023-08-19〈[寶寶] 請問腸胃炎會影響排尿嗎〉（[查看原問截圖](../img/sources/gastroenteritis/ptt_babymother_20230819_gi_urine_output.png)）。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "腸胃炎會要住院嗎？",
+        "answer": "多數不用。脫水嚴重、喝不進水時，醫生可能安排打點滴補水；打點滴是補水，不是治療病毒。"
+      },
+      {
+        "question": "肚子痛越來越痛，是腸胃炎嗎？",
+        "answer": "不一定。肚子越來越痛、痛在右下腹，或眼白發黃、精神不對，要排除其他問題，請就醫。"
+      }
+    ],
+    "references": [
+      {
+        "title": "NHS Gastroenteritis",
+        "url": "https://www.nhs.uk/conditions/gastroenteritis/"
+      },
+      {
+        "title": "nidirect Diarrhoea and vomiting",
+        "url": "https://nidirect.gov.uk/articles/diarrhoea-and-vomiting-gastroenteritis"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "拉肚子何時要看醫生？成人腹瀉警訊",
+        "url": "../cards/diarrhea_care_2.html"
+      },
+      {
+        "title": "兒童腹瀉何時就醫？尿量、精神與危險徵兆",
+        "url": "../cards/diarrhea_care_4.html"
+      },
+      {
+        "title": "嬰兒腹瀉何時就醫？尿布、喝奶與脫水警訊",
+        "url": "../cards/diarrhea_care_6.html"
       }
     ],
     "updatedAt": "2026-12-07",

@@ -446,7 +446,8 @@
     "related_series": [
       "child_medicine_feeding",
       "ped_fever_reducer",
-      "diarrhea_care"
+      "diarrhea_care",
+      "gastroenteritis"
     ],
     "showFooter": true,
     "topic_hub": {
@@ -2255,7 +2256,8 @@
       "diarrhea_drugs",
       "smecta_diarrhea",
       "probiotic_powder",
-      "constipation_medicines"
+      "constipation_medicines",
+      "gastroenteritis"
     ],
     "favorite_keys": [
       "pediatric_gi_syrup-0",
@@ -2319,7 +2321,8 @@
       "diarrhea_care",
       "diarrhea_drugs",
       "pediatric_gi_syrup",
-      "probiotic_powder"
+      "probiotic_powder",
+      "gastroenteritis"
     ],
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
@@ -4245,7 +4248,8 @@
       "smecta_diarrhea",
       "pediatric_gi_syrup",
       "probiotic_powder",
-      "adult_bloating"
+      "adult_bloating",
+      "gastroenteritis"
     ]
   },
   "diarrhea_drugs": {
@@ -4301,7 +4305,8 @@
       "diarrhea_care",
       "smecta_diarrhea",
       "pediatric_gi_syrup",
-      "probiotic_powder"
+      "probiotic_powder",
+      "gastroenteritis"
     ]
   },
   "breastfeeding_minor_ailments": {
@@ -5154,7 +5159,8 @@
       "smecta_diarrhea",
       "pediatric_gi_syrup",
       "supplement_drug_qa",
-      "adult_bloating"
+      "adult_bloating",
+      "gastroenteritis"
     ]
   },
   "adult_cold": {
@@ -5387,5 +5393,79 @@
       "img/hemorrhoids_ointment_how_to.webp",
       "img/hemorrhoids_suppository_how_to.webp"
     ]
+  },
+  "gastroenteritis": {
+    "title": "腸胃炎、諾羅病毒怎麼辦？",
+    "category": "public_education",
+    "showFooter": true,
+    "topics": [
+      "gastrointestinal",
+      "infant_care",
+      "infectious_diseases"
+    ],
+    "order": 35.9,
+    "hidden": false,
+    "icon": "💧",
+    "tags": [
+      "腸胃炎",
+      "腸胃炎怎麼辦",
+      "急性腸胃炎",
+      "病毒性腸胃炎",
+      "腸胃型感冒",
+      "腸胃炎吃什麼",
+      "腸胃炎可以吃香蕉嗎",
+      "腸胃炎喝豆漿",
+      "腸胃炎喝牛奶",
+      "腸胃炎吃什麼吐什麼",
+      "腸胃炎一直吐",
+      "喝水也吐",
+      "口服電解質液",
+      "運動飲料",
+      "腸胃炎多久會好",
+      "腸胃炎發燒",
+      "腸胃炎吃什麼藥",
+      "止瀉藥",
+      "益生菌",
+      "止吐藥",
+      "腸胃炎會傳染嗎",
+      "腸胃炎請假",
+      "諾羅病毒",
+      "諾羅病毒症狀",
+      "漂白水消毒",
+      "嘔吐物清理",
+      "腸胃炎看醫生",
+      "腸胃炎急診",
+      "寶寶腸胃炎"
+    ],
+    "texts": [
+      "腸胃炎吃什麼？可以吃香蕉、喝豆漿嗎？",
+      "腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？",
+      "腸胃炎（腸胃型感冒）多久會好？會發燒嗎？",
+      "腸胃炎要吃什麼藥？藥局可以買嗎？",
+      "腸胃炎會傳染嗎？要請假幾天？",
+      "得了諾羅病毒怎麼辦？傳染多久、漂白水怎麼消毒？",
+      "腸胃炎要看醫生嗎？什麼時候要掛急診？"
+    ],
+    "steps": [
+      "img/gastroenteritis_what_to_eat.webp",
+      "img/gastroenteritis_vomiting_cant_drink.webp",
+      "img/gastroenteritis_how_long.webp",
+      "img/gastroenteritis_medicines.webp",
+      "img/gastroenteritis_contagious.webp",
+      "img/norovirus_what_to_do.webp",
+      "img/gastroenteritis_see_doctor.webp"
+    ],
+    "related_series": [
+      "diarrhea_care",
+      "diarrhea_drugs",
+      "smecta_diarrhea",
+      "pediatric_gi_syrup",
+      "probiotic_powder",
+      "Prevent_Enterovirus"
+    ],
+    "topic_hub": {
+      "url": "topics/pediatric-medicine.html",
+      "label": "兒科用藥總整理"
+    }
   }
 }

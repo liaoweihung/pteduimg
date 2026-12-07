@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-va75041eff7be1b40da385a7f';
+const CACHE_NAME = 'pwa-cache-v12d5a312867920b6d9f1b18c';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -343,6 +343,12 @@ const urlsToCache = [
   "./img/flu_oseltamivir_03.webp",
   "./img/forlax_macrogol.webp",
   "./img/fungal_nail.webp",
+  "./img/gastroenteritis_contagious.webp",
+  "./img/gastroenteritis_how_long.webp",
+  "./img/gastroenteritis_medicines.webp",
+  "./img/gastroenteritis_see_doctor.webp",
+  "./img/gastroenteritis_vomiting_cant_drink.webp",
+  "./img/gastroenteritis_what_to_eat.webp",
   "./img/girlBMI.webp",
   "./img/girl_height2.webp",
   "./img/hand_eczema_handwashing_gloves.webp",
@@ -449,6 +455,7 @@ const urlsToCache = [
   "./img/nasal_rinse_4.webp",
   "./img/nasal_rinse_5.webp",
   "./img/nasal_rinse_6.webp",
+  "./img/norovirus_what_to_do.webp",
   "./img/notice_ped_fever_reducer.webp",
   "./img/ohta_isan.webp",
   "./img/oint_choose.webp",
@@ -1185,6 +1192,13 @@ const urlsToCache = [
   "./cards/hemorrhoids_medicines.html",
   "./cards/hemorrhoids_ointment_how_to.html",
   "./cards/hemorrhoids_suppository_how_to.html",
+  "./cards/gastroenteritis_what_to_eat.html",
+  "./cards/gastroenteritis_vomiting_cant_drink.html",
+  "./cards/gastroenteritis_how_long.html",
+  "./cards/gastroenteritis_medicines.html",
+  "./cards/gastroenteritis_contagious.html",
+  "./cards/norovirus_what_to_do.html",
+  "./cards/gastroenteritis_see_doctor.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",

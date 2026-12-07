@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：423
-- 失敗頁數：28
+- 成功加入文字頁數：424
+- 失敗頁數：34
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -456,3 +456,10 @@
 | hemorrhoids | 痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪 | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | hemorrhoids | 痔瘡藥膏怎麼擦？外痔、內痔不一樣 | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_ointment_how_to.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | hemorrhoids | 痔瘡塞劑怎麼塞？塞約 1～2 指節深 | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_suppository_how_to.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gastroenteritis | 腸胃炎吃什麼？可以吃香蕉、喝豆漿嗎？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_what_to_eat.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gastroenteritis | 腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_vomiting_cant_drink.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gastroenteritis | 腸胃炎（腸胃型感冒）多久會好？會發燒嗎？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_how_long.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gastroenteritis | 腸胃炎要吃什麼藥？藥局可以買嗎？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gastroenteritis | 腸胃炎會傳染嗎？要請假幾天？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_contagious.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gastroenteritis | 得了諾羅病毒怎麼辦？傳染多久、漂白水怎麼消毒？ | https://liaoweihung.github.io/pteduimg/cards/norovirus_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gastroenteritis | 腸胃炎要看醫生嗎？什麼時候要掛急診？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_see_doctor.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
