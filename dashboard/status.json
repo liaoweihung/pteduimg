@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T01:33:33+08:00",
-  "baseline": "308717f6afc98adcb4e65c0f235fd6050639dcb1",
-  "scope": "網站來源快照；版本 308717f6",
+  "generatedAt": "2026-12-08T01:47:24+08:00",
+  "baseline": "24b2e0a064dcf6184dfabbc1608cf9fbc1cbf7e5",
+  "scope": "網站來源快照；版本 24b2e0a0",
   "counts": {
-    "cards": 566,
-    "series": 117,
-    "allSeries": 121,
+    "cards": 572,
+    "series": 118,
+    "allSeries": 122,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -1261,6 +1261,18 @@
         "infectious_diseases"
       ],
       "departments": []
+    },
+    {
+      "id": "cough_drugs",
+      "title": "咳嗽藥品介紹（成人）",
+      "count": 6,
+      "hidden": false,
+      "areas": [],
+      "departments": [
+        "pharmacy_general",
+        "ent",
+        "chest_medicine_smoking_cessation"
+      ]
     }
   ],
   "issues": [
@@ -1646,6 +1658,16 @@
       ]
     },
     {
+      "title": "愛克痰（小鳥粉）：化痰藥，讓濃痰變稀、比較好咳出來",
+      "path": "cards/actein_acetylcysteine.html",
+      "series": "cough_drugs",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "把衛教助手新增到手機桌面",
       "path": "cards/add_to_desktop_android.html",
       "series": "add_to_desktop",
@@ -1927,6 +1949,16 @@
       ]
     },
     {
+      "title": "甘草止咳水會上癮嗎？照醫師開的量短期喝，不要自己加量或長期喝",
+      "path": "cards/brown_mixture.html",
+      "series": "cough_drugs",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "碰撞瘀青，先這樣照顧",
       "path": "cards/bruise_be_gone.html",
       "series": "bruise_care",
@@ -2052,6 +2084,15 @@
       "series": "artificial_tears",
       "issues": [
         "footer_status"
+      ]
+    },
+    {
+      "title": "川貝枇杷膏：有藥證的是中藥成藥，看包裝上的「衛署成製」字號",
+      "path": "cards/chuanbei_pipa_gao.html",
+      "series": "cough_drugs",
+      "issues": [
+        "text_status",
+        "date_status"
       ]
     },
     {
@@ -3044,6 +3085,16 @@
       ]
     },
     {
+      "title": "鼻福錠：不是止咳藥，是改善鼻水鼻塞——鼻涕倒流引起的咳嗽會跟著改善",
+      "path": "cards/peace_tablets_adult.html",
+      "series": "cough_drugs",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "安莫西林／萬博黴素兒童藥水怎麼泡？要冰幾天？Amoxicillin 用法與起疹警訊",
       "path": "cards/ped_abx_01.html",
       "series": "ped_abx",
@@ -3435,6 +3486,16 @@
       ]
     },
     {
+      "title": "龍角散：含在嘴裡、不用配水，舒緩咳嗽、痰卡喉嚨",
+      "path": "cards/ryukakusan_cough.html",
+      "series": "cough_drugs",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "疤痕產品怎麼用？",
       "path": "cards/scar_remove.html",
       "series": "scar_care",
@@ -3487,6 +3548,16 @@
       "path": "cards/slipped_fall_wound.html",
       "series": "fall_wound",
       "issues": [
+        "date_status"
+      ]
+    },
+    {
+      "title": "舒立效咳消配方：止乾咳的口含錠，有痰的咳嗽不適合",
+      "path": "cards/strepsils_dry_cough.html",
+      "series": "cough_drugs",
+      "issues": [
+        "text_status",
+        "reference_status",
         "date_status"
       ]
     },
@@ -3880,29 +3951,29 @@
     "text_status": {
       "machine_pass": 424,
       "missing": 108,
-      "partial": 34
+      "partial": 40
     },
     "reference_status": {
       "missing": 185,
-      "machine_pass": 377,
-      "partial": 4
+      "machine_pass": 378,
+      "partial": 9
     },
     "date_status": {
       "missing": 184,
       "machine_pass": 344,
-      "partial": 38
+      "partial": 44
     },
     "footer_status": {
-      "machine_pass": 384,
+      "machine_pass": 390,
       "missing": 182
     },
     "jsonld_status": {
-      "machine_pass": 566
+      "machine_pass": 572
     }
   },
   "sync": {
-    "pages": 570,
-    "fields": 976,
+    "pages": 576,
+    "fields": 982,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4456,6 +4527,12 @@
         ]
       },
       {
+        "page": "actein_acetylcysteine",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "add_to_desktop_android",
         "fields": [
           "source_sha256",
@@ -4995,6 +5072,12 @@
         ]
       },
       {
+        "page": "brown_mixture",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "bruise_be_gone",
         "fields": [
           "source_sha256",
@@ -5150,6 +5233,12 @@
       },
       {
         "page": "chomolyn_cromolyn_eye_drops",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "chuanbei_pipa_gao",
         "fields": [
           "rules_sha256"
         ]
@@ -6755,6 +6844,12 @@
         ]
       },
       {
+        "page": "peace_tablets_adult",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "ped_abx_01",
         "fields": [
           "rules_sha256"
@@ -7175,6 +7270,12 @@
         ]
       },
       {
+        "page": "ryukakusan_cough",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "scar_remove",
         "fields": [
           "source_sha256",
@@ -7431,6 +7532,12 @@
       },
       {
         "page": "stomach_meds_probiotic",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "strepsils_dry_cough",
         "fields": [
           "rules_sha256"
         ]
