@@ -1,4 +1,4 @@
-﻿relation_id,source_id,relation_type,target_id,status,origin,evidence,note
+relation_id,source_id,relation_type,target_id,status,origin,evidence,note
 REL-ae1223f674df8887,series:hand_eczema,has_card,page:hand_eczema_symptoms,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
 REL-af1ca5ca8245f13d,series:hand_eczema,has_card,page:hand_eczema_moisturizers,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
 REL-54f328b4b9315b40,series:hand_eczema,has_card,page:hand_eczema_handwashing_gloves,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
@@ -642,3 +642,8 @@ REL-af2a410a89b7c871,series:japan_meds_myths,has_card,page:japan_cold_medicine_d
 REL-a360ee9444ba9740,series:japan_meds_myths,has_card,page:eve_vs_taiwan_ibuprofen,source_observed,series_membership,cards.json,CR-2026-150
 REL-44abc7b539e8eb57,series:japan_meds_myths,has_card,page:alinamin_taiwan_vs_japan,source_observed,series_membership,cards.json,CR-2026-150
 REL-59d680431e254642,series:japan_meds_myths,has_card,page:japan_meds_before_taking,source_observed,series_membership,cards.json,CR-2026-150
+REL-e0fb5e11f0e8f1fe,series:adult_bloating,has_card,page:bloating_what_to_do,source_observed,series_membership,cards.json,CR-2026-158
+REL-70cf14a45061a616,series:adult_bloating,has_card,page:bloating_medicines,source_observed,series_membership,cards.json,CR-2026-158
+REL-651315a21caac71a,series:adult_bloating,has_card,page:bloating_food,source_observed,series_membership,cards.json,CR-2026-158
+REL-0aff76c8afffa3e9,series:adult_bloating,has_card,page:bloating_from_medicines,source_observed,series_membership,cards.json,CR-2026-158
+REL-1f391c99eb9663d2,series:adult_bloating,has_card,page:ohta_isan,source_observed,series_membership,cards.json,CR-2026-158

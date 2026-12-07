@@ -3235,11 +3235,26 @@
     "imageUpdatedAt": "2026-12-02",
     "revisionCredit": "藥師提供內容並審定，AI 協助仿單核對、圖卡繪製與網頁文字撰寫",
     "references": [
-      {"title": "食藥署仿單：克暈錠（內衛藥製字第013550號）", "url": "https://mcp.fda.gov.tw/im_detail_1/%E5%85%A7%E8%A1%9B%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC013550%E8%99%9F"},
-      {"title": "食藥署仿單：「強生」美克利靜錠25毫克（內衛藥製字第012916號）", "url": "https://mcp.fda.gov.tw/im_detail_1/%E5%85%A7%E8%A1%9B%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC012916%E8%99%9F"},
-      {"title": "食藥署仿單：「黃氏」富旅安錠（衛署藥製字第038592號）", "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC038592%E8%99%9F"},
-      {"title": "臺大醫院健康電子報：常見用藥 Q&A（動暈症用藥）", "url": "https://epaper.ntuh.gov.tw/health/201605/pdf/%E5%B8%B8%E8%A6%8B%E7%94%A8%E8%97%A5.pdf"},
-      {"title": "臺大醫院健康電子報：暈車藥怎麼使用？（2020/04）", "url": "https://epaper.ntuh.gov.tw/health/202004/health_4.html"}
+      {
+        "title": "食藥署仿單：克暈錠（內衛藥製字第013550號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E5%85%A7%E8%A1%9B%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC013550%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：「強生」美克利靜錠25毫克（內衛藥製字第012916號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E5%85%A7%E8%A1%9B%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC012916%E8%99%9F"
+      },
+      {
+        "title": "食藥署仿單：「黃氏」富旅安錠（衛署藥製字第038592號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC038592%E8%99%9F"
+      },
+      {
+        "title": "臺大醫院健康電子報：常見用藥 Q&A（動暈症用藥）",
+        "url": "https://epaper.ntuh.gov.tw/health/201605/pdf/%E5%B8%B8%E8%A6%8B%E7%94%A8%E8%97%A5.pdf"
+      },
+      {
+        "title": "臺大醫院健康電子報：暈車藥怎麼使用？（2020/04）",
+        "url": "https://epaper.ntuh.gov.tw/health/202004/health_4.html"
+      }
     ],
     "matchConfidence": "high",
     "needsMedicalReview": true
@@ -3318,8 +3333,14 @@
     "imageUpdatedAt": "2026-12-02",
     "revisionCredit": "藥師提供內容並審定，AI 協助仿單核對、圖卡繪製與網頁文字撰寫",
     "references": [
-      {"title": "食藥署仿單：人生旅安糖漿（衛署藥製字第010587號）", "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC010587%E8%99%9F"},
-      {"title": "臺大醫院健康電子報：暈車藥怎麼使用？（2020/04）", "url": "https://epaper.ntuh.gov.tw/health/202004/health_4.html"}
+      {
+        "title": "食藥署仿單：人生旅安糖漿（衛署藥製字第010587號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC010587%E8%99%9F"
+      },
+      {
+        "title": "臺大醫院健康電子報：暈車藥怎麼使用？（2020/04）",
+        "url": "https://epaper.ntuh.gov.tw/health/202004/health_4.html"
+      }
     ],
     "matchConfidence": "high",
     "needsMedicalReview": true
@@ -3410,9 +3431,18 @@
     "sourceCheckedAt": "2026-12-02",
     "revisionCredit": "藥師提供內容並審定，AI 協助仿單核對、圖卡繪製與網頁文字撰寫",
     "references": [
-      {"title": "食藥署仿單：暈得寧防暈貼片劑1.5毫克（衛署藥製字第044712號）", "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC044712%E8%99%9F"},
-      {"title": "臺大醫院健康電子報：常見用藥 Q&A（動暈症用藥）", "url": "https://epaper.ntuh.gov.tw/health/201605/pdf/%E5%B8%B8%E8%A6%8B%E7%94%A8%E8%97%A5.pdf"},
-      {"title": "臺大醫院健康電子報：暈車藥怎麼使用？（2020/04）", "url": "https://epaper.ntuh.gov.tw/health/202004/health_4.html"}
+      {
+        "title": "食藥署仿單：暈得寧防暈貼片劑1.5毫克（衛署藥製字第044712號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC044712%E8%99%9F"
+      },
+      {
+        "title": "臺大醫院健康電子報：常見用藥 Q&A（動暈症用藥）",
+        "url": "https://epaper.ntuh.gov.tw/health/201605/pdf/%E5%B8%B8%E8%A6%8B%E7%94%A8%E8%97%A5.pdf"
+      },
+      {
+        "title": "臺大醫院健康電子報：暈車藥怎麼使用？（2020/04）",
+        "url": "https://epaper.ntuh.gov.tw/health/202004/health_4.html"
+      }
     ],
     "matchConfidence": "high",
     "needsMedicalReview": true
@@ -11291,6 +11321,14 @@
       {
         "title": "誰需要胃幽門螺旋桿菌檢查",
         "url": "../cards/Exame_Hpylore.html"
+      },
+      {
+        "title": "脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪",
+        "url": "../cards/bloating_medicines.html"
+      },
+      {
+        "title": "常脹氣，可以每天吃太田胃散嗎？空腹能吃嗎、誰要先問醫師",
+        "url": "../cards/ohta_isan.html"
       }
     ]
   },
@@ -11565,6 +11603,14 @@
       {
         "title": "胃藥服用時間總整理：五類胃藥怎麼吃？",
         "url": "../cards/stomach_medicine_timing_summary.html"
+      },
+      {
+        "title": "脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪",
+        "url": "../cards/bloating_medicines.html"
+      },
+      {
+        "title": "常脹氣，可以每天吃太田胃散嗎？空腹能吃嗎、誰要先問醫師",
+        "url": "../cards/ohta_isan.html"
       }
     ]
   },
@@ -12566,6 +12612,10 @@
       {
         "title": "乳果糖藥水怎麼吃？杜化液、樂多差異",
         "url": "../cards/lactulose_constipation.html"
+      },
+      {
+        "title": "吃藥後開始脹氣，要停藥嗎？先問藥師",
+        "url": "../cards/bloating_from_medicines.html"
       }
     ]
   },
@@ -13352,6 +13402,10 @@
       {
         "title": "常見止瀉藥怎麼選？正露丸、暮帝納斯、高克痢、Loperamide 用法與注意事項",
         "url": "../cards/diarrhea_drugs_1.html"
+      },
+      {
+        "title": "為什麼容易脹氣？怎麼辦？什麼時候要看醫生",
+        "url": "../cards/bloating_what_to_do.html"
       }
     ]
   },
@@ -14108,6 +14162,10 @@
       {
         "title": "兒童劑型：痢克停液（Loperamide 0.2 mg/mL）仿單劑量與禁忌",
         "url": "../cards/lecotin_solution.html"
+      },
+      {
+        "title": "吃藥後開始脹氣，要停藥嗎？先問藥師",
+        "url": "../cards/bloating_from_medicines.html"
       }
     ]
   },
@@ -24772,6 +24830,10 @@
       {
         "title": "小兒抗生素水劑一般泡製方式",
         "url": "../cards/Ped_abx_susp_1.html"
+      },
+      {
+        "title": "脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪",
+        "url": "../cards/bloating_medicines.html"
       }
     ]
   },
@@ -27252,6 +27314,10 @@
       {
         "title": "PPI怎麼吃？耐適恩、泰克胃通服用時間說明",
         "url": "../cards/stomach_medicine_ppi.html"
+      },
+      {
+        "title": "脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪",
+        "url": "../cards/bloating_medicines.html"
       }
     ]
   },
@@ -27626,6 +27692,10 @@
       {
         "title": "日本藥品怎麼分級？第一、二、三類差在哪？",
         "url": "../cards/japan_otc_drug_classification.html"
+      },
+      {
+        "title": "常脹氣，可以每天吃太田胃散嗎？空腹能吃嗎、誰要先問醫師",
+        "url": "../cards/ohta_isan.html"
       }
     ]
   },
@@ -27954,6 +28024,616 @@
       {
         "title": "兒科用藥總整理",
         "url": "../topics/pediatric-medicine.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_bloating",
+    "image": "img/bloating_what_to_do.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/bloating_what_to_do.html",
+    "title": "為什麼容易脹氣？怎麼辦？什麼時候要看醫生",
+    "seoTitle": "脹氣怎麼辦？為什麼一直脹氣、檢查正常還是脹、什麼時候要看醫生｜藥局衛教助手",
+    "metaDescription": "脹氣常是吃太快吞進空氣，或便祕讓肚子脹。先放慢吃飯、少喝汽水。檢查正常還是常脹，可能是腸胃對氣體較敏感，記下吃了什麼、何時脹，帶去回診。50 歲後才開始常脹、血便或無故變瘦要儘快就醫；胸痛、喘、突然劇痛或柏油樣黑便立刻急診。",
+    "summary": "脹氣最常見的原因是吃太快、吞進太多空氣，或便祕讓氣排不出去。先放慢吃飯速度、少喝汽水。大部分脹氣不危險，但有血便、黑便、無故變瘦，或 50 歲後才開始常脹，要儘快就醫。",
+    "sections": [
+      {
+        "heading": "為什麼會一直脹氣？",
+        "blocks": [
+          {
+            "items": [
+              "吞進太多空氣：吃太快、邊吃邊說話、用吸管、嚼口香糖、喝汽水。",
+              "腸道發酵產氣：豆類、牛奶（乳糖不耐的人）、部分蔬果、代糖。",
+              "便祕：大便排不出去，氣也跟著卡住。",
+              "壓力大、腸胃比較敏感，例如腸躁症。",
+              "某些藥物，請看「吃藥後開始脹氣，要停藥嗎？」。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "脹氣自己可以先怎麼做？",
+        "text": "細嚼慢嚥、吃八分飽；飯後散步，不要馬上躺；少喝汽水、少用吸管；保持排便順暢。記錄 1～2 週吃了什麼、什麼時候脹，比較容易找出原因。"
+      },
+      {
+        "heading": "檢查都正常，為什麼還是常脹氣？",
+        "text": "有些人的腸胃對氣體比較敏感，同樣的氣量就覺得很脹，這不是「沒事」。把飲食紀錄帶去回診，和醫師討論飲食調整和藥物。"
+      },
+      {
+        "heading": "脹氣什麼時候要看醫生？",
+        "text": "儘快就醫（腸胃科）：",
+        "blocks": [
+          {
+            "items": [
+              "血便",
+              "體重沒原因變輕",
+              "50 歲以後才開始常常脹氣",
+              "一直吐、吞東西卡卡、發燒，或肚子越來越脹"
+            ]
+          },
+          "立刻急診：胸痛、喘不過氣、肚子突然劇痛，或解柏油樣黑便。"
+        ]
+      },
+      {
+        "heading": "大家最常問",
+        "text": "在台灣ｅ院的腹脹相關提問裡，一半以上的人已經做過胃鏡、超音波等檢查，三成多是長期反覆脹氣。最常見的處境是「檢查都正常，還是一直脹」。"
+      }
+    ],
+    "altText": "為什麼容易脹氣怎麼辦衛教圖卡：吃太快吞進空氣、便祕也會脹，先放慢吃飯少喝汽水；檢查正常還是常脹，記錄飲食帶去回診；50 歲後才開始常脹、血便或無故變瘦儘快就醫；胸痛、喘不過氣、肚子突然劇痛或柏油樣黑便立刻急診",
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "NHS：Bloating",
+        "url": "https://www.nhs.uk/symptoms/bloating/"
+      },
+      {
+        "title": "NHS：Stomach ache",
+        "url": "https://www.nhs.uk/symptoms/stomach-ache/"
+      },
+      {
+        "title": "NIDDK：Eating, Diet, & Nutrition for Gas",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/eating-diet-nutrition"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "faq": [
+      {
+        "question": "脹氣看什麼科？",
+        "answer": "腸胃科（胃腸肝膽科）或家醫科。"
+      },
+      {
+        "question": "脹氣會自己好嗎？",
+        "answer": "吃太快、吃到產氣食物造成的脹氣，通常排氣或排便後就會改善；反覆好幾週，或有上面的警訊，要就醫。"
+      },
+      {
+        "question": "脹氣按摩、穴道有用嗎？",
+        "answer": "順時鐘輕揉肚子、散步可以幫助排氣；肚子劇痛時不要硬按，先就醫。"
+      },
+      {
+        "question": "脹氣會想吐、頭暈嗎？",
+        "answer": "脹得很厲害時，可能伴隨想吐、沒食慾。一直吐、吐不停，或頭暈到站不穩，要就醫。"
+      },
+      {
+        "question": "肚子脹到像懷孕，正常嗎？",
+        "answer": "吃完飯後肚子鼓起來、晚上比早上脹，常見於吃太快或腸胃敏感，排氣、睡一覺後通常會消。肚子一直越來越大、不會消，或合併體重變輕，要就醫檢查。"
+      },
+      {
+        "question": "一直打嗝、一直放屁，是脹氣嗎？",
+        "answer": "打嗝多半是吞進的空氣從上面排出，放屁多半是腸道發酵的氣體從下面排出，都是身體在排氣。次數多但沒有其他不舒服，先從吃飯速度和飲食調整。"
+      },
+      {
+        "question": "脹氣會胸悶嗎？",
+        "answer": "胃脹可能頂到胸口，覺得悶。但胸痛、胸悶合併冒冷汗、喘、左手或下巴痠，可能是心臟問題，不要當成脹氣，立刻急診。"
+      },
+      {
+        "question": "壓力大會脹氣嗎？",
+        "answer": "會。壓力、焦慮會影響腸胃蠕動和感覺，腸躁症的人特別明顯。放鬆、規律作息、運動都有幫助。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪",
+        "url": "../cards/bloating_medicines.html"
+      },
+      {
+        "title": "脹氣時，下一餐吃什麼？哪些食物容易脹氣",
+        "url": "../cards/bloating_food.html"
+      },
+      {
+        "title": "吃藥後開始脹氣，要停藥嗎？先問藥師",
+        "url": "../cards/bloating_from_medicines.html"
+      },
+      {
+        "title": "拉肚子何時要看醫生？成人腹瀉警訊",
+        "url": "../cards/diarrhea_care_2.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_bloating",
+    "image": "img/bloating_medicines.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/bloating_medicines.html",
+    "title": "脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪",
+    "seoTitle": "脹氣吃什麼藥？加斯克兒錠飯前飯後吃、胃藥、益生菌、消化酵素有用嗎｜藥局衛教助手",
+    "metaDescription": "加斯克兒錠幫助排氣，仿單列為一天 3～4 次或需要時服用，未指定飯前或飯後；連用數日沒改善要停藥就醫。太田胃散含制酸劑，可緩解胃酸引起的灼熱感。單純脹氣通常不必特地補充益生菌或消化酵素。消脹氣藥、制酸劑要和甲狀腺素錯開至少 4 小時。",
+    "summary": "藥局買得到的消脹氣藥（例如加斯克兒錠）可以幫助排氣，需要時吃，沒有限定飯前或飯後。胃酸多、火燒心才適合制酸劑。單純脹氣通常不必特地補充益生菌或消化酵素。",
+    "sections": [
+      {
+        "heading": "消脹氣藥怎麼吃？飯前還是飯後？",
+        "text": "加斯克兒錠 40 毫克（衛署藥製字第029828號，指示藥）的主成分是 Dimethylpolysiloxane，作用是讓腸胃裡的小氣泡合成大氣泡，比較容易打嗝或排氣，幾乎不被身體吸收。仿單寫一天 3～4 次或需要時服用，成人每次 2 錠，沒有指定飯前或飯後。連用數日沒改善，停藥就醫。"
+      },
+      {
+        "heading": "脹氣可以吃胃藥嗎？",
+        "text": "要看是哪一種不舒服。胃酸多、火燒心、胃悶，適合制酸劑；單純肚子脹、一直放屁，制酸劑幫助不大。含碳酸鹽的胃藥會在胃裡產生氣體，可能讓人更想打嗝。太田胃散是含制酸劑、生藥和消化酵素的綜合胃腸藥，請看「常脹氣，可以每天吃太田胃散嗎？」。"
+      },
+      {
+        "heading": "益生菌、消化酵素對脹氣有用嗎？",
+        "text": "單純脹氣，通常不必特地補充。益生菌對部分便祕、腸躁症的人可能有幫助，但因人而異；試 2～4 週沒感覺，就不用一直吃。消化酵素主要用在胰臟功能不足等情況，一般脹氣效果的證據不多。"
+      },
+      {
+        "heading": "吃甲狀腺素的人要注意什麼？",
+        "text": "Simethicone 類消脹氣藥、含鋁或鎂的制酸劑、碳酸鈣，可能降低甲狀腺素的吸收，要和甲狀腺素錯開至少 4 小時。不確定手上的藥含什麼成分，請藥師核對。"
+      },
+      {
+        "heading": "大家最常問",
+        "text": "台灣ｅ院的腹脹提問中，約三成提到藥物，最多的是胃藥，其次是消脹氣藥和益生菌；問消化酵素的很少。"
+      }
+    ],
+    "altText": "脹氣吃什麼藥飯前還是飯後吃衛教圖卡：加斯克兒錠幫助排氣一天 3～4 次或需要時服用未指定飯前飯後，連用數日沒改善停藥就醫；太田胃散含制酸劑緩解胃酸灼熱感；單純脹氣不必特地補充益生菌或消化酵素；消脹氣藥和制酸劑與甲狀腺素錯開至少 4 小時",
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "食藥署仿單：加斯克兒錠 40 毫克",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/衛署藥製字第029828號"
+      },
+      {
+        "title": "太田胃散台灣版說明書",
+        "url": "https://ohta-isan.co.jp/shared/images/pdf/ohtaisanb_taiwan_cn"
+      },
+      {
+        "title": "Cleveland Clinic：Levothyroxine",
+        "url": "https://my.clevelandclinic.org/health/drugs/19340-levothyroxine-capsules"
+      },
+      {
+        "title": "美國胃腸病學會（AGA）腹脹臨床實務更新",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37452811/"
+      },
+      {
+        "title": "Johns Hopkins：Digestive Enzymes",
+        "url": "https://www.hopkinsmedicine.org/health/wellness-and-prevention/digestive-enzymes-and-digestive-enzyme-supplements"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "faq": [
+      {
+        "question": "消脹氣藥可以每天吃嗎？",
+        "answer": "需要時吃即可。連用數日沒改善，或有血便、黑便、體重變輕等警訊，要就醫找原因。"
+      },
+      {
+        "question": "日本的脹氣藥比較有效嗎？",
+        "answer": "看成分，不看產地。請看「日本藥比較有效嗎？」系列。"
+      },
+      {
+        "question": "消脹氣藥有副作用嗎？",
+        "answer": "加斯克兒錠這類成分幾乎不被身體吸收，副作用很少。吃了還是一樣脹，代表可能不是單純的氣體問題，要找原因。"
+      },
+      {
+        "question": "消脹氣藥和胃藥可以一起吃嗎？",
+        "answer": "可以，常見的處方就是一起開。但如果你同時在吃其他長期用藥（例如甲狀腺素、部分抗生素），制酸劑要和它們錯開時間，請藥師幫忙排。"
+      },
+      {
+        "question": "吃了消脹氣藥還是很脹，怎麼辦？",
+        "answer": "先檢查有沒有便祕、吃太快、吃到容易產氣的食物。連用數日沒改善，或有血便、黑便、體重變輕，停藥就醫。"
+      },
+      {
+        "question": "醫生開的消脹氣藥和藥局買的一樣嗎？",
+        "answer": "成分可能相同（Simethicone、Dimethicone 等），差在劑量和劑型。醫生開的藥照醫囑吃，不要自己再加買同成分的藥。"
+      },
+      {
+        "question": "消化不良吃什麼藥？",
+        "answer": "要看是哪一種不舒服：胃酸、火燒心用制酸劑或抑制胃酸的藥；脹、早飽可能需要醫師開促進腸胃蠕動的藥。症狀超過幾週，先看醫生找原因。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "為什麼容易脹氣？怎麼辦？什麼時候要看醫生",
+        "url": "../cards/bloating_what_to_do.html"
+      },
+      {
+        "title": "常脹氣，可以每天吃太田胃散嗎？空腹能吃嗎、誰要先問醫師",
+        "url": "../cards/ohta_isan.html"
+      },
+      {
+        "title": "制酸劑怎麼吃？氧化鎂、息痛佳音服用時間與注意事項",
+        "url": "../cards/stomach_medicine_antacid.html"
+      },
+      {
+        "title": "胃藥怎麼吃？飯前、飯後、睡前一次看懂",
+        "url": "../cards/stomach_medicine_guide.html"
+      },
+      {
+        "title": "吃胃藥可以吃益生菌嗎？",
+        "url": "../cards/stomach_meds_probiotic.html"
+      },
+      {
+        "title": "表飛鳴－樂散 Biofermin-R 怎麼吃？飯後用法、療程與併用提醒",
+        "url": "../cards/biofermin_r_02.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_bloating",
+    "image": "img/bloating_food.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/bloating_food.html",
+    "title": "脹氣時，下一餐吃什麼？哪些食物容易脹氣",
+    "seoTitle": "脹氣吃什麼？脹氣可以吃什麼、豆漿會脹氣嗎、香蕉哪種熟度比較不脹｜藥局衛教助手",
+    "metaDescription": "脹氣時下一餐可選白飯或粥，配蛋或板豆腐。喝豆漿常脹，先減量並記下喝多少、多久後會脹。熟軟有黑點的香蕉比較容易脹，試試剛轉黃、偏硬的香蕉。豆類、洋蔥、花椰菜、地瓜、汽水、代糖比較容易產氣，每個人不一樣，記錄 1～2 週找出自己的地雷。",
+    "summary": "脹氣時，下一餐可以選白飯或粥，配蛋或板豆腐。豆漿、熟透的香蕉比較容易讓人脹，可以先減量或換成偏硬的香蕉。每個人容易脹的食物不一樣，記錄 1～2 週最準。",
+    "sections": [
+      {
+        "heading": "脹氣可以吃什麼？",
+        "text": "比較不容易脹氣的選擇：白飯、粥、白吐司；蛋、魚、雞肉、板豆腐；紅蘿蔔、菠菜、小黃瓜、番茄；剛轉黃、偏硬的香蕉、奇異果、柳丁。"
+      },
+      {
+        "heading": "哪些食物比較容易脹氣？",
+        "text": "豆類（黃豆、豆漿、紅豆、綠豆）、洋蔥、大蒜、花椰菜、高麗菜、地瓜、玉米、牛奶（乳糖不耐的人）、蘋果、梨子、西瓜、汽水、啤酒、無糖口香糖和代糖（山梨醇、木糖醇）。不用全部不吃，找出讓自己脹的那幾樣就好。"
+      },
+      {
+        "heading": "豆漿會脹氣嗎？板豆腐呢？",
+        "text": "豆漿含有容易在腸道發酵的寡醣，喝多了比較容易脹。板豆腐在製作時大部分寡醣會隨水分流失，比較不容易脹。喝豆漿常脹，先減量，記下喝多少、多久後會脹。"
+      },
+      {
+        "heading": "香蕉會脹氣嗎？",
+        "text": "看熟度。澳洲 Monash 大學檢測發現，熟到有黑點、變軟的香蕉，容易發酵的成分（果聚醣）比較多；剛轉黃、偏硬的香蕉比較少。"
+      },
+      {
+        "heading": "怎麼吃比較不會脹？",
+        "text": "細嚼慢嚥、吃八分飽；吃飯時少說話、少用吸管；飯後散步 10～15 分鐘，不要馬上躺。"
+      },
+      {
+        "heading": "大家最常問",
+        "text": "台灣ｅ院的腹脹提問中，約三成提到飲食，四分之一提到「飯後」或「吃飽就脹」。"
+      }
+    ],
+    "altText": "脹氣時下一餐吃什麼衛教圖卡：可選白飯或粥配蛋或板豆腐；喝豆漿常脹先減量並記下喝多少多久後會脹；熟軟香蕉吃了會脹，試試剛轉黃偏硬的香蕉",
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "Monash University：High and low FODMAP foods",
+        "url": "https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods/"
+      },
+      {
+        "title": "Monash University：Bananas re-tested",
+        "url": "https://www.monashfodmap.com/blog/update-bananas-re-tested/"
+      },
+      {
+        "title": "NIDDK：Eating, Diet, & Nutrition for Gas",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/eating-diet-nutrition"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "faq": [
+      {
+        "question": "脹氣可以喝咖啡嗎？",
+        "answer": "咖啡本身不太產氣，但可能刺激胃酸、讓胃不舒服；喝了會脹或胃悶的人就少喝。"
+      },
+      {
+        "question": "脹氣可以吃地瓜嗎？",
+        "answer": "地瓜比較容易產氣，脹氣時先少吃。"
+      },
+      {
+        "question": "脹氣可以喝牛奶嗎？",
+        "answer": "乳糖不耐的人喝牛奶容易脹氣、拉肚子。可以改喝無乳糖牛奶，或吃優格、起司這類乳糖較少的乳製品。"
+      },
+      {
+        "question": "脹氣早餐吃什麼？",
+        "answer": "可以選白吐司夾蛋、清粥配蛋或板豆腐、無乳糖鮮奶。少選含糖飲料、豆漿、地瓜。"
+      },
+      {
+        "question": "脹氣可以吃粥嗎？",
+        "answer": "可以。白粥好消化，但不要一次喝太多湯湯水水，吃太撐也會脹。"
+      },
+      {
+        "question": "脹氣水果吃什麼？",
+        "answer": "可以選剛轉黃的香蕉、奇異果、柳丁、葡萄、鳳梨；蘋果、梨子、西瓜比較容易產氣，脹氣時先少吃。"
+      },
+      {
+        "question": "便利商店怎麼選？",
+        "answer": "白飯糰、茶葉蛋、白吐司、無糖茶。少選汽水、含代糖的口香糖或零食。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "為什麼容易脹氣？怎麼辦？什麼時候要看醫生",
+        "url": "../cards/bloating_what_to_do.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_bloating",
+    "image": "img/bloating_from_medicines.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/bloating_from_medicines.html",
+    "title": "吃藥後開始脹氣，要停藥嗎？先問藥師",
+    "seoTitle": "吃藥後脹氣是副作用嗎？要停藥嗎？乳果糖、Loperamide、降血糖藥會脹氣｜藥局衛教助手",
+    "metaDescription": "吃藥後開始脹氣，長期處方藥先別自行停，帶藥袋問藥師，說明從哪天開始脹。有些藥會讓人脹氣，例如治便祕的乳果糖。吃止瀉藥 Loperamide 後肚子明顯脹大，請停藥就醫。肚子劇痛，或愈脹愈大又排不出氣，立刻就醫。",
+    "summary": "有些藥會讓人脹氣。長期吃的處方藥不要自己停，帶藥袋問藥師，說明從哪天開始脹。但吃止瀉藥 Loperamide 後肚子明顯脹大，要停藥就醫。",
+    "sections": [
+      {
+        "heading": "哪些藥會讓人脹氣？",
+        "text": "常見的例子：",
+        "blocks": [
+          {
+            "items": [
+              "治便祕的乳果糖、纖維類軟便劑（洋車前子）",
+              "降血糖藥：Metformin、Acarbose",
+              "鐵劑",
+              "抗生素、幽門桿菌除菌藥",
+              "止瀉藥 Loperamide",
+              "嗎啡類止痛藥（容易便祕）",
+              "含碳酸鹽的胃藥"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "吃藥後脹氣，要停藥嗎？",
+        "text": "長期處方藥先別自行停。帶藥袋問藥師或開藥的醫師，說明從哪天開始脹。很多藥剛開始吃會脹，幾天到幾週會慢慢適應；也可能調整吃法、劑量，或換藥。"
+      },
+      {
+        "heading": "什麼情況要馬上停藥就醫？",
+        "blocks": [
+          {
+            "items": [
+              "吃止瀉藥 Loperamide 後，肚子明顯脹大",
+              "肚子劇痛，或愈脹愈大又排不出氣",
+              "一直吐、血便或黑便"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "大家最常問",
+        "text": "長庚用藥諮詢裡跟脹氣有關的提問，最多的就是「吃了某個藥之後開始脹，是副作用嗎？要不要繼續吃？」。"
+      }
+    ],
+    "altText": "吃藥後開始脹氣要停藥嗎衛教圖卡：長期處方藥先別自行停，帶藥袋問藥師說明從哪天開始脹；有些藥會讓人脹氣例如治便祕的乳果糖；吃止瀉藥 Loperamide 後肚子明顯脹大請停藥就醫；肚子劇痛或愈脹愈大又排不出氣立刻就醫",
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "NHS：Lactulose",
+        "url": "https://www.nhs.uk/medicines/lactulose/"
+      },
+      {
+        "title": "DailyMed：Loperamide capsules",
+        "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e9dfe71-28a9-4b54-a0e1-7c0d82fec0d7"
+      },
+      {
+        "title": "NHS：Stomach ache",
+        "url": "https://www.nhs.uk/symptoms/stomach-ache/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "faq": [
+      {
+        "question": "乳果糖吃了很脹，要停嗎？",
+        "answer": "乳果糖剛開始吃常會脹氣、放屁，通常會慢慢改善。脹到受不了，先問藥師能不能調整劑量。"
+      },
+      {
+        "question": "看中醫吃了藥也會脹，怎麼辦？",
+        "answer": "一樣先別自行停，帶藥問開藥的中醫師或中藥師。"
+      },
+      {
+        "question": "吃降血糖藥 Metformin 一直脹氣怎麼辦？",
+        "answer": "Metformin 剛開始吃常有脹氣、拉肚子，通常隨餐吃、從小劑量慢慢加，幾週內會改善。一直不舒服，回診問醫師能不能調整劑量或換長效劑型，不要自己停。"
+      },
+      {
+        "question": "吃幽門桿菌除菌藥很脹，正常嗎？",
+        "answer": "除菌藥含多種抗生素，脹氣、拉肚子、嘴巴苦是常見副作用。除菌要吃完整個療程才有效，不要自己停；受不了先問開藥的醫師或藥師。"
+      },
+      {
+        "question": "吃鐵劑會脹氣嗎？",
+        "answer": "鐵劑可能便祕、胃不舒服，便祕時也會覺得脹。大便會變黑，屬正常，但如果是柏油狀、黏稠發亮，要就醫。"
+      },
+      {
+        "question": "吃藥後脹氣是不是過敏？",
+        "answer": "單純脹氣通常不是過敏。如果合併起疹子、嘴唇眼皮腫、喘，才可能是過敏，要立刻就醫。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "為什麼容易脹氣？怎麼辦？什麼時候要看醫生",
+        "url": "../cards/bloating_what_to_do.html"
+      },
+      {
+        "title": "滲透性瀉劑怎麼用？乳果糖、PEG（腹樂疏）的起效時間與清腸劑差別",
+        "url": "../cards/laxative_osmotic.html"
+      },
+      {
+        "title": "Loperamide：減少跑廁所，但要用對情況",
+        "url": "../cards/diarrhea_drugs_5.html"
+      }
+    ]
+  },
+  {
+    "cardId": "adult_bloating",
+    "image": "img/ohta_isan.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/ohta_isan.html",
+    "title": "常脹氣，可以每天吃太田胃散嗎？空腹能吃嗎、誰要先問醫師",
+    "seoTitle": "太田胃散可以每天吃嗎？空腹能吃嗎、副作用、禁忌｜藥局衛教助手",
+    "metaDescription": "太田胃散不建議長期天天吃，連用數日沒改善就停藥就醫。台灣版說明書列的服用時間是飯後或兩餐之間，沒有列早餐前空腹。有高血壓、心臟病、腎臟病（含洗腎）或需要限鹽的人，先問醫師。太田胃散是日本進口的綜合胃腸藥，含制酸劑、生藥和消化酵素。",
+    "summary": "太田胃散不建議長期天天吃，連用數日沒改善就停藥就醫。台灣版說明書寫飯後或兩餐之間吃，沒有寫早餐前空腹。它含碳酸氫鈉，高血壓、心臟病、腎臟病或需要限鹽的人先問醫師。",
+    "sections": [
+      {
+        "heading": "太田胃散是什麼？",
+        "text": "日本進口的綜合胃腸藥（衛署藥輸字第019627號，指示藥），由日本太田胃散公司製造。成分包括：",
+        "blocks": [
+          {
+            "items": [
+              "制酸劑：碳酸氫鈉、沉降碳酸鈣、碳酸鎂、合成矽酸鋁，用來中和胃酸",
+              "健胃生藥：桂皮、茴香、肉豆蔻、丁香、陳皮、龍膽、苦木",
+              "消化酵素（Biodiastase）"
+            ]
+          },
+          "適應症包括胃酸過多、胃部灼熱感、胃腹部膨脹感、消化不良。"
+        ]
+      },
+      {
+        "heading": "太田胃散可以每天吃嗎？",
+        "text": "不建議長期天天吃。連用數日沒改善就停藥就醫；常常胃不舒服、要靠胃藥，應該找出原因。"
+      },
+      {
+        "heading": "太田胃散空腹能吃嗎？什麼時候吃？",
+        "text": "台灣版說明書列的是飯後或兩餐之間（飯後 2～3 小時），沒有列早餐前。",
+        "table": {
+          "headers": [
+            "出處",
+            "包裝",
+            "成人（15 歲以上）每次",
+            "一天幾次",
+            "什麼時候吃"
+          ],
+          "rows": [
+            [
+              "食藥署仿單平台（109-01-22 仿單、109-12-18 說明書，兩份相同）",
+              "盒裝分包（每包 1.3 g）、罐裝",
+              "1 包（1.3 g）",
+              "3 次",
+              "飯後或兩餐之間"
+            ],
+            [
+              "原廠台灣版分包說明書（原廠官網 PDF）",
+              "分包",
+              "1 包（1.3 g）",
+              "3 次",
+              "飯後或兩餐之間"
+            ],
+            [
+              "原廠台灣出口產品頁",
+              "罐裝（75／140／210 g）",
+              "1 匙（1.3 g）",
+              "3 次",
+              "飯後或兩餐之間"
+            ],
+            [
+              "原廠台灣出口產品頁",
+              "分包（16 包）",
+              "1 包",
+              "3～4 次",
+              "必要時服用，沒有寫飯前或飯後"
+            ]
+          ]
+        },
+        "blocks": [
+          "食藥署核定的仿單和原廠資料，用法寫得不太一樣：只有原廠出口產品頁的分包寫「一天 3～4 次、必要時」，和食藥署核定的仿單不同。以食藥署仿單為準：成人每次 1 包（1.3 g），一天 3 次，飯後或兩餐之間；8～14 歲每次半包（0.65 g）；8 歲以下不要吃。"
+        ]
+      },
+      {
+        "heading": "哪些人吃太田胃散要先問醫師？",
+        "blocks": [
+          {
+            "items": [
+              "高血壓、心臟病、腎臟病（含洗腎）、水腫，或需要限鹽的人（含碳酸氫鈉）",
+              "孕婦、哺乳中",
+              "正在吃其他藥的人：制酸劑可能影響甲狀腺素、部分抗生素等藥物的吸收，請藥師幫忙錯開時間",
+              "平常會喝大量牛奶的人，不要長期和大量牛奶一起吃"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "太田胃散有什麼副作用？",
+        "text": "可能打嗝、脹氣（碳酸鹽會產生氣體），也可能便祕或拉肚子。"
+      },
+      {
+        "heading": "大家最常問",
+        "text": "「太田胃散」在 Google 的搜尋量約是一般藥品名（以息咳寧為比較基準）的 3 倍，自動完成最常出現：可以每天吃嗎、可以空腹吃嗎、副作用、禁忌、怎麼吃。"
+      }
+    ],
+    "altText": "常脹氣可以每天吃太田胃散嗎衛教圖卡：不建議長期天天吃，連用數日沒改善就停藥就醫；早餐前空腹能吃嗎，台灣版說明書列的是飯後或兩餐之間沒有列早餐前；有高血壓、心臟病、腎臟病含洗腎或需限鹽先問醫師",
+    "updatedAt": "2026-12-07",
+    "sourceCheckedAt": "2026-12-07",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "食藥署仿單平台：太田胃散（仿單 109-01-22、說明書 109-12-18）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/衛署藥輸字第019627號"
+      },
+      {
+        "title": "太田胃散台灣版說明書",
+        "url": "https://ohta-isan.co.jp/shared/images/pdf/ohtaisanb_taiwan_cn"
+      },
+      {
+        "title": "太田胃散台灣出口產品頁",
+        "url": "https://global.ohta-isan.co.jp/tw/overseas/"
+      },
+      {
+        "title": "日本 PMDA：太田胃散",
+        "url": "https://www.pmda.go.jp/PmdaSearch/otcDetail/180061_J0601002825_05_01"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "faq": [
+      {
+        "question": "太田胃散可以消脹氣嗎？",
+        "answer": "適應症包括胃腹部膨脹感，但它主要是制酸、健胃的綜合胃腸藥。單純肚子脹、一直放屁，請看「脹氣吃什麼藥？」。"
+      },
+      {
+        "question": "台灣的太田胃散和日本的一樣嗎？",
+        "answer": "台灣版是日本製造進口（申請商幼祥實業），由台灣陽生製藥做二級包裝。日本另有不同配方的產品，買之前看成分。"
+      },
+      {
+        "question": "小孩可以吃太田胃散嗎？",
+        "answer": "依說明書年齡限制，小孩不要自行使用，先問醫師或藥師。"
+      },
+      {
+        "question": "太田胃散可以和其他胃藥一起吃嗎？",
+        "answer": "不要和其他制酸劑一起吃，成分會重複。正在吃醫師開的胃藥，先問藥師。"
+      },
+      {
+        "question": "吃太田胃散後一直打嗝，正常嗎？",
+        "answer": "常見。碳酸氫鈉中和胃酸時會產生二氧化碳，所以會想打嗝。"
+      },
+      {
+        "question": "孕婦可以吃太田胃散嗎？",
+        "answer": "說明書寫孕婦、哺乳中先問醫師。懷孕期間胃酸、火燒心，請看「懷孕期間小毛病」系列。"
+      },
+      {
+        "question": "太田胃散吃了可以喝牛奶嗎？",
+        "answer": "偶爾一起沒關係；但長期和大量牛奶、乳製品一起吃，可能讓血中鈣太高，說明書提醒避免。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "為什麼容易脹氣？怎麼辦？什麼時候要看醫生",
+        "url": "../cards/bloating_what_to_do.html"
+      },
+      {
+        "title": "脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪",
+        "url": "../cards/bloating_medicines.html"
+      },
+      {
+        "title": "制酸劑怎麼吃？氧化鎂、息痛佳音服用時間與注意事項",
+        "url": "../cards/stomach_medicine_antacid.html"
+      },
+      {
+        "title": "胃藥怎麼吃？飯前、飯後、睡前一次看懂",
+        "url": "../cards/stomach_medicine_guide.html"
+      },
+      {
+        "title": "日本買的藥真的比較有效嗎？分 3 種情況看",
+        "url": "../cards/japan_meds_more_effective.html"
       }
     ]
   }

@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-v960b639105f6c95438fda7d3';
+const CACHE_NAME = 'pwa-cache-v10b1e9672a52e4f93751d403';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -206,6 +206,10 @@ const urlsToCache = [
   "./img/baby_nasal_aspirator_7.webp",
   "./img/balanced_nutrition_supplement.webp",
   "./img/biofermin_r_02.webp",
+  "./img/bloating_food.webp",
+  "./img/bloating_from_medicines.webp",
+  "./img/bloating_medicines.webp",
+  "./img/bloating_what_to_do.webp",
   "./img/boyBMI.webp",
   "./img/boy_height2.webp",
   "./img/bp_meds_anticoagulant_label.webp",
@@ -440,6 +444,7 @@ const urlsToCache = [
   "./img/nasal_rinse_5.webp",
   "./img/nasal_rinse_6.webp",
   "./img/notice_ped_fever_reducer.webp",
+  "./img/ohta_isan.webp",
   "./img/oint_choose.webp",
   "./img/oneFTU.webp",
   "./img/orabase.webp",
@@ -1163,6 +1168,11 @@ const urlsToCache = [
   "./cards/eve_vs_taiwan_ibuprofen.html",
   "./cards/alinamin_taiwan_vs_japan.html",
   "./cards/japan_meds_before_taking.html",
+  "./cards/bloating_what_to_do.html",
+  "./cards/bloating_medicines.html",
+  "./cards/bloating_food.html",
+  "./cards/bloating_from_medicines.html",
+  "./cards/ohta_isan.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",

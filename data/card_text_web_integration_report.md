@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：420
-- 失敗頁數：20
+- 成功加入文字頁數：422
+- 失敗頁數：23
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -445,3 +445,8 @@
 | japan_meds_myths | EVE 比台灣止痛藥有效？成分拆開來看 | https://liaoweihung.github.io/pteduimg/cards/eve_vs_taiwan_ibuprofen.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | japan_meds_myths | 台灣和日本的合利他命一樣嗎？強效錠、金強效錠都是日本輸入 | https://liaoweihung.github.io/pteduimg/cards/alinamin_taiwan_vs_japan.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | japan_meds_myths | 從日本買藥回來，吃之前先看這 4 點 | https://liaoweihung.github.io/pteduimg/cards/japan_meds_before_taking.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_bloating | 為什麼容易脹氣？怎麼辦？什麼時候要看醫生 | https://liaoweihung.github.io/pteduimg/cards/bloating_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| adult_bloating | 脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪 | https://liaoweihung.github.io/pteduimg/cards/bloating_medicines.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_bloating | 脹氣時，下一餐吃什麼？哪些食物容易脹氣 | https://liaoweihung.github.io/pteduimg/cards/bloating_food.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_bloating | 吃藥後開始脹氣，要停藥嗎？先問藥師 | https://liaoweihung.github.io/pteduimg/cards/bloating_from_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| adult_bloating | 常脹氣，可以每天吃太田胃散嗎？空腹能吃嗎、誰要先問醫師 | https://liaoweihung.github.io/pteduimg/cards/ohta_isan.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

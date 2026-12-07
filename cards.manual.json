@@ -3928,7 +3928,8 @@
     "related_series": [
       "supplement_drug_qa",
       "Hpylori_exam",
-      "constipation_medicines"
+      "constipation_medicines",
+      "adult_bloating"
     ]
   },
   "constipation_medicines": {
@@ -3979,7 +3980,8 @@
       "pregnancy_minor_ailments",
       "hemorr_sitbath",
       "rectal",
-      "forlax_macrogol"
+      "forlax_macrogol",
+      "adult_bloating"
     ]
   },
   "forlax_macrogol": {
@@ -4085,7 +4087,8 @@
       "diarrhea_drugs",
       "smecta_diarrhea",
       "pediatric_gi_syrup",
-      "probiotic_powder"
+      "probiotic_powder",
+      "adult_bloating"
     ]
   },
   "diarrhea_drugs": {
@@ -4993,7 +4996,8 @@
       "diarrhea_drugs",
       "smecta_diarrhea",
       "pediatric_gi_syrup",
-      "supplement_drug_qa"
+      "supplement_drug_qa",
+      "adult_bloating"
     ]
   },
   "adult_cold": {
@@ -5132,7 +5136,8 @@
     "related_series": [
       "adult_cold",
       "japan_otc_drug_classification",
-      "travel_medication"
+      "travel_medication",
+      "adult_bloating"
     ],
     "steps": [
       "img/japan_meds_more_effective.webp",
@@ -5140,6 +5145,43 @@
       "img/eve_vs_taiwan_ibuprofen.webp",
       "img/alinamin_taiwan_vs_japan.webp",
       "img/japan_meds_before_taking.webp"
+    ]
+  },
+  "adult_bloating": {
+    "title": "脹氣怎麼辦？",
+    "category": "public_education",
+    "topics": [
+      "gastrointestinal"
+    ],
+    "order": 21.2,
+    "hidden": false,
+    "icon": "🎈",
+    "tags": [
+      "脹氣",
+      "胃脹氣",
+      "消化不良",
+      "消脹氣藥",
+      "加斯克兒",
+      "太田胃散",
+      "豆漿",
+      "香蕉",
+      "乳果糖",
+      "Loperamide"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "stomach_medicine",
+      "probiotic_powder",
+      "constipation_medicines",
+      "diarrhea_care",
+      "japan_meds_myths"
+    ],
+    "steps": [
+      "img/bloating_what_to_do.webp",
+      "img/bloating_medicines.webp",
+      "img/bloating_food.webp",
+      "img/bloating_from_medicines.webp",
+      "img/ohta_isan.webp"
     ]
   }
 }
