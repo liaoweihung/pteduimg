@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T11:10:54+08:00",
-  "baseline": "eb99335775a6fb45a7666eb7dc373f09f877eb7f",
-  "scope": "網站來源快照；版本 eb993357",
+  "generatedAt": "2026-12-07T11:45:56+08:00",
+  "baseline": "c69b4fb4dd642c113ec2553facc0ae40afdc1d38",
+  "scope": "網站來源快照；版本 c69b4fb4",
   "counts": {
-    "cards": 559,
-    "series": 116,
-    "allSeries": 120,
+    "cards": 566,
+    "series": 117,
+    "allSeries": 121,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -17,9 +17,9 @@
     "skin_wound": 30,
     "acne": 6,
     "growth": 1,
-    "infectious_diseases": 4,
+    "infectious_diseases": 5,
     "eyes": 4,
-    "gastrointestinal": 10,
+    "gastrointestinal": 11,
     "oral_health": 5,
     "insect_repellent": 2,
     "elimination_care": 5,
@@ -28,7 +28,7 @@
     "sleep": 2,
     "travel_medication": 7,
     "pregnancy": 3,
-    "infant_care": 7,
+    "infant_care": 8,
     "sports_injury": 1
   },
   "series": [
@@ -1249,6 +1249,18 @@
         "gastrointestinal"
       ],
       "departments": []
+    },
+    {
+      "id": "gastroenteritis",
+      "title": "腸胃炎、諾羅病毒怎麼辦？",
+      "count": 7,
+      "hidden": false,
+      "areas": [
+        "gastrointestinal",
+        "infant_care",
+        "infectious_diseases"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -2340,6 +2352,61 @@
       ]
     },
     {
+      "title": "腸胃炎會傳染嗎？要請假幾天？",
+      "path": "cards/gastroenteritis_contagious.html",
+      "series": "gastroenteritis",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "腸胃炎（腸胃型感冒）多久會好？會發燒嗎？",
+      "path": "cards/gastroenteritis_how_long.html",
+      "series": "gastroenteritis",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+      "path": "cards/gastroenteritis_medicines.html",
+      "series": "gastroenteritis",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "腸胃炎要看醫生嗎？什麼時候要掛急診？",
+      "path": "cards/gastroenteritis_see_doctor.html",
+      "series": "gastroenteritis",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？",
+      "path": "cards/gastroenteritis_vomiting_cant_drink.html",
+      "series": "gastroenteritis",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "腸胃炎吃什麼？可以吃香蕉、喝豆漿嗎？",
+      "path": "cards/gastroenteritis_what_to_eat.html",
+      "series": "gastroenteritis",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "中暑",
       "path": "cards/heat_exhaustion.html",
       "series": "heat_exhaustion",
@@ -2743,6 +2810,15 @@
         "reference_status",
         "date_status",
         "footer_status"
+      ]
+    },
+    {
+      "title": "得了諾羅病毒怎麼辦？傳染多久、漂白水怎麼消毒？",
+      "path": "cards/norovirus_what_to_do.html",
+      "series": "gastroenteritis",
+      "issues": [
+        "text_status",
+        "date_status"
       ]
     },
     {
@@ -3829,29 +3905,29 @@
     "text_status": {
       "machine_pass": 420,
       "missing": 108,
-      "partial": 31
+      "partial": 38
     },
     "reference_status": {
       "missing": 185,
-      "machine_pass": 371,
-      "partial": 3
+      "machine_pass": 377,
+      "partial": 4
     },
     "date_status": {
       "missing": 184,
       "machine_pass": 344,
-      "partial": 31
+      "partial": 38
     },
     "footer_status": {
-      "machine_pass": 377,
+      "machine_pass": 384,
       "missing": 182
     },
     "jsonld_status": {
-      "machine_pass": 559
+      "machine_pass": 566
     }
   },
   "sync": {
-    "pages": 563,
-    "fields": 993,
+    "pages": 570,
+    "fields": 976,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4137,7 +4213,6 @@
       {
         "page": "Prevent_Enterovirus",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4178,7 +4253,6 @@
       {
         "page": "Wash_hands_five_steps",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5344,28 +5418,24 @@
       {
         "page": "diarrhea_drugs_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5753,6 +5823,42 @@
         "page": "fungal_nail",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gastroenteritis_contagious",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gastroenteritis_how_long",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gastroenteritis_medicines",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gastroenteritis_see_doctor",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gastroenteritis_vomiting_cant_drink",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gastroenteritis_what_to_eat",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -6250,8 +6356,6 @@
       {
         "page": "lactulose_constipation",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6329,8 +6433,6 @@
       {
         "page": "lecotin_solution",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6472,6 +6574,12 @@
         "page": "nasal_rinse_6",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "norovirus_what_to_do",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -6818,24 +6926,18 @@
       {
         "page": "ped_diarrhea_hidrasec",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_gi_domperidone",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_gi_pecolin_suspension",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7189,24 +7291,18 @@
       {
         "page": "smecta_1",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smecta_2",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smecta_3",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7591,8 +7687,6 @@
       {
         "page": "wempty_suspension",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
