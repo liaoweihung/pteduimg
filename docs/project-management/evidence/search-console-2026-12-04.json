@@ -1,0 +1,352 @@
+{
+  "observation": {
+    "id": "OBS-2026-12-04-card-cohorts",
+    "observed_date": "2026-12-04",
+    "kind": "web_ai_performance_and_url_inspection",
+    "evidence_file": "evidence/search-console-2026-12-04.json",
+    "web_window": [
+      "2026-11-25",
+      "2026-12-01"
+    ],
+    "source_property": "https://liaoweihung.github.io/",
+    "index_2026_12_04": {
+      "original_manual": [
+        5,
+        5
+      ],
+      "original_natural": [
+        6,
+        21
+      ],
+      "dec02_requested": [
+        11,
+        11
+      ],
+      "adult_cold_brands_04_to_08": [
+        0,
+        5
+      ]
+    }
+  },
+  "source": "GSC web text and Google generative AI performance, page breakdown, all devices and countries",
+  "metric_order": [
+    "clicks",
+    "impressions"
+  ],
+  "property_web": [
+    73,
+    2400
+  ],
+  "property_ai": [
+    47,
+    491
+  ],
+  "card_web": {
+    "ped_cold_secorine": [
+      37,
+      1104
+    ],
+    "ped_cold_guaphen_syrup": [
+      18,
+      234
+    ],
+    "ped_cold_exdila_liquid": [
+      6,
+      147
+    ],
+    "ibuprofen_sol": [
+      2,
+      62
+    ],
+    "ped_cold_cetirizine": [
+      2,
+      48
+    ],
+    "insomnia_card07": [
+      2,
+      8
+    ],
+    "hydrocolloid_how_to_use": [
+      1,
+      195
+    ],
+    "insomnia_card13": [
+      1,
+      50
+    ],
+    "antiphen": [
+      0,
+      126
+    ],
+    "ped_cold_peace_syrup": [
+      0,
+      94
+    ],
+    "acne_patch_how_to_use": [
+      0,
+      61
+    ],
+    "japan_otc_drug_classification": [
+      0,
+      44
+    ],
+    "insomnia_card12": [
+      0,
+      24
+    ],
+    "wound_tetanus": [
+      0,
+      22
+    ],
+    "insomnia_card14": [
+      0,
+      19
+    ],
+    "acne_patch_when_to_use": [
+      0,
+      15
+    ],
+    "over_one_oint_01": [
+      0,
+      13
+    ],
+    "insomnia_card09": [
+      0,
+      13
+    ],
+    "insomnia_card08": [
+      0,
+      12
+    ],
+    "insomnia_card11": [
+      0,
+      9
+    ],
+    "insomnia_card10": [
+      0,
+      6
+    ],
+    "insomnia_card06": [
+      0,
+      6
+    ],
+    "adult_diaper_2": [
+      0,
+      5
+    ],
+    "insomnia_card05": [
+      0,
+      5
+    ],
+    "acne_stage": [
+      0,
+      3
+    ],
+    "wound_healing_signs": [
+      0,
+      3
+    ],
+    "wound_cover": [
+      0,
+      3
+    ],
+    "Ped_abx_susp_1": [
+      0,
+      1
+    ],
+    "Ped_abx_susp_8": [
+      0,
+      1
+    ],
+    "insomnia_card01": [
+      0,
+      1
+    ],
+    "insomnia_card04": [
+      0,
+      1
+    ],
+    "insomnia_card02": [
+      0,
+      1
+    ]
+  },
+  "card_ai": {
+    "ped_cold_secorine": [
+      23,
+      313
+    ],
+    "ped_cold_guaphen_syrup": [
+      16,
+      58
+    ],
+    "ped_cold_exdila_liquid": [
+      3,
+      35
+    ],
+    "insomnia_card07": [
+      2,
+      2
+    ],
+    "hydrocolloid_how_to_use": [
+      1,
+      17
+    ],
+    "ped_cold_cetirizine": [
+      1,
+      3
+    ],
+    "antiphen": [
+      0,
+      30
+    ],
+    "ibuprofen_sol": [
+      0,
+      8
+    ],
+    "ped_cold_peace_syrup": [
+      0,
+      7
+    ],
+    "japan_otc_drug_classification": [
+      0,
+      4
+    ],
+    "acne_patch_how_to_use": [
+      0,
+      3
+    ],
+    "over_one_oint_01": [
+      0,
+      2
+    ],
+    "insomnia_card10": [
+      0,
+      1
+    ],
+    "insomnia_card11": [
+      0,
+      1
+    ],
+    "wound_tetanus": [
+      0,
+      1
+    ]
+  },
+  "groups_at_dec01": {
+    "faq": {
+      "pages": 73,
+      "web": [
+        8,
+        29,
+        950
+      ],
+      "ai": [
+        8,
+        21,
+        162
+      ],
+      "stable": [
+        49,
+        [
+          2,
+          1,
+          239
+        ],
+        [
+          2,
+          1,
+          21
+        ]
+      ]
+    },
+    "text": {
+      "pages": 338,
+      "web": [
+        24,
+        40,
+        1386
+      ],
+      "ai": [
+        7,
+        25,
+        323
+      ],
+      "stable": [
+        333,
+        [
+          24,
+          40,
+          1386
+        ],
+        [
+          7,
+          25,
+          323
+        ]
+      ]
+    },
+    "basic": {
+      "pages": 108,
+      "web": [
+        0,
+        0,
+        0
+      ],
+      "ai": [
+        0,
+        0,
+        0
+      ],
+      "stable": [
+        108,
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "group_metric_order": [
+    "reported_pages",
+    "clicks",
+    "impressions"
+  ],
+  "classification": "Current inventory pages at commit 2c27cdd. faq = nonempty structured FAQ in card_content, text = summary and altText without FAQ, basic = remainder. Stable subset matches start and end groups. No page row is not proof of non-indexing.",
+  "dec02_to_dec03_request_batch_reported": {
+    "adult_cold_brands_03": [
+      0,
+      22
+    ],
+    "allergic_rhinitis_05": [
+      0,
+      10
+    ],
+    "allergic_rhinitis_07": [
+      0,
+      4
+    ],
+    "adult_cold_03": [
+      0,
+      2
+    ],
+    "adult_cold_04": [
+      0,
+      1
+    ]
+  },
+  "dec04_indexed_natural": [
+    "wound_cover",
+    "Ped_abx_susp_1",
+    "antiphen",
+    "ibuprofen_sol",
+    "oral_hygiene_01",
+    "adult_diaper_2"
+  ]
+}
