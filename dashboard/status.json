@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T10:51:06+08:00",
-  "baseline": "9bb93b7b7dac6bf6e392e5b5fb35d1197556a389",
-  "scope": "網站來源快照；版本 9bb93b7b",
+  "generatedAt": "2026-12-07T11:10:54+08:00",
+  "baseline": "eb99335775a6fb45a7666eb7dc373f09f877eb7f",
+  "scope": "網站來源快照；版本 eb993357",
   "counts": {
-    "cards": 553,
-    "series": 115,
-    "allSeries": 119,
+    "cards": 559,
+    "series": 116,
+    "allSeries": 120,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -19,7 +19,7 @@
     "growth": 1,
     "infectious_diseases": 4,
     "eyes": 4,
-    "gastrointestinal": 9,
+    "gastrointestinal": 10,
     "oral_health": 5,
     "insect_repellent": 2,
     "elimination_care": 5,
@@ -1239,6 +1239,16 @@
         "gastrointestinal"
       ],
       "departments": []
+    },
+    {
+      "id": "hemorrhoids",
+      "title": "痔瘡怎麼辦？",
+      "count": 6,
+      "hidden": false,
+      "areas": [
+        "gastrointestinal"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -2425,6 +2435,62 @@
         "reference_status",
         "date_status",
         "footer_status"
+      ]
+    },
+    {
+      "title": "痔瘡流血要看醫生嗎？看什麼科？",
+      "path": "cards/hemorrhoids_bleeding.html",
+      "series": "hemorrhoids",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "痔瘡會變成癌症嗎？",
+      "path": "cards/hemorrhoids_cancer_worry.html",
+      "series": "hemorrhoids",
+      "issues": [
+        "date_status"
+      ]
+    },
+    {
+      "title": "痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪",
+      "path": "cards/hemorrhoids_medicines.html",
+      "series": "hemorrhoids",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "痔瘡藥膏怎麼擦？外痔、內痔不一樣",
+      "path": "cards/hemorrhoids_ointment_how_to.html",
+      "series": "hemorrhoids",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "痔瘡塞劑怎麼塞？塞約 1～2 指節深",
+      "path": "cards/hemorrhoids_suppository_how_to.html",
+      "series": "hemorrhoids",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "痔瘡怎麼辦？會自己好嗎？",
+      "path": "cards/hemorrhoids_what_to_do.html",
+      "series": "hemorrhoids",
+      "issues": [
+        "text_status",
+        "date_status"
       ]
     },
     {
@@ -3761,30 +3827,31 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 419,
+      "machine_pass": 420,
       "missing": 108,
-      "partial": 26
+      "partial": 31
     },
     "reference_status": {
       "missing": 185,
-      "machine_pass": 368
+      "machine_pass": 371,
+      "partial": 3
     },
     "date_status": {
       "missing": 184,
       "machine_pass": 344,
-      "partial": 25
+      "partial": 31
     },
     "footer_status": {
-      "machine_pass": 371,
+      "machine_pass": 377,
       "missing": 182
     },
     "jsonld_status": {
-      "machine_pass": 553
+      "machine_pass": 559
     }
   },
   "sync": {
-    "pages": 557,
-    "fields": 989,
+    "pages": 563,
+    "fields": 993,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -5804,14 +5871,48 @@
       {
         "page": "hemorr_sitbath_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hemorr_sitbath_2",
         "fields": [
-          "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "hemorrhoids_bleeding",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "hemorrhoids_cancer_worry",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "hemorrhoids_medicines",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "hemorrhoids_ointment_how_to",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "hemorrhoids_suppository_how_to",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "hemorrhoids_what_to_do",
+        "fields": [
           "rules_sha256"
         ]
       },
