@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：431
-- 失敗頁數：40
+- 成功加入文字頁數：424
+- 失敗頁數：47
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -469,10 +469,10 @@
 | cough_drugs | 鼻福錠：不是止咳藥，是改善鼻水鼻塞——鼻涕倒流引起的咳嗽會跟著改善 | https://liaoweihung.github.io/pteduimg/cards/peace_tablets_adult.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_drugs | 甘草止咳水會上癮嗎？照醫師開的量短期喝，不要自己加量或長期喝 | https://liaoweihung.github.io/pteduimg/cards/brown_mixture.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_drugs | 舒立效咳消配方：止乾咳的口含錠，有痰的咳嗽不適合 | https://liaoweihung.github.io/pteduimg/cards/strepsils_dry_cough.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_symptoms | 咳嗽有痰、黃痰怎麼辦？黃痰不一定要吃抗生素 | https://liaoweihung.github.io/pteduimg/cards/cough_phlegm_yellow_sputum.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| cough_symptoms | 喉嚨癢一直乾咳怎麼辦？先潤喉，咳到睡不著再用止咳藥 | https://liaoweihung.github.io/pteduimg/cards/cough_dry_itchy_throat.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| cough_symptoms | 止咳還是化痰？有痰先化痰，兩種可以一起吃但不要重複 | https://liaoweihung.github.io/pteduimg/cards/cough_suppressant_or_expectorant.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| cough_symptoms | 一直咳好不了？感冒後咳 2～3 週很常見，超過 3 週要看醫生 | https://liaoweihung.github.io/pteduimg/cards/cough_persistent_see_doctor.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| cough_symptoms | 晚上躺下就咳？常見是鼻涕倒流，先把上半身墊高 | https://liaoweihung.github.io/pteduimg/cards/cough_at_night.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| cough_symptoms | 咳嗽吃什麼？橘子、水梨可以吃，蜂蜜水、牛奶也可以喝 | https://liaoweihung.github.io/pteduimg/cards/cough_what_to_eat.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| cough_symptoms | 沒感冒也一直咳？常見是過敏、鼻涕倒流、胃食道逆流或氣喘，要找原因 | https://liaoweihung.github.io/pteduimg/cards/cough_without_cold.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_symptoms | 咳嗽有痰、黃痰怎麼辦？黃痰不一定要吃抗生素 | https://liaoweihung.github.io/pteduimg/cards/cough_phlegm_yellow_sputum.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_symptoms | 喉嚨癢一直乾咳怎麼辦？先潤喉，咳到睡不著再用止咳藥 | https://liaoweihung.github.io/pteduimg/cards/cough_dry_itchy_throat.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_symptoms | 止咳還是化痰？有痰先化痰，兩種可以一起吃但不要重複 | https://liaoweihung.github.io/pteduimg/cards/cough_suppressant_or_expectorant.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_symptoms | 一直咳好不了？感冒後咳 2～3 週很常見，超過 3 週要看醫生 | https://liaoweihung.github.io/pteduimg/cards/cough_persistent_see_doctor.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_symptoms | 晚上躺下就咳？常見是鼻涕倒流，先把上半身墊高 | https://liaoweihung.github.io/pteduimg/cards/cough_at_night.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_symptoms | 咳嗽吃什麼？橘子、水梨可以吃，蜂蜜水、牛奶也可以喝 | https://liaoweihung.github.io/pteduimg/cards/cough_what_to_eat.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_symptoms | 沒感冒也一直咳？常見是過敏、鼻涕倒流、胃食道逆流或氣喘，要找原因 | https://liaoweihung.github.io/pteduimg/cards/cough_without_cold.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
