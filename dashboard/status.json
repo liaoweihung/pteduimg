@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T01:52:21+08:00",
-  "baseline": "6427d95f7e4818364659c1fc2c3d9329ffc5e173",
-  "scope": "網站來源快照；版本 6427d95f",
+  "generatedAt": "2026-12-08T11:28:33+08:00",
+  "baseline": "6a1fe91592e107168718d87754ee8a65ef4cea4a",
+  "scope": "網站來源快照；版本 6a1fe915",
   "counts": {
-    "cards": 572,
-    "series": 118,
-    "allSeries": 122,
+    "cards": 579,
+    "series": 119,
+    "allSeries": 123,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -17,14 +17,14 @@
     "skin_wound": 30,
     "acne": 6,
     "growth": 1,
-    "infectious_diseases": 5,
+    "infectious_diseases": 6,
     "eyes": 4,
     "gastrointestinal": 11,
     "oral_health": 5,
     "insect_repellent": 2,
     "elimination_care": 5,
     "heat_illness": 1,
-    "throat": 2,
+    "throat": 3,
     "sleep": 2,
     "travel_medication": 7,
     "pregnancy": 3,
@@ -1273,6 +1273,17 @@
         "ent",
         "chest_medicine_smoking_cessation"
       ]
+    },
+    {
+      "id": "cough_symptoms",
+      "title": "咳嗽怎麼辦？有痰、乾咳、久咳、夜咳一次看",
+      "count": 7,
+      "hidden": false,
+      "areas": [
+        "infectious_diseases",
+        "throat"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -2193,6 +2204,63 @@
       "series": "supplement_drug_qa",
       "issues": [
         "text_status"
+      ]
+    },
+    {
+      "title": "晚上躺下就咳？常見是鼻涕倒流，先把上半身墊高",
+      "path": "cards/cough_at_night.html",
+      "series": "cough_symptoms",
+      "issues": [
+        "date_status"
+      ]
+    },
+    {
+      "title": "喉嚨癢一直乾咳怎麼辦？先潤喉，咳到睡不著再用止咳藥",
+      "path": "cards/cough_dry_itchy_throat.html",
+      "series": "cough_symptoms",
+      "issues": [
+        "date_status"
+      ]
+    },
+    {
+      "title": "一直咳好不了？感冒後咳 2～3 週很常見，超過 3 週要看醫生",
+      "path": "cards/cough_persistent_see_doctor.html",
+      "series": "cough_symptoms",
+      "issues": [
+        "date_status"
+      ]
+    },
+    {
+      "title": "咳嗽有痰、黃痰怎麼辦？黃痰不一定要吃抗生素",
+      "path": "cards/cough_phlegm_yellow_sputum.html",
+      "series": "cough_symptoms",
+      "issues": [
+        "date_status"
+      ]
+    },
+    {
+      "title": "止咳還是化痰？有痰先化痰，兩種可以一起吃但不要重複",
+      "path": "cards/cough_suppressant_or_expectorant.html",
+      "series": "cough_symptoms",
+      "issues": [
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "咳嗽吃什麼？橘子、水梨可以吃，蜂蜜水、牛奶也可以喝",
+      "path": "cards/cough_what_to_eat.html",
+      "series": "cough_symptoms",
+      "issues": [
+        "date_status"
+      ]
+    },
+    {
+      "title": "沒感冒也一直咳？常見是過敏、鼻涕倒流、胃食道逆流或氣喘，要找原因",
+      "path": "cards/cough_without_cold.html",
+      "series": "cough_symptoms",
+      "issues": [
+        "date_status"
       ]
     },
     {
@@ -3949,31 +4017,31 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 424,
+      "machine_pass": 431,
       "missing": 108,
       "partial": 40
     },
     "reference_status": {
       "missing": 185,
-      "machine_pass": 378,
-      "partial": 9
+      "machine_pass": 384,
+      "partial": 10
     },
     "date_status": {
       "missing": 184,
       "machine_pass": 344,
-      "partial": 44
+      "partial": 51
     },
     "footer_status": {
-      "machine_pass": 390,
+      "machine_pass": 397,
       "missing": 182
     },
     "jsonld_status": {
-      "machine_pass": 572
+      "machine_pass": 579
     }
   },
   "sync": {
-    "pages": 576,
-    "fields": 1143,
+    "pages": 583,
+    "fields": 1137,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4540,7 +4608,6 @@
       {
         "page": "actein_acetylcysteine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4561,42 +4628,36 @@
       {
         "page": "adult_cold_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_05",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_06",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4638,7 +4699,6 @@
       {
         "page": "adult_cold_brands_06",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5111,7 +5171,6 @@
       {
         "page": "brown_mixture",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5278,7 +5337,6 @@
       {
         "page": "chuanbei_pipa_gao",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5440,6 +5498,48 @@
         "page": "contraceptive_pills_missed_dose",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "cough_at_night",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "cough_dry_itchy_throat",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "cough_persistent_see_doctor",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "cough_phlegm_yellow_sputum",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "cough_suppressant_or_expectorant",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "cough_what_to_eat",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "cough_without_cold",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -6942,7 +7042,6 @@
       {
         "page": "peace_tablets_adult",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7401,7 +7500,6 @@
       {
         "page": "ryukakusan_cough",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7693,7 +7791,6 @@
       {
         "page": "strepsils_dry_cough",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
