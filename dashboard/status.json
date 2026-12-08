@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T11:28:33+08:00",
-  "baseline": "6a1fe91592e107168718d87754ee8a65ef4cea4a",
-  "scope": "網站來源快照；版本 6a1fe915",
+  "generatedAt": "2026-12-08T12:46:15+08:00",
+  "baseline": "81fa58ac731a22e355ab88022170e7cc8bd07e40",
+  "scope": "網站來源快照；版本 81fa58ac",
   "counts": {
     "cards": 579,
     "series": 119,
@@ -2211,6 +2211,7 @@
       "path": "cards/cough_at_night.html",
       "series": "cough_symptoms",
       "issues": [
+        "text_status",
         "date_status"
       ]
     },
@@ -2219,6 +2220,7 @@
       "path": "cards/cough_dry_itchy_throat.html",
       "series": "cough_symptoms",
       "issues": [
+        "text_status",
         "date_status"
       ]
     },
@@ -2227,6 +2229,7 @@
       "path": "cards/cough_persistent_see_doctor.html",
       "series": "cough_symptoms",
       "issues": [
+        "text_status",
         "date_status"
       ]
     },
@@ -2235,6 +2238,7 @@
       "path": "cards/cough_phlegm_yellow_sputum.html",
       "series": "cough_symptoms",
       "issues": [
+        "text_status",
         "date_status"
       ]
     },
@@ -2243,6 +2247,7 @@
       "path": "cards/cough_suppressant_or_expectorant.html",
       "series": "cough_symptoms",
       "issues": [
+        "text_status",
         "reference_status",
         "date_status"
       ]
@@ -2252,6 +2257,7 @@
       "path": "cards/cough_what_to_eat.html",
       "series": "cough_symptoms",
       "issues": [
+        "text_status",
         "date_status"
       ]
     },
@@ -2260,6 +2266,7 @@
       "path": "cards/cough_without_cold.html",
       "series": "cough_symptoms",
       "issues": [
+        "text_status",
         "date_status"
       ]
     },
@@ -4017,9 +4024,9 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 431,
+      "machine_pass": 424,
       "missing": 108,
-      "partial": 40
+      "partial": 47
     },
     "reference_status": {
       "missing": 185,
