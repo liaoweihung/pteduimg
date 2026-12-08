@@ -5203,7 +5203,8 @@
     ],
     "related_series": [
       "japan_meds_myths",
-      "cough_drugs"
+      "cough_drugs",
+      "cough_symptoms"
     ]
   },
   "adult_cold_brands": {
@@ -5511,7 +5512,42 @@
     "related_series": [
       "adult_cold_brands",
       "adult_cold",
-      "pediatric_cold_syrup"
+      "pediatric_cold_syrup",
+      "cough_symptoms"
+    ]
+  },
+  "cough_symptoms": {
+    "title": "咳嗽怎麼辦？有痰、乾咳、久咳、夜咳一次看",
+    "category": "public_education",
+    "topics": [
+      "infectious_diseases",
+      "throat"
+    ],
+    "order": 10,
+    "hidden": false,
+    "icon": "🤧",
+    "tags": [
+      "咳嗽",
+      "有痰",
+      "乾咳",
+      "夜咳",
+      "久咳",
+      "止咳",
+      "化痰"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "adult_cold",
+      "cough_drugs"
+    ],
+    "steps": [
+      "img/cough_phlegm_yellow_sputum.webp",
+      "img/cough_dry_itchy_throat.webp",
+      "img/cough_suppressant_or_expectorant.webp",
+      "img/cough_persistent_see_doctor.webp",
+      "img/cough_at_night.webp",
+      "img/cough_what_to_eat.webp",
+      "img/cough_without_cold.webp"
     ]
   }
 }

@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-v5c4383a1c86e95f5d61ea195';
+const CACHE_NAME = 'pwa-cache-v922b478a74a6b6ed17ad1613';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -272,6 +272,13 @@ const urlsToCache = [
   "./img/contraceptive_pill_vitamin_c.webp",
   "./img/contraceptive_pills_how_to_take.webp",
   "./img/contraceptive_pills_missed_dose.webp",
+  "./img/cough_at_night.webp",
+  "./img/cough_dry_itchy_throat.webp",
+  "./img/cough_persistent_see_doctor.webp",
+  "./img/cough_phlegm_yellow_sputum.webp",
+  "./img/cough_suppressant_or_expectorant.webp",
+  "./img/cough_what_to_eat.webp",
+  "./img/cough_without_cold.webp",
   "./img/diabetes_nutrition_formula.webp",
   "./img/diabetic_foot.webp",
   "./img/diaper_rash_01.webp",
@@ -1211,6 +1218,13 @@ const urlsToCache = [
   "./cards/peace_tablets_adult.html",
   "./cards/brown_mixture.html",
   "./cards/strepsils_dry_cough.html",
+  "./cards/cough_phlegm_yellow_sputum.html",
+  "./cards/cough_dry_itchy_throat.html",
+  "./cards/cough_suppressant_or_expectorant.html",
+  "./cards/cough_persistent_see_doctor.html",
+  "./cards/cough_at_night.html",
+  "./cards/cough_what_to_eat.html",
+  "./cards/cough_without_cold.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
