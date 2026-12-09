@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T18:10:23+08:00",
-  "baseline": "483707dc1df01a7026c6a108db831bed5456203c",
-  "scope": "網站來源快照；版本 483707dc",
+  "generatedAt": "2026-12-09T18:32:25+08:00",
+  "baseline": "19cf326e736642006d5f4619dc045d462df3a278",
+  "scope": "網站來源快照；版本 19cf326e",
   "counts": {
     "cards": 579,
     "series": 119,
@@ -3690,7 +3690,7 @@
   },
   "sync": {
     "pages": 583,
-    "fields": 1125,
+    "fields": 1127,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -7609,6 +7609,8 @@
       {
         "page": "vag_oint_1",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
