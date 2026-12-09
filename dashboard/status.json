@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T15:17:21+08:00",
-  "baseline": "e3ffe06e10fcb9089231fd8b5ac845062dd30afa",
-  "scope": "網站來源快照；版本 e3ffe06e",
+  "generatedAt": "2026-12-09T17:21:45+08:00",
+  "baseline": "71261e5a3a157053d73b59e52a2990352d49f731",
+  "scope": "網站來源快照；版本 71261e5a",
   "counts": {
     "cards": 579,
     "series": 119,
@@ -2805,7 +2805,7 @@
       ]
     },
     {
-      "title": "藥膏怎麼擦？藥膏一起擦",
+      "title": "藥膏怎麼擦？常見搭配注意事項",
       "path": "cards/over_one_oint_02.html",
       "series": "onitment_general",
       "issues": [
@@ -2814,7 +2814,7 @@
       ]
     },
     {
-      "title": "藥膏怎麼擦？藥膏一起擦",
+      "title": "藥膏怎麼擦？不同劑型的藥膏一起塗抹",
       "path": "cards/over_one_oint_03.html",
       "series": "onitment_general",
       "issues": [
@@ -3690,7 +3690,7 @@
   },
   "sync": {
     "pages": 583,
-    "fields": 1392,
+    "fields": 1125,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -3765,30 +3765,24 @@
       {
         "page": "5_ways_stomatch",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "AugmentinSyrup",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Champix",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "DM_damage",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -3801,26 +3795,18 @@
       {
         "page": "Exame_Hpylore",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Hantaviridae_01",
         "fields": [
-          "title",
-          "footer_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Hantaviridae_02",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -3918,90 +3904,66 @@
       {
         "page": "Osteo_tooth_01",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Osteo_tooth_03",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Osteo_tooth_04",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Ped_abx_susp_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Ped_abx_susp_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Ped_abx_susp_3",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Ped_abx_susp_4",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Ped_abx_susp_5",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Ped_abx_susp_6",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Ped_abx_susp_7",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Ped_abx_susp_8",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4014,40 +3976,30 @@
       {
         "page": "Ps_hair_wash",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Res3_ABCovid_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Res3_ABCovid_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Res3_ABCovid_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Res3_ABCovid_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4060,8 +4012,6 @@
       {
         "page": "Wet_Wrap",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4398,38 +4348,24 @@
       {
         "page": "adult_diaper_1",
         "fields": [
-          "title",
-          "footer_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_2",
         "fields": [
-          "title",
-          "footer_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_4",
         "fields": [
-          "title",
-          "footer_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4579,21 +4515,18 @@
       {
         "page": "angular_cheilitis_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "angular_cheilitis_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "angular_cheilitis_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4623,36 +4556,24 @@
       {
         "page": "artificial_tears_1",
         "fields": [
-          "title",
-          "footer_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "artificial_tears_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "artificial_tears_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "artificial_tears_4",
         "fields": [
-          "title",
-          "footer_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4793,14 +4714,12 @@
       {
         "page": "boyBMI",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "boy_height2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4933,24 +4852,18 @@
       {
         "page": "bugspray_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bugspray_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bugspray_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5055,8 +4968,6 @@
       {
         "page": "chomolyn_cromolyn_eye_drops",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5076,8 +4987,6 @@
       {
         "page": "common_skin_redness_causes",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5446,24 +5355,18 @@
       {
         "page": "dry_eye_comp",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "dry_eye_dailycare",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "dry_eye_tx",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5512,8 +5415,6 @@
       {
         "page": "eczema_s",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5654,82 +5555,60 @@
       {
         "page": "eye_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "eye_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "eye_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "eye_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "eye_5",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "eye_6",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "eye_wash_pour_solution",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "eye_wash_precautions",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "eye_wash_prepare",
         "fields": [
-          "title",
-          "footer_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "eye_wash_rinse_steps",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5855,14 +5734,12 @@
       {
         "page": "girlBMI",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "girl_height2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5913,62 +5790,48 @@
       {
         "page": "height_prediction",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "height_tips",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hem_oint_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hem_oint_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hem_oint_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hem_oint_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hem_oint_5",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hem_oint_6",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6036,8 +5899,6 @@
       {
         "page": "hives_s",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6074,8 +5935,6 @@
       {
         "page": "ibuprofen_sol",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6496,8 +6355,6 @@
       {
         "page": "methodology_of_exam_Hp",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6543,40 +6400,30 @@
       {
         "page": "nasal_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "nasal_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "nasal_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "nasal_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "nasal_5",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6655,8 +6502,6 @@
       {
         "page": "oneFTU",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6670,72 +6515,48 @@
       {
         "page": "oral_hygiene_01",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "oral_hygiene_02",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "oral_hygiene_03",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "oral_hygiene_04",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "oral_hygiene_05",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "oral_hygiene_06",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "oral_hygiene_07",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "oral_hygiene_08",
         "fields": [
-          "title",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6763,108 +6584,78 @@
       {
         "page": "otc_anti_allergy_eye_drops",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "otc_antibiotic_eye_drops",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "otc_cooling_eye_drops",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "otc_eye_fatigue_drops",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "otc_redness_relief_eye_drops",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "over_one_oint_01",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "over_one_oint_02",
         "fields": [
-          "title",
-          "footer_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "over_one_oint_03",
         "fields": [
-          "title",
-          "footer_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "over_one_oint_04",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "paste_prep_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "paste_prep_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "paste_prep_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "paste_prep_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7262,16 +7053,12 @@
       {
         "page": "psoriasis_s",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pus_s",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7286,64 +7073,48 @@
       {
         "page": "rec_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "rec_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "rec_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "rec_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "rec_5",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "rec_6",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "rec_7",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "rec_8",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7694,8 +7465,6 @@
       {
         "page": "thin_skin_part",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7750,8 +7519,6 @@
       {
         "page": "tinea_s",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7774,32 +7541,24 @@
       {
         "page": "tooth_extraction_day_0",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "tooth_extraction_days_1_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "tooth_extraction_days_3_7",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "tooth_extraction_normal_vs_warning",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7814,98 +7573,72 @@
       {
         "page": "tooth_extraction_weeks_1_2",
         "fields": [
-          "title",
-          "footer_status",
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "treatment_of_Hpylore",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "vag_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "vag_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "vag_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "vag_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "vag_oint_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "vag_oint_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "vag_oint_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "vag_oint_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "vag_oint_5",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "vag_oint_6",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
