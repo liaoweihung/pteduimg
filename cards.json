@@ -4150,7 +4150,8 @@
       "Hpylori_exam",
       "constipation_medicines",
       "adult_bloating",
-      "japan_meds_myths"
+      "japan_meds_myths",
+      "probiotic_powder"
     ]
   },
   "constipation_medicines": {
@@ -5183,7 +5184,7 @@
     ]
   },
   "probiotic_powder": {
-    "title": "妙利散 BM・表飛鳴－樂散",
+    "title": "益生菌與整腸藥：妙利散、表飛鳴、若元錠",
     "category": "pharmacist_product",
     "departments": [
       "pediatrics",
@@ -5206,13 +5207,25 @@
       "整腸粉包",
       "腹瀉",
       "抗生素腹瀉",
-      "便秘"
+      "便秘",
+      "若元錠",
+      "若元胃腸錠",
+      "Wakamoto",
+      "強力わかもと",
+      "若元益生菌錠",
+      "比菲德氏菌",
+      "消化酵素",
+      "消化不良",
+      "食慾不振",
+      "日本益生菌"
     ],
     "showFooter": true,
     "steps": [
       "img/miyarisan_bm_01.webp",
       "img/biofermin_r_02.webp",
-      "img/intestinal_powder_03.webp"
+      "img/intestinal_powder_03.webp",
+      "img/wakamoto_strong.webp",
+      "img/wakamoto_probiotic.webp"
     ],
     "related_series": [
       "diarrhea_care",
@@ -5221,7 +5234,16 @@
       "pediatric_gi_syrup",
       "supplement_drug_qa",
       "adult_bloating",
-      "gastroenteritis"
+      "gastroenteritis",
+      "stomach_medicine",
+      "japan_meds_myths"
+    ],
+    "favorite_keys": [
+      "probiotic_powder-0",
+      "probiotic_powder-1",
+      "probiotic_powder-2",
+      "probiotic_powder-wakamoto_strong",
+      "probiotic_powder-wakamoto_probiotic"
     ]
   },
   "adult_cold": {
@@ -5367,7 +5389,8 @@
       "japan_otc_drug_classification",
       "travel_medication",
       "adult_bloating",
-      "stomach_medicine"
+      "stomach_medicine",
+      "probiotic_powder"
     ],
     "steps": [
       "img/japan_meds_more_effective.webp",

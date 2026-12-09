@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：424
-- 失敗頁數：50
+- 失敗頁數：52
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -479,3 +479,5 @@
 | stomach_medicine | 胃藥怎麼選？先看成分，不看名氣 | https://liaoweihung.github.io/pteduimg/cards/stomach_medicine_popular_brands.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | stomach_medicine | 胃散可以常常吃嗎？含小蘇打的胃藥注意 4 件事 | https://liaoweihung.github.io/pteduimg/cards/stomach_medicine_baking_soda_caution.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | stomach_medicine | 克潰精（高麗菜精）是藥，不是保健食品 | https://liaoweihung.github.io/pteduimg/cards/cabagin_kowa.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| probiotic_powder | 若元錠是益生菌嗎？其實是「消化酵素＋乳酸菌＋酵母」的胃腸藥 | https://liaoweihung.github.io/pteduimg/cards/wakamoto_strong.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| probiotic_powder | 若元益生菌錠：比菲德氏菌＋乳酸菌，和若元錠不一樣 | https://liaoweihung.github.io/pteduimg/cards/wakamoto_probiotic.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

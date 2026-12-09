@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-v7f73a857cbfd61fac29802fd';
+const CACHE_NAME = 'pwa-cache-va8f629e966398dc38699893a';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -633,6 +633,8 @@ const urlsToCache = [
   "./img/vag_oint_4.png",
   "./img/vag_oint_5.png",
   "./img/vag_oint_6.png",
+  "./img/wakamoto_probiotic.webp",
+  "./img/wakamoto_strong.webp",
   "./img/wart.webp",
   "./img/wempty_suspension.webp",
   "./img/wound_4_soln.webp",
@@ -1173,6 +1175,8 @@ const urlsToCache = [
   "./cards/miyarisan_bm_01.html",
   "./cards/biofermin_r_02.html",
   "./cards/intestinal_powder_03.html",
+  "./cards/wakamoto_strong.html",
+  "./cards/wakamoto_probiotic.html",
   "./cards/adult_cold_01.html",
   "./cards/adult_cold_02.html",
   "./cards/adult_cold_03.html",
