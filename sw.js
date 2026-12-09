@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-v0f4d611e6965b85c4fe7e131';
+const CACHE_NAME = 'pwa-cache-v5bc7c65dee9c763cbc8d7d60';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -1263,6 +1263,8 @@ const coreUrlsToCache = [
 // === 摰??挾 ===
 // Generated from imageUpdatedAt in data/card_content.json.
 const revisedImageUrls = [
+  "./img/antiphen.webp",
+  "./img/ibuprofen_sol.webp",
   "./img/over_one_oint_01.webp",
   "./img/motion_sickness_meds_1.webp",
   "./img/motion_sickness_meds_2.webp",
@@ -1270,7 +1272,17 @@ const revisedImageUrls = [
   "./img/bruising_care_2.webp",
   "./img/bruising_care_3.webp",
   "./img/bruising_care_4.webp",
+  "./img/ped_cold_peace_syrup.webp",
+  "./img/ped_cold_guaphen_syrup.webp",
+  "./img/ped_cold_exdila_liquid.webp",
+  "./img/ped_cold_mintapp_syrup.webp",
+  "./img/ped_cold_musco_solution.webp",
+  "./img/ped_cold_koko_sou_syrup.webp",
+  "./img/wempty_suspension.webp",
+  "./img/ped_cold_cough_mixture.webp",
+  "./img/ped_cold_cypromin.webp",
   "./img/ped_cold_cetirizine.webp",
+  "./img/ped_asthma_meptin_liquid.webp",
   "./img/ped_cold_secorine.webp",
   "./img/insomnia_card01.webp",
   "./img/insomnia_card02.webp",
