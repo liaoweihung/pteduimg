@@ -1,5 +1,5 @@
 // ?湔???唾?嚗撥餈恍??唳??
-const CACHE_NAME = 'pwa-cache-va3f93467a7007a03f49145c1';
+const CACHE_NAME = 'pwa-cache-v7f73a857cbfd61fac29802fd';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 // ?? ?ㄐ敺?ASSETS ?寞?鈭?urlsToCache嚗見 Python 蝞∪振?敺嚗?
@@ -241,6 +241,7 @@ const urlsToCache = [
   "./img/burn_first_aid_05.webp",
   "./img/burn_first_aid_06.webp",
   "./img/bzd_z_sleep_aids.webp",
+  "./img/cabagin_kowa.webp",
   "./img/child_medicine_feeding_01.webp",
   "./img/child_medicine_feeding_02.webp",
   "./img/child_medicine_feeding_03.webp",
@@ -592,8 +593,10 @@ const urlsToCache = [
   "./img/sports_sprain_3.webp",
   "./img/stomach_medicine_alginate.webp",
   "./img/stomach_medicine_antacid.webp",
+  "./img/stomach_medicine_baking_soda_caution.webp",
   "./img/stomach_medicine_guide.webp",
   "./img/stomach_medicine_h2_blocker.webp",
+  "./img/stomach_medicine_popular_brands.webp",
   "./img/stomach_medicine_ppi.webp",
   "./img/stomach_medicine_sucralfate.webp",
   "./img/stomach_medicine_timing_summary.webp",
@@ -1057,6 +1060,9 @@ const urlsToCache = [
   "./cards/stomach_medicine_ppi.html",
   "./cards/stomach_medicine_h2_blocker.html",
   "./cards/stomach_medicine_antacid.html",
+  "./cards/stomach_medicine_popular_brands.html",
+  "./cards/stomach_medicine_baking_soda_caution.html",
+  "./cards/cabagin_kowa.html",
   "./cards/stomach_medicine_alginate.html",
   "./cards/stomach_medicine_sucralfate.html",
   "./cards/stomach_medicine_timing_summary.html",

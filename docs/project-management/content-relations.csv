@@ -673,3 +673,6 @@ REL-abfec1f0e99baa43,series:cough_symptoms,has_card,page:cough_persistent_see_do
 REL-03df463e769cbac4,series:cough_symptoms,has_card,page:cough_at_night,source_observed,series_membership,cards.json,CR-2026-163
 REL-818cc9f1abd71008,series:cough_symptoms,has_card,page:cough_what_to_eat,source_observed,series_membership,cards.json,CR-2026-163
 REL-999f5c73b81d132d,series:cough_symptoms,has_card,page:cough_without_cold,source_observed,series_membership,cards.json,CR-2026-163
+REL-95d738d49e9f5838,series:stomach_medicine,has_card,page:stomach_medicine_popular_brands,source_observed,series_membership,cards.json,CR-2026-166
+REL-cbe44eb74ae4280a,series:stomach_medicine,has_card,page:stomach_medicine_baking_soda_caution,source_observed,series_membership,cards.json,CR-2026-166
+REL-3ccf1d2e0522dcee,series:stomach_medicine,has_card,page:cabagin_kowa,source_observed,series_membership,cards.json,CR-2026-166

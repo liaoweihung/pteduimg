@@ -3967,6 +3967,9 @@
       "img/stomach_medicine_ppi.webp",
       "img/stomach_medicine_h2_blocker.webp",
       "img/stomach_medicine_antacid.webp",
+      "img/stomach_medicine_popular_brands.webp",
+      "img/stomach_medicine_baking_soda_caution.webp",
+      "img/cabagin_kowa.webp",
       "img/stomach_medicine_alginate.webp",
       "img/stomach_medicine_sucralfate.webp",
       "img/stomach_medicine_timing_summary.webp"
@@ -3976,6 +3979,9 @@
       "stomach_medicine-1",
       "stomach_medicine-2",
       "stomach_medicine-3",
+      "stomach_medicine-stomach_medicine_popular_brands",
+      "stomach_medicine-stomach_medicine_baking_soda_caution",
+      "stomach_medicine-cabagin_kowa",
       "stomach_medicine-4",
       "stomach_medicine-5",
       "stomach_medicine-6"
@@ -3984,7 +3990,8 @@
       "supplement_drug_qa",
       "Hpylori_exam",
       "constipation_medicines",
-      "adult_bloating"
+      "adult_bloating",
+      "japan_meds_myths"
     ]
   },
   "constipation_medicines": {
@@ -5200,7 +5207,8 @@
       "adult_cold",
       "japan_otc_drug_classification",
       "travel_medication",
-      "adult_bloating"
+      "adult_bloating",
+      "stomach_medicine"
     ],
     "steps": [
       "img/japan_meds_more_effective.webp",

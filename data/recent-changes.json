@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-166",
+    "completed_at": "2026-12-10",
+    "request_type": "系列追加圖卡",
+    "series_id": "stomach_medicine",
+    "series_title": "胃藥怎麼吃？",
+    "card_count": 3,
+    "first_page_id": "stomach_medicine_popular_brands",
+    "first_step_index": 4,
+    "first_image": "img/stomach_medicine_popular_brands.webp"
+  },
+  {
     "request_id": "CR-2026-163",
     "completed_at": "2026-12-08",
     "request_type": "新增系列",

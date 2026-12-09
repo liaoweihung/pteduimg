@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：424
-- 失敗頁數：47
+- 失敗頁數：50
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -476,3 +476,6 @@
 | cough_symptoms | 晚上躺下就咳？常見是鼻涕倒流，先把上半身墊高 | https://liaoweihung.github.io/pteduimg/cards/cough_at_night.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_symptoms | 咳嗽吃什麼？橘子、水梨可以吃，蜂蜜水、牛奶也可以喝 | https://liaoweihung.github.io/pteduimg/cards/cough_what_to_eat.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_symptoms | 沒感冒也一直咳？常見是過敏、鼻涕倒流、胃食道逆流或氣喘，要找原因 | https://liaoweihung.github.io/pteduimg/cards/cough_without_cold.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_medicine | 胃藥怎麼選？先看成分，不看名氣 | https://liaoweihung.github.io/pteduimg/cards/stomach_medicine_popular_brands.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_medicine | 胃散可以常常吃嗎？含小蘇打的胃藥注意 4 件事 | https://liaoweihung.github.io/pteduimg/cards/stomach_medicine_baking_soda_caution.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_medicine | 克潰精（高麗菜精）是藥，不是保健食品 | https://liaoweihung.github.io/pteduimg/cards/cabagin_kowa.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
