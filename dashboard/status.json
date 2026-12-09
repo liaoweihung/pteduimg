@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T18:32:25+08:00",
-  "baseline": "19cf326e736642006d5f4619dc045d462df3a278",
-  "scope": "網站來源快照；版本 19cf326e",
+  "generatedAt": "2026-12-10T00:27:18+08:00",
+  "baseline": "cd99a520133181806b0bde85af17e3a6cab15e2f",
+  "scope": "網站來源快照；版本 cd99a520",
   "counts": {
-    "cards": 579,
+    "cards": 582,
     "series": 119,
     "allSeries": 123,
     "hidden": 4,
@@ -959,7 +959,7 @@
     {
       "id": "stomach_medicine",
       "title": "胃藥怎麼吃？",
-      "count": 7,
+      "count": 10,
       "hidden": false,
       "areas": [
         "gastrointestinal"
@@ -1943,6 +1943,14 @@
         "text_status",
         "reference_status",
         "date_status"
+      ]
+    },
+    {
+      "title": "克潰精（高麗菜精）是藥，不是保健食品",
+      "path": "cards/cabagin_kowa.html",
+      "series": "stomach_medicine",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -3310,6 +3318,22 @@
       ]
     },
     {
+      "title": "胃散可以常常吃嗎？含小蘇打的胃藥注意 4 件事",
+      "path": "cards/stomach_medicine_baking_soda_caution.html",
+      "series": "stomach_medicine",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "胃藥怎麼選？先看成分，不看名氣",
+      "path": "cards/stomach_medicine_popular_brands.html",
+      "series": "stomach_medicine",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "舒立效咳消配方：止乾咳的口含錠，有痰的咳嗽不適合",
       "path": "cards/strepsils_dry_cough.html",
       "series": "cough_drugs",
@@ -3669,28 +3693,28 @@
     "text_status": {
       "machine_pass": 424,
       "missing": 108,
-      "partial": 47
+      "partial": 50
     },
     "reference_status": {
       "missing": 185,
-      "machine_pass": 384,
+      "machine_pass": 387,
       "partial": 10
     },
     "date_status": {
       "missing": 184,
-      "machine_pass": 344,
+      "machine_pass": 347,
       "partial": 51
     },
     "footer_status": {
-      "machine_pass": 579
+      "machine_pass": 582
     },
     "jsonld_status": {
-      "machine_pass": 579
+      "machine_pass": 582
     }
   },
   "sync": {
-    "pages": 583,
-    "fields": 1127,
+    "pages": 586,
+    "fields": 1115,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4452,7 +4476,6 @@
       {
         "page": "alinamin_taiwan_vs_japan",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4700,7 +4723,6 @@
       {
         "page": "bloating_medicines",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4920,6 +4942,12 @@
         "fields": [
           "footer_status",
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "cabagin_kowa",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -5541,7 +5569,6 @@
       {
         "page": "eve_vs_taiwan_ibuprofen",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6083,28 +6110,24 @@
       {
         "page": "japan_cold_medicine_dihydrocodeine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "japan_meds_before_taking",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "japan_meds_more_effective",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "japan_otc_drug_classification",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6487,7 +6510,6 @@
       {
         "page": "ohta_isan",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7374,49 +7396,54 @@
       {
         "page": "stomach_medicine_alginate",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_antacid",
         "fields": [
-          "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "stomach_medicine_baking_soda_caution",
+        "fields": [
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_guide",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_h2_blocker",
         "fields": [
-          "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "stomach_medicine_popular_brands",
+        "fields": [
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_ppi",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_sucralfate",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "stomach_medicine_timing_summary",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
