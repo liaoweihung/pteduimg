@@ -2233,7 +2233,7 @@
   },
   {
     "cardId": "Ped_abx_susp",
-    "title": "搖晃均勻方法",
+    "title": "抗生素藥水怎麼泡？搖晃均勻方法",
     "summary": "充分搖晃：蓋緊瓶蓋後用力搖勻，直到沒有粉末結塊。",
     "sections": [
       {
@@ -2252,7 +2252,7 @@
   },
   {
     "cardId": "Ped_abx_susp",
-    "title": "再加水到刻度線",
+    "title": "抗生素藥水怎麼泡？再加水到刻度線",
     "summary": "補足水量：待泡沫消退後，再加水至刻度線。",
     "sections": [
       {
@@ -2271,7 +2271,7 @@
   },
   {
     "cardId": "Ped_abx_susp",
-    "title": "再次搖勻",
+    "title": "抗生素藥水怎麼泡？再次搖勻",
     "summary": "再次搖勻：讓藥液濃度均勻，完成泡製。",
     "sections": [
       {
@@ -2290,7 +2290,7 @@
   },
   {
     "cardId": "Ped_abx_susp",
-    "title": "使用前要搖一搖",
+    "title": "抗生素藥水怎麼泡？使用前要搖一搖",
     "summary": "用前搖一搖：每次服用前都要搖勻，避免濃度不均。",
     "sections": [
       {
@@ -2328,7 +2328,7 @@
   },
   {
     "cardId": "Ped_abx_susp",
-    "title": "整合全部的步驟",
+    "title": "抗生素藥水怎麼泡？整合全部的步驟",
     "summary": "小兒抗生素水劑泡製的七個步驟整合版。",
     "sections": [
       {
@@ -2640,7 +2640,7 @@
         ]
       }
     ],
-    "altText": "依普芬退燒止痛糖漿衛教圖卡：Ibuprofen 口服懸液，紫色葡萄或紅色口味，使用前搖勻；兩次至少間隔 6 小時；圖卡列體重速算與醫師可能建議的低劑量，實際每次用量依藥袋與醫師指示",
+    "altText": "依普芬退燒止痛糖漿衛教圖卡：Ibuprofen 口服懸液，紫色葡萄或紅色口味，使用前搖勻；兩次至少間隔 6 小時；圖卡列體重速算與醫師可能建議的低劑量，實際每次用量依藥袋與醫師指示（又稱伊普芬）",
     "sourceConversationId": "6a0dc1ca-25dc-83a6-a126-60ef828de577",
     "sourceMessageId": "61126f11-7ccd-49d6-a48e-bf2c074a8641",
     "sourceType": "chatgpt_history",
@@ -2841,7 +2841,7 @@
   },
   {
     "cardId": "oral_hygiene",
-    "title": "口腔清潔",
+    "title": "刷牙、牙線怎麼用？漱口水怎麼選怎麼用",
     "summary": "漱口水應依防蛀、抗菌或清新口氣等需求選擇，且不能取代刷牙與牙線。",
     "sections": [
       {
@@ -2864,7 +2864,7 @@
   },
   {
     "cardId": "oral_hygiene",
-    "title": "口腔清潔",
+    "title": "刷牙、牙線怎麼用？正確刷牙方式",
     "summary": "正確刷牙重點是 45 度、小力道、慢慢刷，並清潔所有牙面與舌面。",
     "sections": [
       {
@@ -2887,7 +2887,7 @@
   },
   {
     "cardId": "oral_hygiene",
-    "title": "口腔清潔",
+    "title": "刷牙、牙線怎麼用？牙齦流血小心牙周病",
     "summary": "刷牙流血可能是牙菌斑堆積與牙周發炎的警訊，仍需正確清潔並接受牙科處理。",
     "sections": [
       {
@@ -2910,7 +2910,7 @@
   },
   {
     "cardId": "oral_hygiene",
-    "title": "口腔清潔",
+    "title": "刷牙、牙線怎麼用？牙齦保健很重要",
     "summary": "牙齦保健需結合合適牙膏、牙齦邊緣清潔、牙線或牙間刷與定期牙科檢查。",
     "sections": [
       {
@@ -2933,7 +2933,7 @@
   },
   {
     "cardId": "oral_hygiene",
-    "title": "口腔清潔",
+    "title": "刷牙、牙線怎麼用？牙刷怎麼挑",
     "summary": "牙刷宜選軟毛、磨圓刷毛與適當大小刷頭，並以好握、方便控制為原則。",
     "sections": [
       {
@@ -2956,7 +2956,7 @@
   },
   {
     "cardId": "oral_hygiene",
-    "title": "口腔清潔",
+    "title": "刷牙、牙線怎麼用？牙間刷、水牙線怎麼用",
     "summary": "牙間刷與沖牙機可協助清潔牙縫，但需選對尺寸、控制力道，且不能取代基本刷牙。",
     "sections": [
       {
@@ -2979,7 +2979,7 @@
   },
   {
     "cardId": "oral_hygiene",
-    "title": "口腔清潔",
+    "title": "刷牙、牙線怎麼用？假牙清潔很重要",
     "summary": "假牙應每天清潔，避免一般牙膏與熱水，並依正確步驟使用假牙清潔用品。",
     "sections": [
       {
@@ -3002,7 +3002,7 @@
   },
   {
     "cardId": "oral_hygiene",
-    "title": "口腔清潔",
+    "title": "刷牙、牙線怎麼用？假牙黏著劑怎麼用",
     "summary": "假牙黏著劑應少量使用、正確定位並每日清潔，不能用來取代不合適假牙的調整。",
     "sections": [
       {
@@ -3025,7 +3025,7 @@
   },
   {
     "cardId": "adult_diaper",
-    "title": "成人紙尿布怎麼挑",
+    "title": "成人紙尿布怎麼選？成人紙尿布怎麼挑",
     "summary": "成人紙尿布可依日夜吸收需求、腰圍或臀圍、透氣材質與附加功能選擇。",
     "sections": [
       {
@@ -3102,7 +3102,7 @@
   },
   {
     "cardId": "over_one_oint",
-    "title": "藥膏一起擦",
+    "title": "藥膏怎麼擦？藥膏一起擦",
     "summary": "抗感染藥、類固醇與其他藥膏併用時，需留意使用順序與感染惡化風險。",
     "sections": [
       {
@@ -3125,7 +3125,7 @@
   },
   {
     "cardId": "over_one_oint",
-    "title": "藥膏一起擦",
+    "title": "藥膏怎麼擦？藥膏一起擦",
     "summary": "不同劑型一起使用時，原則為先水後油、薄擦一層並保留吸收時間。",
     "sections": [
       {
@@ -3706,7 +3706,7 @@
   },
   {
     "cardId": "adult_diaper",
-    "title": "成人紙尿布的分類",
+    "title": "成人紙尿布怎麼選？成人紙尿布的分類",
     "image": "img/adult_diaper_1.webp",
     "url": "https://liaoweihung.github.io/pteduimg/cards/adult_diaper_1.html",
     "summary": "成人紙尿布可依行動力分為褲型紙尿褲與黏貼型尿布。",
@@ -3764,7 +3764,7 @@
   },
   {
     "cardId": "adult_diaper",
-    "title": "照護的小幫手",
+    "title": "成人紙尿布怎麼選？照護的小幫手",
     "image": "img/adult_diaper_4.webp",
     "url": "https://liaoweihung.github.io/pteduimg/cards/adult_diaper_4.html",
     "summary": "看護墊、合適的濕紙巾、潔膚液與隔離霜可協助成人尿布照護。",
@@ -3791,7 +3791,7 @@
   },
   {
     "cardId": "Hantaviridae",
-    "title": "漢他病毒",
+    "title": "漢他病毒是什麼？預防漢他病毒關鍵是防鼠",
     "image": "img/Hantaviridae_01.webp",
     "url": "https://liaoweihung.github.io/pteduimg/cards/Hantaviridae_01.html",
     "summary": "預防漢他病毒的重點是防鼠：不讓鼠來、不讓鼠住、不讓鼠吃。",
@@ -4599,7 +4599,7 @@
   },
   {
     "cardId": "eye_wash_solution",
-    "title": "洗眼液使用前準備",
+    "title": "洗眼液怎麼用？洗眼液使用前準備",
     "image": "img/eye_wash_prepare.webp",
     "url": "https://liaoweihung.github.io/pteduimg/cards/eye_wash_prepare.html",
     "summary": "使用洗眼液前先洗手、取下隱形眼鏡，並確認產品未過期且液體與器具乾淨。",
@@ -4909,7 +4909,7 @@
   },
   {
     "cardId": "tooth_extraction_daily_changes",
-    "title": "1～2 週後：還有一個洞，是不是沒好？",
+    "title": "拔牙後傷口每天怎麼變？1～2 週後：還有一個洞，是不是沒好？",
     "image": "img/tooth_extraction_weeks_1_2.webp",
     "url": "https://liaoweihung.github.io/pteduimg/cards/tooth_extraction_weeks_1_2.html",
     "summary": "拔牙後 1～2 週仍看到一個洞多半是正常修復過程；牙齦會逐漸往中間生長，骨頭則需要數週到數個月慢慢修復。",
@@ -7575,7 +7575,7 @@
   },
   {
     "cardId": "artificial_tears",
-    "title": "眼睛為什麼會乾？",
+    "title": "人工淚液怎麼選？眼睛為什麼會乾？",
     "summary": "眼淚不足、蒸發過快或淚膜不穩定，都可能造成乾澀。了解用眼與環境影響，並辨認需要眼科評估的情況。",
     "sections": [
       {
@@ -7710,7 +7710,7 @@
   },
   {
     "cardId": "artificial_tears",
-    "title": "人工淚液怎麼選？",
+    "title": "人工淚液怎麼選？人工淚液怎麼選？",
     "summary": "先辨認疼痛、畏光或視力下降等警訊，再依點藥頻率、隱形眼鏡與目前用藥，選擇適合的人工淚液配方。",
     "sections": [
       {
