@@ -911,3 +911,355 @@ body.growth-page[data-sex="girls"] .medical-note { border-color: #f5dce8; }
 .segment-yellow.active { background: #f0b922; color: #3d2f00; }
 .segment-yellow.active::after { background: #3d2f00; }
 .segment-red.active { background: #e0483e; }
+
+/* ===== 2026-12-09 身高體重對照表與生長曲線圖 ===== */
+.intro-card > div {
+    min-width: 0;
+}
+
+.title-sub {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: #3d6b5c;
+}
+
+.jump-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.jump-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 7px 13px;
+    border: 1px solid #cfe5dc;
+    border-radius: 999px;
+    background: #f3fbf7;
+    color: #1f5b49;
+    font-size: 0.92rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.jump-links a:focus-visible,
+.ref-switch button:focus-visible {
+    outline: 3px solid rgba(112, 199, 163, 0.45);
+    outline-offset: 2px;
+}
+
+#calculator,
+#height-weight-table,
+#growth-charts,
+#prediction,
+.ref-panel {
+    scroll-margin-top: 12px;
+}
+
+.growth-ref .how-to {
+    padding: 10px 12px;
+    border-left: 4px solid #70c7a3;
+    border-radius: 6px;
+    background: #f3fbf7;
+    color: #22313f;
+    font-weight: 700;
+}
+
+.ref-switch {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 4px 0 12px;
+}
+
+.ref-switch button {
+    min-height: 44px;
+    border: 1px solid #d8e8e1;
+    border-radius: 10px;
+    background: #f8fcfb;
+    color: #2d4f45;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.ref-switch button[data-ref-sex="boys"][aria-pressed="true"] {
+    background: #e3f2ff;
+    border-color: #7cb7ea;
+    color: #1e4f78;
+}
+
+.ref-switch button[data-ref-sex="girls"][aria-pressed="true"] {
+    background: #ffe5f0;
+    border-color: #ec9abd;
+    color: #7a2c55;
+}
+
+.ref-panel + .ref-panel {
+    margin-top: 20px;
+}
+
+.ref-panel[hidden] {
+    display: none;
+}
+
+.ref-panel h3 {
+    margin: 0 0 8px;
+    font-size: 1rem;
+}
+
+.ref-panel[data-sex-panel="boys"] h3 { color: #1e4f78; }
+.ref-panel[data-sex-panel="girls"] h3 { color: #7a2c55; }
+
+.table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border: 1px solid #e3e8e6;
+    border-radius: 10px;
+}
+
+.table-scroll + .table-scroll {
+    margin-top: 12px;
+}
+
+.ref-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    line-height: 1.4;
+    font-variant-numeric: tabular-nums;
+    background: #ffffff;
+}
+
+.ref-table caption {
+    padding: 9px 10px;
+    text-align: left;
+    font-weight: 800;
+    color: #22313f;
+    background: #f7faf9;
+    border-bottom: 1px solid #e3e8e6;
+}
+
+.ref-table th,
+.ref-table td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #edf1ef;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.ref-table thead th {
+    background: #f7faf9;
+    color: #33424f;
+    font-size: 0.85rem;
+    vertical-align: bottom;
+}
+
+.ref-table thead th small {
+    display: block;
+    font-weight: 600;
+    color: #6b7b76;
+    font-size: 0.75rem;
+}
+
+.ref-table th:first-child {
+    text-align: left;
+}
+
+.ref-table tbody th {
+    font-weight: 700;
+    color: #22313f;
+}
+
+.ref-summary thead th {
+    white-space: normal;
+}
+
+.ref-summary tbody th {
+    white-space: normal;
+}
+
+.ref-table .group-row th {
+    background: #eef3f1;
+    color: #3d5a50;
+    font-size: 0.82rem;
+    text-align: left;
+    white-space: normal;
+}
+
+.ref-full th:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: #ffffff;
+    box-shadow: 1px 0 0 #e3e8e6;
+}
+
+.ref-full thead th:first-child {
+    background: #f7faf9;
+}
+
+.ref-full .col-p50 {
+    font-weight: 800;
+    background: #f4f8f6;
+}
+
+.ref-full .row-switch th,
+.ref-full .row-switch td {
+    border-top: 2px solid #b9c6c0;
+}
+
+.full-table {
+    margin-top: 12px;
+    border-top: 1px solid #e3efea;
+    padding-top: 10px;
+}
+
+.full-table summary {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    color: #1f5b49;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.growth-ref .table-hint {
+    margin: 6px 0 8px;
+    font-size: 0.85rem;
+}
+
+.chart-grid {
+    display: grid;
+    gap: 16px;
+}
+
+.chart-figure {
+    margin: 0;
+    padding: 10px;
+    border: 1px solid #e3e8e6;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.chart-figure img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.chart-figure figcaption {
+    margin-top: 8px;
+    color: #4f5f59;
+    font-size: 0.86rem;
+    line-height: 1.6;
+}
+
+.chart-figure figcaption strong {
+    display: block;
+    color: #22313f;
+    font-size: 0.92rem;
+}
+
+.chart-figure figcaption a {
+    margin-left: 4px;
+    font-weight: 800;
+}
+
+@media (min-width: 720px) {
+    .chart-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.ref-table tbody th small {
+    display: block;
+    font-weight: 600;
+    color: #6b7b76;
+    font-size: 0.78rem;
+}
+
+@media (max-width: 480px) {
+    .growth-ref.medical-note {
+        padding: 16px 12px;
+    }
+
+    .chart-figure {
+        padding: 6px;
+    }
+}
+
+.field-group > label.choose-sex,
+.choose-sex,
+.growth-ref .choose-sex {
+    margin: 4px 0 6px;
+    color: #22313f;
+    font-size: 1rem;
+    font-weight: 900;
+}
+
+.medical-note .percentile-tip {
+    margin-bottom: 12px;
+}
+
+.ref-summary tbody tr:not(.group-row) th,
+.ref-summary tbody th small {
+    white-space: nowrap;
+}
+
+/* 第二階段：量測點上圖 */
+.measure-figure {
+    margin: 12px 0 0;
+    padding: 8px;
+    border: 1px solid #f3c9ad;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.measure-figure[hidden] {
+    display: none;
+}
+
+.measure-svg svg {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.measure-figure figcaption {
+    display: grid;
+    gap: 4px;
+    margin-top: 6px;
+    color: #4f5f59;
+    font-size: 0.86rem;
+    line-height: 1.6;
+}
+
+.measure-figure figcaption strong {
+    color: #b33d00;
+    font-size: 0.92rem;
+}
+
+.measure-figure figcaption a {
+    font-weight: 800;
+}
+
+.measure-figure.is-stale {
+    border-style: dashed;
+    border-color: #d5dbe0;
+}
+
+.measure-figure.is-stale figcaption {
+    margin: 0;
+    color: #6b7a86;
+    font-weight: 700;
+}

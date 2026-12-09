@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 856" width="560" height="856" role="img" aria-labelledby="t d" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sans-serif" data-sex="boys" data-metric="height" data-segment="0-7" data-x0="70" data-x1="478" data-y0="640" data-y1="150" data-age0="0" data-age1="84" data-vmin="40" data-vmax="135">
+<title id="t">台灣男孩身長／身高百分位曲線（出生至 7 歲）</title>
+<desc id="d">第 3、15、25、50、75、85、97 百分位曲線，單位公分（cm）。出生第 50 百分位 49.9，7 歲第 50 百分位 121.2。資料來源：國民健康署兒童生長曲線原始數據（陳偉德、張美惠 2010）。</desc>
+<rect width="560" height="856" fill="#ffffff"/>
+<text x="18" y="40" font-size="30" font-weight="700" fill="#1f2d3a">台灣男孩身長／身高百分位曲線</text>
+<text x="18" y="78" font-size="24" fill="#33424f">出生至 7 歲｜單位：公分（cm）</text>
+<text x="18" y="112" font-size="20" fill="#5b6a76">圓點＝資料年齡點（每 6 個月一個資料點）</text>
+<text x="18" y="138" font-size="20" fill="#5b6a76">點間連線僅示意趨勢，不是逐月數值</text>
+<rect x="186.6" y="150" width="29.1" height="490" fill="#eceff1"/>
+<text x="78" y="178" font-size="20" fill="#5b6a76">躺著量（身長）</text>
+<text x="223.7" y="178" font-size="20" fill="#5b6a76">站著量（身高）</text>
+<line x1="70" x2="478" y1="640.0" y2="640.0" stroke="#d5dbe0" stroke-width="1"/>
+<text x="62" y="648.0" font-size="23" fill="#33424f" text-anchor="end">40</text>
+<line x1="70" x2="478" y1="614.2" y2="614.2" stroke="#eef1f3" stroke-width="1"/>
+<line x1="70" x2="478" y1="588.4" y2="588.4" stroke="#d5dbe0" stroke-width="1"/>
+<text x="62" y="596.4" font-size="23" fill="#33424f" text-anchor="end">50</text>
+<line x1="70" x2="478" y1="562.6" y2="562.6" stroke="#eef1f3" stroke-width="1"/>
+<line x1="70" x2="478" y1="536.8" y2="536.8" stroke="#d5dbe0" stroke-width="1"/>
+<text x="62" y="544.8" font-size="23" fill="#33424f" text-anchor="end">60</text>
+<line x1="70" x2="478" y1="511.1" y2="511.1" stroke="#eef1f3" stroke-width="1"/>
+<line x1="70" x2="478" y1="485.3" y2="485.3" stroke="#d5dbe0" stroke-width="1"/>
+<text x="62" y="493.3" font-size="23" fill="#33424f" text-anchor="end">70</text>
+<line x1="70" x2="478" y1="459.5" y2="459.5" stroke="#eef1f3" stroke-width="1"/>
+<line x1="70" x2="478" y1="433.7" y2="433.7" stroke="#d5dbe0" stroke-width="1"/>
+<text x="62" y="441.7" font-size="23" fill="#33424f" text-anchor="end">80</text>
+<line x1="70" x2="478" y1="407.9" y2="407.9" stroke="#eef1f3" stroke-width="1"/>
+<line x1="70" x2="478" y1="382.1" y2="382.1" stroke="#d5dbe0" stroke-width="1"/>
+<text x="62" y="390.1" font-size="23" fill="#33424f" text-anchor="end">90</text>
+<line x1="70" x2="478" y1="356.3" y2="356.3" stroke="#eef1f3" stroke-width="1"/>
+<line x1="70" x2="478" y1="330.5" y2="330.5" stroke="#d5dbe0" stroke-width="1"/>
+<text x="62" y="338.5" font-size="23" fill="#33424f" text-anchor="end">100</text>
+<line x1="70" x2="478" y1="304.7" y2="304.7" stroke="#eef1f3" stroke-width="1"/>
+<line x1="70" x2="478" y1="278.9" y2="278.9" stroke="#d5dbe0" stroke-width="1"/>
+<text x="62" y="286.9" font-size="23" fill="#33424f" text-anchor="end">110</text>
+<line x1="70" x2="478" y1="253.2" y2="253.2" stroke="#eef1f3" stroke-width="1"/>
+<line x1="70" x2="478" y1="227.4" y2="227.4" stroke="#d5dbe0" stroke-width="1"/>
+<text x="62" y="235.4" font-size="23" fill="#33424f" text-anchor="end">120</text>
+<line x1="70" x2="478" y1="201.6" y2="201.6" stroke="#eef1f3" stroke-width="1"/>
+<line x1="70" x2="478" y1="175.8" y2="175.8" stroke="#d5dbe0" stroke-width="1"/>
+<text x="62" y="183.8" font-size="23" fill="#33424f" text-anchor="end">130</text>
+<line x1="70" x2="478" y1="150.0" y2="150.0" stroke="#eef1f3" stroke-width="1"/>
+<line x1="70.0" x2="70.0" y1="150" y2="640" stroke="#d5dbe0" stroke-width="1"/>
+<text x="70.0" y="670" font-size="23" fill="#33424f" text-anchor="middle">0</text>
+<line x1="99.1" x2="99.1" y1="150" y2="640" stroke="#eef1f3" stroke-width="1"/>
+<line x1="128.3" x2="128.3" y1="150" y2="640" stroke="#d5dbe0" stroke-width="1"/>
+<text x="128.3" y="670" font-size="23" fill="#33424f" text-anchor="middle">1</text>
+<line x1="157.4" x2="157.4" y1="150" y2="640" stroke="#eef1f3" stroke-width="1"/>
+<line x1="186.6" x2="186.6" y1="150" y2="640" stroke="#d5dbe0" stroke-width="1"/>
+<text x="186.6" y="670" font-size="23" fill="#33424f" text-anchor="middle">2</text>
+<line x1="215.7" x2="215.7" y1="150" y2="640" stroke="#eef1f3" stroke-width="1"/>
+<line x1="244.9" x2="244.9" y1="150" y2="640" stroke="#d5dbe0" stroke-width="1"/>
+<text x="244.9" y="670" font-size="23" fill="#33424f" text-anchor="middle">3</text>
+<line x1="274.0" x2="274.0" y1="150" y2="640" stroke="#eef1f3" stroke-width="1"/>
+<line x1="303.1" x2="303.1" y1="150" y2="640" stroke="#d5dbe0" stroke-width="1"/>
+<text x="303.1" y="670" font-size="23" fill="#33424f" text-anchor="middle">4</text>
+<line x1="332.3" x2="332.3" y1="150" y2="640" stroke="#eef1f3" stroke-width="1"/>
+<line x1="361.4" x2="361.4" y1="150" y2="640" stroke="#d5dbe0" stroke-width="1"/>
+<text x="361.4" y="670" font-size="23" fill="#33424f" text-anchor="middle">5</text>
+<line x1="390.6" x2="390.6" y1="150" y2="640" stroke="#eef1f3" stroke-width="1"/>
+<line x1="419.7" x2="419.7" y1="150" y2="640" stroke="#d5dbe0" stroke-width="1"/>
+<text x="419.7" y="670" font-size="23" fill="#33424f" text-anchor="middle">6</text>
+<line x1="448.9" x2="448.9" y1="150" y2="640" stroke="#eef1f3" stroke-width="1"/>
+<line x1="478.0" x2="478.0" y1="150" y2="640" stroke="#d5dbe0" stroke-width="1"/>
+<text x="478.0" y="670" font-size="23" fill="#33424f" text-anchor="middle">7</text>
+<rect x="70" y="150" width="408" height="490" fill="none" stroke="#9aa7b1" stroke-width="1.2"/>
+<text x="274.0" y="702" font-size="22" fill="#33424f" text-anchor="middle">年齡（歲）</text>
+<text x="20" y="395.0" font-size="22" fill="#33424f" text-anchor="middle" transform="rotate(-90 20 395.0)">身長／身高（cm）</text>
+<polyline class="pline" data-p="p3" points="70.0,607.5 99.1,518.3 128.3,478.6 157.4,448.1 186.6,422.9 215.7,405.3 244.9,386.7 274.0,369.7 303.1,354.3 332.3,338.8 361.4,324.3 390.6,310.4 419.7,297.0 448.9,283.1 478.0,269.7" fill="none" stroke="#6f9fcf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+<circle class="pt" data-p="p3" data-age="0" data-v="46.3" cx="70.0" cy="607.5" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="6" data-v="63.6" cx="99.1" cy="518.3" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="12" data-v="71.3" cx="128.3" cy="478.6" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="18" data-v="77.2" cx="157.4" cy="448.1" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="24" data-v="82.1" cx="186.6" cy="422.9" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="30" data-v="85.5" cx="215.7" cy="405.3" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="36" data-v="89.1" cx="244.9" cy="386.7" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="42" data-v="92.4" cx="274.0" cy="369.7" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="48" data-v="95.4" cx="303.1" cy="354.3" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="54" data-v="98.4" cx="332.3" cy="338.8" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="60" data-v="101.2" cx="361.4" cy="324.3" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="66" data-v="103.9" cx="390.6" cy="310.4" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="72" data-v="106.5" cx="419.7" cy="297.0" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="78" data-v="109.2" cx="448.9" cy="283.1" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p3" data-age="84" data-v="111.8" cx="478.0" cy="269.7" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<polyline class="pline" data-p="p15" points="70.0,599.3 99.1,509.0 128.3,468.2 157.4,436.3 186.6,410.0 215.7,390.4 244.9,370.8 274.0,352.7 303.1,335.7 332.3,319.7 361.4,303.7 390.6,289.8 419.7,276.4 448.9,262.4 478.0,249.0" fill="none" stroke="#3f7fbf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/>
+<circle class="pt" data-p="p15" data-age="0" data-v="47.9" cx="70.0" cy="599.3" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="6" data-v="65.4" cx="99.1" cy="509.0" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="12" data-v="73.3" cx="128.3" cy="468.2" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="18" data-v="79.5" cx="157.4" cy="436.3" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="24" data-v="84.6" cx="186.6" cy="410.0" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="30" data-v="88.4" cx="215.7" cy="390.4" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="36" data-v="92.2" cx="244.9" cy="370.8" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="42" data-v="95.7" cx="274.0" cy="352.7" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="48" data-v="99.0" cx="303.1" cy="335.7" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="54" data-v="102.1" cx="332.3" cy="319.7" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="60" data-v="105.2" cx="361.4" cy="303.7" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="66" data-v="107.9" cx="390.6" cy="289.8" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="72" data-v="110.5" cx="419.7" cy="276.4" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="78" data-v="113.2" cx="448.9" cy="262.4" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p15" data-age="84" data-v="115.8" cx="478.0" cy="249.0" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<polyline class="pline" data-p="p25" points="70.0,595.6 99.1,504.9 128.3,464.1 157.4,431.6 186.6,403.8 215.7,384.2 244.9,363.5 274.0,345.0 303.1,327.9 332.3,311.4 361.4,295.5 390.6,281.5 419.7,267.1 448.9,253.2 478.0,238.7" fill="none" stroke="#3f7fbf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="pt" data-p="p25" data-age="0" data-v="48.6" cx="70.0" cy="595.6" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="6" data-v="66.2" cx="99.1" cy="504.9" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="12" data-v="74.1" cx="128.3" cy="464.1" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="18" data-v="80.4" cx="157.4" cy="431.6" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="24" data-v="85.8" cx="186.6" cy="403.8" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="30" data-v="89.6" cx="215.7" cy="384.2" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="36" data-v="93.6" cx="244.9" cy="363.5" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="42" data-v="97.2" cx="274.0" cy="345.0" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="48" data-v="100.5" cx="303.1" cy="327.9" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="54" data-v="103.7" cx="332.3" cy="311.4" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="60" data-v="106.8" cx="361.4" cy="295.5" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="66" data-v="109.5" cx="390.6" cy="281.5" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="72" data-v="112.3" cx="419.7" cy="267.1" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="78" data-v="115.0" cx="448.9" cy="253.2" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p25" data-age="84" data-v="117.8" cx="478.0" cy="238.7" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<polyline class="pline" data-p="p50" points="70.0,588.9 99.1,497.6 128.3,455.9 157.4,421.8 186.6,393.5 215.7,372.3 244.9,350.6 274.0,331.0 303.1,312.5 332.3,296.0 361.4,278.9 390.6,264.5 419.7,250.1 448.9,235.6 478.0,221.2" fill="none" stroke="#1d5a92" stroke-width="4.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="pt" data-p="p50" data-age="0" data-v="49.9" cx="70.0" cy="588.9" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="6" data-v="67.6" cx="99.1" cy="497.6" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="12" data-v="75.7" cx="128.3" cy="455.9" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="18" data-v="82.3" cx="157.4" cy="421.8" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="24" data-v="87.8" cx="186.6" cy="393.5" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="30" data-v="91.9" cx="215.7" cy="372.3" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="36" data-v="96.1" cx="244.9" cy="350.6" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="42" data-v="99.9" cx="274.0" cy="331.0" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="48" data-v="103.5" cx="303.1" cy="312.5" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="54" data-v="106.7" cx="332.3" cy="296.0" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="60" data-v="110.0" cx="361.4" cy="278.9" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="66" data-v="112.8" cx="390.6" cy="264.5" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="72" data-v="115.6" cx="419.7" cy="250.1" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="78" data-v="118.4" cx="448.9" cy="235.6" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<circle class="pt" data-p="p50" data-age="84" data-v="121.2" cx="478.0" cy="221.2" r="3.6" fill="#ffffff" stroke="#1d5a92" stroke-width="1.8"/>
+<polyline class="pline" data-p="p75" points="70.0,582.2 99.1,489.9 128.3,447.1 157.4,412.5 186.6,382.6 215.7,360.4 244.9,337.7 274.0,317.6 303.1,298.5 332.3,281.0 361.4,263.0 390.6,248.0 419.7,233.0 448.9,218.6 478.0,203.6" fill="none" stroke="#3f7fbf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="pt" data-p="p75" data-age="0" data-v="51.2" cx="70.0" cy="582.2" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="6" data-v="69.1" cx="99.1" cy="489.9" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="12" data-v="77.4" cx="128.3" cy="447.1" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="18" data-v="84.1" cx="157.4" cy="412.5" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="24" data-v="89.9" cx="186.6" cy="382.6" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="30" data-v="94.2" cx="215.7" cy="360.4" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="36" data-v="98.6" cx="244.9" cy="337.7" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="42" data-v="102.5" cx="274.0" cy="317.6" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="48" data-v="106.2" cx="303.1" cy="298.5" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="54" data-v="109.6" cx="332.3" cy="281.0" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="60" data-v="113.1" cx="361.4" cy="263.0" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="66" data-v="116.0" cx="390.6" cy="248.0" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="72" data-v="118.9" cx="419.7" cy="233.0" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="78" data-v="121.7" cx="448.9" cy="218.6" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p75" data-age="84" data-v="124.6" cx="478.0" cy="203.6" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<polyline class="pline" data-p="p85" points="70.0,579.1 99.1,486.3 128.3,443.0 157.4,407.4 186.6,376.9 215.7,353.7 244.9,331.0 274.0,309.9 303.1,290.8 332.3,272.8 361.4,254.2 390.6,239.2 419.7,224.3 448.9,208.8 478.0,193.8" fill="none" stroke="#3f7fbf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 6"/>
+<circle class="pt" data-p="p85" data-age="0" data-v="51.8" cx="70.0" cy="579.1" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="6" data-v="69.8" cx="99.1" cy="486.3" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="12" data-v="78.2" cx="128.3" cy="443.0" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="18" data-v="85.1" cx="157.4" cy="407.4" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="24" data-v="91.0" cx="186.6" cy="376.9" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="30" data-v="95.5" cx="215.7" cy="353.7" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="36" data-v="99.9" cx="244.9" cy="331.0" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="42" data-v="104.0" cx="274.0" cy="309.9" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="48" data-v="107.7" cx="303.1" cy="290.8" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="54" data-v="111.2" cx="332.3" cy="272.8" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="60" data-v="114.8" cx="361.4" cy="254.2" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="66" data-v="117.7" cx="390.6" cy="239.2" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="72" data-v="120.6" cx="419.7" cy="224.3" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="78" data-v="123.6" cx="448.9" cy="208.8" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<circle class="pt" data-p="p85" data-age="84" data-v="126.5" cx="478.0" cy="193.8" r="2.8" fill="#ffffff" stroke="#3f7fbf" stroke-width="1.8"/>
+<polyline class="pline" data-p="p97" points="70.0,570.9 99.1,477.0 128.3,432.7 157.4,396.0 186.6,363.5 215.7,339.3 244.9,314.5 274.0,292.9 303.1,272.8 332.3,253.2 361.4,234.1 390.6,218.1 419.7,202.1 448.9,185.6 478.0,169.6" fill="none" stroke="#6f9fcf" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 5"/>
+<circle class="pt" data-p="p97" data-age="0" data-v="53.4" cx="70.0" cy="570.9" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="6" data-v="71.6" cx="99.1" cy="477.0" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="12" data-v="80.2" cx="128.3" cy="432.7" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="18" data-v="87.3" cx="157.4" cy="396.0" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="24" data-v="93.6" cx="186.6" cy="363.5" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="30" data-v="98.3" cx="215.7" cy="339.3" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="36" data-v="103.1" cx="244.9" cy="314.5" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="42" data-v="107.3" cx="274.0" cy="292.9" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="48" data-v="111.2" cx="303.1" cy="272.8" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="54" data-v="115.0" cx="332.3" cy="253.2" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="60" data-v="118.7" cx="361.4" cy="234.1" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="66" data-v="121.8" cx="390.6" cy="218.1" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="72" data-v="124.9" cx="419.7" cy="202.1" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="78" data-v="128.1" cx="448.9" cy="185.6" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<circle class="pt" data-p="p97" data-age="84" data-v="131.2" cx="478.0" cy="169.6" r="2.8" fill="#ffffff" stroke="#6f9fcf" stroke-width="1.8"/>
+<text x="486" y="310.0" font-size="22" fill="#6f9fcf">P3</text>
+<text x="486" y="286.0" font-size="22" fill="#3f7fbf">P15</text>
+<text x="486" y="262.0" font-size="22" fill="#3f7fbf">P25</text>
+<text x="486" y="238.0" font-size="22" fill="#1d5a92" font-weight="700">P50</text>
+<text x="486" y="214.0" font-size="22" fill="#3f7fbf">P75</text>
+<text x="486" y="190.0" font-size="22" fill="#3f7fbf">P85</text>
+<text x="486" y="166.0" font-size="22" fill="#6f9fcf">P97</text>
+<line x1="18" x2="58" y1="737" y2="737" stroke="#1d5a92" stroke-width="4.0"/>
+<text x="66" y="744" font-size="20" fill="#33424f">P50 中位數</text>
+<line x1="288" x2="328" y1="737" y2="737" stroke="#3f7fbf" stroke-width="2.2"/>
+<text x="336" y="744" font-size="20" fill="#33424f">P25／P75</text>
+<line x1="18" x2="58" y1="769" y2="769" stroke="#3f7fbf" stroke-width="2.2" stroke-dasharray="9 6"/>
+<text x="66" y="776" font-size="20" fill="#33424f">P15／P85</text>
+<line x1="288" x2="328" y1="769" y2="769" stroke="#6f9fcf" stroke-width="2.2" stroke-dasharray="3 5"/>
+<text x="336" y="776" font-size="20" fill="#33424f">P3／P97</text>
+<text x="18" y="816" font-size="17" fill="#6b7a86">資料：國健署兒童生長曲線原始數據（陳偉德、張美惠 2010）</text>
+<text x="18" y="842" font-size="17" fill="#6b7a86">藥局衛教助手依同一份數據繪製，非國健署官方圖</text>
+</svg>
