@@ -60,38 +60,38 @@
 | nasal_rinse | 洗鼻注意事項：哪些情況應停止或先詢問醫師？ | https://liaoweihung.github.io/pteduimg/cards/nasal_rinse_6.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | Ped_abx_susp | 小兒抗生素水劑一般泡製方式 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | Ped_abx_susp | 用冷開水，不能用熱水 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| Ped_abx_susp | 搖晃均勻方法 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| Ped_abx_susp | 再加水到刻度線 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| Ped_abx_susp | 再次搖勻 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_5.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| Ped_abx_susp | 使用前要搖一搖 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_6.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| Ped_abx_susp | 抗生素藥水怎麼泡？搖晃均勻方法 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| Ped_abx_susp | 抗生素藥水怎麼泡？再加水到刻度線 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| Ped_abx_susp | 抗生素藥水怎麼泡？再次搖勻 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_5.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| Ped_abx_susp | 抗生素藥水怎麼泡？使用前要搖一搖 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_6.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | Ped_abx_susp | 不可冷凍。過期就丟棄，顏色稍微變深是正常的 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_7.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| Ped_abx_susp | 整合全部的步驟 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_8.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| Ped_abx_susp | 抗生素藥水怎麼泡？整合全部的步驟 | https://liaoweihung.github.io/pteduimg/cards/Ped_abx_susp_8.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | ped_fever_reducer | 安佳熱（Acetaminophen）兒童退燒糖漿怎麼吃？ | https://liaoweihung.github.io/pteduimg/cards/antiphen.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | ped_fever_reducer | 依普芬（Ibuprofen）兒童退燒止痛藥水怎麼吃？ | https://liaoweihung.github.io/pteduimg/cards/ibuprofen_sol.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | ped_fever_reducer | 舒抑痛口服懸液：兒童退燒劑量與使用注意事項 | https://liaoweihung.github.io/pteduimg/cards/idofen_suspension.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | ped_fever_reducer | 馬蓋先口服懸濁液：兒童退燒劑量與使用注意事項 | https://liaoweihung.github.io/pteduimg/cards/macsafe_suspension.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| oral_hygiene | 口腔清潔 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| oral_hygiene | 口腔清潔 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| oral_hygiene | 口腔清潔 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| oral_hygiene | 口腔清潔 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| oral_hygiene | 口腔清潔 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_05.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| oral_hygiene | 口腔清潔 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_06.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| oral_hygiene | 口腔清潔 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_07.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| oral_hygiene | 口腔清潔 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_08.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| adult_diaper | 成人紙尿布怎麼挑 | https://liaoweihung.github.io/pteduimg/cards/adult_diaper_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_hygiene | 刷牙、牙線怎麼用？漱口水怎麼選怎麼用 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_hygiene | 刷牙、牙線怎麼用？正確刷牙方式 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_hygiene | 刷牙、牙線怎麼用？牙齦流血小心牙周病 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_hygiene | 刷牙、牙線怎麼用？牙齦保健很重要 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_hygiene | 刷牙、牙線怎麼用？牙刷怎麼挑 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_05.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_hygiene | 刷牙、牙線怎麼用？牙間刷、水牙線怎麼用 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_06.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_hygiene | 刷牙、牙線怎麼用？假牙清潔很重要 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_07.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_hygiene | 刷牙、牙線怎麼用？假牙黏著劑怎麼用 | https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_08.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_diaper | 成人紙尿布怎麼選？成人紙尿布怎麼挑 | https://liaoweihung.github.io/pteduimg/cards/adult_diaper_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | over_one_oint | 兩種藥膏可以一起擦嗎？混擦、分區與使用順序 | https://liaoweihung.github.io/pteduimg/cards/over_one_oint_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| over_one_oint | 藥膏一起擦 | https://liaoweihung.github.io/pteduimg/cards/over_one_oint_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| over_one_oint | 藥膏一起擦 | https://liaoweihung.github.io/pteduimg/cards/over_one_oint_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| over_one_oint | 藥膏怎麼擦？常見搭配注意事項 | https://liaoweihung.github.io/pteduimg/cards/over_one_oint_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| over_one_oint | 藥膏怎麼擦？不同劑型的藥膏一起塗抹 | https://liaoweihung.github.io/pteduimg/cards/over_one_oint_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | motion_sickness_meds | 暈車藥出發前多久吃？短效、長效、複方錠劑差別與不能一起吃的藥 | https://liaoweihung.github.io/pteduimg/cards/motion_sickness_meds_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | motion_sickness_meds | 兒童暈車糖漿怎麼喝？分齡用量、6 歲以下限制與不能一起吃的藥 | https://liaoweihung.github.io/pteduimg/cards/motion_sickness_meds_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | motion_sickness_meds | 暈車貼片要提早多久貼？Scopolamine 耳後貼片用法、12 歲以下限制與注意事項 | https://liaoweihung.github.io/pteduimg/cards/motion_sickness_meds_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | sore_throat_otc | 喉嚨痛一定是感冒嗎？4 種常見原因：病毒、乾燥、鼻涕倒流、胃酸逆流 | https://liaoweihung.github.io/pteduimg/cards/sore_throat_causes.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | sore_throat_otc | 喉嚨痛吃什麼藥？含片、喉嚨噴劑、止痛藥、潤喉產品怎麼選 | https://liaoweihung.github.io/pteduimg/cards/sore_throat_otc_choice.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | sore_throat_otc | 喉嚨痛多久要看醫生？7 種要儘快就醫的情況 | https://liaoweihung.github.io/pteduimg/cards/sore_throat_red_flags.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| adult_diaper | 成人紙尿布的分類 | https://liaoweihung.github.io/pteduimg/cards/adult_diaper_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_diaper | 成人紙尿布怎麼選？成人紙尿布的分類 | https://liaoweihung.github.io/pteduimg/cards/adult_diaper_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_diaper | 成人紙尿布使用的小重點 | https://liaoweihung.github.io/pteduimg/cards/adult_diaper_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| adult_diaper | 照護的小幫手 | https://liaoweihung.github.io/pteduimg/cards/adult_diaper_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| Hantaviridae | 漢他病毒 | https://liaoweihung.github.io/pteduimg/cards/Hantaviridae_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_diaper | 成人紙尿布怎麼選？照護的小幫手 | https://liaoweihung.github.io/pteduimg/cards/adult_diaper_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| Hantaviridae | 漢他病毒是什麼？預防漢他病毒關鍵是防鼠 | https://liaoweihung.github.io/pteduimg/cards/Hantaviridae_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pregnancy_test_use | 驗孕筆什麼時候驗最準? | https://liaoweihung.github.io/pteduimg/cards/pregnancy_test_timing.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pregnancy_test_use | 驗孕筆正確使用第 1、2 步 | https://liaoweihung.github.io/pteduimg/cards/pregnancy_test_steps_1_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pregnancy_test_use | 驗孕筆正確使用第 3、4 步 | https://liaoweihung.github.io/pteduimg/cards/pregnancy_test_steps_3_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -117,7 +117,7 @@
 | burn_first_aid | 燙傷癒合後如何減少疤痕 | https://liaoweihung.github.io/pteduimg/cards/burn_first_aid_06.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | acne | 青春痘嚴重程度外觀 | https://liaoweihung.github.io/pteduimg/cards/acne_stage.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | acne | 輕度發炎型青春痘日常照護怎麼做 | https://liaoweihung.github.io/pteduimg/cards/acne_dailycare.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| eye_wash_solution | 洗眼液使用前準備 | https://liaoweihung.github.io/pteduimg/cards/eye_wash_prepare.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| eye_wash_solution | 洗眼液怎麼用？洗眼液使用前準備 | https://liaoweihung.github.io/pteduimg/cards/eye_wash_prepare.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | eye_wash_solution | 洗眼液使用注意事項 | https://liaoweihung.github.io/pteduimg/cards/eye_wash_precautions.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | contact_lens_eye_drops | 戴隱形眼鏡，買眼藥水先注意這些 | https://liaoweihung.github.io/pteduimg/cards/contact_lens_eye_drops_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | contact_lens_eye_drops | 戴隱形眼鏡，眼睛不舒服怎麼選？ | https://liaoweihung.github.io/pteduimg/cards/contact_lens_eye_drops_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -127,7 +127,7 @@
 | tooth_extraction_daily_changes | 拔牙當天：為什麼有一個洞？ | https://liaoweihung.github.io/pteduimg/cards/tooth_extraction_day_0.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | tooth_extraction_daily_changes | 第 1～3 天：為什麼反而更痛、更腫？ | https://liaoweihung.github.io/pteduimg/cards/tooth_extraction_days_1_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | tooth_extraction_daily_changes | 第 3～7 天：怎樣代表正在變好？ | https://liaoweihung.github.io/pteduimg/cards/tooth_extraction_days_3_7.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| tooth_extraction_daily_changes | 1～2 週後：還有一個洞，是不是沒好？ | https://liaoweihung.github.io/pteduimg/cards/tooth_extraction_weeks_1_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tooth_extraction_daily_changes | 拔牙後傷口每天怎麼變？1～2 週後：還有一個洞，是不是沒好？ | https://liaoweihung.github.io/pteduimg/cards/tooth_extraction_weeks_1_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | tooth_extraction_daily_changes | 拔牙後怎樣判斷正常或異常？ | https://liaoweihung.github.io/pteduimg/cards/tooth_extraction_normal_vs_warning.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | acne_patch_use | 痘痘貼有用嗎？哪種痘痘適合貼、紅腫沒白頭能貼嗎 | https://liaoweihung.github.io/pteduimg/cards/acne_patch_when_to_use.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | acne_patch_use | 痘痘貼怎麼用？要貼多久、多久換一次 | https://liaoweihung.github.io/pteduimg/cards/acne_patch_how_to_use.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -187,10 +187,10 @@
 | acne_application | 兩種痘痘藥能一起用嗎？搭配與分時使用原則 | https://liaoweihung.github.io/pteduimg/cards/acne_topicals_10_pairing.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | acne_application | 痘痘藥、保濕與防曬怎麼排？早晚使用示例 | https://liaoweihung.github.io/pteduimg/cards/acne_topicals_11_routine.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | acne_application | 擦痘痘藥紅、乾、刺怎麼辦？何時停用或就醫 | https://liaoweihung.github.io/pteduimg/cards/acne_topicals_12_irritation.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| artificial_tears | 眼睛為什麼會乾？ | https://liaoweihung.github.io/pteduimg/cards/artificial_tears_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| artificial_tears | 人工淚液怎麼選？眼睛為什麼會乾？ | https://liaoweihung.github.io/pteduimg/cards/artificial_tears_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | artificial_tears | 人工淚液有什麼差別？ | https://liaoweihung.github.io/pteduimg/cards/artificial_tears_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | artificial_tears | 人工淚液含防腐劑，可以用嗎？ | https://liaoweihung.github.io/pteduimg/cards/artificial_tears_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| artificial_tears | 人工淚液怎麼選？ | https://liaoweihung.github.io/pteduimg/cards/artificial_tears_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| artificial_tears | 人工淚液怎麼選？種類與挑選重點 | https://liaoweihung.github.io/pteduimg/cards/artificial_tears_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | artificial_tears | 眼睛癢，可以點抗過敏眼藥水嗎？ | https://liaoweihung.github.io/pteduimg/cards/otc_anti_allergy_eye_drops.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | artificial_tears | 退紅眼藥水，可以常點嗎？ | https://liaoweihung.github.io/pteduimg/cards/otc_redness_relief_eye_drops.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | artificial_tears | 紅眼、有分泌物，就要用抗生素眼藥水嗎？ | https://liaoweihung.github.io/pteduimg/cards/otc_antibiotic_eye_drops.html | 是 | 是 | 是 | 是 | 是 | 無 |
