@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T00:27:18+08:00",
-  "baseline": "cd99a520133181806b0bde85af17e3a6cab15e2f",
-  "scope": "網站來源快照；版本 cd99a520",
+  "generatedAt": "2026-12-10T00:40:10+08:00",
+  "baseline": "bf39e2afea11621035e19003394843fe32806d41",
+  "scope": "網站來源快照；版本 bf39e2af",
   "counts": {
-    "cards": 582,
+    "cards": 584,
     "series": 119,
     "allSeries": 123,
     "hidden": 4,
@@ -1178,8 +1178,8 @@
     },
     {
       "id": "probiotic_powder",
-      "title": "妙利散 BM・表飛鳴－樂散",
-      "count": 3,
+      "title": "益生菌與整腸藥：妙利散、表飛鳴、若元錠",
+      "count": 5,
       "hidden": false,
       "areas": [],
       "departments": [
@@ -3604,6 +3604,23 @@
       ]
     },
     {
+      "title": "若元益生菌錠：比菲德氏菌＋乳酸菌，和若元錠不一樣",
+      "path": "cards/wakamoto_probiotic.html",
+      "series": "probiotic_powder",
+      "issues": [
+        "text_status",
+        "reference_status"
+      ]
+    },
+    {
+      "title": "若元錠是益生菌嗎？其實是「消化酵素＋乳酸菌＋酵母」的胃腸藥",
+      "path": "cards/wakamoto_strong.html",
+      "series": "probiotic_powder",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "傷口清潔與消毒，怎麼分？",
       "path": "cards/wound_4_soln.html",
       "series": "fall_wound",
@@ -3693,28 +3710,28 @@
     "text_status": {
       "machine_pass": 424,
       "missing": 108,
-      "partial": 50
+      "partial": 52
     },
     "reference_status": {
       "missing": 185,
-      "machine_pass": 387,
-      "partial": 10
+      "machine_pass": 388,
+      "partial": 11
     },
     "date_status": {
       "missing": 184,
-      "machine_pass": 347,
+      "machine_pass": 349,
       "partial": 51
     },
     "footer_status": {
-      "machine_pass": 582
+      "machine_pass": 584
     },
     "jsonld_status": {
-      "machine_pass": 582
+      "machine_pass": 584
     }
   },
   "sync": {
-    "pages": 586,
-    "fields": 1115,
+    "pages": 588,
+    "fields": 1081,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4556,7 +4573,6 @@
       {
         "page": "antibiotic_probiotic_timing",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4702,21 +4718,18 @@
       {
         "page": "biofermin_r_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bloating_food",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bloating_from_medicines",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4729,7 +4742,6 @@
       {
         "page": "bloating_what_to_do",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5263,77 +5275,66 @@
       {
         "page": "diarrhea_care_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_5",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_care_6",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diarrhea_drugs_5",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5719,42 +5720,36 @@
       {
         "page": "gastroenteritis_contagious",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "gastroenteritis_how_long",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "gastroenteritis_medicines",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "gastroenteritis_see_doctor",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "gastroenteritis_vomiting_cant_drink",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "gastroenteritis_what_to_eat",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6103,7 +6098,6 @@
       {
         "page": "intestinal_powder_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6261,7 +6255,6 @@
       {
         "page": "lactulose_constipation",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6350,7 +6343,6 @@
       {
         "page": "lecotin_solution",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6384,7 +6376,6 @@
       {
         "page": "miyarisan_bm_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6495,7 +6486,6 @@
       {
         "page": "norovirus_what_to_do",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6867,21 +6857,18 @@
       {
         "page": "ped_diarrhea_hidrasec",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_gi_domperidone",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_gi_pecolin_suspension",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7258,21 +7245,18 @@
       {
         "page": "smecta_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smecta_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smecta_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7450,7 +7434,6 @@
       {
         "page": "stomach_meds_probiotic",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7672,6 +7655,18 @@
         ]
       },
       {
+        "page": "wakamoto_probiotic",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "wakamoto_strong",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "wart",
         "fields": [
           "source_sha256",
@@ -7681,8 +7676,6 @@
       {
         "page": "wempty_suspension",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
