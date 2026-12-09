@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T12:30:25+08:00",
-  "baseline": "2a4cd4825d171511387651545df457f70596a18b",
-  "scope": "網站來源快照；版本 2a4cd482",
+  "generatedAt": "2026-12-09T14:27:32+08:00",
+  "baseline": "e27b4250319aaa66cffa7b0b7bc35d39ab1c7993",
+  "scope": "網站來源快照；版本 e27b4250",
   "counts": {
     "cards": 579,
     "series": 119,
@@ -1384,8 +1384,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1415,8 +1414,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1426,8 +1424,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1436,8 +1433,7 @@
       "series": "Hantaviridae",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1447,8 +1443,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1458,8 +1453,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1469,8 +1463,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1480,8 +1473,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1563,8 +1555,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1574,8 +1565,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1585,8 +1575,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1596,8 +1585,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1607,8 +1595,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1618,8 +1605,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1685,8 +1671,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1696,8 +1681,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1706,8 +1690,7 @@
       "series": "adult_diaper",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1716,8 +1699,7 @@
       "series": "adult_diaper",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1726,8 +1708,7 @@
       "series": "adult_diaper",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1736,88 +1717,7 @@
       "series": "adult_diaper",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
-      ]
-    },
-    {
-      "title": "臥床換尿布：六步驟總覽",
-      "path": "cards/adult_diaper_bed_overview.html",
-      "series": "adult_diaper_operation",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "臥床換尿布①：取下與清潔｜步驟 1–2：備物與打開尿布",
-      "path": "cards/adult_diaper_clean_1.html",
-      "series": "adult_diaper_operation",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "臥床換尿布①：取下與清潔｜步驟 3–4：取下髒尿布與清潔",
-      "path": "cards/adult_diaper_clean_2.html",
-      "series": "adult_diaper_operation",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "臥床換尿布①：取下與清潔｜步驟 5–6：拍乾檢查皮膚與清潔雙手",
-      "path": "cards/adult_diaper_clean_3.html",
-      "series": "adult_diaper_operation",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "臥床換尿布②：放正、貼好、防漏｜步驟 1–2：展開尿布與放好後半片",
-      "path": "cards/adult_diaper_fit_1.html",
-      "series": "adult_diaper_operation",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "臥床換尿布②：放正、貼好、防漏｜步驟 3–4：翻回平躺與拉好前片",
-      "path": "cards/adult_diaper_fit_2.html",
-      "series": "adult_diaper_operation",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "臥床換尿布②：放正、貼好、防漏｜步驟 5–6：固定黏貼帶與檢查防漏",
-      "path": "cards/adult_diaper_fit_3.html",
-      "series": "adult_diaper_operation",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "褲型成人尿褲｜步驟 1–3：穿上尿褲",
-      "path": "cards/adult_diaper_pants_first.html",
-      "series": "adult_diaper_operation",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "褲型成人尿褲｜步驟 4–6：調整與更換",
-      "path": "cards/adult_diaper_pants_last.html",
-      "series": "adult_diaper_operation",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "褲型成人尿褲：怎麼穿、怎麼脫？｜六步驟總覽",
-      "path": "cards/adult_diaper_pants_overview.html",
-      "series": "adult_diaper_operation",
-      "issues": [
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1871,40 +1771,7 @@
       "path": "cards/artficial_vs_paraffin.html",
       "series": "wound_dressings",
       "issues": [
-        "date_status",
-        "footer_status"
-      ]
-    },
-    {
-      "title": "眼睛為什麼會乾？",
-      "path": "cards/artificial_tears_1.html",
-      "series": "artificial_tears",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "人工淚液有什麼差別？",
-      "path": "cards/artificial_tears_2.html",
-      "series": "artificial_tears",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "人工淚液含防腐劑，可以用嗎？",
-      "path": "cards/artificial_tears_3.html",
-      "series": "artificial_tears",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "人工淚液怎麼選？",
-      "path": "cards/artificial_tears_4.html",
-      "series": "artificial_tears",
-      "issues": [
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1974,8 +1841,7 @@
       "path": "cards/bruise_be_gone.html",
       "series": "bruise_care",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -1993,8 +1859,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2004,8 +1869,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2015,8 +1879,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2025,8 +1888,7 @@
       "series": "burn_first_aid",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2035,8 +1897,7 @@
       "series": "burn_first_aid",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2045,8 +1906,7 @@
       "series": "burn_first_aid",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2055,8 +1915,7 @@
       "series": "burn_first_aid",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2064,8 +1923,7 @@
       "path": "cards/burn_first_aid_05.html",
       "series": "burn_first_aid",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2074,8 +1932,7 @@
       "series": "burn_first_aid",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2085,16 +1942,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
-      ]
-    },
-    {
-      "title": "色甘酸鈉眼藥水：規律使用，協助控制眼睛過敏",
-      "path": "cards/chomolyn_cromolyn_eye_drops.html",
-      "series": "artificial_tears",
-      "issues": [
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2113,8 +1961,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2123,8 +1970,7 @@
       "series": "condom_use",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2133,8 +1979,7 @@
       "series": "condom_use",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2143,8 +1988,7 @@
       "series": "condom_use",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2154,8 +1998,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2164,8 +2007,7 @@
       "series": "condom_use",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2174,8 +2016,7 @@
       "series": "condom_use",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2184,8 +2025,7 @@
       "series": "contact_lens_eye_drops",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2194,8 +2034,7 @@
       "series": "contact_lens_eye_drops",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2275,8 +2114,7 @@
       "path": "cards/diabetic_foot.html",
       "series": "diabetic_foot",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2286,8 +2124,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2297,8 +2134,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2308,8 +2144,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2319,8 +2154,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2330,8 +2164,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2339,8 +2172,7 @@
       "path": "cards/elderly_skin_tear.html",
       "series": "elderly_skin_tear",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2358,8 +2190,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2369,8 +2200,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2380,8 +2210,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2391,8 +2220,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2402,8 +2230,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2413,8 +2240,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2424,8 +2250,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2434,8 +2259,7 @@
       "series": "eye_wash_solution",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2444,8 +2268,7 @@
       "series": "eye_wash_solution",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2455,8 +2278,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2520,8 +2342,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2531,8 +2352,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2552,8 +2372,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2563,8 +2382,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2574,8 +2392,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2585,8 +2402,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2596,8 +2412,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2607,8 +2422,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2674,24 +2488,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
-      ]
-    },
-    {
-      "title": "人工皮怎麼貼？一步一步做",
-      "path": "cards/hydrocolloid_apply_steps.html",
-      "series": "wound_dressings",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "人工皮怎麼換？先慢慢取下",
-      "path": "cards/hydrocolloid_change_steps.html",
-      "series": "wound_dressings",
-      "issues": [
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2709,8 +2506,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2720,8 +2516,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2731,8 +2526,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2742,8 +2536,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2753,8 +2546,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2764,8 +2556,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2775,8 +2566,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2786,8 +2576,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2797,8 +2586,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2808,8 +2596,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2818,8 +2605,7 @@
       "series": "multi_lang",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2828,8 +2614,7 @@
       "series": "multi_lang",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2838,8 +2623,7 @@
       "series": "multi_lang",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2849,8 +2633,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2860,8 +2643,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2871,8 +2653,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2882,8 +2663,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2893,8 +2673,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2904,8 +2683,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2915,8 +2693,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -2952,16 +2729,7 @@
       "path": "cards/oint_choose.html",
       "series": "wound_dressings",
       "issues": [
-        "date_status",
-        "footer_status"
-      ]
-    },
-    {
-      "title": "藥膏一次擦多少？指尖單位 FTU 的用量與範圍",
-      "path": "cards/oneFTU.html",
-      "series": "onitment_general",
-      "issues": [
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3037,61 +2805,12 @@
       ]
     },
     {
-      "title": "眼睛癢，可以點抗過敏眼藥水嗎？",
-      "path": "cards/otc_anti_allergy_eye_drops.html",
-      "series": "artificial_tears",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "紅眼、有分泌物，就要用抗生素眼藥水嗎？",
-      "path": "cards/otc_antibiotic_eye_drops.html",
-      "series": "artificial_tears",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "眼藥水越涼，越有效嗎？",
-      "path": "cards/otc_cooling_eye_drops.html",
-      "series": "artificial_tears",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "眼睛疲勞，要點「營養型」眼藥水嗎？",
-      "path": "cards/otc_eye_fatigue_drops.html",
-      "series": "artificial_tears",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "退紅眼藥水，可以常點嗎？",
-      "path": "cards/otc_redness_relief_eye_drops.html",
-      "series": "artificial_tears",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
-      "title": "兩種藥膏可以一起擦嗎？混擦、分區與使用順序",
-      "path": "cards/over_one_oint_01.html",
-      "series": "onitment_general",
-      "issues": [
-        "footer_status"
-      ]
-    },
-    {
       "title": "藥膏一起擦",
       "path": "cards/over_one_oint_02.html",
       "series": "onitment_general",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3100,8 +2819,7 @@
       "series": "onitment_general",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3111,8 +2829,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3122,8 +2839,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3133,8 +2849,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3144,8 +2859,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3155,8 +2869,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3278,8 +2991,7 @@
       "path": "cards/postoperative_wound.html",
       "series": "postoperative_wound",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3288,8 +3000,7 @@
       "series": "pregnancy_minor_ailments",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3298,8 +3009,7 @@
       "series": "pregnancy_minor_ailments",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3308,8 +3018,7 @@
       "series": "pregnancy_minor_ailments",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3318,8 +3027,7 @@
       "series": "pregnancy_minor_ailments",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3328,8 +3036,7 @@
       "series": "pregnancy_minor_ailments",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3338,8 +3045,7 @@
       "series": "pregnancy_minor_ailments",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3348,8 +3054,7 @@
       "series": "pregnancy_minor_ailments",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3358,8 +3063,7 @@
       "series": "pregnancy_minor_ailments",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3368,8 +3072,7 @@
       "series": "pregnancy_test_use",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3378,8 +3081,7 @@
       "series": "pregnancy_test_use",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3388,8 +3090,7 @@
       "series": "pregnancy_test_use",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3398,8 +3099,7 @@
       "series": "pregnancy_test_use",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3408,8 +3108,7 @@
       "series": "pregnancy_test_use",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3417,8 +3116,7 @@
       "path": "cards/prevent_scar.html",
       "series": "scar_care",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3428,8 +3126,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3439,8 +3136,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3450,8 +3146,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3461,8 +3156,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3472,8 +3166,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3483,8 +3176,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3494,8 +3186,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3505,8 +3196,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3516,8 +3206,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3527,8 +3216,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3538,8 +3226,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3575,8 +3262,7 @@
       "path": "cards/scar_remove.html",
       "series": "scar_care",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3584,8 +3270,7 @@
       "path": "cards/scar_remove_detail.html",
       "series": "scar_care",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3595,8 +3280,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3606,8 +3290,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3641,16 +3324,7 @@
       "path": "cards/stretch_marks.html",
       "series": "stretch_marks_care",
       "issues": [
-        "date_status",
-        "footer_status"
-      ]
-    },
-    {
-      "title": "臉部、眼皮與鼠蹊部可以擦藥膏嗎？用藥注意事項",
-      "path": "cards/thin_skin_part.html",
-      "series": "onitment_general",
-      "issues": [
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3660,8 +3334,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3671,8 +3344,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3682,8 +3354,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3693,8 +3364,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3704,8 +3374,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3715,8 +3384,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3726,8 +3394,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3736,8 +3403,7 @@
       "series": "tooth_extraction_meds",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3746,8 +3412,7 @@
       "series": "tooth_extraction_meds",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3756,8 +3421,7 @@
       "series": "tooth_extraction_daily_changes",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3766,8 +3430,7 @@
       "series": "tooth_extraction_daily_changes",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3776,8 +3439,7 @@
       "series": "tooth_extraction_daily_changes",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3786,8 +3448,7 @@
       "series": "tooth_extraction_daily_changes",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3796,8 +3457,7 @@
       "series": "tooth_extraction_meds",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3806,8 +3466,7 @@
       "series": "tooth_extraction_daily_changes",
       "issues": [
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3817,8 +3476,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3828,8 +3486,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3839,8 +3496,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3850,8 +3506,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3861,8 +3516,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3872,8 +3526,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3883,8 +3536,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3894,8 +3546,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3905,8 +3556,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3916,8 +3566,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3927,8 +3576,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3944,8 +3592,7 @@
       "path": "cards/wound_care.html",
       "series": "wound_dressings",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3953,8 +3600,7 @@
       "path": "cards/wound_cover.html",
       "series": "wound_dressings",
       "issues": [
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3988,8 +3634,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -3999,8 +3644,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     },
     {
@@ -4010,8 +3654,7 @@
       "issues": [
         "text_status",
         "reference_status",
-        "date_status",
-        "footer_status"
+        "date_status"
       ]
     }
   ],
@@ -4039,8 +3682,7 @@
       "partial": 51
     },
     "footer_status": {
-      "machine_pass": 397,
-      "missing": 182
+      "machine_pass": 579
     },
     "jsonld_status": {
       "machine_pass": 579
@@ -4048,7 +3690,7 @@
   },
   "sync": {
     "pages": 583,
-    "fields": 1137,
+    "fields": 1346,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4123,6 +3765,7 @@
       {
         "page": "5_ways_stomatch",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4144,6 +3787,7 @@
       {
         "page": "DM_damage",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4157,6 +3801,7 @@
       {
         "page": "Exame_Hpylore",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4164,6 +3809,7 @@
       {
         "page": "Hantaviridae_01",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4171,6 +3817,8 @@
       {
         "page": "Hantaviridae_02",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4268,6 +3916,7 @@
       {
         "page": "Osteo_tooth_01",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4275,6 +3924,7 @@
       {
         "page": "Osteo_tooth_03",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4282,6 +3932,7 @@
       {
         "page": "Osteo_tooth_04",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4351,6 +4002,7 @@
       {
         "page": "Ps_hair_wash",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4358,6 +4010,7 @@
       {
         "page": "Res3_ABCovid_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4365,6 +4018,7 @@
       {
         "page": "Res3_ABCovid_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4372,6 +4026,7 @@
       {
         "page": "Res3_ABCovid_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4379,6 +4034,8 @@
       {
         "page": "Res3_ABCovid_4",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4391,6 +4048,7 @@
       {
         "page": "Wet_Wrap",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4621,6 +4279,7 @@
       {
         "page": "add_to_desktop_android",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4628,6 +4287,7 @@
       {
         "page": "add_to_desktop_ios",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4726,6 +4386,7 @@
       {
         "page": "adult_diaper_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4733,6 +4394,7 @@
       {
         "page": "adult_diaper_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4740,6 +4402,7 @@
       {
         "page": "adult_diaper_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4747,6 +4410,7 @@
       {
         "page": "adult_diaper_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4754,6 +4418,7 @@
       {
         "page": "adult_diaper_bed_overview",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4761,6 +4426,7 @@
       {
         "page": "adult_diaper_clean_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4768,6 +4434,7 @@
       {
         "page": "adult_diaper_clean_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4775,6 +4442,7 @@
       {
         "page": "adult_diaper_clean_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4782,6 +4450,7 @@
       {
         "page": "adult_diaper_fit_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4789,6 +4458,7 @@
       {
         "page": "adult_diaper_fit_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4796,6 +4466,7 @@
       {
         "page": "adult_diaper_fit_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4803,6 +4474,7 @@
       {
         "page": "adult_diaper_pants_first",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4810,6 +4482,7 @@
       {
         "page": "adult_diaper_pants_last",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4817,6 +4490,7 @@
       {
         "page": "adult_diaper_pants_overview",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4915,6 +4589,7 @@
       {
         "page": "antiphen",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4922,6 +4597,7 @@
       {
         "page": "artficial_vs_paraffin",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -4929,24 +4605,32 @@
       {
         "page": "artificial_tears_1",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "artificial_tears_2",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "artificial_tears_3",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "artificial_tears_4",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5184,6 +4868,7 @@
       {
         "page": "bruise_be_gone",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5226,6 +4911,7 @@
       {
         "page": "bugspray_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5233,6 +4919,7 @@
       {
         "page": "bugspray_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5240,6 +4927,7 @@
       {
         "page": "bugspray_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5247,6 +4935,7 @@
       {
         "page": "burn_first_aid_01",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5254,6 +4943,7 @@
       {
         "page": "burn_first_aid_02",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5261,6 +4951,7 @@
       {
         "page": "burn_first_aid_03",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5268,6 +4959,7 @@
       {
         "page": "burn_first_aid_04",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5275,6 +4967,7 @@
       {
         "page": "burn_first_aid_05",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5282,6 +4975,7 @@
       {
         "page": "burn_first_aid_06",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5289,6 +4983,7 @@
       {
         "page": "bzd_z_sleep_aids",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5338,6 +5033,8 @@
       {
         "page": "chomolyn_cromolyn_eye_drops",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5357,6 +5054,7 @@
       {
         "page": "common_skin_redness_causes",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5420,6 +5118,7 @@
       {
         "page": "condom_after_use",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5427,6 +5126,7 @@
       {
         "page": "condom_check_before_use",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5434,6 +5134,7 @@
       {
         "page": "condom_common_mistakes",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5441,6 +5142,7 @@
       {
         "page": "condom_faq",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5448,6 +5150,7 @@
       {
         "page": "condom_lubricant_use",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5455,6 +5158,7 @@
       {
         "page": "condom_wearing_steps_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5476,6 +5180,7 @@
       {
         "page": "contact_lens_eye_drops_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5483,6 +5188,7 @@
       {
         "page": "contact_lens_eye_drops_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5560,6 +5266,7 @@
       {
         "page": "diabetic_foot",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5674,6 +5381,7 @@
       {
         "page": "diosmin_use",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5716,6 +5424,7 @@
       {
         "page": "dry_eye_comp",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5723,12 +5432,15 @@
       {
         "page": "dry_eye_dailycare",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "dry_eye_tx",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5778,6 +5490,7 @@
       {
         "page": "eczema_s",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5820,6 +5533,7 @@
       {
         "page": "elderly_skin_tear",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5918,6 +5632,7 @@
       {
         "page": "eye_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5925,6 +5640,7 @@
       {
         "page": "eye_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5932,6 +5648,7 @@
       {
         "page": "eye_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5939,6 +5656,7 @@
       {
         "page": "eye_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5946,6 +5664,7 @@
       {
         "page": "eye_5",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5953,6 +5672,7 @@
       {
         "page": "eye_6",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5960,6 +5680,7 @@
       {
         "page": "eye_wash_pour_solution",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5967,6 +5688,7 @@
       {
         "page": "eye_wash_precautions",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5974,6 +5696,7 @@
       {
         "page": "eye_wash_prepare",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -5981,6 +5704,7 @@
       {
         "page": "eye_wash_rinse_steps",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6149,6 +5873,7 @@
       {
         "page": "heat_exhaustion",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6156,6 +5881,7 @@
       {
         "page": "heat_exhaustion_water_vs_electrolytes",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6177,6 +5903,7 @@
       {
         "page": "hem_oint_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6184,6 +5911,7 @@
       {
         "page": "hem_oint_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6191,6 +5919,7 @@
       {
         "page": "hem_oint_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6198,6 +5927,7 @@
       {
         "page": "hem_oint_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6205,6 +5935,7 @@
       {
         "page": "hem_oint_5",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6212,6 +5943,7 @@
       {
         "page": "hem_oint_6",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6280,6 +6012,7 @@
       {
         "page": "hives_s",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6294,6 +6027,7 @@
       {
         "page": "hydrocolloid_apply_steps",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6301,6 +6035,7 @@
       {
         "page": "hydrocolloid_change_steps",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6315,6 +6050,7 @@
       {
         "page": "ibuprofen_sol",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6492,6 +6228,7 @@
       {
         "page": "jin_huang_san",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6499,6 +6236,7 @@
       {
         "page": "jinchuang_ointment",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6520,6 +6258,7 @@
       {
         "page": "knee_brace_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6527,6 +6266,7 @@
       {
         "page": "knee_brace_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6534,6 +6274,7 @@
       {
         "page": "knee_brace_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6541,6 +6282,7 @@
       {
         "page": "knee_brace_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6548,6 +6290,7 @@
       {
         "page": "knee_brace_5",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6604,6 +6347,7 @@
       {
         "page": "kwangdong_mu_yao_fen",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6618,6 +6362,7 @@
       {
         "page": "lan_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6625,6 +6370,7 @@
       {
         "page": "lan_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6632,6 +6378,7 @@
       {
         "page": "lan_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6639,6 +6386,7 @@
       {
         "page": "lan_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6646,6 +6394,7 @@
       {
         "page": "lan_5",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6723,6 +6472,7 @@
       {
         "page": "methodology_of_exam_Hp",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6761,6 +6511,7 @@
       {
         "page": "mpff_use",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6768,6 +6519,7 @@
       {
         "page": "nasal_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6775,6 +6527,7 @@
       {
         "page": "nasal_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6782,6 +6535,7 @@
       {
         "page": "nasal_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6789,6 +6543,7 @@
       {
         "page": "nasal_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6796,6 +6551,7 @@
       {
         "page": "nasal_5",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6852,6 +6608,8 @@
       {
         "page": "notice_ped_fever_reducer",
         "fields": [
+          "content_sha256",
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6865,6 +6623,7 @@
       {
         "page": "oint_choose",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6872,6 +6631,7 @@
       {
         "page": "oneFTU",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -6963,36 +6723,47 @@
       {
         "page": "otc_anti_allergy_eye_drops",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "otc_antibiotic_eye_drops",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "otc_cooling_eye_drops",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "otc_eye_fatigue_drops",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "otc_redness_relief_eye_drops",
         "fields": [
+          "footer_status",
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "over_one_oint_01",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7000,6 +6771,7 @@
       {
         "page": "over_one_oint_02",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7007,6 +6779,7 @@
       {
         "page": "over_one_oint_03",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7014,6 +6787,7 @@
       {
         "page": "over_one_oint_04",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7021,6 +6795,7 @@
       {
         "page": "paste_prep_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7028,6 +6803,7 @@
       {
         "page": "paste_prep_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7035,6 +6811,7 @@
       {
         "page": "paste_prep_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7042,6 +6819,7 @@
       {
         "page": "paste_prep_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7090,6 +6868,7 @@
       {
         "page": "ped_asthma_meptin_liquid",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7111,6 +6890,7 @@
       {
         "page": "ped_cold_cough_mixture",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7118,6 +6898,7 @@
       {
         "page": "ped_cold_cypromin",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7125,6 +6906,7 @@
       {
         "page": "ped_cold_exdila_liquid",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7132,6 +6914,7 @@
       {
         "page": "ped_cold_guaphen_syrup",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7139,6 +6922,7 @@
       {
         "page": "ped_cold_koko_sou_syrup",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7160,6 +6944,7 @@
       {
         "page": "ped_cold_mintapp_syrup",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7174,6 +6959,7 @@
       {
         "page": "ped_cold_musco_solution",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7188,6 +6974,7 @@
       {
         "page": "ped_cold_peace_syrup",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7272,6 +7059,7 @@
       {
         "page": "postoperative_wound",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7290,6 +7078,7 @@
           "added_cr",
           "last_updated_at",
           "last_updated_cr",
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7301,6 +7090,7 @@
           "added_cr",
           "last_updated_at",
           "last_updated_cr",
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7312,6 +7102,7 @@
           "added_cr",
           "last_updated_at",
           "last_updated_cr",
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7323,6 +7114,7 @@
           "added_cr",
           "last_updated_at",
           "last_updated_cr",
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7334,6 +7126,7 @@
           "added_cr",
           "last_updated_at",
           "last_updated_cr",
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7345,6 +7138,7 @@
           "added_cr",
           "last_updated_at",
           "last_updated_cr",
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7356,6 +7150,7 @@
           "added_cr",
           "last_updated_at",
           "last_updated_cr",
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7367,6 +7162,7 @@
           "added_cr",
           "last_updated_at",
           "last_updated_cr",
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7374,6 +7170,7 @@
       {
         "page": "pregnancy_test_faq",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7381,6 +7178,7 @@
       {
         "page": "pregnancy_test_result_reading",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7388,6 +7186,7 @@
       {
         "page": "pregnancy_test_steps_1_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7395,6 +7194,7 @@
       {
         "page": "pregnancy_test_steps_3_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7402,6 +7202,7 @@
       {
         "page": "pregnancy_test_timing",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7409,6 +7210,7 @@
       {
         "page": "prevent_scar",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7416,6 +7218,7 @@
       {
         "page": "psoriasis_s",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7423,6 +7226,7 @@
       {
         "page": "pus_s",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7430,6 +7234,7 @@
       {
         "page": "qili_san",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7437,6 +7242,7 @@
       {
         "page": "rec_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7444,6 +7250,7 @@
       {
         "page": "rec_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7451,6 +7258,7 @@
       {
         "page": "rec_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7458,6 +7266,7 @@
       {
         "page": "rec_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7465,6 +7274,7 @@
       {
         "page": "rec_5",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7472,6 +7282,7 @@
       {
         "page": "rec_6",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7479,6 +7290,7 @@
       {
         "page": "rec_7",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7486,6 +7298,7 @@
       {
         "page": "rec_8",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7513,6 +7326,7 @@
       {
         "page": "scar_remove",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7520,6 +7334,7 @@
       {
         "page": "scar_remove_detail",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7569,6 +7384,7 @@
       {
         "page": "site_instruction_01",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7576,6 +7392,7 @@
       {
         "page": "site_instruction_02",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7804,6 +7621,7 @@
       {
         "page": "stretch_marks",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7832,6 +7650,7 @@
       {
         "page": "thin_skin_part",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7839,6 +7658,7 @@
       {
         "page": "throat_spray_precautions",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7846,6 +7666,7 @@
       {
         "page": "throat_spray_step_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7853,6 +7674,7 @@
       {
         "page": "throat_spray_step_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7860,6 +7682,7 @@
       {
         "page": "throat_spray_step_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7867,6 +7690,7 @@
       {
         "page": "throat_spray_step_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7874,6 +7698,7 @@
       {
         "page": "throat_spray_step_5",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7881,6 +7706,7 @@
       {
         "page": "tinea_s",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7888,6 +7714,7 @@
       {
         "page": "tooth_extraction_aftercare_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7895,6 +7722,7 @@
       {
         "page": "tooth_extraction_antibiotics",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7902,6 +7730,7 @@
       {
         "page": "tooth_extraction_day_0",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7909,6 +7738,7 @@
       {
         "page": "tooth_extraction_days_1_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7916,6 +7746,7 @@
       {
         "page": "tooth_extraction_days_3_7",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7923,6 +7754,7 @@
       {
         "page": "tooth_extraction_normal_vs_warning",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7930,6 +7762,7 @@
       {
         "page": "tooth_extraction_pain_meds",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7937,6 +7770,7 @@
       {
         "page": "tooth_extraction_weeks_1_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7944,6 +7778,7 @@
       {
         "page": "treatment_of_Hpylore",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7951,6 +7786,7 @@
       {
         "page": "vag_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7958,6 +7794,7 @@
       {
         "page": "vag_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7965,6 +7802,7 @@
       {
         "page": "vag_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7972,6 +7810,7 @@
       {
         "page": "vag_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7979,6 +7818,7 @@
       {
         "page": "vag_oint_1",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7986,6 +7826,7 @@
       {
         "page": "vag_oint_2",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -7993,6 +7834,7 @@
       {
         "page": "vag_oint_3",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -8000,6 +7842,7 @@
       {
         "page": "vag_oint_4",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -8007,6 +7850,7 @@
       {
         "page": "vag_oint_5",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -8014,6 +7858,7 @@
       {
         "page": "vag_oint_6",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -8028,6 +7873,7 @@
       {
         "page": "wempty_suspension",
         "fields": [
+          "content_sha256",
           "source_sha256",
           "rules_sha256"
         ]
@@ -8042,6 +7888,7 @@
       {
         "page": "wound_care",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -8049,6 +7896,7 @@
       {
         "page": "wound_cover",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -8084,6 +7932,7 @@
       {
         "page": "yunnan_baiyao",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -8091,6 +7940,7 @@
       {
         "page": "zheng_gu_shui",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
@@ -8098,6 +7948,7 @@
       {
         "page": "zi_yun_gao",
         "fields": [
+          "footer_status",
           "source_sha256",
           "rules_sha256"
         ]
