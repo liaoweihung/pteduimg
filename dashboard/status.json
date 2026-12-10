@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T00:40:10+08:00",
-  "baseline": "bf39e2afea11621035e19003394843fe32806d41",
-  "scope": "網站來源快照；版本 bf39e2af",
+  "generatedAt": "2026-12-10T12:45:08+08:00",
+  "baseline": "200b88ca976f1dd6e7ada99676a408b9349ab5ce",
+  "scope": "網站來源快照；版本 200b88ca",
   "counts": {
-    "cards": 584,
-    "series": 119,
-    "allSeries": 123,
+    "cards": 597,
+    "series": 120,
+    "allSeries": 124,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -19,7 +19,7 @@
     "growth": 1,
     "infectious_diseases": 6,
     "eyes": 4,
-    "gastrointestinal": 11,
+    "gastrointestinal": 12,
     "oral_health": 5,
     "insect_repellent": 2,
     "elimination_care": 5,
@@ -147,7 +147,7 @@
     {
       "id": "Hpylori_exam",
       "title": "胃幽門螺旋桿菌檢查",
-      "count": 4,
+      "count": 6,
       "hidden": false,
       "areas": [
         "gastrointestinal"
@@ -835,7 +835,7 @@
     {
       "id": "pregnancy_minor_ailments",
       "title": "懷孕期間小毛病",
-      "count": 8,
+      "count": 9,
       "hidden": false,
       "areas": [
         "pregnancy",
@@ -959,7 +959,7 @@
     {
       "id": "stomach_medicine",
       "title": "胃藥怎麼吃？",
-      "count": 10,
+      "count": 13,
       "hidden": false,
       "areas": [
         "gastrointestinal"
@@ -1284,6 +1284,16 @@
         "throat"
       ],
       "departments": []
+    },
+    {
+      "id": "stomach_pain_reflux",
+      "title": "胃痛與胃食道逆流",
+      "count": 7,
+      "hidden": false,
+      "areas": [
+        "gastrointestinal"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -1378,16 +1388,6 @@
       ]
     },
     {
-      "title": "胃幽門螺旋桿菌檢查",
-      "path": "cards/5_ways_stomatch.html",
-      "series": "Hpylori_exam",
-      "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
       "title": "安滅菌糖漿泡製",
       "path": "cards/AugmentinSyrup.html",
       "series": "Ped_susp",
@@ -1411,16 +1411,6 @@
       "title": "長期高血糖的危害",
       "path": "cards/DM_damage.html",
       "series": "DM_damage",
-      "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "胃幽門螺旋桿菌檢查",
-      "path": "cards/Exame_Hpylore.html",
-      "series": "Hpylori_exam",
       "issues": [
         "text_status",
         "reference_status",
@@ -2344,6 +2334,63 @@
       ]
     },
     {
+      "title": "胃食道逆流吃什麼？咖啡、牛奶不一定要全戒，先找出讓你發作的",
+      "path": "cards/gerd_food.html",
+      "series": "stomach_pain_reflux",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "胃食道逆流吃什麼藥？偶爾發作藥局買，常常發作看醫生",
+      "path": "cards/gerd_medicines.html",
+      "series": "stomach_pain_reflux",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "胃食道逆流有哪些症狀？不只火燒心，喉嚨卡卡、久咳也可能是",
+      "path": "cards/gerd_symptoms.html",
+      "series": "stomach_pain_reflux",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "胃食道逆流怎麼辦？會自己好嗎？先調整這 5 件事",
+      "path": "cards/gerd_what_to_do.html",
+      "series": "stomach_pain_reflux",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "幽門桿菌檢查前要停胃藥嗎？吹氣、驗糞便前停 2 週",
+      "path": "cards/h_pylori_test_before.html",
+      "series": "Hpylori_exam",
+      "issues": [
+        "text_status",
+        "reference_status"
+      ]
+    },
+    {
+      "title": "幽門桿菌除菌藥怎麼吃？胃藥和抗生素一起吃，連續吃完",
+      "path": "cards/h_pylori_treatment_how_to_take.html",
+      "series": "Hpylori_exam",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "中暑",
       "path": "cards/heat_exhaustion.html",
       "series": "heat_exhaustion",
@@ -2635,11 +2682,10 @@
       ]
     },
     {
-      "title": "胃幽門螺旋桿菌檢查",
+      "title": "胃幽門螺旋桿菌檢查原理",
       "path": "cards/methodology_of_exam_Hp.html",
       "series": "Hpylori_exam",
       "issues": [
-        "text_status",
         "reference_status",
         "date_status"
       ]
@@ -2841,6 +2887,16 @@
       ]
     },
     {
+      "title": "吃止痛藥、類固醇一定要配胃藥嗎？多數人短期吃不用，這些人要",
+      "path": "cards/painkiller_need_stomach_medicine.html",
+      "series": "stomach_medicine",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "中藥散劑怎麼調",
       "path": "cards/paste_prep_1.html",
       "series": "chinese_powder_prep",
@@ -3003,6 +3059,26 @@
       ]
     },
     {
+      "title": "耐適恩、得喜胃通、福星定差在哪？什麼時候吃",
+      "path": "cards/ppi_brands_difference.html",
+      "series": "stomach_medicine",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "胃藥（PPI）可以長期吃嗎？停藥會反彈嗎？",
+      "path": "cards/ppi_long_term_stop.html",
+      "series": "stomach_medicine",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "懷孕期間便秘可以用什麼？",
       "path": "cards/pregnancy_minor_constipation.html",
       "series": "pregnancy_minor_ailments",
@@ -3063,6 +3139,15 @@
       "issues": [
         "reference_status",
         "date_status"
+      ]
+    },
+    {
+      "title": "懷孕胃酸逆流、胃痛可以吃什麼？先選這 2 類胃藥",
+      "path": "cards/pregnancy_minor_reflux.html",
+      "series": "pregnancy_minor_ailments",
+      "issues": [
+        "text_status",
+        "reference_status"
       ]
     },
     {
@@ -3318,6 +3403,16 @@
       ]
     },
     {
+      "title": "胃痛、胃食道逆流要照胃鏡嗎？看什麼科？",
+      "path": "cards/stomach_endoscopy_when.html",
+      "series": "stomach_pain_reflux",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "胃散可以常常吃嗎？含小蘇打的胃藥注意 4 件事",
       "path": "cards/stomach_medicine_baking_soda_caution.html",
       "series": "stomach_medicine",
@@ -3331,6 +3426,26 @@
       "series": "stomach_medicine",
       "issues": [
         "text_status"
+      ]
+    },
+    {
+      "title": "胃痛吃什麼？香蕉可以，牛奶不能顧胃",
+      "path": "cards/stomach_pain_food.html",
+      "series": "stomach_pain_reflux",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "胃痛怎麼辦？先看痛的位置和方式，這些情況要馬上就醫",
+      "path": "cards/stomach_pain_what_to_do.html",
+      "series": "stomach_pain_reflux",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
       ]
     },
     {
@@ -3494,11 +3609,10 @@
       ]
     },
     {
-      "title": "胃幽門螺旋桿菌檢查",
+      "title": "胃幽門螺旋桿菌治療方式",
       "path": "cards/treatment_of_Hpylore.html",
       "series": "Hpylori_exam",
       "issues": [
-        "text_status",
         "reference_status",
         "date_status"
       ]
@@ -3708,30 +3822,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 424,
-      "missing": 108,
-      "partial": 52
+      "machine_pass": 428,
+      "missing": 104,
+      "partial": 65
     },
     "reference_status": {
-      "missing": 185,
-      "machine_pass": 388,
-      "partial": 11
+      "missing": 181,
+      "machine_pass": 391,
+      "partial": 25
     },
     "date_status": {
-      "missing": 184,
-      "machine_pass": 349,
-      "partial": 51
+      "missing": 180,
+      "machine_pass": 354,
+      "partial": 63
     },
     "footer_status": {
-      "machine_pass": 584
+      "machine_pass": 597
     },
     "jsonld_status": {
-      "machine_pass": 584
+      "machine_pass": 597
     }
   },
   "sync": {
-    "pages": 588,
-    "fields": 1081,
+    "pages": 601,
+    "fields": 1043,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4823,7 +4937,6 @@
       {
         "page": "breastfeeding_minor_reflux",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5754,6 +5867,30 @@
         ]
       },
       {
+        "page": "gerd_food",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gerd_medicines",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gerd_symptoms",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gerd_what_to_do",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "girlBMI",
         "fields": [
           "rules_sha256"
@@ -5761,6 +5898,18 @@
       },
       {
         "page": "girl_height2",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "h_pylori_test_before",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "h_pylori_treatment_how_to_take",
         "fields": [
           "rules_sha256"
         ]
@@ -6648,6 +6797,12 @@
         ]
       },
       {
+        "page": "painkiller_need_stomach_medicine",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "paste_prep_1",
         "fields": [
           "rules_sha256"
@@ -6909,105 +7064,74 @@
         ]
       },
       {
+        "page": "ppi_brands_difference",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "ppi_long_term_stop",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "ppi_vitamin_b",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_minor_constipation",
         "fields": [
-          "added_at",
-          "added_cr",
-          "last_updated_at",
-          "last_updated_cr",
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_minor_cough",
         "fields": [
-          "added_at",
-          "added_cr",
-          "last_updated_at",
-          "last_updated_cr",
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_minor_diarrhea",
         "fields": [
-          "added_at",
-          "added_cr",
-          "last_updated_at",
-          "last_updated_cr",
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_minor_fever_pain",
         "fields": [
-          "added_at",
-          "added_cr",
-          "last_updated_at",
-          "last_updated_cr",
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_minor_insomnia",
         "fields": [
-          "added_at",
-          "added_cr",
-          "last_updated_at",
-          "last_updated_cr",
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_minor_itch",
         "fields": [
-          "added_at",
-          "added_cr",
-          "last_updated_at",
-          "last_updated_cr",
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_minor_nausea",
         "fields": [
-          "added_at",
-          "added_cr",
-          "last_updated_at",
-          "last_updated_cr",
-          "footer_status",
-          "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "pregnancy_minor_reflux",
+        "fields": [
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_minor_rhinitis",
         "fields": [
-          "added_at",
-          "added_cr",
-          "last_updated_at",
-          "last_updated_cr",
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7333,7 +7457,6 @@
       {
         "page": "sore_throat_causes",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7374,6 +7497,12 @@
         "page": "sports_sprain_3",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "stomach_endoscopy_when",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -7433,6 +7562,18 @@
       },
       {
         "page": "stomach_meds_probiotic",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "stomach_pain_food",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "stomach_pain_what_to_do",
         "fields": [
           "rules_sha256"
         ]
