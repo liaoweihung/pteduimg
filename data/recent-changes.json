@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-168",
+    "completed_at": "2026-12-10",
+    "request_type": "新增系列",
+    "series_id": "stomach_pain_reflux",
+    "series_title": "胃痛與胃食道逆流",
+    "card_count": 7,
+    "first_page_id": "gerd_symptoms",
+    "first_step_index": 0,
+    "first_image": "img/gerd_symptoms.webp"
+  },
+  {
     "request_id": "CR-2026-166",
     "completed_at": "2026-12-10",
     "request_type": "系列追加圖卡",
@@ -7,7 +18,7 @@
     "series_title": "胃藥怎麼吃？",
     "card_count": 3,
     "first_page_id": "stomach_medicine_popular_brands",
-    "first_step_index": 4,
+    "first_step_index": 6,
     "first_image": "img/stomach_medicine_popular_brands.webp"
   },
   {

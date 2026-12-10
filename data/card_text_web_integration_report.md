@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：424
-- 失敗頁數：52
+- 成功加入文字頁數：428
+- 失敗頁數：65
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -481,3 +481,20 @@
 | stomach_medicine | 克潰精（高麗菜精）是藥，不是保健食品 | https://liaoweihung.github.io/pteduimg/cards/cabagin_kowa.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | probiotic_powder | 若元錠是益生菌嗎？其實是「消化酵素＋乳酸菌＋酵母」的胃腸藥 | https://liaoweihung.github.io/pteduimg/cards/wakamoto_strong.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | probiotic_powder | 若元益生菌錠：比菲德氏菌＋乳酸菌，和若元錠不一樣 | https://liaoweihung.github.io/pteduimg/cards/wakamoto_probiotic.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_pain_reflux | 胃食道逆流有哪些症狀？不只火燒心，喉嚨卡卡、久咳也可能是 | https://liaoweihung.github.io/pteduimg/cards/gerd_symptoms.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_pain_reflux | 胃食道逆流怎麼辦？會自己好嗎？先調整這 5 件事 | https://liaoweihung.github.io/pteduimg/cards/gerd_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_pain_reflux | 胃食道逆流吃什麼藥？偶爾發作藥局買，常常發作看醫生 | https://liaoweihung.github.io/pteduimg/cards/gerd_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_pain_reflux | 胃食道逆流吃什麼？咖啡、牛奶不一定要全戒，先找出讓你發作的 | https://liaoweihung.github.io/pteduimg/cards/gerd_food.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_pain_reflux | 胃痛怎麼辦？先看痛的位置和方式，這些情況要馬上就醫 | https://liaoweihung.github.io/pteduimg/cards/stomach_pain_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_pain_reflux | 胃痛吃什麼？香蕉可以，牛奶不能顧胃 | https://liaoweihung.github.io/pteduimg/cards/stomach_pain_food.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_pain_reflux | 胃痛、胃食道逆流要照胃鏡嗎？看什麼科？ | https://liaoweihung.github.io/pteduimg/cards/stomach_endoscopy_when.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_medicine | 胃藥（PPI）可以長期吃嗎？停藥會反彈嗎？ | https://liaoweihung.github.io/pteduimg/cards/ppi_long_term_stop.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_medicine | 耐適恩、得喜胃通、福星定差在哪？什麼時候吃 | https://liaoweihung.github.io/pteduimg/cards/ppi_brands_difference.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_medicine | 吃止痛藥、類固醇一定要配胃藥嗎？多數人短期吃不用，這些人要 | https://liaoweihung.github.io/pteduimg/cards/painkiller_need_stomach_medicine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pregnancy_minor_ailments | 懷孕胃酸逆流、胃痛可以吃什麼？先選這 2 類胃藥 | https://liaoweihung.github.io/pteduimg/cards/pregnancy_minor_reflux.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| Hpylori_exam | 幽門桿菌檢查前要停胃藥嗎？吹氣、驗糞便前停 2 週 | https://liaoweihung.github.io/pteduimg/cards/h_pylori_test_before.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| Hpylori_exam | 幽門桿菌除菌藥怎麼吃？胃藥和抗生素一起吃，連續吃完 | https://liaoweihung.github.io/pteduimg/cards/h_pylori_treatment_how_to_take.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| Hpylori_exam | 誰需要檢查胃幽門螺旋桿菌？ | https://liaoweihung.github.io/pteduimg/cards/Exame_Hpylore.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| Hpylori_exam | 保胃五招 | https://liaoweihung.github.io/pteduimg/cards/5_ways_stomatch.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| Hpylori_exam | 胃幽門螺旋桿菌檢查原理 | https://liaoweihung.github.io/pteduimg/cards/methodology_of_exam_Hp.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| Hpylori_exam | 胃幽門螺旋桿菌治療方式 | https://liaoweihung.github.io/pteduimg/cards/treatment_of_Hpylore.html | 是 | 是 | 是 | 是 | 是 | 無 |

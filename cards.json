@@ -550,7 +550,9 @@
     "steps": [
       "img/Exame_Hpylore.webp",
       "img/5_ways_stomatch.webp",
+      "img/h_pylori_test_before.webp",
       "img/methodology_of_exam_Hp.webp",
+      "img/h_pylori_treatment_how_to_take.webp",
       "img/treatment_of_Hpylore.webp"
     ],
     "tags": [
@@ -561,9 +563,18 @@
     ],
     "related_series": [
       "stomach_medicine",
-      "supplement_drug_qa"
+      "supplement_drug_qa",
+      "stomach_pain_reflux"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "favorite_keys": [
+      "Hpylori_exam-0",
+      "Hpylori_exam-1",
+      "Hpylori_exam-h_pylori_test_before",
+      "Hpylori_exam-2",
+      "Hpylori_exam-h_pylori_treatment_how_to_take",
+      "Hpylori_exam-3"
+    ]
   },
   "Hantaviridae": {
     "title": "漢他病毒",
@@ -2671,7 +2682,8 @@
     "related_series": [
       "throat_spray",
       "pediatric_cold_syrup",
-      "Res3_ABCovid"
+      "Res3_ABCovid",
+      "stomach_pain_reflux"
     ],
     "showFooter": true
   },
@@ -3593,10 +3605,25 @@
       "img/pregnancy_minor_constipation.webp",
       "img/pregnancy_minor_diarrhea.webp",
       "img/pregnancy_minor_nausea.webp",
+      "img/pregnancy_minor_reflux.webp",
       "img/pregnancy_minor_itch.webp",
       "img/pregnancy_minor_insomnia.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "favorite_keys": [
+      "pregnancy_minor_ailments-0",
+      "pregnancy_minor_ailments-1",
+      "pregnancy_minor_ailments-2",
+      "pregnancy_minor_ailments-3",
+      "pregnancy_minor_ailments-4",
+      "pregnancy_minor_ailments-5",
+      "pregnancy_minor_ailments-pregnancy_minor_reflux",
+      "pregnancy_minor_ailments-6",
+      "pregnancy_minor_ailments-7"
+    ],
+    "related_series": [
+      "stomach_pain_reflux"
+    ]
   },
   "knee_brace_guide": {
     "title": "護膝怎麼選？",
@@ -4124,6 +4151,8 @@
     "steps": [
       "img/stomach_medicine_guide.webp",
       "img/stomach_medicine_ppi.webp",
+      "img/ppi_long_term_stop.webp",
+      "img/ppi_brands_difference.webp",
       "img/stomach_medicine_h2_blocker.webp",
       "img/stomach_medicine_antacid.webp",
       "img/stomach_medicine_popular_brands.webp",
@@ -4131,11 +4160,14 @@
       "img/cabagin_kowa.webp",
       "img/stomach_medicine_alginate.webp",
       "img/stomach_medicine_sucralfate.webp",
+      "img/painkiller_need_stomach_medicine.webp",
       "img/stomach_medicine_timing_summary.webp"
     ],
     "favorite_keys": [
       "stomach_medicine-0",
       "stomach_medicine-1",
+      "stomach_medicine-ppi_long_term_stop",
+      "stomach_medicine-ppi_brands_difference",
       "stomach_medicine-2",
       "stomach_medicine-3",
       "stomach_medicine-stomach_medicine_popular_brands",
@@ -4143,6 +4175,7 @@
       "stomach_medicine-cabagin_kowa",
       "stomach_medicine-4",
       "stomach_medicine-5",
+      "stomach_medicine-painkiller_need_stomach_medicine",
       "stomach_medicine-6"
     ],
     "related_series": [
@@ -4151,7 +4184,8 @@
       "constipation_medicines",
       "adult_bloating",
       "japan_meds_myths",
-      "probiotic_powder"
+      "probiotic_powder",
+      "stomach_pain_reflux"
     ]
   },
   "constipation_medicines": {
@@ -5427,7 +5461,8 @@
       "probiotic_powder",
       "constipation_medicines",
       "diarrhea_care",
-      "japan_meds_myths"
+      "japan_meds_myths",
+      "stomach_pain_reflux"
     ],
     "steps": [
       "img/bloating_what_to_do.webp",
@@ -5551,7 +5586,8 @@
       "smecta_diarrhea",
       "pediatric_gi_syrup",
       "probiotic_powder",
-      "Prevent_Enterovirus"
+      "Prevent_Enterovirus",
+      "stomach_pain_reflux"
     ],
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
@@ -5620,7 +5656,8 @@
     "showFooter": true,
     "related_series": [
       "adult_cold",
-      "cough_drugs"
+      "cough_drugs",
+      "stomach_pain_reflux"
     ],
     "steps": [
       "img/cough_phlegm_yellow_sputum.webp",
@@ -5630,6 +5667,42 @@
       "img/cough_at_night.webp",
       "img/cough_what_to_eat.webp",
       "img/cough_without_cold.webp"
+    ]
+  },
+  "stomach_pain_reflux": {
+    "title": "胃痛與胃食道逆流",
+    "category": "public_education",
+    "topics": [
+      "gastrointestinal"
+    ],
+    "order": 21.05,
+    "hidden": false,
+    "icon": "🔥",
+    "tags": [
+      "胃食道逆流",
+      "火燒心",
+      "胃痛",
+      "照胃鏡",
+      "逆流飲食",
+      "胃藥"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "stomach_medicine",
+      "adult_bloating",
+      "gastroenteritis",
+      "Hpylori_exam",
+      "cough_symptoms",
+      "sore_throat_otc"
+    ],
+    "steps": [
+      "img/gerd_symptoms.webp",
+      "img/gerd_what_to_do.webp",
+      "img/gerd_medicines.webp",
+      "img/gerd_food.webp",
+      "img/stomach_pain_what_to_do.webp",
+      "img/stomach_pain_food.webp",
+      "img/stomach_endoscopy_when.webp"
     ]
   }
 }
