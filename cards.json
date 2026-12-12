@@ -2964,6 +2964,9 @@
       "motion_sickness_meds-0",
       "motion_sickness_meds-1",
       "motion_sickness_meds-motion_sickness_meds_3"
+    ],
+    "related_series": [
+      "nausea_adult"
     ]
   },
   "angular_cheilitis": {
@@ -4185,7 +4188,8 @@
       "adult_bloating",
       "japan_meds_myths",
       "probiotic_powder",
-      "stomach_pain_reflux"
+      "stomach_pain_reflux",
+      "nausea_adult"
     ]
   },
   "constipation_medicines": {
@@ -5587,7 +5591,8 @@
       "pediatric_gi_syrup",
       "probiotic_powder",
       "Prevent_Enterovirus",
-      "stomach_pain_reflux"
+      "stomach_pain_reflux",
+      "nausea_adult"
     ],
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
@@ -5693,7 +5698,8 @@
       "gastroenteritis",
       "Hpylori_exam",
       "cough_symptoms",
-      "sore_throat_otc"
+      "sore_throat_otc",
+      "nausea_adult"
     ],
     "steps": [
       "img/gerd_symptoms.webp",
@@ -5703,6 +5709,44 @@
       "img/stomach_pain_what_to_do.webp",
       "img/stomach_pain_food.webp",
       "img/stomach_endoscopy_when.webp"
+    ]
+  },
+  "nausea_adult": {
+    "title": "突然噁心想吐怎麼辦？原因、腸胃藥、止吐藥與就醫一次看",
+    "category": "public_education",
+    "topics": [
+      "gastrointestinal"
+    ],
+    "order": 21.06,
+    "hidden": false,
+    "icon": "🤢",
+    "tags": [
+      "噁心想吐",
+      "止吐藥",
+      "腸胃藥",
+      "胃食道逆流想吐",
+      "瘦瘦針想吐",
+      "表飛鳴"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "gastroenteritis",
+      "stomach_pain_reflux",
+      "stomach_medicine",
+      "motion_sickness_meds"
+    ],
+    "steps": [
+      "img/nausea_causes_what_to_do.webp",
+      "img/dry_heaving_morning_nausea.webp",
+      "img/vomiting_which_doctor_red_flags.webp",
+      "img/dizziness_headache_nausea.webp",
+      "img/nausea_otc_gi_meds_comparison.webp",
+      "img/antiemetics_pharmacy_vs_prescription.webp",
+      "img/nausea_what_to_eat_drink.webp",
+      "img/stomach_pain_bloating_gerd_nausea.webp",
+      "img/anxiety_autonomic_nausea_normal_endoscopy.webp",
+      "img/medication_induced_nausea_stop_or_not.webp",
+      "img/glp1_mounjaro_wegovy_nausea.webp"
     ]
   }
 }

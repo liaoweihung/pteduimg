@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：428
-- 失敗頁數：65
+- 失敗頁數：76
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -498,3 +498,14 @@
 | Hpylori_exam | 保胃五招 | https://liaoweihung.github.io/pteduimg/cards/5_ways_stomatch.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | Hpylori_exam | 胃幽門螺旋桿菌檢查原理 | https://liaoweihung.github.io/pteduimg/cards/methodology_of_exam_Hp.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | Hpylori_exam | 胃幽門螺旋桿菌治療方式 | https://liaoweihung.github.io/pteduimg/cards/treatment_of_Hpylore.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nausea_adult | 突然噁心想吐怎麼辦？先查近期新吃藥與 4 大常見原因 | https://liaoweihung.github.io/pteduimg/cards/nausea_causes_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| nausea_adult | 一直想吐卻吐不出來、早上刷牙乾嘔？常見原因、安全舒緩與為什麼別自己催吐 | https://liaoweihung.github.io/pteduimg/cards/dry_heaving_morning_nausea.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| nausea_adult | 一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準 | https://liaoweihung.github.io/pteduimg/cards/vomiting_which_doctor_red_flags.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| nausea_adult | 頭暈或頭痛又想吐怎麼辦？先分天旋地轉還是偏頭痛再就醫 | https://liaoweihung.github.io/pteduimg/cards/dizziness_headache_nausea.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| nausea_adult | 想吐可以吃表飛鳴、太田胃散或正露丸嗎？先看這幾類常見腸胃藥誰才對症 | https://liaoweihung.github.io/pteduimg/cards/nausea_otc_gi_meds_comparison.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| nausea_adult | 想吐藥局買得到止吐藥嗎？口服藥、止吐針與塞劑差別一次看 | https://liaoweihung.github.io/pteduimg/cards/antiemetics_pharmacy_vs_prescription.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| nausea_adult | 想吐可以吃什麼、喝什麼？先別急著吃酸梅、喝可樂或直接灌舒跑 | https://liaoweihung.github.io/pteduimg/cards/nausea_what_to_eat_drink.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| nausea_adult | 吃太飽、胃痛胃脹或胃食道逆流一直想吐？空腹與飯後緩解及用藥時機 | https://liaoweihung.github.io/pteduimg/cards/stomach_pain_bloating_gerd_nausea.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| nausea_adult | 胃鏡正常卻天天想吐？自律神經失調、焦慮反胃怎麼分辨與就醫科別 | https://liaoweihung.github.io/pteduimg/cards/anxiety_autonomic_nausea_normal_endoscopy.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| nausea_adult | 吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則 | https://liaoweihung.github.io/pteduimg/cards/medication_induced_nausea_stop_or_not.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| nausea_adult | 打瘦瘦針（猛健樂、週纖達）噁心想吐、胃脹氣怎麼辦？飲食與腸胃藥搭配提醒 | https://liaoweihung.github.io/pteduimg/cards/glp1_mounjaro_wegovy_nausea.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

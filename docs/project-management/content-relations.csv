@@ -691,3 +691,14 @@ REL-d50cb9d9dee70140,series:stomach_medicine,has_card,page:painkiller_need_stoma
 REL-493a8e6ec233e26c,series:pregnancy_minor_ailments,has_card,page:pregnancy_minor_reflux,source_observed,series_membership,cards.json,CR-2026-168
 REL-15a7f00076ae084a,series:Hpylori_exam,has_card,page:h_pylori_test_before,source_observed,series_membership,cards.json,CR-2026-168
 REL-96f58ce5fb7f2a06,series:Hpylori_exam,has_card,page:h_pylori_treatment_how_to_take,source_observed,series_membership,cards.json,CR-2026-168
+REL-88c724780409105d,series:nausea_adult,has_card,page:nausea_causes_what_to_do,source_observed,series_membership,cards.json,CR-2026-169
+REL-9443e5ba84ab9eb7,series:nausea_adult,has_card,page:dry_heaving_morning_nausea,source_observed,series_membership,cards.json,CR-2026-169
+REL-f230a17baf2953ae,series:nausea_adult,has_card,page:vomiting_which_doctor_red_flags,source_observed,series_membership,cards.json,CR-2026-169
+REL-eb0e26bdb84eddfe,series:nausea_adult,has_card,page:dizziness_headache_nausea,source_observed,series_membership,cards.json,CR-2026-169
+REL-f49a1bfdf3dd5a22,series:nausea_adult,has_card,page:nausea_otc_gi_meds_comparison,source_observed,series_membership,cards.json,CR-2026-169
+REL-6f278ef794c1e74e,series:nausea_adult,has_card,page:antiemetics_pharmacy_vs_prescription,source_observed,series_membership,cards.json,CR-2026-169
+REL-beed001a9b9489cf,series:nausea_adult,has_card,page:nausea_what_to_eat_drink,source_observed,series_membership,cards.json,CR-2026-169
+REL-c84f93e4f9dd0bae,series:nausea_adult,has_card,page:stomach_pain_bloating_gerd_nausea,source_observed,series_membership,cards.json,CR-2026-169
+REL-6338f1596a2ba61f,series:nausea_adult,has_card,page:anxiety_autonomic_nausea_normal_endoscopy,source_observed,series_membership,cards.json,CR-2026-169
+REL-b91f97d584bc7f68,series:nausea_adult,has_card,page:medication_induced_nausea_stop_or_not,source_observed,series_membership,cards.json,CR-2026-169
+REL-fe2d4535b4ed0752,series:nausea_adult,has_card,page:glp1_mounjaro_wegovy_nausea,source_observed,series_membership,cards.json,CR-2026-169

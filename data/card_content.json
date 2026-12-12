@@ -3212,6 +3212,10 @@
       {
         "question": "已經暈車了才吃，還有用嗎？",
         "answer": "效果會比出發前吃差很多。暈車藥主要是預防用。已經想吐時，先停下來休息、看遠方、呼吸新鮮空氣；一直吐、吐到喝不下水，要就醫。"
+      },
+      {
+        "question": "暈車藥可以拿來治一般腸胃想吐嗎？",
+        "answer": "不建議。暈車藥針對內耳動暈症，用來治腸胃型想吐既不對症又容易嗜睡，還可能掩蓋真正病因（詳見「想吐藥局買得到止吐藥嗎？」）。"
       }
     ],
     "related_links": [
@@ -3232,8 +3236,8 @@
         "url": "../cards/pregnancy_minor_fever_pain.html"
       }
     ],
-    "updatedAt": "2026-12-02",
-    "sourceCheckedAt": "2026-12-02",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
     "imageUpdatedAt": "2026-12-02",
     "revisionCredit": "藥師提供內容並審定，AI 協助仿單核對、圖卡繪製與網頁文字撰寫",
     "references": [
@@ -4270,7 +4274,23 @@
         "title": "產後哺乳期間怎麼用藥？看哺乳版",
         "url": "../cards/breastfeeding_minor_reflux.html"
       }
-    ]
+    ],
+    "faq": [
+      {
+        "question": "孕吐一直吐不出來，需要自己催吐嗎？",
+        "answer": "千萬不要自行挖喉嚨催吐，以免刮傷食道黏膜或嗆入氣管引發吸入性肺炎（詳見「一直想吐卻吐不出來、早上刷牙乾嘔？」）。"
+      },
+      {
+        "question": "孕吐吃酸梅、喝可樂或氣泡水有效嗎？",
+        "answer": "少數人覺得清涼氣泡或微酸能短暫開胃，但高酸、高糖容易加重胃酸逆流；若頻繁反胃影響進食，建議請婦產科醫師評估維生素 B6 或懷孕可用止吐藥。"
+      },
+      {
+        "question": "吃太飽也想吐、空腹餓了也想吐怎麼吃？",
+        "answer": "採「少量多餐、乾濕分離」，起床前可先吃幾片蘇打餅乾，避免一次吃太飽或餓過頭。"
+      }
+    ],
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12"
   },
   {
     "cardId": "pregnancy_minor_ailments",
@@ -9615,6 +9635,10 @@
       {
         "title": "小兒體重劑量計算機",
         "url": "../ped-dose-calculator.html"
+      },
+      {
+        "title": "想吐藥局買得到止吐藥嗎？口服藥、止吐針與塞劑差別一次看",
+        "url": "../cards/antiemetics_pharmacy_vs_prescription.html"
       }
     ],
     "metaDescription": "兒童噁心、嘔吐、腸胃不適處方藥「胃利空懸液（Domperidone 1 mg/mL）」怎麼吃？整理食藥署體重劑量換算（0.25 mL/kg）、飯前 15–30 分服用時機、心律不整風險與兒童嘔吐就醫警訊。",
@@ -11272,7 +11296,13 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "related_links": [
+      {
+        "title": "吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則",
+        "url": "../cards/medication_induced_nausea_stop_or_not.html"
+      }
+    ]
   },
   {
     "cardId": "stomach_medicine",
@@ -11515,8 +11545,8 @@
       }
     ],
     "altText": "H2阻斷劑怎麼吃衛教圖卡，說明發馬與法瑪鎮等Famotidine胃藥之服用時間彈性（飯前、飯後或睡前）、固定或需要時使用之差異與腎功能劑量調整等提醒。",
-    "updatedAt": "2026-11-01",
-    "sourceCheckedAt": "2026-11-01",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
     "revisionCredit": "使用者提供文案；本站依定稿與官方/學會直接來源核對整理",
     "references": [
       {
@@ -11551,6 +11581,10 @@
       {
         "question": "服用 Famotidine 與制酸劑時要注意什麼？",
         "answer": "高齡或腎功能不全者需由醫師調整劑量或延長間隔；不可因夜間胃酸不適自行倍增劑量；若與制酸劑併用，建議至少錯開 1 小時。"
+      },
+      {
+        "question": "吃太飽反胃和一般想吐吃胃散／胃藥都有效嗎？",
+        "answer": "太田胃散等健胃制酸胃散僅適合吃太飽消化不良，Famotidine 針對胃酸逆流；若吃了胃藥還是反覆想吐，請停下來找原因，詳見「想吐可以吃表飛鳴、太田胃散或正露丸嗎？」與「吃太飽、胃痛胃脹或胃食道逆流一直想吐？」。"
       }
     ],
     "related_links": [
@@ -13791,8 +13825,8 @@
     "sourceType": "source_checked_revision",
     "matchConfidence": "high",
     "needsMedicalReview": true,
-    "updatedAt": "2026-11-12",
-    "sourceCheckedAt": "2026-11-12",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
     "references": [
       {
         "title": "IDSA 感染性腹瀉臨床實務指引",
@@ -13869,6 +13903,12 @@
         "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
         "url": "../cards/gastroenteritis_medicines.html"
       }
+    ],
+    "faq": [
+      {
+        "question": "上吐下瀉可以靠正露丸止吐嗎？",
+        "answer": "不行，正露丸屬於止瀉藥，沒有止吐效果；想吐時請先少量補水與口服電解質液，常見腸胃藥與處方止吐藥差別見「想吐可以吃表飛鳴、太田胃散或正露丸嗎？」、「想吐藥局買得到止吐藥嗎？」。"
+      }
     ]
   },
   {
@@ -13903,8 +13943,8 @@
     "sourceType": "source_checked_revision",
     "matchConfidence": "high",
     "needsMedicalReview": true,
-    "updatedAt": "2026-11-12",
-    "sourceCheckedAt": "2026-11-12",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
     "references": [
       {
         "title": "IDSA 感染性腹瀉臨床實務指引",
@@ -13968,6 +14008,12 @@
       {
         "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
         "url": "../cards/gastroenteritis_medicines.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "上吐下瀉可以靠正露丸止吐嗎？",
+        "answer": "不行，正露丸屬於止瀉藥，沒有止吐效果；想吐時請先少量補水與口服電解質液，常見腸胃藥與處方止吐藥差別見「想吐可以吃表飛鳴、太田胃散或正露丸嗎？」、「想吐藥局買得到止吐藥嗎？」。"
       }
     ]
   },
@@ -16590,8 +16636,8 @@
       }
     ],
     "altText": "用藥迷思圖卡：佩你安、暈車藥與感冒糖漿不能當安眠藥",
-    "updatedAt": "2026-11-17",
-    "sourceCheckedAt": "2026-11-14",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
     "revisionCredit": "使用者提供並查核失眠藥物衛教文件；本站依文件整理圖卡與逐頁文字",
     "references": [
       {
@@ -16609,6 +16655,12 @@
       {
         "title": "吃藥會讓我變胖嗎？類固醇、糖尿病、荷爾蒙等 5 類",
         "url": "../cards/drug_weight_gain_2.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "暈車藥可以拿來治一般腸胃想吐嗎？",
+        "answer": "不建議。暈車藥針對內耳動暈症，用來治腸胃型想吐既不對症又容易嗜睡，還可能掩蓋真正病因（詳見「想吐藥局買得到止吐藥嗎？」）。"
       }
     ]
   },
@@ -21979,6 +22031,10 @@
       {
         "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
         "url": "../cards/gastroenteritis_medicines.html"
+      },
+      {
+        "title": "想吐藥局買得到止吐藥嗎？口服藥、止吐針與塞劑差別一次看",
+        "url": "../cards/antiemetics_pharmacy_vs_prescription.html"
       }
     ],
     "matchConfidence": "high",
@@ -23155,7 +23211,13 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "related_links": [
+      {
+        "title": "吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則",
+        "url": "../cards/medication_induced_nausea_stop_or_not.html"
+      }
+    ]
   },
   {
     "cardId": "flu_oseltamivir",
@@ -24844,8 +24906,8 @@
       }
     ],
     "altText": "妙利散 BM・表飛鳴－樂散衛教圖卡第 1 張：妙利散 BM 怎麼吃？成人與兒童用量、停藥時機與注意事項",
-    "updatedAt": "2026-12-01",
-    "sourceCheckedAt": "2026-12-01",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
     "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
     "references": [
       {
@@ -24876,6 +24938,10 @@
       {
         "question": "妙利散 BM 有哪些藥物不可混合？怎麼保存？",
         "answer": "若同時服用氨茶鹼（aminophylline）或異煙肼（isoniazid）應先問藥師，仿單指出混合可能變色應避免一起使用。請置於 25°C 以下避光乾燥處及兒童拿不到的地方。"
+      },
+      {
+        "question": "想吐、反胃吃表飛鳴／若元錠／妙利散有效嗎？",
+        "answer": "益生菌與助消化胃腸藥都不是止吐藥，表飛鳴與妙利散主要用於整腸，若元胃腸錠只對吃太飽消化不良反胃有幫助；腸胃炎或頭暈引起的想吐請見「想吐可以吃表飛鳴、太田胃散或正露丸嗎？」。"
       }
     ],
     "related_links": [
@@ -24926,8 +24992,8 @@
       }
     ],
     "altText": "妙利散 BM・表飛鳴－樂散衛教圖卡第 2 張：表飛鳴－樂散 Biofermin-R 怎麼吃？飯後用法、療程與併用提醒",
-    "updatedAt": "2026-12-01",
-    "sourceCheckedAt": "2026-12-01",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
     "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
     "references": [
       {
@@ -24962,6 +25028,10 @@
       {
         "question": "表飛鳴－樂散可以和其他藥粉混在一起嗎？",
         "answer": "應避免與氨茶鹼（aminophylline）或異煙肼（isoniazid）混合，以免變色；若有其他藥物需混粉應先請藥師確認。室溫乾燥保存，粉包開封後請儘快使用。"
+      },
+      {
+        "question": "想吐、反胃吃表飛鳴／若元錠／妙利散有效嗎？",
+        "answer": "益生菌與助消化胃腸藥都不是止吐藥，表飛鳴與妙利散主要用於整腸，若元胃腸錠只對吃太飽消化不良反胃有幫助；腸胃炎或頭暈引起的想吐請見「想吐可以吃表飛鳴、太田胃散或正露丸嗎？」。"
       }
     ],
     "related_links": [
@@ -28581,7 +28651,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "faq": [
       {
         "question": "乳果糖吃了很脹，要停嗎？",
@@ -28620,6 +28690,10 @@
       {
         "title": "Loperamide：減少跑廁所，但要用對情況",
         "url": "../cards/diarrhea_drugs_5.html"
+      },
+      {
+        "title": "吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則",
+        "url": "../cards/medication_induced_nausea_stop_or_not.html"
       }
     ]
   },
@@ -28719,8 +28793,8 @@
       }
     ],
     "altText": "常脹氣可以每天吃太田胃散嗎衛教圖卡：不建議長期天天吃，連用數日沒改善就停藥就醫；早餐前空腹能吃嗎，台灣版說明書列的是飯後或兩餐之間沒有列早餐前；有高血壓、心臟病、腎臟病含洗腎或需限鹽先問醫師",
-    "updatedAt": "2026-12-07",
-    "sourceCheckedAt": "2026-12-07",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
     "revisionCredit": "",
     "references": [
       {
@@ -28770,6 +28844,10 @@
       {
         "question": "太田胃散吃了可以喝牛奶嗎？",
         "answer": "偶爾一起沒關係；但長期和大量牛奶、乳製品一起吃，可能讓血中鈣太高，說明書提醒避免。"
+      },
+      {
+        "question": "吃太飽反胃和一般想吐吃胃散／胃藥都有效嗎？",
+        "answer": "太田胃散等健胃制酸胃散僅適合吃太飽消化不良，Famotidine 針對胃酸逆流；若吃了胃藥還是反覆想吐，請停下來找原因，詳見「想吐可以吃表飛鳴、太田胃散或正露丸嗎？」與「吃太飽、胃痛胃脹或胃食道逆流一直想吐？」。"
       }
     ],
     "related_links": [
@@ -31937,11 +32015,15 @@
       {
         "question": "胃散可以帶上飛機、帶出國嗎？",
         "answer": "自用的胃散一般可以帶，建議保留原包裝和說明書；各國自用藥的數量規定不同，見「出國帶藥」系列。"
+      },
+      {
+        "question": "吃太飽反胃和一般想吐吃胃散／胃藥都有效嗎？",
+        "answer": "太田胃散等健胃制酸胃散僅適合吃太飽消化不良，Famotidine 針對胃酸逆流；若吃了胃藥還是反覆想吐，請停下來找原因，詳見「想吐可以吃表飛鳴、太田胃散或正露丸嗎？」與「吃太飽、胃痛胃脹或胃食道逆流一直想吐？」。"
       }
     ],
     "altText": "胃散可以常常吃嗎含小蘇打的胃藥注意 4 件事衛教圖卡：會產氣小蘇打中和胃酸產生二氧化碳打嗝脹氣；含鈉照說明書一天吃 3 次張國周強胃散 1.3 g 金十字胃腸藥 0.7 g 太田胃散 0.5 g 克潰精 0.2 g 成人一天鈉建議不超過 2 g 高血壓心臟病腎臟病水腫要限鹽的人先問醫師；效果快但很短越吃越多常常要靠胃散代表要找原因；長期大量吃可能讓身體偏鹼同時常喝大量牛奶或吃鈣片可能血鈣太高傷腎；照說明書次數不要自己加量連吃 2 週沒改善看醫生和其他藥錯開 2 小時甲狀腺素 4 小時；不想吃小蘇打請藥師幫你選鋁鎂制酸劑海藻酸抑制胃酸的藥",
-    "updatedAt": "2026-12-10",
-    "sourceCheckedAt": "2026-12-09",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
     "revisionCredit": "使用者提供文案；本站依定稿與官方/學會直接來源核對整理",
     "references": [
       {
@@ -32275,11 +32357,15 @@
       {
         "question": "有什麼副作用？",
         "answer": "偶有過敏（例如紅疹、發癢），出現就停藥，帶說明書問醫師或藥師。"
+      },
+      {
+        "question": "想吐、反胃吃表飛鳴／若元錠／妙利散有效嗎？",
+        "answer": "益生菌與助消化胃腸藥都不是止吐藥，表飛鳴與妙利散主要用於整腸，若元胃腸錠只對吃太飽消化不良反胃有幫助；腸胃炎或頭暈引起的想吐請見「想吐可以吃表飛鳴、太田胃散或正露丸嗎？」。"
       }
     ],
     "altText": "若元錠是益生菌嗎其實是消化酵素乳酸菌酵母的胃腸藥衛教圖卡：若元胃腸錠 WAKAMOTO STRONG 日本輸入的指示藥，麴菌培養末產生消化酵素幫忙消化、乳酸菌整腸、酵母加維生素 B 群營養補給；適合消化不良食慾不振肚子脹異常發酵便祕；一天 3 次飯後 15 歲以上一次 9 顆、11 到 14 歲一次 6 顆、8 到 10 歲一次 5 顆、5 到 7 歲一次 3 顆、未滿 5 歲不建議服用；孕婦哺乳媽媽先問醫師藥師；症狀好了就可以停不用天天當保健品吃、吃了幾天沒改善停藥看醫生；吃太飽消化不良選若元錠、拉肚子軟便選若元益生菌錠",
-    "updatedAt": "2026-12-09",
-    "sourceCheckedAt": "2026-12-09",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
     "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依仿單協助整理",
     "references": [
       {
@@ -33958,6 +34044,1184 @@
       {
         "title": "幽門桿菌除菌藥怎麼吃？胃藥和抗生素一起吃，連續吃完",
         "url": "../cards/h_pylori_treatment_how_to_take.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nausea_adult",
+    "image": "img/nausea_causes_what_to_do.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/nausea_causes_what_to_do.html",
+    "title": "突然噁心想吐怎麼辦？先查近期新吃藥與 4 大常見原因",
+    "seoTitle": "突然噁心想吐怎麼辦？想吐原因排查、反胃緩解方法與就醫時機｜藥局衛教助手",
+    "metaDescription": "突然噁心想吐先做 3 步排查：近期有無新吃藥或調劑量（抗生素、止痛藥、身心科藥、瘦瘦針）、育齡女性先排除懷孕，再對照腸胃、頭暈頭痛、荷爾蒙疲勞、壓力緊張 4 大常見原因。當下先半坐臥休息、少量小口喝溫開水，別急著吞胃散或止痛藥。吐到無法進水、吐血或劇烈腹痛要儘快就醫。",
+    "summary": "突然噁心想吐時，先別急著吞胃藥或止痛藥。第一步先回想近期有沒有新吃的藥或調劑量，育齡女性先排除懷孕，再從腸胃、頭暈頭痛、生理期／運動疲勞與壓力緊張 4 大方向排查；當下半坐臥休息、少量小口喝溫開水，多數輕微反胃會在 1～2 天內慢慢緩解。",
+    "sections": [
+      {
+        "heading": "最近有新吃的藥、或剛調高劑量嗎？",
+        "text": "抗生素、止痛藥（NSAIDs）、身心科用藥、瘦瘦針（猛健樂、週纖達）都很常見。多數情況不要自己直接停藥，詳見[吃藥後一直噁心想吐，可以先自己停藥嗎？](medication_induced_nausea_stop_or_not.html)與[打瘦瘦針（猛健樂、週纖達）噁心想吐、胃脹氣怎麼辦？](glp1_mounjaro_wegovy_nausea.html)。"
+      },
+      {
+        "heading": "育齡女性且月經晚來，要先做什麼？",
+        "text": "先驗孕排除懷孕可能（懷孕初期孕吐見[懷孕一直想吐可以吃什麼？](pregnancy_minor_nausea.html)）。"
+      },
+      {
+        "heading": "伴隨哪種不適，怎麼對照原因？",
+        "text": "依伴隨症狀對照 4 大常見原因，較快找到對應做法與就醫科別。"
+      },
+      {
+        "heading": "成人噁心想吐的 4 大常見原因有哪些？",
+        "blocks": [
+          {
+            "items": [
+              "腸胃問題：吃壞肚子、急性腸胃炎、胃食道逆流、吃太飽消化不良。",
+              "頭暈或頭痛：內耳眩暈（如耳石脫落）、偏頭痛、中暑或低血糖。",
+              "荷爾蒙或疲勞：生理期前列腺素變化引起反胃、劇烈運動後脫水或低血糖。",
+              "壓力緊張：焦慮、自律神經敏感，讓腸胃蠕動變慢或胃部緊繃。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "突然噁心想吐當下怎麼緩解？",
+        "blocks": [
+          {
+            "items": [
+              "先坐著或半坐臥休息，不要馬上平躺，避免胃酸逆流加重反胃。",
+              "少量小口喝常溫或溫開水，不要一次大口猛灌。",
+              "別急著吞胃散或止痛藥壓噁心：含小蘇打的胃散只中和胃酸，對感染或頭暈型想吐沒有幫助；消炎止痛藥（NSAIDs）反而可能刺激胃黏膜。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "什麼時候要儘快就醫？",
+        "text": "吐到連水都喝不下、吐出鮮血或咖啡渣樣物、或伴隨劇烈腹痛，請儘快就醫（分科與急診標準見[一直吐或吐出苦水該看哪一科？](vomiting_which_doctor_red_flags.html)）。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "生理期容易反胃想吐正常嗎？",
+        "answer": "不少女性在經期前後因體內前列腺素分泌增加，影響腸胃平滑肌收縮，會出現輕度噁心或軟便。多半休息、少量補水、吃清淡溫熱食物即可緩解；若每次都嚴重影響生活，可看婦產科評估。"
+      },
+      {
+        "question": "運動完突然想吐怎麼辦？",
+        "answer": "劇烈運動時血液集中到肌肉、腸胃血流減少，加上脫水、低血糖或運動前吃太飽，都容易想吐。先停止運動到陰涼處坐下、放慢呼吸、少量小口補水；若合併頭暈冒冷汗或體溫很高，須留意中暑或低血糖。"
+      }
+    ],
+    "altText": "突然噁心想吐怎麼辦衛教圖卡：先做 3 步快速排查近期新吃藥或調劑量、育齡女性排除懷孕、對照 4 大常見原因腸胃問題頭暈頭痛荷爾蒙疲勞壓力緊張；當下先坐著或半坐臥休息、少量小口喝溫開水、別急著吞胃散或止痛藥壓噁心；吐到連水都喝不下吐血或劇烈腹痛儘快就醫",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "NHS UK — Feeling sick (nausea and vomiting in adults)",
+        "url": "https://www.nhs.uk/conditions/nausea-and-vomiting-in-adults/"
+      },
+      {
+        "title": "NHS Inform — Nausea and vomiting in adults",
+        "url": "https://www.nhsinform.scot/illnesses-and-conditions/stomach-liver-and-gastrointestinal-tract/nausea-and-vomiting-in-adults/"
+      },
+      {
+        "title": "食藥署藥物食品安全週報 — 一噁心就吃止吐藥？止吐藥之使用時機與就醫重點判斷",
+        "url": "https://www.fda.gov.tw/Tc/PublishOtherEpaperContent.aspx?id=1635&tid=5737"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準",
+        "url": "../cards/vomiting_which_doctor_red_flags.html"
+      },
+      {
+        "title": "想吐可以吃表飛鳴、太田胃散或正露丸嗎？先看這幾類常見腸胃藥誰才對症",
+        "url": "../cards/nausea_otc_gi_meds_comparison.html"
+      },
+      {
+        "title": "吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則",
+        "url": "../cards/medication_induced_nausea_stop_or_not.html"
+      },
+      {
+        "title": "打瘦瘦針（猛健樂、週纖達）噁心想吐、胃脹氣怎麼辦？飲食與腸胃藥搭配提醒",
+        "url": "../cards/glp1_mounjaro_wegovy_nausea.html"
+      },
+      {
+        "title": "腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？",
+        "url": "../cards/gastroenteritis_vomiting_cant_drink.html"
+      },
+      {
+        "title": "胃食道逆流有哪些症狀？不只火燒心，喉嚨卡卡、久咳也可能是",
+        "url": "../cards/gerd_symptoms.html"
+      },
+      {
+        "title": "懷孕一直想吐可以吃什麼？",
+        "url": "../cards/pregnancy_minor_nausea.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nausea_adult",
+    "image": "img/dry_heaving_morning_nausea.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/dry_heaving_morning_nausea.html",
+    "title": "一直想吐卻吐不出來、早上刷牙乾嘔？常見原因、安全舒緩與為什麼別自己催吐",
+    "seoTitle": "一直想吐吐不出來、早上刷牙乾嘔怎麼辦？狂流口水原因、內關穴與不能催吐｜藥局衛教助手",
+    "metaDescription": "一直乾嘔、狂流口水、打嗝，常與胃酸刺激或迷走神經反射有關；早上刷牙乾嘔常見原因是胃食道逆流或咽喉反射敏感。安全舒緩方式包括半坐臥或左側臥、慢呼吸小口喝溫水、按壓手腕內關穴。切勿自行挖喉嚨催吐，以免食道撕裂或吸入性肺炎。乾嘔持續好幾天看醫生，胸痛冒冷汗或吐血絲掛急診。",
+    "summary": "一直想吐卻吐不出來、甚至伴隨狂流口水與打嗝，通常是胃酸刺激或腸胃不適啟動了迷走神經保護反射。當下可採半坐臥或左側臥、小口喝溫水、按壓手腕內關穴舒緩，千萬不要自己挖喉嚨催吐，以免造成食道黏膜撕裂或吸入性肺炎。",
+    "sections": [
+      {
+        "heading": "為什麼會一直乾嘔、狂流口水、打嗝？",
+        "text": "當胃食道逆流或胃部受到刺激時，迷走神經會啟動保護機制，促使唾液腺大量分泌偏鹼性口水（醫學上稱作溢水反射）來試圖稀釋胃酸，因此常同時伴隨狂流口水、一直打嗝與乾嘔。"
+      },
+      {
+        "heading": "早上刷牙就乾嘔，常見哪 2 個原因？",
+        "text": "胃食道逆流：夜間平躺讓胃酸刺激咽喉黏膜，早上起床時喉嚨特別敏感，一碰到牙刷就容易乾嘔（詳見[胃食道逆流有哪些症狀？](gerd_symptoms.html)）。",
+        "blocks": [
+          {
+            "items": [
+              "單純咽喉反射敏感：牙刷伸得太深或牙膏泡泡太多刺激喉嚨。可改用小刷頭牙刷、減少牙膏用量，刷牙時改用鼻子呼吸並放慢動作。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "想吐吐不出來怎麼安全舒緩？",
+        "blocks": [
+          {
+            "items": [
+              "調整姿勢：改半坐臥或左側臥，利用重力減少胃酸往上衝。",
+              "放慢呼吸與補水：深慢呼吸，小口啜飲常溫或溫開水。",
+              "按壓內關穴（P6）：在手腕橫紋往下約三指寬、兩條肌腱中間，用拇指輕穩按壓 1～2 分鐘。研究（Cochrane／MSKCC）顯示按壓內關穴對部分噁心具輔助舒緩效果，屬安全居家方法，但不能取代就醫。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "為什麼不要自己挖喉嚨催吐？",
+        "text": "許多人以為「吐出來會比較舒服」，但刻意催吐會讓腹壓瞬間飆升，可能刮傷或撕裂食道與胃交界處黏膜（Mallory-Weiss 食道撕裂出血）、灼傷喉嚨，也可能把胃液嗆進氣管，引發危險的吸入性肺炎。"
+      },
+      {
+        "heading": "什麼時候要看醫生或掛急診？",
+        "blocks": [
+          {
+            "items": [
+              "看醫生：乾嘔反覆持續好幾天、影響進食或睡眠（可先看肝膽腸胃科）。",
+              "掛急診：伴隨胸痛冒冷汗、吐出血絲或咖啡渣樣物、或呼吸困難。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "早上刷牙乾嘔一定是胃食道逆流嗎？",
+        "answer": "不一定。如果平常沒有火燒心、吞嚥卡卡或嘴巴泛酸，單純是牙刷碰太深就乾嘔，多半是咽喉嘔吐反射較敏感；若同時合併胸悶、打嗝、喉嚨異物感，則建議評估胃食道逆流。"
+      },
+      {
+        "question": "一直乾嘔、吐不出來，需要吃止吐藥嗎？",
+        "answer": "止吐藥多屬處方藥，且只能暫時壓症狀。偶發輕微乾嘔可先調整姿勢、補水與休息；若頻繁發作，應看醫師找出是逆流、胃炎還是藥物引起，再決定是否用藥。"
+      }
+    ],
+    "altText": "一直想吐吐不出來早上刷牙乾嘔衛教圖卡：乾嘔狂流口水打嗝與迷走神經胃酸刺激有關；早上刷牙乾嘔常見胃食道逆流與咽喉反射敏感；安全舒緩改半坐臥或左側臥、慢呼吸小口喝溫水、按壓內關穴手腕橫紋下三指寬兩筋中間；千萬不要自己挖喉嚨催吐以免食道撕裂與吸入性肺炎；乾嘔持續看醫生胸痛冒冷汗吐血絲掛急診",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "MSKCC — Acupressure for Nausea and Vomiting (P6 Neiguan)",
+        "url": "https://www.mskcc.org/cancer-care/patient-education/acupressure-nausea-and-vomiting"
+      },
+      {
+        "title": "Patient.info — Mallory-Weiss tear",
+        "url": "https://patient.info/digestive-health/vomiting-blood-haematemesis/mallory-weiss-tearing"
+      },
+      {
+        "title": "MedlinePlus — Mallory-Weiss tear",
+        "url": "https://medlineplus.gov/ency/article/000269.htm"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "吃太飽、胃痛胃脹或胃食道逆流一直想吐？空腹與飯後緩解及用藥時機",
+        "url": "../cards/stomach_pain_bloating_gerd_nausea.html"
+      },
+      {
+        "title": "一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準",
+        "url": "../cards/vomiting_which_doctor_red_flags.html"
+      },
+      {
+        "title": "胃食道逆流有哪些症狀？不只火燒心，喉嚨卡卡、久咳也可能是",
+        "url": "../cards/gerd_symptoms.html"
+      },
+      {
+        "title": "胃食道逆流怎麼辦？會自己好嗎？先調整這 5 件事",
+        "url": "../cards/gerd_what_to_do.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nausea_adult",
+    "image": "img/vomiting_which_doctor_red_flags.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/vomiting_which_doctor_red_flags.html",
+    "title": "一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準",
+    "seoTitle": "一直吐看哪一科？吐黃綠苦水（膽汁）、咖啡渣與剛吃藥吐出來怎麼辦｜藥局衛教助手",
+    "metaDescription": "一直吐或吐出苦水先看吐出物顏色：透明微黃是胃酸、黃綠苦水是胃吐空帶出膽汁（合併劇烈腹痛要警覺）、鮮血或咖啡渣屬消化道出血須直接急診。腸胃症狀看肝膽腸胃科、天旋地轉看耳鼻喉科、劇烈頭痛看神經內科、咳到吐看胸腔內科、不確定看家醫科。剛吃藥就吐先別自行補吃，記下間隔問醫師藥師。",
+    "summary": "一直吐時，先觀察吐出物顏色：吐出鮮血或像咖啡渣一樣的暗褐色物質代表上消化道出血，必須直接掛急診；若只是透明酸水或胃吐空後的少量黃綠苦水，可依伴隨症狀選擇對應門診科別（腸胃問題主力看肝膽腸胃科，不確定看家醫科）。",
+    "sections": [
+      {
+        "heading": "吐出來的顏色代表什麼？",
+        "blocks": [
+          {
+            "items": [
+              "透明或微黃酸水：常見於胃酸逆流或空腹嘔吐胃液。",
+              "黃綠色苦水（膽汁）：胃已經吐空、十二指腸膽汁逆流帶出；偶發一次在劇烈嘔吐後常見，但若持續吐出深綠色苦水且合併劇烈腹痛、腹脹無法排氣，須警覺腸阻塞。",
+              "鮮紅血絲、暗紅或像咖啡渣：咖啡渣樣物是血液經胃酸作用後的表現，屬於上消化道出血警訊，請直接掛急診。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "一直想吐、嘔吐門診該看哪一科？",
+        "blocks": [
+          {
+            "items": [
+              "胃痛、胃脹、拉肚子、吐酸水 → 肝膽腸胃科",
+              "天旋地轉、伴隨耳鳴或聽力變化 → 耳鼻喉科",
+              "劇烈頭痛、畏光、手腳麻木 → 神經內科",
+              "一直咳嗽咳到想吐 → 胸腔內科",
+              "不確定原因、或同時有多種不適 → 家醫科"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "剛吃完藥就吐出來，要再補吃一顆嗎？",
+        "text": "先不要自己馬上補吃一顆。是否需要補服取決於藥品種類（例如抗生素、慢性病藥、事後避孕藥）與服藥後隔多久吐出，自行重複吃可能有過量風險。請記下「吃藥後隔多久吐」，聯繫原開藥醫師或藥師確認；若吐到連水都喝不下，建議就醫評估改用止吐針或塞劑。"
+      },
+      {
+        "heading": "哪些情況建議直接掛急診？",
+        "blocks": [
+          {
+            "items": [
+              "吐出鮮血、咖啡渣樣物，或解黑便、血便",
+              "劇烈腹痛、胸痛或呼吸困難",
+              "高燒不退、脖子僵硬或意識模糊",
+              "超過 12～24 小時無法進水、幾乎沒尿（或尿色極深）、起身極度頭暈"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "吐到出現黃綠色苦水（膽汁）一定要掛急診嗎？",
+        "answer": "如果只是腸胃炎把胃吐空後偶爾吐出少量黃綠苦水，沒有劇烈腹痛、發燒或脫水，可先門診就醫；但若持續吐膽汁、合併劇烈腹痛或完全無法進水，就應掛急診。"
+      },
+      {
+        "question": "咳嗽咳到想吐要看腸胃科還是胸腔科？",
+        "answer": "如果平常沒有胃痛或拉肚子，只在劇烈咳嗽後才誘發想吐，通常是咳嗽反射刺激咽喉所致，建議先看胸腔內科或家醫科把咳嗽原因處理好。"
+      }
+    ],
+    "altText": "一直吐或吐出苦水看哪一科衛教圖卡：吐出物顏色辨識透明微黃酸水、黃綠色苦水膽汁、鮮紅血絲暗紅咖啡渣直接急診；門診分科肝膽腸胃科、耳鼻喉科、神經內科、胸腔內科、家醫科；剛吃完藥吐出來別自己馬上補吃記下間隔問醫師藥師；掛急診標準吐血黑便劇烈腹痛胸痛高燒頸僵硬超過 12 到 24 小時無法進水",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "NHS UK — Feeling sick (nausea and vomiting in adults)",
+        "url": "https://www.nhs.uk/conditions/nausea-and-vomiting-in-adults/"
+      },
+      {
+        "title": "NHS Inform — Nausea and vomiting in adults（急診紅旗與膽汁、咖啡渣判讀）",
+        "url": "https://www.nhsinform.scot/illnesses-and-conditions/stomach-liver-and-gastrointestinal-tract/nausea-and-vomiting-in-adults/"
+      },
+      {
+        "title": "Cleveland Clinic — Throwing Up (Vomiting) Bile",
+        "url": "https://my.clevelandclinic.org/health/symptoms/throwing-up-bile"
+      },
+      {
+        "title": "Cleveland Clinic — Coffee Ground Emesis (Vomitus)",
+        "url": "https://my.clevelandclinic.org/health/symptoms/23153-coffee-ground-vomitus"
+      },
+      {
+        "title": "食藥署藥物食品安全週報 — 一噁心就吃止吐藥？止吐藥之使用時機與就醫重點判斷",
+        "url": "https://www.fda.gov.tw/Tc/PublishOtherEpaperContent.aspx?id=1635&tid=5737"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "突然噁心想吐怎麼辦？先查近期新吃藥與 4 大常見原因",
+        "url": "../cards/nausea_causes_what_to_do.html"
+      },
+      {
+        "title": "吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則",
+        "url": "../cards/medication_induced_nausea_stop_or_not.html"
+      },
+      {
+        "title": "腸胃炎要看醫生嗎？什麼時候要掛急診？",
+        "url": "../cards/gastroenteritis_see_doctor.html"
+      },
+      {
+        "title": "腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？",
+        "url": "../cards/gastroenteritis_vomiting_cant_drink.html"
+      },
+      {
+        "title": "胃痛怎麼辦？先看痛的位置和方式，這些情況要馬上就醫",
+        "url": "../cards/stomach_pain_what_to_do.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nausea_adult",
+    "image": "img/dizziness_headache_nausea.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/dizziness_headache_nausea.html",
+    "title": "頭暈或頭痛又想吐怎麼辦？先分天旋地轉還是偏頭痛再就醫",
+    "seoTitle": "頭暈想吐、頭痛想吐怎麼辦？看哪一科、中風 FAST 警訊與暈眩藥提醒｜藥局衛教助手",
+    "metaDescription": "頭暈或頭痛又想吐先坐下或躺下防跌倒。天旋地轉加耳鳴看耳鼻喉科；單側搏動頭痛怕光看神經內科；起身發黑冷汗或高溫曝曬後先陰涼補水，意識不清或體溫很高立刻打 119。止暈藥（如抗組織胺、Diphenidol 敵芬尼朵）與止吐藥勿自行疊吃以免嗜睡跌倒。出現 FAST 中風警訊或劇烈爆炸性頭痛立刻掛急診。",
+    "summary": "頭暈或頭痛同時想吐，第一件事是立刻坐下或躺下防跌倒。接著快速分方向：天旋地轉看耳鼻喉科、單側搏動頭痛怕光看神經內科、高溫曝曬後體溫很高或意識不清立刻打 119；若出現中風 FAST 警訊或前所未有的劇烈頭痛，請直接掛急診。",
+    "sections": [
+      {
+        "heading": "頭暈想吐當下第一步：先防跌倒",
+        "text": "立刻坐下或躺下休息，不要硬撐走路；需要起身上廁所時動作放慢、先坐床邊幾十秒再起身，避免突然站起來眼前發黑跌倒。"
+      },
+      {
+        "heading": "30 秒分方向：頭暈頭痛想吐看哪一科？",
+        "blocks": [
+          {
+            "items": [
+              "天旋地轉、伴隨耳鳴或聽力悶塞 → 耳鼻喉科（常見內耳眩暈、耳石脫落、梅尼爾氏症）。因內耳前庭神經與嘔吐中樞相連，眩暈發作時特別容易強烈反胃。",
+              "單側搏動頭痛、怕光怕吵、越動越痛 → 神經內科（常見偏頭痛）。",
+              "起身眼前發黑、冒冷汗、高溫曝曬後 → 先到陰涼處休息並少量補水（留意姿勢性低血壓、低血糖或中暑）；若不適持續掛家醫科／急診，若出現意識不清、體溫很高 → 立刻打 119。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "藥師提醒：暈眩藥和止吐藥不要自己疊著吃",
+        "text": "常見止暈藥（如第一代抗組織胺、Diphenidol 敵芬尼朵）與部分處方止吐藥都有中樞鎮靜作用，會讓人想睡、口乾、視力模糊與反應變慢。自己同時疊吃更容易過度嗜睡與頭昏，大幅增加跌倒風險（尤其長輩）。服藥期間請勿開車、勿飲酒。"
+      },
+      {
+        "heading": "出現這些警訊，立刻掛急診（FAST 檢查）",
+        "blocks": [
+          {
+            "items": [
+              "F（臉）：臉歪嘴斜、笑起來兩邊不對稱",
+              "A（手腳）：單側手腳無力或麻木",
+              "S（說話）：說話大舌頭、含糊或突然聽不懂別人說話",
+              "T（時間）：立刻打 119 掛急診",
+              "其他急症警訊：看東西雙影、突然視力模糊、走路不穩、前所未有的劇烈爆炸性頭痛，或伴隨胸痛冒冷汗。即使症狀短暫消失也可能是暫時性腦缺血（小中風），仍須立刻就醫。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "在公司突然頭暈噁心想吐，一定要看神經內科嗎？",
+        "answer": "如果感覺像整個房間在轉、轉頭時更暈，常見是內耳問題，優先看耳鼻喉科；如果合併單側手腳無力、口齒不清、視力雙影或劇烈頭痛，則須直接掛急診排除中風。"
+      },
+      {
+        "question": "已經吃了診所開的止暈藥，還能再吃藥局買的暈車藥嗎？",
+        "answer": "不建議自行疊加。暈車藥多含第一代抗組織胺，與診所止暈藥或止吐藥並用會疊加嗜睡與頭昏副作用，建議帶著藥袋先問醫師或藥師。"
+      }
+    ],
+    "altText": "頭暈或頭痛又想吐怎麼辦衛教圖卡：當下先坐下躺下防跌倒；30 秒分方向天旋地轉耳鳴看耳鼻喉科、單側搏動頭痛怕光看神經內科、起身發黑冒冷汗高溫曝曬先補水陰涼休息持續看家醫科急診意識不清體溫很高立刻 119；止暈藥如抗組織胺 Diphenidol 敵芬尼朵與止吐藥別自己疊吃防嗜睡跌倒；FAST 急診警訊臉歪手無力說話含糊雙影劇烈爆炸性頭痛",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "NHS UK — Stroke symptoms (FAST)",
+        "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+      },
+      {
+        "title": "NHS UK — Vertigo",
+        "url": "https://www.nhs.uk/conditions/vertigo/"
+      },
+      {
+        "title": "Drugs.com — Diphenidol (Oral)",
+        "url": "https://www.drugs.com/cons/diphenidol.html"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準",
+        "url": "../cards/vomiting_which_doctor_red_flags.html"
+      },
+      {
+        "title": "胃鏡正常卻天天想吐？自律神經失調、焦慮反胃怎麼分辨與就醫科別",
+        "url": "../cards/anxiety_autonomic_nausea_normal_endoscopy.html"
+      },
+      {
+        "title": "耳藥水要先溫熱嗎？冰的耳滴劑點了容易頭暈",
+        "url": "../cards/ear_2.html"
+      },
+      {
+        "title": "暈車藥出發前多久吃？短效、長效、複方錠劑差別與不能一起吃的藥",
+        "url": "../cards/motion_sickness_meds_1.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nausea_adult",
+    "image": "img/nausea_otc_gi_meds_comparison.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/nausea_otc_gi_meds_comparison.html",
+    "title": "想吐可以吃表飛鳴、太田胃散或正露丸嗎？先看這幾類常見腸胃藥誰才對症",
+    "seoTitle": "想吐可以吃表飛鳴、太田胃散、正露丸、Wakamoto 嗎？常見腸胃藥差別｜藥局衛教助手",
+    "metaDescription": "家裡常備的腸胃藥其實都不是止吐藥：表飛鳴、妙利散是整腸益生菌，正露丸是止瀉藥，對想吐沒幫助；太田胃散、金十字胃腸藥、Wakamoto 若元胃腸錠只對吃太飽、脹氣消化不良有幫助；制酸劑與 Famotidine 針對胃酸逆流。含小蘇打胃散高血壓與腎臟病患者勿常吃。",
+    "summary": "台灣家庭藥箱常見的腸胃藥，其實都不是真正的止吐藥。表飛鳴、妙利散是整腸益生菌，正露丸是止瀉藥，對想吐沒有止吐效果；太田胃散、金十字胃腸藥、Wakamoto（若元胃腸錠）僅適合吃太飽消化不良反胃；制酸劑與 Famotidine 則針對胃酸逆流。",
+    "sections": [
+      {
+        "heading": "為什麼表飛鳴、妙利散、正露丸不能止吐？",
+        "blocks": [
+          {
+            "items": [
+              "表飛鳴（欣表飛鳴錠／表飛鳴－樂散）、妙利散：屬於整腸用乳酸菌或酪酸菌，主要調理腸道菌叢與改善輕度軟便，無法作用於嘔吐中樞，也不能快速止吐。",
+              "喇叭牌正露丸：主成分為木餾油（Wood creosote），定位是止瀉藥，對單純噁心想吐沒有幫助。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "太田胃散、金十字胃腸藥、Wakamoto（若元胃腸錠）什麼時候有用？",
+        "text": "這類藥品含健胃生藥、制酸劑或消化酵素，只對「吃太飽、脹氣、消化不良引起的反胃」有幫助：",
+        "blocks": [
+          {
+            "items": [
+              "太田胃散、金十字胃腸藥：含碳酸氫鈉等制酸成分與健胃生藥，幫助緩解飯後飽脹不適。",
+              "Wakamoto（若元胃腸錠）：是「消化酵素＋乳酸菌＋酵母」的助消化胃腸藥（注意與純益生菌配方的「若元益生菌錠」不同）。",
+              "如果是病毒型腸胃炎、頭暈眩暈或吃藥副作用引起的想吐，吃這幾種並沒有效果。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "制酸劑、Famotidine 對想吐有用嗎？",
+        "text": "制酸劑與 H2 阻斷劑（如 Famotidine）的功能是中和或減少胃酸分泌，只對「胃酸過多、胃食道逆流、空腹灼熱反胃」有幫助，並非直接的止吐藥。"
+      },
+      {
+        "heading": "含小蘇打（碳酸氫鈉）的胃散要注意什麼？",
+        "text": "鈉含量偏高，高血壓、心臟病或腎臟病患者不建議經常服用（詳見[胃散可以常常吃嗎？](stomach_medicine_baking_soda_caution.html)）。"
+      },
+      {
+        "heading": "吃了還是反覆想吐，該怎麼辦？",
+        "text": "不要一直加量或把好幾種胃藥混著吃，應停下來找原因或就醫。真正止吐藥怎麼取得，請看[想吐藥局買得到止吐藥嗎？](antiemetics_pharmacy_vs_prescription.html)。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "上吐下瀉可以靠正露丸同時止吐又止瀉嗎？",
+        "answer": "不行。正露丸只針對腹瀉，沒有止吐效果；急性腸胃炎上吐下瀉時，最重要的是少量多次補水與口服電解質液，必要時看醫師評估用藥。"
+      },
+      {
+        "question": "想吐可以先吃益生菌（表飛鳴、妙利散）保養嗎？",
+        "answer": "急性想吐或正在吐的時候，先讓胃休息並補水即可，益生菌沒有止吐作用，等腸胃較穩定再依需求使用。"
+      }
+    ],
+    "altText": "想吐可以吃表飛鳴太田胃散或正露丸嗎衛教圖卡：家裡常備腸胃藥都不是止吐藥；不能止吐表飛鳴妙利散整腸益生菌、正露丸止瀉用；只對吃太飽脹氣消化不良有幫助太田胃散金十字胃腸藥 Wakamoto 若元胃腸錠；只對胃酸逆流空腹反胃有幫助制酸劑 H2 阻斷劑 Famotidine；含小蘇打胃散高血壓腎臟病勿常吃、反覆想吐先找原因",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "衛福部食藥署藥品許可證資料（本機 36_2.csv，2026-12-12 篩選有效許可證）與各藥品仿單",
+        "url": ""
+      }
+    ],
+    "related_links": [
+      {
+        "title": "想吐藥局買得到止吐藥嗎？口服藥、止吐針與塞劑差別一次看",
+        "url": "../cards/antiemetics_pharmacy_vs_prescription.html"
+      },
+      {
+        "title": "吃太飽、胃痛胃脹或胃食道逆流一直想吐？空腹與飯後緩解及用藥時機",
+        "url": "../cards/stomach_pain_bloating_gerd_nausea.html"
+      },
+      {
+        "title": "表飛鳴－樂散 Biofermin-R 怎麼吃？飯後用法、療程與併用提醒",
+        "url": "../cards/biofermin_r_02.html"
+      },
+      {
+        "title": "若元錠是益生菌嗎？其實是「消化酵素＋乳酸菌＋酵母」的胃腸藥",
+        "url": "../cards/wakamoto_strong.html"
+      },
+      {
+        "title": "若元益生菌錠：比菲德氏菌＋乳酸菌，和若元錠不一樣",
+        "url": "../cards/wakamoto_probiotic.html"
+      },
+      {
+        "title": "妙利散 BM 怎麼吃？成人與兒童用量、停藥時機與注意事項",
+        "url": "../cards/miyarisan_bm_01.html"
+      },
+      {
+        "title": "常脹氣，可以每天吃太田胃散嗎？空腹能吃嗎、誰要先問醫師",
+        "url": "../cards/ohta_isan.html"
+      },
+      {
+        "title": "胃散可以常常吃嗎？含小蘇打的胃藥注意 4 件事",
+        "url": "../cards/stomach_medicine_baking_soda_caution.html"
+      },
+      {
+        "title": "常見止瀉藥怎麼選？正露丸、暮帝納斯、高克痢、Loperamide 用法與注意事項",
+        "url": "../cards/diarrhea_drugs_1.html"
+      },
+      {
+        "title": "正露丸、暮帝納斯：熟悉的名字，成分不同",
+        "url": "../cards/diarrhea_drugs_2.html"
+      },
+      {
+        "title": "H2阻斷劑怎麼吃？發馬Famotidine服用時間",
+        "url": "../cards/stomach_medicine_h2_blocker.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nausea_adult",
+    "image": "img/antiemetics_pharmacy_vs_prescription.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/antiemetics_pharmacy_vs_prescription.html",
+    "title": "想吐藥局買得到止吐藥嗎？口服藥、止吐針與塞劑差別一次看",
+    "seoTitle": "藥局買得到止吐藥嗎？Domperidone、Primperan、Novamin 與止吐針塞劑差別｜藥局衛教助手",
+    "metaDescription": "台灣常見腸胃型止吐口服藥、止吐針與止吐塞劑多屬處方藥，社區藥局買不到，須由醫師看診開立。藥局買得到的暈車藥僅針對動暈症，不建議拿來治一般腸胃想吐。一次看懂 Primperan（注意 EPS 警訊）、Domperidone（飯前吃、注意心律警訊）、Novamin（嗜睡勿開車）差別與口服／針劑／塞劑選擇原則。",
+    "summary": "台灣常見的腸胃型止吐口服藥、止吐針與止吐塞劑，多數屬於處方藥，無法直接在社區藥局購買，需要經醫師看診開立。藥局買得到的「暈車藥」是針對搭車動暈症，不建議拿來治一般腸胃型或不明原因的想吐。",
+    "sections": [
+      {
+        "heading": "藥局買得到止吐藥嗎？暈車藥可以代替嗎？",
+        "text": "依台灣食藥署藥品分級，Domperidone、Metoclopramide（俗稱 Primperan）、Prochlorperazine（諾安命 Novamin）與 Ondansetron 等均屬處方藥或限由醫師使用，藥局不可無處方販售。藥局買得到的止吐類指示藥僅限動暈症暈車藥（多含第一代抗組織胺或東莨菪鹼），只針對內耳平衡失調；拿來治腸胃想吐不僅效果不對症，還容易嗜睡、甚至掩蓋真正病因。"
+      },
+      {
+        "heading": "常見 3 種處方止吐藥：差別與安全警訊",
+        "blocks": [
+          {
+            "items": [
+              "Primperan（Metoclopramide）：作用於中樞與腸胃蠕動，台灣現行 Primperan 為腹寧朗注射液，口服同成分多為學名藥。因會通過血腦障壁，可能引發錐體外徑症狀（EPS），若服藥或打針後出現肌肉僵硬、眼珠上吊、脖子歪斜、坐立難安，須立刻停藥就醫；國際指引（EMA）建議短期使用（一般不超過 5 天）。",
+              "Domperidone（如吐必止、胃利空）：建議飯前 15～30 分鐘服用。歐洲藥品管理局（EMA）建議成人每日不超過 30 mg、療程一般不超過 1 週；因有心電圖 QT 延長與心律不整風險，有心臟病史、電解質異常、中重度肝功能不全，或正在吃影響心律藥物者，務必先告知醫師。",
+              "Novamin（諾安命，Prochlorperazine）：可同時止吐、止暈，常見副作用為嗜睡、口乾、視力模糊（亦具 EPS 風險），服藥後不要開車、不要喝酒。",
+              "補充：Ondansetron 屬 5-HT3 受體拮抗劑處方藥，多用於化療、術後或醫師評估之嚴重嘔吐，同樣須留意心律 QT 風險。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "口服藥、止吐針、塞劑怎麼選？",
+        "blocks": [
+          {
+            "items": [
+              "能喝水吞藥：以口服藥為主，較安全方便。",
+              "一直吐到吞不下藥：由醫師評估改用止吐針或止吐塞劑。",
+              "打止吐針提醒：部分肌肉注射止吐針打起來較痛、也容易讓人想睡，打完建議先在診所稍作休息再回家，切勿自己騎車或開車。",
+              "成人與兒童不可混用：兒童止吐藥水（如胃利空）與成人劑量、安全界線不同，不可互相拿來吃；止吐塞劑依仿單陰涼或冷藏保存（避免軟化），使用前務必洗手。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "打止吐針後覺得臉部緊繃、眼睛一直往上翻，是正常副作用嗎？",
+        "answer": "不是正常現象！這可能是 Metoclopramide 或 Prochlorperazine 引起的急性錐體外徑症狀（EPS），請立刻回診或掛急診，醫師可用藥物處理，通常很快就會緩解。"
+      },
+      {
+        "question": "家裡還有以前小孩剩下的止吐藥水（胃利空），大人想吐可以喝嗎？",
+        "answer": "不建議。先釐清大人想吐的原因，且 Domperidone 涉及心律風險與劑量計算，兒童藥水開瓶後也有保存期限問題，大人不適請另行就醫。"
+      }
+    ],
+    "altText": "想吐藥局買得到止吐藥嗎衛教圖卡：一般腸胃型止吐口服藥止吐針塞劑多屬處方藥藥局買不到；藥局暈車藥僅限動暈症不建議治一般腸胃想吐；三大處方止吐藥 Primperan Metoclopramide 注意肌肉僵硬眼珠上吊脖子歪斜立刻停藥就醫、Domperidone 吐必止胃利空飯前 15 到 30 分鐘吃心臟病心律不整先告知醫師、Novamin 諾安命 Prochlorperazine 止吐止暈易嗜睡勿開車；能喝水用口服吐到吞不下醫師評估針劑或塞劑成人兒童不混用",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "EMA — Domperidone-containing medicines",
+        "url": "https://www.ema.europa.eu/en/medicines/human/referrals/domperidone-containing-medicines"
+      },
+      {
+        "title": "EMA — Metoclopramide-containing medicines",
+        "url": "https://www.ema.europa.eu/en/medicines/human/referrals/metoclopramide-containing-medicines"
+      },
+      {
+        "title": "NHS UK — Prochlorperazine",
+        "url": "https://www.nhs.uk/medicines/prochlorperazine/"
+      },
+      {
+        "title": "MedlinePlus — Prochlorperazine",
+        "url": "https://medlineplus.gov/druginfo/meds/a682116.html"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "想吐可以吃表飛鳴、太田胃散或正露丸嗎？先看這幾類常見腸胃藥誰才對症",
+        "url": "../cards/nausea_otc_gi_meds_comparison.html"
+      },
+      {
+        "title": "一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準",
+        "url": "../cards/vomiting_which_doctor_red_flags.html"
+      },
+      {
+        "title": "兒童止吐藥水 Domperidone 怎麼喝？吐必止、平吐寧、胃利空的劑量原則與警訊",
+        "url": "../cards/ped_gi_domperidone.html"
+      },
+      {
+        "title": "兒童止吐藥水（胃利空／吐必止／平吐寧 Domperidone）怎麼喝？劑量原則、搖勻與警訊",
+        "url": "../cards/ped_liquid_03.html"
+      },
+      {
+        "title": "胃利空懸液怎麼吃？兒童劑量、用途與副作用",
+        "url": "../cards/wempty_suspension.html"
+      },
+      {
+        "title": "暈車藥出發前多久吃？短效、長效、複方錠劑差別與不能一起吃的藥",
+        "url": "../cards/motion_sickness_meds_1.html"
+      },
+      {
+        "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
+        "url": "../cards/gastroenteritis_medicines.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nausea_adult",
+    "image": "img/nausea_what_to_eat_drink.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/nausea_what_to_eat_drink.html",
+    "title": "想吐可以吃什麼、喝什麼？先別急著吃酸梅、喝可樂或直接灌舒跑",
+    "seoTitle": "想吐吃什麼、喝什麼？可以喝舒跑寶礦力、可樂、吃酸梅嗎與補水原則｜藥局衛教助手",
+    "metaDescription": "想吐時補水比急著吃東西重要：剛吐完先休息約 15～30 分鐘，再改用少量多次小口啜飲常溫或溫開水，頻繁嘔吐優先選藥局口服電解質液（ORS）。純舒跑寶礦力糖分偏高建議稀釋，可樂、酸梅、梅醋易刺激胃酸逆流。可吃蘇打餅乾、白吐司、白稀飯、米湯或微溫淡薑茶；避開油炸、乳製品、高糖手搖飲與咖啡。",
+    "summary": "想吐或剛吐完時，補水比急著吃東西重要。先讓胃休息約 15～30 分鐘，再少量多次小口啜飲常溫或溫開水；吐太多次想補電解質，優先選藥局口服電解質液（ORS），先別急著猛灌純運動飲料、喝可樂或吃酸梅。",
+    "sections": [
+      {
+        "heading": "想吐或剛吐完怎麼喝水才不會又吐？",
+        "blocks": [
+          {
+            "items": [
+              "剛吐完先讓胃休息約 15～30 分鐘，再開始小口啜飲。",
+              "改用「少量多次、小口啜飲」常溫或溫開水，切忌一次大口猛灌，免得胃突然撐大又誘發嘔吐。",
+              "若嘔吐次數多、有脫水風險，優先選藥局購買的標準配方口服電解質液（ORS），鈉糖比例最利於腸道吸收。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "為什麼先別急著喝舒跑、可樂或吃酸梅？",
+        "blocks": [
+          {
+            "items": [
+              "純舒跑／寶礦力：運動飲料糖分偏高、鈉比例較低，高滲透壓容易讓敏感腸胃更不適，若合併拉肚子還可能加重腹瀉；如果手邊只有運動飲料，建議先對水稀釋再小口喝。",
+              "可樂、汽水：氣泡與高糖分可能讓胃更脹，並誘發胃酸逆流。",
+              "酸梅、梅醋：高酸、高鈉容易刺激胃黏膜與加重胃食道逆流，尤其胃炎或逆流型反胃不建議當首選。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "想吐可以吃什麼？哪些地雷先避開？",
+        "blocks": [
+          {
+            "items": [
+              "比較好入口的溫和選擇：蘇打餅乾、白吐司、白稀飯、米湯、微溫淡薑茶（少量嘗試）。剛恢復飲食時不用強迫進食，少量多餐、避開熱騰騰油煙重味的食物。",
+              "先避開這些地雷：油炸、高脂、辛辣食物；牛奶、優酪乳等乳製品（反胃期較難消化）；手搖飲、甜點、咖啡與濃茶。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "什麼時候要就醫補液？",
+        "text": "如果連小口喝水都吐、持續超過 12～24 小時無法進水，或出現口極乾、幾乎沒尿、起身頭暈等脫水警訊，請儘快就醫（詳見[腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？](gastroenteritis_vomiting_cant_drink.html)）。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "想吐一定要完全禁食一整天嗎？",
+        "answer": "不用刻意餓整天。只要不會一吃就吐、開始覺得有點胃口，就可以從幾片蘇打餅乾或幾口白粥開始少量嘗試；沒胃口時先把水分補好最重要。"
+      },
+      {
+        "question": "喝牛奶可以「顧胃」止吐嗎？",
+        "answer": "不行。牛奶含有蛋白質與脂肪，在反胃或胃部敏感時反而較難消化，還可能刺激胃酸分泌，建議等腸胃舒服再喝（詳見「胃痛吃什麼？」）。"
+      }
+    ],
+    "altText": "想吐可以吃什麼喝什麼衛教圖卡：剛吐完休息約 15 到 30 分鐘再少量多次小口啜飲常溫或溫開水、頻繁嘔吐優先選藥局口服電解質液 ORS；三個陷阱純舒跑寶礦力糖分偏高建議稀釋、可樂汽水氣泡高糖易脹逆流、酸梅梅醋高酸高鈉刺激胃黏膜；溫和選擇蘇打餅乾白吐司白稀飯米湯微溫淡薑茶；避開油炸高脂辛辣牛奶優酪乳手搖飲甜點咖啡濃茶；連小口喝水都吐超過 12 到 24 小時就醫補液",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "NHS UK — Diarrhoea and vomiting",
+        "url": "https://www.nhs.uk/conditions/diarrhoea-and-vomiting/"
+      },
+      {
+        "title": "NHS UK — Feeling sick (nausea and vomiting in adults)",
+        "url": "https://www.nhs.uk/conditions/nausea-and-vomiting-in-adults/"
+      },
+      {
+        "title": "食藥署藥物食品安全週報 — 一噁心就吃止吐藥？止吐藥之使用時機與就醫重點判斷",
+        "url": "https://www.fda.gov.tw/Tc/PublishOtherEpaperContent.aspx?id=1635&tid=5737"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "突然噁心想吐怎麼辦？先查近期新吃藥與 4 大常見原因",
+        "url": "../cards/nausea_causes_what_to_do.html"
+      },
+      {
+        "title": "一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準",
+        "url": "../cards/vomiting_which_doctor_red_flags.html"
+      },
+      {
+        "title": "腸胃炎吃什麼？可以吃香蕉、喝豆漿嗎？",
+        "url": "../cards/gastroenteritis_what_to_eat.html"
+      },
+      {
+        "title": "腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？",
+        "url": "../cards/gastroenteritis_vomiting_cant_drink.html"
+      },
+      {
+        "title": "胃痛吃什麼？香蕉可以，牛奶不能顧胃",
+        "url": "../cards/stomach_pain_food.html"
+      },
+      {
+        "title": "胃食道逆流吃什麼？咖啡、牛奶不一定要全戒，先找出讓你發作的",
+        "url": "../cards/gerd_food.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nausea_adult",
+    "image": "img/stomach_pain_bloating_gerd_nausea.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/stomach_pain_bloating_gerd_nausea.html",
+    "title": "吃太飽、胃痛胃脹或胃食道逆流一直想吐？空腹與飯後緩解及用藥時機",
+    "seoTitle": "吃太飽想吐、胃食道逆流噁心怎麼辦？左側睡與 PPI、海藻酸鈉、摩舒胃清時機｜藥局衛教助手",
+    "metaDescription": "吃太飽反胃是胃排空慢，空腹睡醒想吐常是胃酸上衝刺激食道。飯後 2～3 小時勿平躺、解開緊身腰帶、睡覺墊高上半身 15～20 公分或採左側睡。制酸劑與海藻酸鈉飯後或睡前吃；PPI 多須早餐前空腹且非急救止吐藥；摩舒胃清（Mosapride）依仿單飯前或飯後皆可。吃飽就吐、體重下降或右上腹背痛要看肝膽腸胃科。",
+    "summary": "吃太飽或胃食道逆流引起的想吐，先把姿勢調對（飯後 2～3 小時不平躺、睡覺墊高上半身或採左側睡），再把胃藥的服用時機吃對：制酸劑與海藻酸鈉適合飯後／睡前快速緩解，PPI 多須早餐前空腹且不能當急救止吐藥，摩舒胃清則依仿單飯前或飯後皆可。",
+    "sections": [
+      {
+        "heading": "先分情境：「飯後想吐」vs「空腹想吐」",
+        "blocks": [
+          {
+            "items": [
+              "飯後／吃太飽頂到喉嚨反胃：胃排空變慢、腹壓升高，食物與胃酸一起往上頂。",
+              "空腹／早上睡醒反胃、喉嚨卡卡：夜間平躺或空腹時胃酸刺激食道與咽喉黏膜。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "當下姿勢與習慣，先做這 3 件事",
+        "blocks": [
+          {
+            "items": [
+              "飯後 2～3 小時內不要平躺：先站著、坐直或溫和散步，減少胃內容物上衝。",
+              "解開過緊的腰帶或褲頭：降低腹部壓力。",
+              "睡覺墊高上半身或採左側睡：胃位於身體偏左側、食道交界偏右側，左側睡能讓胃低於食道減少逆流；若墊高，應墊高整個上半身約 15～20 公分（如楔形墊或床頭墊高），只多疊一顆枕頭容易折到脖子且效果有限（NIDDK）。"
+            ],
+            "ordered": true
+          }
+        ]
+      },
+      {
+        "heading": "胃藥時機別吃錯，才不會覺得「吃了沒效」",
+        "blocks": [
+          {
+            "items": [
+              "制酸劑／海藻酸鈉（如胃逆舒、艾胃逆服）：飯後或睡前吃。快速中和胃酸，或在胃內容物上方形成凝膠浮層物理阻擋逆流。",
+              "PPI 質子幫浦抑制劑（如耐適恩、泰克胃通）：多數須早餐前 30～60 分鐘空腹服用（少數緩釋劑型如得喜胃通不受進食影響，依藥袋指示），且須連續服用數天才達穩定壓酸效果，不是臨時吞一顆就能立刻止吐的急救藥。",
+              "促蠕動藥（如摩舒胃清 Mosapride）：幫助胃排空與改善脹氣反胃，不易引起錐體外徑副作用；台灣仿單載明飯前或飯後服用均可，照醫師或藥袋指示服用即可。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "什麼時候要看肝膽腸胃科評估胃鏡？",
+        "text": "若經常吃飽就吐、體重持續莫名下降、吞嚥卡住、或伴隨右上腹痛／背痛，請儘快掛肝膽腸胃科評估胃鏡或腹部超音波。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "吃胃食道逆流藥（PPI）已經兩天，為什麼還是有點反胃？",
+        "answer": "PPI 需要連續服用數天才能讓胃酸分泌降到穩定低點，剛吃一兩天覺得效果還不明顯是常見現象，請先按醫囑規則服用並搭配飲食姿勢調整；若按時吃數週仍未改善，應回診評估。"
+      },
+      {
+        "question": "胃食道逆流的人吃飯時可以一邊喝很多湯或水嗎？",
+        "answer": "不建議。進食同時灌入大量湯水容易把胃撐得更滿、增加逆流與飯後反胃機會，建議吃飯時小口配水，主要水分改在餐與餐之間補充。"
+      }
+    ],
+    "altText": "吃太飽胃痛胃脹或胃食道逆流一直想吐衛教圖卡：區分飯後頂到喉嚨反胃與空腹睡醒反胃；姿勢 3 招飯後 2 到 3 小時不平躺、解開緊身腰帶、睡覺墊高上半身 15 到 20 公分或採左側睡；胃藥時機制酸劑海藻酸鈉胃逆舒艾胃逆服飯後或睡前吃、PPI 耐適恩泰克胃通多須早餐前空腹吃非急救止吐藥、促蠕動藥摩舒胃清 Mosapride 飯前或飯後皆可；吃飽就吐體重下降右上腹背痛掛肝膽腸胃科評估胃鏡",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "NIDDK (NIH) — Eating, Diet, & Nutrition for GER & GERD",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "一直想吐卻吐不出來、早上刷牙乾嘔？常見原因、安全舒緩與為什麼別自己催吐",
+        "url": "../cards/dry_heaving_morning_nausea.html"
+      },
+      {
+        "title": "想吐可以吃表飛鳴、太田胃散或正露丸嗎？先看這幾類常見腸胃藥誰才對症",
+        "url": "../cards/nausea_otc_gi_meds_comparison.html"
+      },
+      {
+        "title": "胃食道逆流有哪些症狀？不只火燒心，喉嚨卡卡、久咳也可能是",
+        "url": "../cards/gerd_symptoms.html"
+      },
+      {
+        "title": "胃食道逆流怎麼辦？會自己好嗎？先調整這 5 件事",
+        "url": "../cards/gerd_what_to_do.html"
+      },
+      {
+        "title": "胃食道逆流吃什麼藥？偶爾發作藥局買，常常發作看醫生",
+        "url": "../cards/gerd_medicines.html"
+      },
+      {
+        "title": "胃藥怎麼吃？飯前、飯後、睡前一次看懂",
+        "url": "../cards/stomach_medicine_guide.html"
+      },
+      {
+        "title": "胃藥服用時間總整理：五類胃藥怎麼吃？",
+        "url": "../cards/stomach_medicine_timing_summary.html"
+      },
+      {
+        "title": "PPI怎麼吃？耐適恩、泰克胃通服用時間說明",
+        "url": "../cards/stomach_medicine_ppi.html"
+      },
+      {
+        "title": "海藻酸鹽類怎麼吃？胃逆舒、艾胃逆服服用時間",
+        "url": "../cards/stomach_medicine_alginate.html"
+      },
+      {
+        "title": "為什麼容易脹氣？怎麼辦？什麼時候要看醫生",
+        "url": "../cards/bloating_what_to_do.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nausea_adult",
+    "image": "img/anxiety_autonomic_nausea_normal_endoscopy.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/anxiety_autonomic_nausea_normal_endoscopy.html",
+    "title": "胃鏡正常卻天天想吐？自律神經失調、焦慮反胃怎麼分辨與就醫科別",
+    "seoTitle": "胃鏡正常卻天天想吐怎麼辦？自律神經失調、焦慮反胃與腦腸軸就醫科別｜藥局衛教助手",
+    "metaDescription": "胃鏡正常卻天天反胃想吐，不是你想太多，可能是腸胃與大腦之間的「腦腸軸」敏感或功能性消化不良。壓力大時加重、伴隨心悸胸悶手抖或失眠都是常見線索。建議先看肝膽腸胃科排除器質問題，檢查正常仍困擾時帶著報告掛家醫科或身心科，勿自行買安眠藥或感冒糖漿硬壓。當下可做吸 4 秒吐 6 秒的腹式慢呼吸。",
+    "summary": "胃鏡檢查正常卻依然天天反胃，並不是你想太多或裝病。腸胃和大腦透過「腦腸軸」雙向連線，當壓力大或自律神經敏感時，腸胃神經會過度警覺而真實誘發噁心（常見於功能性消化不良）。先由腸胃科排除結構問題後，帶著報告與家醫科或身心科討論調整最安心。",
+    "sections": [
+      {
+        "heading": "為什麼胃鏡正常，卻還是天天反胃想吐？",
+        "text": "胃鏡正常代表排除了胃潰瘍、出血與明顯發炎，是個好消息；但腸胃與大腦之間有緊密的「腦腸軸（Gut-Brain Axis）」連線。當長期處於高壓、焦慮或自律神經失衡時，交感神經過度活化會減慢胃排空，同時讓腸胃神經變得過度敏感（內臟高敏感性），即使沒有發炎潰瘍，身體也會真實感受到反胃、胃脹與噁心。"
+      },
+      {
+        "heading": "怎麼分辨是不是自律神經或焦慮引起的反胃？",
+        "blocks": [
+          {
+            "items": [
+              "在壓力緊繃、趕時間、情緒起伏或睡不好時，反胃特別明顯。",
+              "常同時伴隨心悸、胸悶喘不過氣、手抖、肩頸緊繃或失眠。",
+              "常和胃脹、一直打嗝或乾嘔一起出現。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "檢查都正常卻還是很不舒服，下一步看哪一科？",
+        "text": "切勿自行買藥硬壓：不要自行購買安眠藥、暈車藥或感冒糖漿來壓焦慮反胃（見[感冒糖漿、暈車藥可以當安眠藥嗎？](insomnia_card14.html)）。",
+        "blocks": [
+          {
+            "items": [
+              "先排除器質問題：若尚未做過基本檢查，先看肝膽腸胃科（評估是否需要胃鏡、腹部超音波或抽血）。",
+              "檢查正常仍困擾：帶著檢查報告掛家醫科或身心科，評估是否為功能性腸胃障礙或焦慮調節。醫師有時會使用低劑量神經調節藥物，或搭配認知行為治療協助讓腦腸神經放鬆。"
+            ],
+            "ordered": true
+          }
+        ],
+        "textAfterBlocks": true
+      },
+      {
+        "heading": "當下緊張反胃，先做「腹式慢呼吸」",
+        "blocks": [
+          {
+            "items": [
+              "找張椅子坐穩，一手放胸口、一手放肚子。",
+              "用鼻子慢慢吸氣 4 秒（感覺肚子自然鼓起，胸口盡量不動）。",
+              "用嘴巴慢慢吐氣 6 秒（感覺肚子慢慢消下）。",
+              "重複 5～10 分鐘，並記下發作時段、壓力事件與正在吃的藥，回診時提供給醫師參考。"
+            ],
+            "ordered": true
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "以前照過胃鏡正常，以後就不用再看腸胃科了嗎？",
+        "answer": "不是。如果近期出現新的警訊——例如體重莫名大幅減輕、吞嚥困難、吐血或解黑便、持續劇烈腹痛——仍應重新回肝膽腸胃科評估。"
+      },
+      {
+        "question": "身心科開的藥會不會讓我更想吐？",
+        "answer": "部分身心科用藥（如 SSRI 類）剛開始前 1～2 週確實可能出現輕微適應期噁心，多數改隨餐吃會緩解，切勿自行停藥，處理原則詳見「吃藥後一直噁心想吐，可以先自己停藥嗎？」。"
+      }
+    ],
+    "altText": "胃鏡正常卻天天想吐衛教圖卡：胃鏡正常還天天反胃不是想太多是腦腸軸連線與功能性消化不良；線索壓力緊繃睡不好加重、伴隨心悸胸悶手抖肩頸緊繃失眠、胃脹打嗝乾嘔；就醫順序 1 肝膽腸胃科排除器質問題 2 檢查正常帶報告掛家醫科或身心科、勿自行買安眠藥暈車藥感冒糖漿硬壓；當下做腹式慢呼吸鼻吸 4 秒嘴吐 6 秒重複 5 到 10 分鐘並記錄發作時段壓力事件用藥",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "Cleveland Clinic — Functional Dyspepsia & Gut-Brain Connection",
+        "url": "https://my.clevelandclinic.org/health/diseases/22248-functional-dyspepsia"
+      },
+      {
+        "title": "Cleveland Clinic — Diaphragmatic Breathing",
+        "url": "https://my.clevelandclinic.org/health/treatments/9445-diaphragmatic-breathing"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "頭暈或頭痛又想吐怎麼辦？先分天旋地轉還是偏頭痛再就醫",
+        "url": "../cards/dizziness_headache_nausea.html"
+      },
+      {
+        "title": "吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則",
+        "url": "../cards/medication_induced_nausea_stop_or_not.html"
+      },
+      {
+        "title": "感冒糖漿、暈車藥可以當安眠藥嗎？佩你安也不適合",
+        "url": "../cards/insomnia_card14.html"
+      },
+      {
+        "title": "胃痛、胃食道逆流要照胃鏡嗎？看什麼科？",
+        "url": "../cards/stomach_endoscopy_when.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nausea_adult",
+    "image": "img/medication_induced_nausea_stop_or_not.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/medication_induced_nausea_stop_or_not.html",
+    "title": "吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則",
+    "seoTitle": "吃藥想吐可以自己停藥嗎？抗生素、身心科 SSRI、止痛藥與事後避孕藥嘔吐處理｜藥局衛教助手",
+    "metaDescription": "吃藥後一直噁心想吐，多數情況不要自己直接停藥，突然停藥可能讓感染復發或引發停藥戒斷不適。抗生素先問藥師能否改飯後吃；身心科 SSRI 前 1～2 週常見適應期噁心切忌斷藥；止痛藥 NSAIDs 忌空腹吞。拍下藥袋記下發作時間問醫師藥師；出現過敏疹喘、吐血黑便或無法喝水立刻停藥就醫。",
+    "summary": "吃藥後覺得噁心想吐，多數情況不要自己直接停藥。這通常屬於常見的腸胃刺激或神經受體適應反應，不是藥物中毒；突然斷藥反而可能讓感染復發、產生抗藥性或引發停藥戒斷不適。先拍下藥袋、記下發作間隔，聯繫原開藥醫師或藥師評估調整。",
+    "sections": [
+      {
+        "heading": "一吃藥就想吐，為什麼不要自己直接停藥？",
+        "text": "不同藥物突然停藥的風險不同：抗生素沒吃完容易讓細菌產生抗藥性或感染復發；身心科用藥突然斷藥可能引起頭暈、焦慮加劇、失眠等戒斷反應；慢性病用藥中斷也可能讓病情波動。"
+      },
+      {
+        "heading": "吃抗生素想吐，要怎麼處理？",
+        "text": "務必完成療程。部分抗生素改為「飯後吃」能大幅減輕胃部不適，但少數品項須空腹吸收，請先問藥師確認能不能改飯後吃。"
+      },
+      {
+        "heading": "吃身心科藥（如 SSRI 類：樂復得 Sertraline、易思坦 Escitalopram 等）想吐，要怎麼處理？",
+        "text": "腸道有大量血清素受體，剛開始服藥的前 1～2 週常見輕度噁心，多數隨身體適應或改隨餐服用會減輕，切忌突然斷藥。"
+      },
+      {
+        "heading": "吃止痛藥（NSAIDs）想吐，要怎麼處理？",
+        "text": "避免空腹吞服，改為飯後搭配足夠開水；若有胃潰瘍病史或須長期使用，請與醫師討論是否搭配胃藥（見[吃止痛藥、類固醇一定要配胃藥嗎？](painkiller_need_stomach_medicine.html)）。"
+      },
+      {
+        "heading": "吃失智藥（如愛憶欣 Donepezil）、克流感（Oseltamivir）或荷爾蒙藥想吐，要怎麼處理？",
+        "text": "初期反胃常見，多半為短暫反應，若明顯影響生活可請原開藥醫師評估調整服藥時間、劑量或短期搭配止吐藥。"
+      },
+      {
+        "heading": "聯絡醫師或藥師前，先記下這 3 件事",
+        "blocks": [
+          {
+            "items": [
+              "吃了哪幾種藥（直接把藥袋或藥盒拍下來最準確）。",
+              "吃藥後隔多久開始想吐。",
+              "只有反胃，還是真的把藥吐出來了。"
+            ],
+            "ordered": true
+          }
+        ]
+      },
+      {
+        "heading": "哪些情況應該立刻停藥並就醫？",
+        "blocks": [
+          {
+            "items": [
+              "起紅疹、嘴唇或眼皮腫、喘不過氣（疑似藥物過敏）",
+              "劇烈腹痛、吐血或解黑便",
+              "嚴重頭暈、發抖、意識不清，或吐到完全無法喝水"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "吃完事後避孕藥覺得想吐，甚至吐出來要補吃嗎？",
+        "answer": "如果只是輕微噁心、沒有真的吐出來，不需要補吃；若在服藥後 2～3 小時內嘔吐（依成分不同：Levonorgestrel 通常以 2 小時、Ulipristal 以 3 小時為準），藥效可能受影響，請儘快洽詢藥師或醫師確認是否需要補服（詳見「吃完事後避孕藥要注意什麼？」）。"
+      },
+      {
+        "question": "吃藥後想吐，是不是代表我吃過量或藥物中毒了？",
+        "answer": "只要是按照藥袋指示的劑量服用，多數吃藥反胃都是常見的腸胃或神經適應副作用，並不是中毒；但若真的不小心重複吃到雙倍劑量，請立刻帶藥袋聯繫藥師或就醫。"
+      }
+    ],
+    "altText": "吃藥後一直噁心想吐可以先自己停藥嗎衛教圖卡：多數情況不要自己直接停藥先聯繫原開藥醫師或藥師；4 類常見藥抗生素問能否改飯後吃、身心科藥 SSRI 前 1 到 2 週常見噁心切忌突然斷藥、止痛藥 NSAIDs 改飯後配足夠開水、失智藥克流感荷爾蒙藥與醫師討論調整；記下吃哪幾種藥隔多久想吐有沒有吐出來；過敏紅疹嘴腫喘劇烈腹痛吐血黑便嚴重頭暈發抖無法喝水立刻停藥就醫",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "NHS UK — Selective serotonin reuptake inhibitors (SSRIs) side effects",
+        "url": "https://www.nhs.uk/mental-health/talking-therapies-medicine-treatments/medicines-and-psychiatry/ssri-antidepressants/side-effects/"
+      },
+      {
+        "title": "NHS UK — Emergency contraception (vomiting guidance)",
+        "url": "https://www.nhs.uk/contraception/methods-of-contraception/emergency-contraceptive-pill-morning-after-pill/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "突然噁心想吐怎麼辦？先查近期新吃藥與 4 大常見原因",
+        "url": "../cards/nausea_causes_what_to_do.html"
+      },
+      {
+        "title": "一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準",
+        "url": "../cards/vomiting_which_doctor_red_flags.html"
+      },
+      {
+        "title": "打瘦瘦針（猛健樂、週纖達）噁心想吐、胃脹氣怎麼辦？飲食與腸胃藥搭配提醒",
+        "url": "../cards/glp1_mounjaro_wegovy_nausea.html"
+      },
+      {
+        "title": "吃藥後開始脹氣，要停藥嗎？先問藥師",
+        "url": "../cards/bloating_from_medicines.html"
+      },
+      {
+        "title": "吃止痛藥、類固醇一定要配胃藥嗎？多數人短期吃不用，這些人要",
+        "url": "../cards/painkiller_need_stomach_medicine.html"
+      },
+      {
+        "title": "吃完事後避孕藥要注意什麼？嘔吐、後續避孕與驗孕",
+        "url": "../cards/emergency_contraceptive_pills_notice.html"
+      },
+      {
+        "title": "成人得流感，克流感怎麼吃？",
+        "url": "../cards/flu_oseltamivir_01.html"
+      },
+      {
+        "title": "幽門桿菌除菌藥怎麼吃？胃藥和抗生素一起吃，連續吃完",
+        "url": "../cards/h_pylori_treatment_how_to_take.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nausea_adult",
+    "image": "img/glp1_mounjaro_wegovy_nausea.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/glp1_mounjaro_wegovy_nausea.html",
+    "title": "打瘦瘦針（猛健樂、週纖達）噁心想吐、胃脹氣怎麼辦？飲食與腸胃藥搭配提醒",
+    "seoTitle": "打猛健樂、週纖達想吐胃脹氣怎麼辦？飲食調整、退劑量與止吐藥提醒｜藥局衛教助手",
+    "metaDescription": "猛健樂（Tirzepatide）與週纖達（Semaglutide）透過延遲胃排空減少食慾，因此剛開始打或調高劑量後幾天最容易噁心想吐、胃脹氣。改少量多餐吃 6～7 分飽、優先清淡蛋白質避開油炸高脂、飯後 2～3 小時不平躺並少量補水。退回低劑量須問原處方醫師；金十字胃腸藥僅短暫舒緩。劇烈上腹痛痛到背、狂吐無法進水、眼白泛黃或無法排氣排便立刻停針就醫。",
+    "summary": "猛健樂（Tirzepatide）與週纖達（Semaglutide）會讓胃排空變慢來降低食慾，因此剛開始施打或每次調高劑量後的幾天最容易噁心想吐、胃脹氣。先調整成少量多餐（6～7 分飽）與清淡低脂飲食；若不適嚴重，請與原處方醫師討論調整劑量或搭配用藥，出現劇烈上腹痛痛到背等警訊須立刻停針就醫。",
+    "sections": [
+      {
+        "heading": "為什麼打完瘦瘦針特別容易噁心想吐？",
+        "text": "GLP-1 或 GIP/GLP-1 受體促效劑本身就會延緩胃排空。若在剛起針或剛升階（例如 2.5 mg → 5 mg → 7.5 mg）後的幾天，白天吃得稍微多一點或吃進高油脂食物，食物停留在胃裡的時間拉長，晚上就特別容易胃脹、反胃甚至狂吐。"
+      },
+      {
+        "heading": "日常飲食 4 招，明顯減輕反胃與脹氣",
+        "blocks": [
+          {
+            "items": [
+              "少量多餐，吃到 6～7 分飽就停：不要因為怕浪費而硬吃完，過飽是最常見的催吐誘因。",
+              "優先吃清淡蛋白質，避開油炸、高脂、太甜的食物：油脂會進一步拖慢胃排空。",
+              "細嚼慢嚥，飯後 2～3 小時先不要平躺。",
+              "少量多次補水：依 FDA 仿單警語，若因持續嘔吐或腹瀉導致液體大量流失，可能增加脫水與急性腎損傷風險，務必保持小口補水。"
+            ],
+            "ordered": true
+          }
+        ]
+      },
+      {
+        "heading": "常見 2 個用藥疑問：調劑量與吃腸胃藥",
+        "blocks": [
+          {
+            "items": [
+              "太不舒服，可以退回低劑量或延後升階嗎？請務必與原處方醫師討論調整（是否延後升階或暫時退回較低劑量），不要自行更改施打劑量或頻率。",
+              "胃脹想吐，吃金十字胃腸藥有用嗎？一般健胃散僅能短暫舒緩，對延遲胃排空引起的脹氣反胃幫助有限，且含鈉成分不宜長期大量吃；若症狀明顯，建議請醫師評估是否搭配促蠕動消脹氣藥或短期處方止吐藥。"
+            ],
+            "ordered": true
+          }
+        ]
+      },
+      {
+        "heading": "出現這些警訊，立刻停針並就醫",
+        "blocks": [
+          {
+            "items": [
+              "持續且劇烈的上腹痛，甚至痛到背部：排除急性胰臟炎（依 FDA 仿單，若確診急性胰臟炎不可再重新施打）。",
+              "反覆狂吐、完全喝不下水、尿量明顯變少：防範嚴重脫水與急性腎損傷。",
+              "皮膚或眼白變黃、右上腹劇痛：排除膽囊或膽道問題。",
+              "嚴重便秘、肚子脹痛且完全無法排氣排便：排除腸阻塞（FDA 上市後警語）。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "打猛健樂（Tirzepatide）會影響口服避孕藥的效果嗎？",
+        "answer": "會。依 FDA 仿單，猛健樂延遲胃排空可能降低口服避孕藥的吸收與避孕效果，建議在開始施打後的 4 週內，以及每次調高劑量後的 4 週內，改用非口服避孕方式或加用保險套，並與醫師或藥師討論。"
+      },
+      {
+        "question": "打瘦瘦針後其他慢性病口服藥需要調整嗎？",
+        "answer": "由於胃排空變慢可能影響部分口服藥物的吸收速度（特別是治療濃度範圍較窄的藥品），就診或領藥時請主動告知醫師與藥師您正在使用猛健樂或週纖達。"
+      }
+    ],
+    "altText": "打瘦瘦針猛健樂週纖達噁心想吐胃脹氣怎麼辦衛教圖卡：針劑讓胃排空變慢剛開始打或剛調高劑量最常見；飲食 4 招少量多餐吃 6 到 7 分飽、先吃清淡蛋白質避油炸高脂太甜、細嚼慢嚥飯後 2 到 3 小時不平躺、少量多次補水防脫水；退回低劑量或延後升階問原處方醫師、金十字胃腸藥僅短暫舒緩嚴重請醫師評估促蠕動消脹氣或短期止吐藥；警訊劇烈上腹痛痛到背、狂吐無法喝水尿少、眼白變黃右上腹劇痛、嚴重便祕無法排氣排便立刻停針就醫",
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "",
+    "references": [
+      {
+        "title": "U.S. FDA Prescribing Information — Mounjaro (tirzepatide)",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215866s044s045lbl.pdf"
+      },
+      {
+        "title": "U.S. FDA Prescribing Information — Wegovy (semaglutide)",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s031lbl218316s003lbl.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "想吐可以吃表飛鳴、太田胃散或正露丸嗎？先看這幾類常見腸胃藥誰才對症",
+        "url": "../cards/nausea_otc_gi_meds_comparison.html"
+      },
+      {
+        "title": "想吐藥局買得到止吐藥嗎？口服藥、止吐針與塞劑差別一次看",
+        "url": "../cards/antiemetics_pharmacy_vs_prescription.html"
+      },
+      {
+        "title": "吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則",
+        "url": "../cards/medication_induced_nausea_stop_or_not.html"
+      },
+      {
+        "title": "吃藥後開始脹氣，要停藥嗎？先問藥師",
+        "url": "../cards/bloating_from_medicines.html"
+      },
+      {
+        "title": "脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪",
+        "url": "../cards/bloating_medicines.html"
       }
     ],
     "matchConfidence": "high",

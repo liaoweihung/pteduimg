@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-169",
+    "completed_at": "2026-12-12",
+    "request_type": "新增系列",
+    "series_id": "nausea_adult",
+    "series_title": "突然噁心想吐怎麼辦？原因、腸胃藥、止吐藥與就醫一次看",
+    "card_count": 11,
+    "first_page_id": "nausea_causes_what_to_do",
+    "first_step_index": 0,
+    "first_image": "img/nausea_causes_what_to_do.webp"
+  },
+  {
     "request_id": "CR-2026-168",
     "completed_at": "2026-12-10",
     "request_type": "新增系列",

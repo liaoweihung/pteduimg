@@ -1,0 +1,25 @@
+# CR-2026-169 Evidence：新增成人噁心想吐衛教系列（11 張）
+
+- 範圍：新增系列 `nausea_adult`「突然噁心想吐怎麼辦？原因、腸胃藥、止吐藥與就醫一次看」（11 張：`nausea_causes_what_to_do`、`dry_heaving_morning_nausea`、`vomiting_which_doctor_red_flags`、`dizziness_headache_nausea`、`nausea_otc_gi_meds_comparison`、`antiemetics_pharmacy_vs_prescription`、`nausea_what_to_eat_drink`、`stomach_pain_bloating_gerd_nausea`、`anxiety_autonomic_nausea_normal_endoscopy`、`medication_induced_nausea_stop_or_not`、`glp1_mounjaro_wegovy_nausea`）。
+- 連帶變更的既有頁：
+  - 雙向互設 `related_series`（`gastroenteritis`、`stomach_pain_reflux`、`stomach_medicine`、`motion_sickness_meds`），影響這 4 系列全部頁面（系列設定變動，非逐頁文字變動）。
+  - 新增「推薦閱讀」`related_links`（不含逐頁文字變動）：`gastroenteritis_vomiting_cant_drink`、`gerd_symptoms`、`pregnancy_minor_nausea`、`gerd_what_to_do`、`gastroenteritis_see_doctor`、`stomach_pain_what_to_do`、`ear_2`、`motion_sickness_meds_1`、`biofermin_r_02`、`wakamoto_strong`、`wakamoto_probiotic`、`miyarisan_bm_01`、`ohta_isan`、`stomach_medicine_baking_soda_caution`、`diarrhea_drugs_1`、`diarrhea_drugs_2`、`stomach_medicine_h2_blocker`、`ped_gi_domperidone`、`ped_liquid_03`、`wempty_suspension`、`gastroenteritis_medicines`、`gastroenteritis_what_to_eat`、`stomach_pain_food`、`gerd_food`、`gerd_medicines`、`stomach_medicine_guide`、`stomach_medicine_timing_summary`、`stomach_medicine_ppi`、`stomach_medicine_alginate`、`bloating_what_to_do`、`insomnia_card14`、`stomach_endoscopy_when`、`bloating_from_medicines`、`painkiller_need_stomach_medicine`、`emergency_contraceptive_pills_notice`、`flu_oseltamivir_01`、`h_pylori_treatment_how_to_take`、`bloating_medicines`、`ped_gi_domperidone`、`ped_liquid_03`、`wempty_suspension`（反向，指回 `antiemetics_pharmacy_vs_prescription`）。
+  - 新增常見問題（逐頁文字變動，更新 `updatedAt`/`sourceCheckedAt`）：`pregnancy_minor_nausea`、`biofermin_r_02`、`wakamoto_strong`、`miyarisan_bm_01`、`ohta_isan`、`stomach_medicine_baking_soda_caution`、`stomach_medicine_h2_blocker`、`diarrhea_drugs_1`、`diarrhea_drugs_2`、`motion_sickness_meds_1`、`insomnia_card14`。
+  - `bloating_from_medicines`（原已 `pharmacist_reviewed`）因新增推薦閱讀，依作業卡 4 改為 `pending_pharmacist` 並保留歷史複核紀錄。
+- 基準檔：`outputs/mgmt-before-20261212-0146.json`
+- 素材來源：`AI_doc_exchange_v2\nausea_adult_search_research_20261211\nausea_adult_web_text_20261212.md`（2026-12-12 定稿）與同資料夾 `images\` 11 張 PNG（2026-12-12，3:4 1086×1448，不含 Logo，藥師已複查通過）。
+- 文字處理說明：內文（`sections`／`faq`）原稿中出現的卡號（C01～C11）與反引號頁 ID，一律改寫成該頁標題；`sections` 文字可用網站既有的 `[標題](頁ID.html)` 語法產生站內超連結，`faq` 欄位的渲染（`build.py` 的 `render_card_text_content`／`render_faq_json_ld`）僅做 HTML escape、不解析連結語法，故常見問題內的頁面提及改為純文字標題（不帶連結、不顯示卡號或 ID），已在回報中向藥師說明此限制。
+- 檢查結果（2026-12-12）：
+  - 增量建置：`python -B build.py --incremental <54 受影響頁>` 成功，共重建 11 新頁 + 43 既有頁（含 `sw.js`／`data/recent-changes.json`／`seo.json`／`sitemap*.xml`／`all-cards.html`）。
+  - 清冊合併：`check_project_management.py --propose`／`--apply-machine` 針對 54 受影響頁執行，`page-inventory.csv` 新增 11 筆手動欄位列並完成機器欄位合併，`--propose` 重跑後 `machine_field_proposals` 為 0（已無差異）。
+  - 關聯紀錄：`content-relations.csv` 新增 11 筆 `series:nausea_adult|has_card|page:<id>` 列。
+  - `bloating_from_medicines`：因新增推薦閱讀，`medical_review_status` 由 `pharmacist_reviewed` 改回 `pending_pharmacist`，`review_required=yes`，`review_reason="內容已修改，待藥師重新複核"`，原 `reviewer`/`review_date`/`reviewed_content_sha256`/`medical_review_evidence` 保留並加 `history_note`。
+  - `scripts/check_site.py`：發現 4 項 `FAIL`（`acne_stage.html`／`acne_topicals_02_retinoids.html`／`acne_patch_when_to_use.html`／`acne_patch_broken_skin.html`／`topics/acne.html`），均為青春痘系列既有問題，與本次 `nausea_adult` 變更無關（未出現在受影響頁清單中）。
+  - `scripts/project_change_tracker.py --check`：exit code 0（通過），未提交變更正確對應 `CR-2026-169`。
+  - `git diff --stat`：59 個已追蹤檔案變更 + 11 個新檔案（新圖卡頁），未出現 `build.py`／`scripts/`／`templates/`／`skills/`／`index.html`／`public.html`。
+  - 管理基準比對：`check_project_management.py --summary --baseline-file outputs/mgmt-before-20261212-0146.json --report-file outputs/mgmt-after.json` → `new=0, worsened=0`（本次變更未新增或惡化任何管理問題；existing 883 項錯誤／19 項警告為既有、與此次變更無關的歷史débt）。
+  - 全站掃描 `cards/*.html`：確認無殘留 `C01`～`C11` 卡號或反引號頁 ID。
+  - 內部連結檢查：11 新頁 + 16 筆受影響既有頁（FAQ／推薦閱讀）共 27 頁的站內連結全數指向存在頁面，無失效連結。
+  - 視覺驗證：桌面與手機版（375×812）開啟 `nausea_causes_what_to_do.html` 等頁面確認版面正常、連結可點擊、常見問題與推薦閱讀區塊渲染正確。
+- 後續修正（2026-12-12，使用者預覽時發現）：`nausea_causes_what_to_do`、`vomiting_which_doctor_red_flags`、`nausea_what_to_eat_drink` 三頁原引用的 NHS UK `https://www.nhs.uk/symptoms/vomiting/` 已失效（NHS 網站搬遷），改為現行可用網址 `https://www.nhs.uk/conditions/nausea-and-vomiting-in-adults/`；並依使用者要求，三頁皆加入中文官方參考資料：食藥署《藥物食品安全週報》〈一噁心就吃止吐藥？止吐藥之使用時機與就醫重點判斷〉（受訪者為台大醫院消化內科醫師）。已重新增量建置並確認 `check_project_management.py --propose` 零差異、無殘留卡號。
+- 後續修正 2（2026-12-12，使用者預覽時發現）：`anxiety_autonomic_nausea_normal_endoscopy` 原引用的 Michigan Medicine `https://uofmhealth.org/conditions-treatments/diaphragmatic-breathing-gi-patients` 已失效，改為同頁已引用機構的另一篇已驗證可用文章 Cleveland Clinic — Diaphragmatic Breathing（`https://my.clevelandclinic.org/health/treatments/9445-diaphragmatic-breathing`，涵蓋腹式呼吸步驟與焦慮/壓力適用情境，但未特別提及腸胃，已向使用者說明此差異並經確認）。曾查詢的中文來源（早安健康／郭育祥醫師過度換氣症文章）因屬商業媒體且內容偏題，未採用。已重新增量建置並確認零差異。
