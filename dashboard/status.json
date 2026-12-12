@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T00:03:27+08:00",
-  "baseline": "ddd9140d6034a1050bda57ff7f0ff5723d2ca98b",
-  "scope": "網站來源快照；版本 ddd9140d",
+  "generatedAt": "2026-12-13T00:50:50+08:00",
+  "baseline": "66caace1e3609787f670a648f6115ce6ad49b895",
+  "scope": "網站來源快照；版本 66caace1",
   "counts": {
-    "cards": 608,
+    "cards": 610,
     "series": 121,
     "allSeries": 125,
     "hidden": 4,
@@ -197,7 +197,7 @@
     {
       "id": "fall_wound",
       "title": "小傷口怎麼處理？",
-      "count": 6,
+      "count": 8,
       "hidden": false,
       "areas": [
         "skin_wound"
@@ -2879,6 +2879,22 @@
       ]
     },
     {
+      "title": "OK繃怎麼貼才對？清潔擦乾再貼，每天至少換 1 次",
+      "path": "cards/ok_bandage_how_to_apply.html",
+      "series": "fall_wound",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "關節＆防水 OK繃怎麼貼？剪開貼法不卡卡，防水 4 訣竅",
+      "path": "cards/ok_bandage_joint_waterproof.html",
+      "series": "fall_wound",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "刷牙、牙線怎麼用？漱口水怎麼選怎麼用",
       "path": "cards/oral_hygiene_01.html",
       "series": "oral_hygiene",
@@ -3934,28 +3950,28 @@
     "text_status": {
       "machine_pass": 428,
       "missing": 104,
-      "partial": 76
+      "partial": 78
     },
     "reference_status": {
       "missing": 181,
-      "machine_pass": 401,
+      "machine_pass": 403,
       "partial": 26
     },
     "date_status": {
       "missing": 179,
-      "machine_pass": 354,
+      "machine_pass": 356,
       "partial": 75
     },
     "footer_status": {
-      "machine_pass": 608
+      "machine_pass": 610
     },
     "jsonld_status": {
-      "machine_pass": 608
+      "machine_pass": 610
     }
   },
   "sync": {
-    "pages": 612,
-    "fields": 1006,
+    "pages": 614,
+    "fields": 1002,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -6779,6 +6795,18 @@
         ]
       },
       {
+        "page": "ok_bandage_how_to_apply",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "ok_bandage_joint_waterproof",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "oneFTU",
         "fields": [
           "rules_sha256"
@@ -7478,7 +7506,6 @@
       {
         "page": "slipped_fall_wound",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7951,7 +7978,6 @@
       {
         "page": "wound_4_soln",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7974,28 +8000,24 @@
       {
         "page": "wound_healing_signs",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "wound_oint",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "wound_tetanus",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "wound_when_to_seek_care",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
