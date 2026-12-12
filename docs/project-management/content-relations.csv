@@ -1,4 +1,4 @@
-relation_id,source_id,relation_type,target_id,status,origin,evidence,note
+﻿relation_id,source_id,relation_type,target_id,status,origin,evidence,note
 REL-ae1223f674df8887,series:hand_eczema,has_card,page:hand_eczema_symptoms,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
 REL-af1ca5ca8245f13d,series:hand_eczema,has_card,page:hand_eczema_moisturizers,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
 REL-54f328b4b9315b40,series:hand_eczema,has_card,page:hand_eczema_handwashing_gloves,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
@@ -704,3 +704,13 @@ REL-b91f97d584bc7f68,series:nausea_adult,has_card,page:medication_induced_nausea
 REL-fe2d4535b4ed0752,series:nausea_adult,has_card,page:glp1_mounjaro_wegovy_nausea,source_observed,series_membership,cards.json,CR-2026-169
 REL-80939d60cbfb474e,series:fall_wound,has_card,page:ok_bandage_how_to_apply,source_observed,series_membership,cards.json,CR-2026-173
 REL-46431c379a59a08b,series:fall_wound,has_card,page:ok_bandage_joint_waterproof,source_observed,series_membership,cards.json,CR-2026-173
+REL-c1e9a84b30400ed2,series:colonoscopy_prep,has_card,page:colonoscopy_prep_timeline,source_observed,series_membership,cards.json,CR-2026-175
+REL-1e0b107c45355c31,series:colonoscopy_prep,has_card,page:colonoscopy_low_residue_diet,source_observed,series_membership,cards.json,CR-2026-175
+REL-d5641d307e21c853,series:colonoscopy_prep,has_card,page:colonoscopy_food_traffic_light,source_observed,series_membership,cards.json,CR-2026-175
+REL-f73767ad23507ca6,series:colonoscopy_prep,has_card,page:colonoscopy_bowel_prep_meds,source_observed,series_membership,cards.json,CR-2026-175
+REL-d933aaf42e9f664b,series:colonoscopy_prep,has_card,page:colonoscopy_prep_troubleshoot,source_observed,series_membership,cards.json,CR-2026-175
+REL-853fb3d212acb176,series:colonoscopy_prep,has_card,page:colonoscopy_sedation_guide,source_observed,series_membership,cards.json,CR-2026-175
+REL-d8398603a956b8aa,series:colonoscopy_prep,has_card,page:colonoscopy_stop_meds,source_observed,series_membership,cards.json,CR-2026-175
+REL-7f03992db9e811be,series:colonoscopy_prep,has_card,page:colonoscopy_period_hemorrhoids,source_observed,series_membership,cards.json,CR-2026-175
+REL-c89862f2e71debf4,series:colonoscopy_prep,has_card,page:colonoscopy_fobt_positive,source_observed,series_membership,cards.json,CR-2026-175
+REL-54a2577db4afb6fc,series:colonoscopy_prep,has_card,page:colonoscopy_post_polypectomy,source_observed,series_membership,cards.json,CR-2026-175

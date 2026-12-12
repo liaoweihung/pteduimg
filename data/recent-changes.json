@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-175",
+    "completed_at": "2026-12-13",
+    "request_type": "新增系列",
+    "series_id": "colonoscopy_prep",
+    "series_title": "大腸鏡前清腸與檢查準備",
+    "card_count": 10,
+    "first_page_id": "colonoscopy_prep_timeline",
+    "first_step_index": 0,
+    "first_image": "img/colonoscopy_prep_timeline.webp"
+  },
+  {
     "request_id": "CR-2026-173",
     "completed_at": "2026-12-13",
     "request_type": "系列追加圖卡",

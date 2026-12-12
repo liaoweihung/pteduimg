@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：428
-- 失敗頁數：78
+- 失敗頁數：88
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -511,3 +511,13 @@
 | nausea_adult | 打瘦瘦針（猛健樂、週纖達）噁心想吐、胃脹氣怎麼辦？飲食與腸胃藥搭配提醒 | https://liaoweihung.github.io/pteduimg/cards/glp1_mounjaro_wegovy_nausea.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | fall_wound | OK繃怎麼貼才對？清潔擦乾再貼，每天至少換 1 次 | https://liaoweihung.github.io/pteduimg/cards/ok_bandage_how_to_apply.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | fall_wound | 關節＆防水 OK繃怎麼貼？剪開貼法不卡卡，防水 4 訣竅 | https://liaoweihung.github.io/pteduimg/cards/ok_bandage_joint_waterproof.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| colonoscopy_prep | 大腸鏡前 3 天到當天怎麼準備？一張時間軸看懂 | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_prep_timeline.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| colonoscopy_prep | 低渣飲食前 3 天吃什麼？外食、超商直接選 | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_low_residue_diet.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| colonoscopy_prep | 低渣飲食可以喝咖啡、豆漿、吃香蕉嗎？ | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_food_traffic_light.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| colonoscopy_prep | 保可淨、耐福力散等清腸劑怎麼喝？ | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_bowel_prep_meds.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| colonoscopy_prep | 清腸劑多久會拉？拉出清水還要喝第 2 劑嗎？ | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_prep_troubleshoot.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| colonoscopy_prep | 無痛大腸鏡一定要人陪嗎？麻醉與卸甲提醒 | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_sedation_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| colonoscopy_prep | 做大腸鏡前哪些藥要停？帶藥袋先問醫師 | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_stop_meds.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| colonoscopy_prep | 生理期或有痔瘡，可以做大腸鏡嗎？ | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_period_hemorrhoids.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| colonoscopy_prep | 糞便潛血陽性一定要做大腸鏡嗎？ | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_fobt_positive.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| colonoscopy_prep | 大腸鏡切息肉後吃什麼？這些警訊快急診 | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_post_polypectomy.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

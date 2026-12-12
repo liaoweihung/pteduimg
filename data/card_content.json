@@ -12439,6 +12439,10 @@
       {
         "title": "PPI 胃藥怎麼吃？（PPI 會影響腸溶錠）",
         "url": "../cards/stomach_medicine_ppi.html"
+      },
+      {
+        "title": "保可淨、耐福力散等清腸劑怎麼喝？",
+        "url": "../cards/colonoscopy_bowel_prep_meds.html"
       }
     ]
   },
@@ -12532,6 +12536,10 @@
       {
         "title": "氧化鎂是胃藥還是便祕藥？",
         "url": "../cards/stomach_medicine_antacid.html"
+      },
+      {
+        "title": "保可淨、耐福力散等清腸劑怎麼喝？",
+        "url": "../cards/colonoscopy_bowel_prep_meds.html"
       }
     ]
   },
@@ -12722,6 +12730,10 @@
       {
         "title": "吃藥後開始脹氣，要停藥嗎？先問藥師",
         "url": "../cards/bloating_from_medicines.html"
+      },
+      {
+        "title": "保可淨、耐福力散等清腸劑怎麼喝？",
+        "url": "../cards/colonoscopy_bowel_prep_meds.html"
       }
     ]
   },
@@ -27299,6 +27311,10 @@
       {
         "title": "吃降血壓藥，纖維粉要隔多久？",
         "url": "../cards/bp_meds_fiber_timing.html"
+      },
+      {
+        "title": "做大腸鏡前哪些藥要停？帶藥袋先問醫師",
+        "url": "../cards/colonoscopy_stop_meds.html"
       }
     ]
   },
@@ -29107,6 +29123,10 @@
       {
         "title": "哺乳期間便祕可以用什麼？",
         "url": "../cards/breastfeeding_minor_constipation.html"
+      },
+      {
+        "title": "生理期或有痔瘡，可以做大腸鏡嗎？",
+        "url": "../cards/colonoscopy_period_hemorrhoids.html"
       }
     ],
     "updatedAt": "2026-12-07",
@@ -29180,6 +29200,10 @@
       {
         "title": "痔瘡流血要看醫生嗎？看什麼科？",
         "url": "../cards/hemorrhoids_bleeding.html"
+      },
+      {
+        "title": "糞便潛血陽性一定要做大腸鏡嗎？",
+        "url": "../cards/colonoscopy_fobt_positive.html"
       }
     ],
     "updatedAt": "2026-12-07",
@@ -33235,6 +33259,10 @@
       {
         "title": "誰需要檢查胃幽門螺旋桿菌？",
         "url": "../cards/Exame_Hpylore.html"
+      },
+      {
+        "title": "大腸鏡前 3 天到當天怎麼準備？一張時間軸看懂",
+        "url": "../cards/colonoscopy_prep_timeline.html"
       }
     ],
     "matchConfidence": "high",
@@ -33766,6 +33794,10 @@
       {
         "title": "幽門桿菌除菌藥怎麼吃？胃藥和抗生素一起吃，連續吃完",
         "url": "../cards/h_pylori_treatment_how_to_take.html"
+      },
+      {
+        "title": "糞便潛血陽性一定要做大腸鏡嗎？",
+        "url": "../cards/colonoscopy_fobt_positive.html"
       }
     ],
     "matchConfidence": "high",
@@ -35456,6 +35488,1149 @@
       {
         "title": "TVBS 健康 2.0：液體 OK繃適用傷口、蠶豆症不宜（引食藥署）",
         "url": "https://health.tvbs.com.tw/medical/341808"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "colonoscopy_prep",
+    "image": "img/colonoscopy_prep_timeline.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/colonoscopy_prep_timeline.html",
+    "title": "大腸鏡前 3 天到當天怎麼準備？一張時間軸看懂",
+    "seoTitle": "大腸鏡前準備時間軸：前3天低渣、前1天清流質、第2劑補水與無痛禁水幾小時｜藥局衛教助手",
+    "metaDescription": "大腸鏡檢查前 2～3 天開始低渣飲食（白飯、白吐司、蒸蛋、去皮魚），前 1 天改無渣清流質並喝第 1 劑清腸藥與大量補水；檢查當天檢前 4～6 小時喝第 2 劑並補水，直到無痛麻醉前約 4 小時（一般前 2 小時）禁水線才完全停水。",
+    "altText": "大腸鏡前 3 天到當天怎麼準備衛教圖卡：前 2 到 3 天低渣飲食吃白飯白吐司蒸蛋去皮魚、避開青菜水果牛奶油炸；前 1 天清流質喝白開水運動飲料過濾清湯、勿喝牛奶豆漿紅紫色飲料、晚上喝第 1 劑清腸藥並分次補水；檢查當天檢前 4 到 6 小時喝第 2 劑並補水、到禁水線無痛常前 4 小時或一般前 2 小時才完全不喝水；時程依各院診別不同照手上衛教單做。",
+    "summary": "大腸鏡準備最容易搞混的是「清腸要一直補水」與「檢查前要禁水」。前 2～3 天低渣飲食、前 1 天改清流質並喝第 1 劑；檢查當天喝完第 2 劑與規定水分後，直到醫院寫明的禁水線才一口水都不喝。",
+    "sections": [
+      {
+        "heading": "檢查前 2～3 天：為什麼要先吃低渣飲食？",
+        "blocks": [
+          "先減少蔬菜、水果與全穀雜糧等高纖維食物，能降低大腸內糞便殘渣的堆積，之後喝清腸藥才容易一次清乾淨。",
+          {
+            "items": [
+              "臺大醫院健檢中心等院所建議從檢查前 3 天開始；部分醫院一般人為前 2 天，但台北慈濟醫院提醒有習慣性便祕者建議提前到前 3 天。",
+              "若使用醫院提供的「大腸鏡專用低渣代餐」，多數院所允許前 2 天正常清淡飲食、檢查前 1 天改吃代餐即可（依該院衛教單）。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "檢查前 1 天：清流質飲食與第 1 劑清腸藥",
+        "blocks": [
+          "依照醫院指示時間（有的從前 1 天全天，有的從下午 5 點起）改為「完全無渣、透明的流質飲食」，例如白開水、透明運動飲料、去油過濾清湯、冬瓜茶。",
+          {
+            "items": [
+              "不可喝牛奶、優酪乳、有果肉果汁或紅色／紫色飲料（以免殘留色素影響醫師判讀）。",
+              "傍晚或晚間依單張時間服用第 1 劑清腸藥，並搭配足夠水分。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "檢查當天：第 2 劑補水 vs 無痛麻醉前禁水",
+        "blocks": [
+          "很多民眾看到「要空腹禁水」，凌晨就不敢喝第 2 劑配水，反而導致清腸失敗。",
+          {
+            "items": [
+              "美國 USMSTF 2025 指引與台灣醫學中心（如中國附醫）均建議分次清腸：第 2 劑約於檢查前 4～6 小時開始飲用，並於檢前至少 2 小時前喝完規定補水。",
+              "**過了院方寫的禁水截止時間才嚴格停水**：一般清醒大腸鏡常見檢前 2 小時禁食禁水；無痛舒眠麻醉則較嚴格，常見檢前 4 小時（部分麻醉科規定 4～8 小時）完全一口水都不能喝，避免麻醉過程發生吸入性肺炎。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "做大腸鏡前一定要自己先大便嗎？如果大不出來怎麼辦？",
+        "answer": "不用刻意逼自己先排便。只要照時程配合低渣飲食、喝完兩劑清腸藥並補夠水分，清腸藥就會把腸道內容物排空。"
+      },
+      {
+        "question": "檢查前一天中午還不小心吃到固體食物，這樣還會乾淨嗎？",
+        "answer": "各醫院開始「清流質」的時間點不同（有的前 1 天全天、有的自下午 5 點起）。請先核對你手上的衛教單張；若確實誤食，請致電檢查院所內視鏡室確認是否影響清腸，不要自行加藥或長時間完全斷食。"
+      },
+      {
+        "question": "胃鏡和大腸鏡同一天做（雙鏡同做），禁水時間怎麼算？",
+        "answer": "胃鏡與無痛麻醉需要胃部完全排空，禁食禁水規定通常比單純清醒大腸鏡更嚴格（常見檢查前 4～8 小時禁水）。請直接依照雙鏡專用衛教單上的禁水截止時刻執行。詳細胃鏡評估見「胃痛、胃食道逆流要照胃鏡嗎？」。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "低渣飲食前 3 天吃什麼？外食、超商直接選",
+        "url": "../cards/colonoscopy_low_residue_diet.html"
+      },
+      {
+        "title": "保可淨、耐福力散等清腸劑怎麼喝？",
+        "url": "../cards/colonoscopy_bowel_prep_meds.html"
+      },
+      {
+        "title": "無痛大腸鏡一定要人陪嗎？麻醉與卸甲提醒",
+        "url": "../cards/colonoscopy_sedation_guide.html"
+      },
+      {
+        "title": "胃痛、胃食道逆流要照胃鏡嗎？看什麼科？",
+        "url": "../cards/stomach_endoscopy_when.html"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "臺大醫院健康管理中心《常見問題》",
+        "url": "https://hmc.ntuh.gov.tw/qa?xsmsid=0M040405454504746384&qcat=0M249333812043605251"
+      },
+      {
+        "title": "臺大醫院麻醉部《無痛鏡檢簡介》",
+        "url": "https://www.ntuh.gov.tw/Ane/Fpage.action?fid=9499"
+      },
+      {
+        "title": "臺北榮總《瀉藥-保可淨服用說明》",
+        "url": "https://org.vghtpe.gov.tw/vhct/files/files/%E7%89%B9%E8%89%B2%E9%86%AB%E7%99%82/%E5%81%A5%E5%BA%B7%E7%AE%A1%E7%90%86%E4%B8%AD%E5%BF%83/%E7%80%89%E8%97%A5-%E4%BF%9D%E5%8F%AF%E6%B7%A8%E6%9C%8D%E7%94%A8%E8%AA%AA%E6%98%8E.pdf"
+      },
+      {
+        "title": "中國醫藥大學附設醫院《我要做大腸鏡，服用保可淨清腸，我該注意什麼？》",
+        "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=6314"
+      },
+      {
+        "title": "中山醫學大學附設醫院《大腸鏡檢前準備之相關衛教》",
+        "url": "https://web.csh.org.tw/web/cshmagazine/?p=4117"
+      },
+      {
+        "title": "台北慈濟醫院《健檢須知-胃鏡大腸鏡前準備》",
+        "url": "https://taipei.tzuchi.com.tw/%E5%81%A5%E6%AA%A2%E9%A0%88%E7%9F%A5-%E8%83%83%E9%8F%A1%E5%A4%A7%E8%85%B8%E9%8F%A1%E5%89%8D%E6%BA%96%E5%82%99/"
+      },
+      {
+        "title": "衛福部臺南醫院《大腸鏡檢查前注意事項及建議》",
+        "url": "https://www.tnhosp.mohw.gov.tw/page.asp?mainid=E7DDFE10-48EA-4AA7-BB97-B44356B0748E"
+      },
+      {
+        "title": "USMSTF / ASGE (2025) *USMSTF Updates Bowel Preparation Recommendations*",
+        "url": "https://www.asge.org/home/resources/publications/journal-scan/issue/usmstf-updates-bowel-preparation-recommendations"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "colonoscopy_prep",
+    "image": "img/colonoscopy_low_residue_diet.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/colonoscopy_low_residue_diet.html",
+    "title": "低渣飲食前 3 天吃什麼？外食、超商直接選",
+    "seoTitle": "大腸鏡低渣飲食吃什麼？超商外食菜單、專用代餐與為什麼不能只斷食｜藥局衛教助手",
+    "metaDescription": "大腸鏡前 3 天低渣飲食掌握「去青、去油、去奶、選蒸、煮」口訣，外食與超商可直接選白飯、白稀飯、去邊白吐司、白麵條、蒸蛋、水煮蛋、去皮魚肉、清湯與運動飲料。不可單靠斷食取代低渣，大腸排空需 34～72 小時且易低血糖頭暈。",
+    "altText": "低渣飲食前 3 天吃什麼外食超商直接選衛教圖卡：口訣去青去油去奶選蒸煮；可以選白飯白稀飯白吐司白麵條蒸蛋水煮蛋去皮魚肉雞胸肉過濾清湯運動飲料白開水；先避開蔬菜水果全穀雜糧玉米牛奶乳製品油炸茶葉蛋滷蛋；只餓肚子不吃不行大腸排空要 34 到 72 小時單靠餓肚子清不乾淨又容易低血糖頭暈；怕外食踩雷可問醫院專用低渣代餐。",
+    "summary": "低渣飲食不用自己秤重算克數，只要記住「去青、去油、去奶、選蒸、煮」。外食族與超商買得到的白吐司、蒸蛋、水煮蛋、白稀飯、清湯與運動飲料就能搭配三餐；不建議用純斷食取代。",
+    "sections": [
+      {
+        "heading": "低渣飲食的核心原則",
+        "text": "衛福部基隆醫院低渣衛教單指出，低渣飲食目標是減少食物消化後留在腸道的殘渣（每日膳食纖維建議在 15～20 公克以下、粗纖維 5 公克以下），並採蒸、煮等軟化烹調（滷蛋、久滷食物色深偏硬，大腸鏡前先避開），避免煎、炸、烤。"
+      },
+      {
+        "heading": "超商與外食族三餐怎麼選？",
+        "blocks": [
+          {
+            "items": [
+              "**早餐**：去邊白吐司或白饅頭、水煮蛋或純蒸蛋、白開水或運動飲料。",
+              "**午／晚餐（超商或自助餐）**：白飯或白稀飯（勿選十穀飯、糙米飯、地瓜飯）、陽春白麵條（請老闆不要加青菜、蔥花與肉燥油渣）、清蒸去皮魚肉或去皮雞胸肉、過濾清湯（只喝清湯不吃料）。",
+              "**務必避開的地雷**：各類葉菜、竹筍、玉米、菇類、海帶、帶籽或未去皮水果、牛奶／鮮奶茶／起司、茶葉蛋與久滷硬蛋、油炸排骨與辣椒大蒜醬料。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "為什麼不能用「直接斷食不吃」取代低渣？",
+        "text": "肝病防治學術基金會指出，正常大腸排空時間長達 34～35 小時，甚至可到 72 小時；如果前兩天照吃高纖食物、最後才突然斷食，糞渣仍然留在腸道裡清不乾淨。此外，長時間完全不吃加上清腸水瀉，極易造成低血糖、頭暈虛脫，因此還是要按規律吃低渣、補清流質與喝清腸藥。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "大腸鏡專用低渣代餐有用嗎？誰適合買？",
+        "answer": "長庚與中國附醫衛教均說明，專用低渣代餐針對檢查設計，吃起來不容易誤食纖維或油脂，通常可將飲食控制期縮短為「檢查前 1 天」食用；很適合三餐外食、沒時間備餐或擔心踩雷的人，使用前先確認醫院配合品項。"
+      },
+      {
+        "question": "我有習慣性便祕，低渣飲食也要吃 2～3 天嗎？",
+        "answer": "建議提前到檢查前 **3 天**開始嚴格低渣飲食，讓腸道提早減少殘渣累積，也能降低之後清腸不完全的風險。"
+      },
+      {
+        "question": "豆漿、香蕉、嫩豆腐和黑咖啡到底能不能吃？",
+        "answer": "這幾項食物在台灣各醫院的規定確實不同，詳細綠／黃／紅燈對照請見「低渣飲食可以喝咖啡、豆漿、吃香蕉嗎？」。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "低渣飲食可以喝咖啡、豆漿、吃香蕉嗎？",
+        "url": "../cards/colonoscopy_food_traffic_light.html"
+      },
+      {
+        "title": "大腸鏡前 3 天到當天怎麼準備？一張時間軸看懂",
+        "url": "../cards/colonoscopy_prep_timeline.html"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "衛福部基隆醫院《低渣飲食衛教單張》",
+        "url": "https://www.kln.mohw.gov.tw/public/hygiene/a642dc28cb898ee0aea87c44a3d44ad4.pdf"
+      },
+      {
+        "title": "衛福部臺南醫院《大腸鏡檢查前注意事項及建議》",
+        "url": "https://www.tnhosp.mohw.gov.tw/page.asp?mainid=E7DDFE10-48EA-4AA7-BB97-B44356B0748E"
+      },
+      {
+        "title": "臺大醫院健康管理中心《常見問題》",
+        "url": "https://hmc.ntuh.gov.tw/qa?xsmsid=0M040405454504746384&qcat=0M249333812043605251"
+      },
+      {
+        "title": "成大醫院營養部《低渣飲食》",
+        "url": "https://nutr.hosp.ncku.edu.tw/p/405-1005-260028,c23127.php"
+      },
+      {
+        "title": "長庚醫院《低渣飲食說明》",
+        "url": "https://www1.cgmh.org.tw/branch/cgc/Content/UserFiles/Files/MenuContentList/%E4%BD%8E%E6%B8%A3%E9%A3%B2%E9%A3%9F%E8%AA%AA%E6%98%8E.pdf"
+      },
+      {
+        "title": "中山附醫《大腸鏡檢前準備之相關衛教》",
+        "url": "https://web.csh.org.tw/web/cshmagazine/?p=4117"
+      },
+      {
+        "title": "肝病防治學術基金會《大腸鏡前清腸5問》",
+        "url": "https://www.liver.org.tw/journalView.php?cat=77&sid=1172"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "colonoscopy_prep",
+    "image": "img/colonoscopy_food_traffic_light.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/colonoscopy_food_traffic_light.html",
+    "title": "低渣飲食可以喝咖啡、豆漿、吃香蕉嗎？",
+    "seoTitle": "低渣飲食可以喝咖啡、豆漿、吃香蕉、豆腐、泡麵、果凍嗎？台灣醫院規定對照｜藥局衛教助手",
+    "metaDescription": "為什麼網路上對低渣飲食能不能喝豆漿、吃香蕉答案不同？因為台灣各醫院衛教標準鬆緊有別。本文整理綠燈必過、黃燈看院所（豆漿、豆腐、香蕉、黑咖啡、透明果凍）與紅燈一致禁忌（牛奶、泡麵、茶葉蛋、鐵劑、纖維粉）。",
+    "altText": "低渣飲食可以喝咖啡豆漿吃香蕉嗎衛教圖卡：各院規定鬆緊不同黃燈項目照你那家醫院單張；綠燈多數醫院可以白飯白稀飯白吐司白麵條蒸蛋水煮蛋去皮魚清湯運動飲料；黃燈看檢查院所規定有無渣豆漿、嫩豆腐與香蕉、純黑咖啡不加奶、透明無果肉果凍；紅燈一律避開牛奶奶精泡麵茶葉蛋滷蛋帶籽蔬果鐵劑纖維粉魚油問醫師；進入前 1 天清流質後只喝透明無渣液體。",
+    "summary": "網路搜尋常看到答案互相打架，是因為台灣各大醫院對豆漿、豆腐、香蕉與果凍規定鬆緊不同。記住「綠燈放心吃、黃燈看檢查院所衛教單、紅燈一律避開」，進到前 1 天清流質期就只喝透明無渣液體。",
+    "sections": [
+      {
+        "heading": "為什麼醫院之間的規定會不一樣？台灣醫學中心實例對照",
+        "blocks": [
+          {
+            "items": [
+              "**無渣過濾豆漿**：臺大健檢、成大營養部（限過濾無渣豆漿每日約 100 c.c.）與馬偕醫院在「前 2～3 天低渣期」允許適量飲用（禁用高纖豆漿）；但臺北榮總與衛福部臺南醫院擔心豆類產氣與殘渣，在檢前飲食單會直接禁止豆漿。進入前 1 天清流質期則所有醫院皆禁豆漿。",
+              "**嫩豆腐**：臺大、成大、馬偕皆列入可食；但中國附醫部分大腸鏡衛教單規定較嚴格，連豆腐都不建議於檢前兩天食用。",
+              "**香蕉**：馬偕《低渣飲食》允許熟軟香蕉約半根；而臺大健檢、中國附醫與臺南醫院大腸鏡衛教單則要求檢前直接避開水果。",
+              "**純黑咖啡（不加奶）**：臺大《大腸鏡檢前飲食》允許低渣期喝無奶黑咖啡與清茶；但進入前 1 天只喝透明液體期後，部分醫院為防深色液體影響視野會要求改喝白開水或淡色運動飲料。",
+              "**果凍／能量果凍**：衛福部花蓮醫院允許無果肉、不含紅色或紫色人工色素的透明清果凍；但馬偕等院所禁膠類（洋菜、石花菜），且市售含膳食纖維或果肉的「能量果凍」並不算無渣清流質，曾有民眾因此被診所退件或延後檢查。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "各醫院一致禁止的紅燈項目",
+        "text": "**乳製品**：牛奶、鮮奶茶、奶精、優酪乳、起司（臺大、成大、馬偕、中醫大、臺南醫院一致禁止）。\n**泡麵與滷蛋／茶葉蛋**：泡麵多為油炸麵體並含脫水蔬菜與辣油；茶葉蛋、鐵蛋、滷蛋蛋白久滷變硬且含深色滷汁，各院一致改推純蒸蛋與水煮蛋。\n**鐵劑、高纖粉**：臺大與台北慈濟明確禁止，鐵劑會讓大便變黑黏附腸壁，高纖粉與麥麩會留殘渣。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "喝美式黑咖啡不加糖也不加奶精，可以嗎？",
+        "answer": "在前 2～3 天低渣飲食期，多數醫院允許純黑咖啡（不可加牛奶或奶精）；但進到檢查前 1 天的嚴格清流質期，部分醫院要求飲料必須透明看得到底部，這時就建議改喝白開水或運動飲料。若有切息肉，術後 3～7 天內也不宜喝咖啡。"
+      },
+      {
+        "question": "低渣期間可以照常吃綜合維他命、魚油或益生菌嗎？",
+        "answer": "建議檢前暫停含鐵或高纖的補充品；**魚油、銀杏、納豆、紅麴、人參**等因可能影響凝血功能，若檢查中有機會切息肉，多數醫學中心建議提前 5～7 天停用。其他保健品請在預約時一併給醫師確認（詳見「做大腸鏡前哪些藥要停？」）。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "低渣飲食前 3 天吃什麼？外食、超商直接選",
+        "url": "../cards/colonoscopy_low_residue_diet.html"
+      },
+      {
+        "title": "做大腸鏡前哪些藥要停？帶藥袋先問醫師",
+        "url": "../cards/colonoscopy_stop_meds.html"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "臺大醫院健康管理中心《常見問題》",
+        "url": "https://hmc.ntuh.gov.tw/qa?xsmsid=0M040405454504746384&qcat=0M249333812043605251"
+      },
+      {
+        "title": "臺大醫院《大腸鏡檢查前飲食與藥物注意》（inst025",
+        "url": "https://www.ntuh.gov.tw/ckfinder_file/OPD/files/DOCEMENT/inst025.pdf"
+      },
+      {
+        "title": "成大醫院營養部《低渣飲食》",
+        "url": "https://nutr.hosp.ncku.edu.tw/p/405-1005-260028,c23127.php"
+      },
+      {
+        "title": "馬偕紀念醫院《低渣飲食》",
+        "url": "https://www.mmh.org.tw/upload/health/E4%E4%BD%8E%E6%B8%A3%E9%A3%B2%E9%A3%9F1100128.pdf"
+      },
+      {
+        "title": "臺北榮總《無痛大腸鏡檢前衛教》",
+        "url": "https://ihealth.vghtpe.gov.tw/media/1149"
+      },
+      {
+        "title": "中國醫藥大學附設醫院《保可淨衛教》",
+        "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=6314"
+      },
+      {
+        "title": "衛福部臺南醫院",
+        "url": "https://www.tnhosp.mohw.gov.tw/page.asp?mainid=E7DDFE10-48EA-4AA7-BB97-B44356B0748E"
+      },
+      {
+        "title": "衛福部花蓮醫院《低渣飲食》",
+        "url": "https://www.hwln.mohw.gov.tw/public/custom/hygiene/161e93636761dd900734329e4329a752.pdf"
+      },
+      {
+        "title": "台北慈濟醫院《健檢準備（含腸胃鏡版）》",
+        "url": "https://taipei.tzuchi.com.tw/wp-content/uploads/2021/02/%E5%81%A5%E5%BA%B7%E6%AA%A2%E6%9F%A5%EF%BC%8C%E6%82%A8%E6%BA%96%E5%82%99%E5%A5%BD%E4%BA%86%E6%B2%92-%E5%90%AB%E8%85%B8%E8%83%83%E9%8F%A1%E6%AA%A2%E7%89%88-114-0221.pdf"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "colonoscopy_prep",
+    "image": "img/colonoscopy_bowel_prep_meds.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/colonoscopy_bowel_prep_meds.html",
+    "title": "保可淨、耐福力散等清腸劑怎麼喝？",
+    "seoTitle": "保可淨、耐福力散、腸見淨怎麼泡怎麼喝？補水量、差別與泡錯水量處理｜藥局衛教助手",
+    "metaDescription": "保可淨須每包泡 150 mL 常溫冷水攪拌 5 分鐘後喝完（禁乾吞），再分次補充大量澄清液；耐福力散（1 包泡 2,000 mL）與腸見淨（每包泡 1,000 mL）約每 15 分鐘喝 250 mL（每小時約 1 公升）。日常便祕藥不可替代清腸劑。",
+    "altText": "保可淨耐福力散等清腸劑怎麼喝衛教圖卡：照拿到的醫院單張喝別自己混著用；保可淨小杯泡藥加分次補水，不可乾吞粉末，1 包泡 150 mL 常溫冷水攪拌 5 分鐘微溫正常，第 1 劑補水至少 1250 mL、第 2 劑補至少 750 mL，嚴重腎功能不全禁用；耐福力散腸見淨大壺慢飲，耐福力散 1 包泡 2000 mL、腸見淨每包泡 1000 mL，約每 15 分鐘喝 250 mL 每小時約 1 公升喝到拉出清水，當天喝或分前晚加當天喝照醫院單張，可冷藏不加奶或有渣飲品；日常便祕藥腹樂疏杜化液氧化鎂不能替代清腸，搭樂可舒整顆吞勿配牛奶或胃藥。",
+    "summary": "清腸藥泡法完全不同：保可淨是「小杯 150 mL 泡藥＋事後大量補水」，耐福力散與腸見淨則是「整包泡成 1,000～2,000 mL 大壺慢慢喝」。收到哪一盒就照醫院發的專屬單張喝，千萬別把日常軟便藥拿來替代。",
+    "sections": [
+      {
+        "heading": "① 雙效鎂鹽＋刺激性散劑（例：保可淨）",
+        "blocks": [
+          "依食藥署核准之「保可淨散劑」仿單（衛部藥製字第058792號）：",
+          {
+            "items": [
+              "**絕對不可直接乾吞粉末**：未溶解直接吞服會增加噁心、嘔吐、脫水與電解質異常風險。",
+              "**泡法**：臨用前倒進 **150 mL 常溫冷水**，攪拌至少 **5 分鐘**（溶解過程會略微放熱微溫屬正常現象），不可事先泡好放著。",
+              "**補水量（分次服用法）**：第 1 劑喝完後於睡前 5 小時內補充 250 mL 澄清流質至少 5 次（合計 ≥ 1,250 mL）；第 2 劑於檢前約 5 小時服用，服藥後補充 250 mL 澄清流質至少 3 次（合計 ≥ 750 mL），並於檢查前 2 小時前喝完（無痛麻醉禁水線依各院單張提前）。",
+              "**禁忌與交互作用**：嚴重腎功能下降（肌酸酐廓清率 < 30 mL/分鐘）、腸阻塞、腸穿孔、中毒性巨結腸或胃滯留者禁用。開始喝清腸藥後 1 小時內服用的其他口服藥可能被沖出；四環黴素與喹諾酮類抗生素、鐵劑、Digoxin 等須間隔前 2 小時或後 6 小時。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "② PEG 聚乙二醇類散劑（例：耐福力散、腸見淨）",
+        "blocks": [
+          {
+            "items": [
+              "**泡法與水量**：**耐福力散**（衛署藥製字第044782號）須將整包一次溶於 **2,000 mL 常溫開水**（不可分次只倒半包粉）；**腸見淨**（衛署藥製字第057180號）則每包溶於 **1,000 mL 水**。",
+              "**喝法**：約每 **15 分鐘喝 250 mL**（每小時約 1 公升），喝到排出透明清水為止。",
+              "**耐福力散仿單**：檢查當天早餐禁食（只喝水），約於檢查前 **4 小時**開始喝，一般 2～4 公升，最多不超過 4 公升；仿單未載分前晚＋當天的分次喝法，若醫院單張安排分次，照醫院單張。",
+              "**腸見淨仿單**：可「前一天傍晚一次喝完」或「前一天傍晚 2 包＋當天早上 2 包」分次喝，最後一杯至少在檢查前 1 小時喝完。依腸見淨仿單，配製好未喝完的溶液應冷藏（2–8℃）於 24 小時內用畢；耐福力散未用完則冷藏於 48 小時內用畢。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "③ 台灣其他現行有效處方清腸劑一覽（依食藥署 2026-12-12 查核）",
+        "blocks": [
+          "若你的藥盒不是上面三款，可依成分對照檢查醫院單張（皆為處方藥）：",
+          {
+            "items": [
+              "**同保可淨類（150 mL 泡製）**：澄易見散劑（衛部藥製字第061174號）、定順腸口服溶液用散劑（衛部藥製字第061465號）。",
+              "**同 PEG 類（每包泡 1,000 mL）**：克腸清粉劑（衛署藥製字第046994號）、易暢淨口服溶液用清腸粉劑（衛部藥製字第061592號）。",
+              "**磷酸鈉／鎂鹽處方清腸劑**：富利瀉內服液（衛署藥製字第055294號）、快可淨錠劑（衛部藥製字第060860號）、鎂福內服液（衛署藥製字第033998號）。此類一樣需要大量補水。富利瀉仿單註明鬱血性心衰竭、腎臟疾病與 5 歲以下不可使用；鎂福仿單註明嚴重腎機能不全不得使用。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "為什麼沒看到「刻見清」或「護舒達（Fleet 口服液）」？",
+        "text": "經比對食藥署許可證資料庫，「刻見清粉劑」（衛署藥輸字第021441號，2021/11/19）與「佛利特護舒達口服液」（衛署藥輸字第023766號，2018/07/01）皆已註銷，故圖卡不再列載。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "不小心把保可淨倒進 800 mL 水只喝了 300 mL 怎麼辦？",
+        "answer": "這樣代表實際喝進去的清腸藥劑量不到一半，清腸容易不完全。請勿自己重泡第二包或亂加藥，立刻撥打檢查醫院衛教專線或提前告知內視鏡室評估補救方式。"
+      },
+      {
+        "question": "醫院開了樂可舒（黃色小顆）一起搭配，要怎麼吃？",
+        "answer": "樂可舒（Bisacodyl 5 mg，衛署藥輸字第025696號）為腸溶糖衣錠，依檢查院所衛教單於指定時間**整顆配水吞服、不可咬碎**，且不可與牛奶、制酸劑一起吃以免提早溶解刺激胃部。日常便祕藥與清腸劑差異見「滲透性瀉劑怎麼用？」「刺激性瀉劑怎麼吃？」。"
+      },
+      {
+        "question": "喝完清腸藥馬上吃其他慢性病藥會不會沒效？",
+        "answer": "會，開始喝清腸藥後約 1 小時內吃的口服藥可能隨水瀉排出而影響吸收，慢性病用藥服用時點請看「做大腸鏡前哪些藥要停？」。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "清腸劑多久會拉？拉出清水還要喝第 2 劑嗎？",
+        "url": "../cards/colonoscopy_prep_troubleshoot.html"
+      },
+      {
+        "title": "滲透性瀉劑怎麼用？乳果糖、PEG（腹樂疏）的起效時間與清腸劑差別",
+        "url": "../cards/laxative_osmotic.html"
+      },
+      {
+        "title": "刺激性瀉劑怎麼吃？樂可舒、秘可泰、清立飄的服用時間與注意事項",
+        "url": "../cards/laxative_stimulant.html"
+      },
+      {
+        "title": "氧化鎂軟便怎麼吃？鹽類瀉劑的作用、腎功能與藥物間隔",
+        "url": "../cards/laxative_saline.html"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "TFDA 仿單平台：保可淨散劑 `衛部藥製字第058792號`",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC058792%E8%99%9F"
+      },
+      {
+        "title": "TFDA 仿單平台：澄易見散劑 `衛部藥製字第061174號`",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC061174%E8%99%9F"
+      },
+      {
+        "title": "TFDA 仿單平台：定順腸 `衛部藥製字第061465號`",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC061465%E8%99%9F"
+      },
+      {
+        "title": "TFDA 仿單平台：耐福力散 `衛署藥製字第044782號`",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC044782%E8%99%9F"
+      },
+      {
+        "title": "康寧醫院仿單檔",
+        "url": "https://www.knh.org.tw/subarchive/cms/item/17/N%E4%BB%BF%E5%96%AE/ONIF04.pdf"
+      },
+      {
+        "title": "TFDA 仿單平台：腸見淨 `衛署藥製字第057180號`",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC057180%E8%99%9F"
+      },
+      {
+        "title": "TFDA 仿單平台：克腸清 `衛署藥製字第046994號`",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC046994%E8%99%9F"
+      },
+      {
+        "title": "TFDA 仿單平台：易暢淨 `衛部藥製字第061592號`",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC061592%E8%99%9F"
+      },
+      {
+        "title": "TFDA 仿單平台：富利瀉 `衛署藥製字第055294號`",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC055294%E8%99%9F"
+      },
+      {
+        "title": "TFDA 仿單平台：快可淨錠劑 `衛部藥製字第060860號`",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC060860%E8%99%9F"
+      },
+      {
+        "title": "TFDA 仿單平台：鎂福內服液 `衛署藥製字第033998號`",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC033998%E8%99%9F"
+      },
+      {
+        "title": "TFDA 仿單平台：樂可舒 `衛署藥輸字第025696號`",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC025696%E8%99%9F"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "colonoscopy_prep",
+    "image": "img/colonoscopy_prep_troubleshoot.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/colonoscopy_prep_troubleshoot.html",
+    "title": "清腸劑多久會拉？拉出清水還要喝第 2 劑嗎？",
+    "seoTitle": "保可淨沒拉怎麼辦、喝完多久會拉、只喝一劑可以嗎與合格糞水顏色｜藥局衛教助手",
+    "metaDescription": "耐福力散與腸見淨多在 1～1.5 小時內起效、保可淨約 2 小時左右開始瀉下。即使前晚已拉出清澈水，凌晨第 2 劑仍一定要喝完，才能把夜間持續分泌的膽汁與小腸液清乾淨；合格標準為淡黃透明無渣、看得到馬桶底。",
+    "altText": "清腸劑多久會拉拉出清水還要喝第 2 劑嗎衛教圖卡：耐福力散腸見淨約 1 到 1.5 小時開始拉，保可淨約 2 小時；已經拉出清水凌晨第 2 劑一定要喝完，因小腸液和膽汁整晚繼續往下流只喝 1 劑常遮住右側息肉；合格為淡黃透明無固體渣看得到馬桶底，混濁深黃有渣在禁水線前繼續補水；超過 2 小時沒拉走動揉肚溫水沖肛門仍沒解問檢查室，反胃想吐放慢休息冷藏用吸管狂吐聯繫醫院，屁股痛溫水沖洗輕拍乾別用乾衛生紙猛擦。",
+    "summary": "清腸過程最常遇到三件事：一直沒便意、前晚已經拉成清水還需要半夜起來喝第 2 劑嗎，以及喝到反胃想吐。只要對照合格色澤與急救步驟，多數情況都能順利完成清腸。",
+    "sections": [
+      {
+        "heading": "為什麼前晚已經拉出清水，第 2 劑還是不能省？",
+        "text": "很多人在社群問「拉到只剩清水，凌晨第 2 劑可以不要喝嗎？」。答案是**一定要喝完**：即使沒再進食，夜晚人體的小腸黏膜液、分泌物與膽汁仍會不斷往下流入大腸右側（盲腸與升結腸）。只喝第 1 劑時，右側大腸常會積滿黃綠色膽汁殘液，容易遮蔽平坦型小息肉。美國 USMSTF 2025 指引指出，分次完成兩劑能明顯提高腺瘤偵測率。"
+      },
+      {
+        "heading": "什麼時候算「清乾淨」？",
+        "blocks": [
+          {
+            "items": [
+              "**合格**：排泄物呈現**淡黃色、透明清澈如淡茶水、沒有固體渣**，低頭看得到馬桶底部。",
+              "**未合格**：仍呈現深黃色、咖啡色、混濁或看得到菜渣懸浮物 → 在院方規定的禁水截止線前繼續補喝無渣水分。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "喝完沒拉、想吐或拉到屁股痛的實務處理",
+        "blocks": [
+          {
+            "items": [
+              "**喝完超過 2 小時仍無便意**：台北慈濟與中國附醫衛教建議先去蹲廁所，多起身走動、順時針輕按摩腹部、用溫水沖洗刺激肛門；習慣性便祕者起效會較慢。若在規定補水期仍未解便或離檢查時間很近還很混濁，**務必提早致電檢查室**，必要時到院後會評估補水或給予適量清潔灌腸。",
+              "**反胃想吐**：臺大醫院建議放慢飲用速度（如延長至 2 小時內慢慢喝完）；肝病防治學術基金會柯智傑醫師與長庚醫院則分享可將藥液冷藏、改用吸管減少味覺接觸，或暫時休息 15～30 分鐘、口含無色薄荷糖或酸梅去味（絕不可把酸梅果肉吞下去）。若持續劇烈嘔吐或出現嚴重頭暈、眼前發黑、心悸，請先暫停並聯繫醫療院所。",
+              "**拉到肛門痛**：避免用乾衛生紙反覆摩擦，排便後用溫水沖洗（免治馬桶或沖洗瓶）再輕輕拍乾，並可於肛周塗抹少量凡士林保護皮膚。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "喝完第一劑拉到只剩清水，半夜可以安心睡覺嗎？",
+        "answer": "如果不再有急迫便意，可以先睡覺休息並設好鬧鐘在第二劑指定時間起床喝藥；容易憋不住或高齡長輩，睡前可墊好看護墊以防滲漏。"
+      },
+      {
+        "question": "到了檢查當天早上，大便還是濁的怎麼辦？",
+        "answer": "在麻醉禁水線前盡量再補喝無渣水分與走動，切勿自行多吃其他瀉藥或吞乾粉；提早出發報到並向內視鏡室護理師說明狀況。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "保可淨、耐福力散等清腸劑怎麼喝？",
+        "url": "../cards/colonoscopy_bowel_prep_meds.html"
+      },
+      {
+        "title": "生理期或有痔瘡，可以做大腸鏡嗎？",
+        "url": "../cards/colonoscopy_period_hemorrhoids.html"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "中國醫藥大學附設醫院《保可淨衛教》",
+        "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=6314"
+      },
+      {
+        "title": "《腸見淨衛教》",
+        "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=5727"
+      },
+      {
+        "title": "臺大醫院健康管理中心《常見問題》",
+        "url": "https://hmc.ntuh.gov.tw/qa?xsmsid=0M040405454504746384&qcat=0M249333812043605251"
+      },
+      {
+        "title": "新竹馬偕紀念醫院《大腸鏡檢前注意事項及飲食建議》",
+        "url": "https://www.hc.mmh.org.tw/upload/doc/228/%E5%A4%A7%E8%85%B8%E9%8F%A1%E6%AA%A2%E5%89%8D%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85%E5%8F%8A%E9%A3%B2%E9%A3%9F%E5%BB%BA%E8%AD%B0.pdf"
+      },
+      {
+        "title": "台北慈濟醫院《健檢須知-胃鏡大腸鏡前準備》",
+        "url": "https://taipei.tzuchi.com.tw/%E5%81%A5%E6%AA%A2%E9%A0%88%E7%9F%A5-%E8%83%83%E9%8F%A1%E5%A4%A7%E8%85%B8%E9%8F%A1%E5%89%8D%E6%BA%96%E5%82%99/"
+      },
+      {
+        "title": "長庚醫院《耐福力散清腸說明》",
+        "url": "https://www1.cgmh.org.tw/branch/cgc/Content/UserFiles/Files/MenuContentList/%E8%80%90%E7%A6%8F%E5%8A%9B%E6%95%A3%E6%B8%85%E8%85%B8%E8%AA%AA%E6%98%8E.pdf"
+      },
+      {
+        "title": "《長庚用藥諮詢》",
+        "url": "https://www.cgmh.org.tw/tw/Services/Consultation/?page=95"
+      },
+      {
+        "title": "肝病防治學術基金會《大腸鏡前清腸5問》",
+        "url": "https://www.liver.org.tw/journalView.php?cat=77&sid=1172"
+      },
+      {
+        "title": "USMSTF / ASGE (2025) *USMSTF Updates Bowel Preparation Recommendations*",
+        "url": "https://www.asge.org/home/resources/publications/journal-scan/issue/usmstf-updates-bowel-preparation-recommendations"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "colonoscopy_prep",
+    "image": "img/colonoscopy_sedation_guide.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/colonoscopy_sedation_guide.html",
+    "title": "無痛大腸鏡一定要人陪嗎？麻醉與卸甲提醒",
+    "seoTitle": "無痛大腸鏡要人陪嗎？一般減痛無痛差別、卸甲規定與自費項目（HFNC、CO2）｜藥局衛教助手",
+    "metaDescription": "一般大腸鏡全程清醒、減痛多指溫水或單人操作減輕拉扯，無痛則為靜脈鎮靜麻醉需自費麻醉費。選無痛當日必須有成年親友陪同並禁騎車開車，且需卸除光療美甲或指甲油以免影響手指血氧機監測。",
+    "altText": "無痛大腸鏡一定要人陪嗎麻醉與卸甲提醒衛教圖卡：一般清醒不用麻醉有腹脹感、減痛多指溫水灌水法或技巧減少拉扯通常清醒、無痛靜脈鎮靜麻醉睡著完成麻醉費需自費；做無痛 3 件事：1 一定要成年親友陪同當日禁騎機車開車操作機械或簽重要文件、2 光療美甲指甲油要卸除至少留 1 到 2 指測血氧、3 無痛前禁水更嚴格常見前 4 小時起一口水都不喝；常見自費項目麻醉費、息肉切除止血夾耗材、二氧化碳充氣、高流量氧氣鼻導管 HFNC。",
+    "summary": "無痛大腸鏡因為使用靜脈鎮靜麻醉，醒來後仍會短暫頭暈與反應變慢，所以必須有成年親友陪同、當日禁騎車開車，也要先卸除光療美甲以免影響手指血氧機讀數。",
+    "sections": [
+      {
+        "heading": "一般、減痛、無痛大腸鏡差在哪？",
+        "blocks": [
+          {
+            "items": [
+              "**一般大腸鏡**：全程清醒、檢查時會有腸道灌氣的脹痛或便意感；若符合健保適應症，檢查本身由健保給付，做完休息一下可自行離院。",
+              "**減痛大腸鏡**：在臺大、中國附醫與馬偕等醫學中心，多指在清醒狀態下採「溫水灌水式」或「單人直軸保持短縮法」，大幅減少腸道拉扯與脹痛（少數院所或診所也會把鎮靜麻醉稱作減痛，預約時先確認清楚）。",
+              "**無痛大腸鏡**：由麻醉科醫師經靜脈施打短效鎮靜麻醉藥（睡著狀態下完成），受檢者不會因疼痛緊張扭動，有助醫師仔細觀察與切除息肉，但麻醉費需自費。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "常見自費項目有哪些？（為何各院價格不同？）",
+        "text": "**無痛麻醉費**：包含麻醉醫師評估、藥物與生命徵象監測，各院常見約數千元不等（若同時做胃鏡＋大腸鏡常採合併麻醉計費）。\n**息肉切除／止血夾耗材**：健保就醫遇符合適應症（如 >1 公分息肉或出血治療）可依規定申報健保；若屬純自費健檢、預防性夾取或使用多支特殊止血夾與電燒圈套器，會產生額外耗材費用。\n**二氧化碳（CO₂）充氣**：相較傳統空氣，二氧化碳能快速被腸壁吸收並由肺部排出，能明顯減輕檢查後的腹脹痛感。\n**高流量氧氣鼻導管（HFNC）**：所有無痛鏡檢都會標配一般鼻導管或面罩氧氣；HFNC 則是加溫濕化高流量精準供氧系統，主要用於 **BMI 過高（肥胖）、阻塞型睡眠呼吸中止症（OSA）、高齡或心肺功能較弱**等較高麻醉低血氧風險者，可於麻醉前與醫師評估是否需要自費加選。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "我一個人去做無痛大腸鏡，結束自己搭計程車回家可以嗎？",
+        "answer": "多數醫療院所為了安全，規定無痛檢查當日**必須有成年親友到場陪同返家**（因鎮靜藥物代謝期間仍有跌倒、判斷力下降風險），沒有人陪甚至可能改為一般檢查或改期，預約時務必問清楚。"
+      },
+      {
+        "question": "雙手做了光療凝膠指甲，一定要全部卸掉嗎？",
+        "answer": "亞東與和信等醫學中心建議卸除雙手指甲油與光療凝膠，讓手指脈搏血氧機光線正常穿透、並利於觀察末梢循環；部分院所最低限度會要求至少卸除 **1～2 隻手指**（如食指），建議依檢查院所事前通知辦理。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "大腸鏡前 3 天到當天怎麼準備？一張時間軸看懂",
+        "url": "../cards/colonoscopy_prep_timeline.html"
+      },
+      {
+        "title": "做大腸鏡前哪些藥要停？帶藥袋先問醫師",
+        "url": "../cards/colonoscopy_stop_meds.html"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "臺大醫院健康管理中心《大腸鏡簡介》",
+        "url": "https://hmc.ntuh.gov.tw/disease-symptoms/0m208593735148625302"
+      },
+      {
+        "title": "臺大醫院麻醉部《無痛鏡檢簡介》",
+        "url": "https://www.ntuh.gov.tw/Ane/Fpage.action?fid=9499"
+      },
+      {
+        "title": "臺大醫院內視鏡中心《無痛麻醉衛教》",
+        "url": "https://www.ntuh.gov.tw/DIDT/Fpage.action?fid=7214"
+      },
+      {
+        "title": "臺北榮總《一般／無痛大腸鏡衛教》",
+        "url": "https://ihealth.vghtpe.gov.tw/media/1149"
+      },
+      {
+        "title": "臺北榮總（補充資料）",
+        "url": "https://ihealth.vghtpe.gov.tw/media/1150"
+      },
+      {
+        "title": "中國附醫《水療式減痛大腸鏡》",
+        "url": "https://www.cmuh.org.tw/Doctor/DoctorInfo?docId=D20606"
+      },
+      {
+        "title": "《無痛注意事項》",
+        "url": "https://www.cmuh.org.tw/HealthEdus/Detail?no=4821"
+      },
+      {
+        "title": "馬偕紀念醫院《大腸鏡操作技術》",
+        "url": "https://www.mmh.org.tw/taitam/col_su/technology.html"
+      },
+      {
+        "title": "亞東醫院《卸甲衛教》",
+        "url": "https://www.femh.org.tw/consult/consult?Action=4&intqano=42955"
+      },
+      {
+        "title": "和信醫院",
+        "url": "https://www.kfsyscc.org/health/health_process_detail/1"
+      },
+      {
+        "title": "衛福部臺中醫院（卸甲／CO₂ 充氣",
+        "url": "https://www.taic.mohw.gov.tw/?aid=504&page_name=detail&iid=5456"
+      },
+      {
+        "title": "衛福部臺中醫院（卸甲／CO₂ 充氣（補充資料）",
+        "url": "https://www.taic.mohw.gov.tw/?aid=down&url=ZGVwdF9oeWdpZW5lLzFkZTZlNzE2NzVjMjI0N2Y0MzlmMzFlM2QwZjcwNDU0LnBkZiwyMQ"
+      },
+      {
+        "title": "臺北榮總《臨床醫學：HFNC 應用》",
+        "url": "https://www4.vghtpe.gov.tw/clinmed/abst114/abst11410p711.htm"
+      },
+      {
+        "title": "台灣加速康復學會",
+        "url": "https://tweras.org/wp-content/uploads/%E8%A1%9B%E6%95%99%E6%96%87%E5%AE%A3-A4-%E4%BD%A0%E7%BC%BA%E6%B0%A7%E4%BA%86%E5%97%8E-%E4%B8%AD%E6%96%87-0206.pdf"
+      },
+      {
+        "title": "肝病防治學術基金會《止血夾健保與自費》",
+        "url": "https://www.liver.org.tw/journalView.php?cat=88&sid=1433"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "colonoscopy_prep",
+    "image": "img/colonoscopy_stop_meds.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/colonoscopy_stop_meds.html",
+    "title": "做大腸鏡前哪些藥要停？帶藥袋先問醫師",
+    "seoTitle": "做大腸鏡前要停什麼藥？抗凝血藥、血糖藥、排糖藥、瘦瘦針、鐵劑、魚油與高血壓藥｜藥局衛教助手",
+    "metaDescription": "大腸鏡前千萬別自己停藥，請帶整疊藥袋給醫師評估：抗凝血藥、GLP-1瘦瘦針、鐵劑與魚油可能需提前調整；檢查當天禁食常暫停口服降血糖藥、胰島素常需減量（SGLT2排糖藥需先問是否提前停幾天）；高血壓藥與抗癲癇藥多數可配少許白開水照常吃。",
+    "altText": "做大腸鏡前哪些藥要停帶藥袋先問醫師衛教圖卡：千萬別自己亂停藥預約時帶整疊藥袋確認；紅燈提前問醫師評估停藥有抗血小板抗凝血藥如阿斯匹靈保栓通華法林新型抗凝血藥、GLP-1 瘦瘦針延緩胃排空增麻醉嗆咳風險、鐵劑讓大便變黑遮視線、活血保健品如魚油銀杏納豆紅麴人參；黃燈檢查當天禁食常暫停或減量有口服降血糖藥常暫停胰島素常減量依醫囑防低血糖、排糖藥 SGLT2 抑制劑先問醫師要不要提前停幾天防禁食酮酸中毒；綠燈多數照常配 1 到 2 口白開水吃有高血壓藥、非抗凝血心臟病藥、抗癲癇藥、甲狀腺藥。",
+    "summary": "術前用藥調整沒有「一體適用」的天數，最重要的是**不可自己亂停藥**。把目前所有藥袋與保健品帶去預約門診確認：抗凝血藥、瘦瘦針、鐵劑和魚油常需事前評估；口服血糖藥檢查當天常暫停、胰島素常減量；高血壓藥多數不可停。",
+    "sections": [
+      {
+        "heading": "為什麼抗凝血藥、阿斯匹靈「不能寫死統一停幾天」？",
+        "blocks": [
+          {
+            "items": [
+              "若是單純診斷性檢查（只看不切息肉），美國 ASGE 與 ACG-CAG 2022 指引指出，低劑量阿斯匹靈或抗血小板藥物通常不需停藥。",
+              "但若檢查中可能需要做「息肉切除」（高出血風險處置），醫師會權衡你的血栓風險（例如近期是否裝心臟支架、中風或機械瓣膜）與出血風險，決定單用阿斯匹靈不停藥，或將 P2Y12 抑制劑／Warfarin 停 5 天、新型口服抗凝血藥（DOACs）依腎功能停 1～2 天。**自行停藥可能引發嚴重血栓或心肌梗塞**，務必由開藥醫師與內視鏡醫師共同決定。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "GLP-1「瘦瘦針」與排糖藥（SGLT2 抑制劑）怎麼處理？",
+        "blocks": [
+          {
+            "items": [
+              "**GLP-1 受體促效劑「瘦瘦針」**（如 Semaglutide 胰妥讚／週纖達、Tirzepatide 猛健樂）：會延緩胃排空，做無痛麻醉時即使已空腹仍可能增加胃內容物滯留與嗆咳風險。經查台灣麻醉與內視鏡醫學會目前尚無全國統一公開衛教檔案，台灣各院規定也不盡相同（部分醫院建議週針停 7 天、日針當日停）；美國 ASA / AGA / ASGE 2024 多學會指引已改採「個人化風險分層」，低風險者未必強制停藥，高風險者（爬坡期、高劑量或有胃腸症狀）經共同決策停藥並建議檢前採 **24 小時以上清流質飲食**。預約麻醉時請主動告知藥名與最後施打日。",
+              "**排糖藥（SGLT2 抑制劑，如恩排糖、福適佳）**：因長時間禁食與清腸脫水壓力，少數病人可能發生血糖看似正常卻產生酮酸的「正常血糖酮酸中毒（eDKA）」。臺大與中國附醫等部分醫學中心衛教建議於手術或長時間禁食侵入性檢查前 **3～4 天停藥**，請於預約時主動向醫師確認。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "檢查當天早上，高血壓藥、鐵劑與保健品怎麼辦？",
+        "text": "**降血壓藥、心臟病藥（非抗凝血）、抗癲癇藥、甲狀腺藥**：臺大、北榮與中國附醫均提醒不可擅自停用，檢查當天早上於禁水線前配 **1～2 口白開水**吞服即可。\n**鐵劑與活血保健品**：鐵劑會讓大便變黑黏在腸壁上影響判讀（常提前停 3～7 天）；魚油、銀杏、納豆、紅麴、人參等可能增加切除息肉出血風險，多數醫學中心建議檢查前 **5～7 天停用**。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "我只吃降血壓藥（脈優、得安穩），藥盒上面寫心血管用藥，算抗凝血藥嗎？",
+        "answer": "不算。一般降血壓藥不是抗凝血藥，檢查當天通常不能停；哪些藥算抗凝血藥可對照「保健品寫服用抗凝血藥物者勿服，我吃的降血壓藥算嗎？」。"
+      },
+      {
+        "question": "檢查當天早上降血糖藥沒吃、又拉肚子怕低血糖怎麼辦？",
+        "answer": "檢查當天早上的口服降血糖藥與胰島素通常會依醫囑暫停或減量，建議隨身攜帶方糖或無色糖果備用，若頭暈發抖冒冷汗立刻補充並告知檢查人員。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "無痛大腸鏡一定要人陪嗎？麻醉與卸甲提醒",
+        "url": "../cards/colonoscopy_sedation_guide.html"
+      },
+      {
+        "title": "大腸鏡切息肉後吃什麼？這些警訊快急診",
+        "url": "../cards/colonoscopy_post_polypectomy.html"
+      },
+      {
+        "title": "保健品寫「服用抗凝血藥物者勿服」，我吃的降血壓藥算嗎？",
+        "url": "../cards/bp_meds_anticoagulant_label.html"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "臺大醫院《大腸鏡檢前飲食與藥物》（inst025",
+        "url": "https://www.ntuh.gov.tw/ckfinder_file/OPD/files/DOCEMENT/inst025.pdf"
+      },
+      {
+        "title": "臺大藥劑部（鐵劑",
+        "url": "https://www.ntuh.gov.tw/phr/Faq.action?q_type=A02&fid=918&agroup=a"
+      },
+      {
+        "title": "臺大醫院內視鏡中心（高血壓等照常服藥",
+        "url": "https://www.ntuh.gov.tw/DIDT/Fpage.action?muid=6138&fid=6631"
+      },
+      {
+        "title": "臺大醫網（SGLT2i 停藥與酮酸中毒",
+        "url": "https://health.ntuh.gov.tw/PDFView/39/2344/2990"
+      },
+      {
+        "title": "中國附醫",
+        "url": "https://edu.lib.cmuh.org.tw/media/4980"
+      },
+      {
+        "title": "中國附醫（高血壓藥照常服",
+        "url": "https://cmuh.org.tw/NewsInfo/NewsArticle?no=4498"
+      },
+      {
+        "title": "長庚醫院《耐福力散清腸說明》",
+        "url": "https://www1.cgmh.org.tw/branch/cgc/Content/UserFiles/Files/MenuContentList/%E8%80%90%E7%A6%8F%E5%8A%9B%E6%95%A3%E6%B8%85%E8%85%B8%E8%AA%AA%E6%98%8E.pdf"
+      },
+      {
+        "title": "和信治癌中心醫院（抗凝血/保健品與 GLP-1",
+        "url": "https://www.kfsyscc.org/download.php?cn=health_download&id=21"
+      },
+      {
+        "title": "和信治癌中心醫院（抗凝血/保健品與 GLP-1（補充資料）",
+        "url": "https://www.kfsyscc.org/medical_news_group_detail/231"
+      },
+      {
+        "title": "臺大麻醉部",
+        "url": "https://www.ntuh.gov.tw/Ane/Fpage.action?fid=9499"
+      },
+      {
+        "title": "衛福部臺中醫院（GLP-1",
+        "url": "https://www.taic.mohw.gov.tw/?aid=down&url=ZGVwdF9oeWdpZW5lLzE3NzkyNjM2NzgyODMucGRmLDU"
+      },
+      {
+        "title": "恩主公醫院",
+        "url": "https://www.eck.org.tw/wp-content/uploads/2025/08/12_GLP-1-RA.pdf"
+      },
+      {
+        "title": "台灣無全國統一公開共識，補充美國指引）ASA/AGA/ASGE (2024) *Multisociety Clinical Practice Guidance for GLP-1 RAs*",
+        "url": "https://www.asge.org/home/resources/publications/journal-scan/issue/perioperative-management-of-glp-1-receptor-agonists"
+      },
+      {
+        "title": "PubMed 原文",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39480373/"
+      },
+      {
+        "title": "台灣無全國統一公開細則，補充國際指引）ACG–CAG (2022) *Management of Anticoagulants and Antiplatelets*",
+        "url": "https://mediacdn.gi.org/giorgcdn/wp-content/uploads/2022/03/ACG-CAG-Guideline.pdf"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "colonoscopy_prep",
+    "image": "img/colonoscopy_period_hemorrhoids.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/colonoscopy_period_hemorrhoids.html",
+    "title": "生理期或有痔瘡，可以做大腸鏡嗎？",
+    "seoTitle": "月經來或有痔瘡可以做大腸鏡嗎？衛生棉條、尿檢避開與溫水沖洗坐浴｜藥局衛教助手",
+    "metaDescription": "生理期來了可以照做大腸鏡，只要改用衛生棉條並告知醫護（同日糞便潛血與尿檢須避開經期後補檢）；一般內外痔也可做大腸鏡並釐清出血原因，急性血栓腫痛或肛門剛開刀則先給醫師評估。清腸水瀉改溫水沖洗輕拍乾。",
+    "altText": "生理期或有痔瘡可以做大腸鏡嗎衛教圖卡：生理期來了要改期嗎可以照做經血和腸道不同通道，可改用衛生棉條並主動告訴醫護，同日有糞便潛血或尿液檢查要避開等經淨後 2 到 5 天再補檢；有痔瘡可以做大腸鏡嗎一般內外痔可以做還能順便確認出血原因，若是剛發作的急性血栓痔劇痛腫脹或肛門剛開刀未癒合要先給醫師評估；清腸護屁股別用乾紙猛擦，改用溫水沖洗後輕拍乾，紅痛可用 38 到 40 度純溫水坐浴 10 到 15 分鐘不加優碘。",
+    "summary": "生理期與一般痔瘡都不會阻礙大腸鏡檢查：月經從陰道來、腸鏡從肛門進，只要同日沒有尿檢或糞便潛血就不用改期；一般痔瘡反而常需要大腸鏡幫忙排除其他腸道出血原因。",
+    "sections": [
+      {
+        "heading": "生理期遇到大腸鏡要注意什麼？",
+        "blocks": [
+          {
+            "items": [
+              "**大腸鏡本身可照做**：經血不會流入腸道，清腸藥也不影響月經。檢查時建議改用**衛生棉條**（較衛生方便）並主動告訴檢查室護理人員。如果本身伴隨嚴重經痛或經期頭暈不適，也可與院所商量改期。",
+              "**同日健檢這兩項要避開**：經血很容易混入尿液或糞便檢體造成偽陽性。臺大與成大醫院建議**糞便潛血檢查待經期乾淨後 2～3 天再採檢**、**尿液檢查待經期結束後 3～5 天再補檢**。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "有痔瘡可以做大腸鏡嗎？",
+        "blocks": [
+          {
+            "items": [
+              "**一般內外痔可以做**：肝病防治學術基金會提醒，痔瘡出血與大腸息肉／腫瘤出血常同時存在、光看血色分不出來，醫師常會透過大腸鏡一次檢查清楚。",
+              "**何時要先給醫師評估？**：如果是正處發作期的**急性血栓性外痔**（肛門口摸到紫色硬塊且劇痛腫脹），或是**剛接受完痔瘡／肛門手術傷口還未癒合**，置入腸鏡可能引起劇痛或拉扯傷口，務必提前告知醫師評估是否先治療或延後檢查。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "清腸頻繁水瀉，怎麼照顧肛周皮膚？",
+        "blocks": [
+          "排便十幾次後肛門口容易紅腫破皮：",
+          {
+            "items": [
+              "**不要用乾衛生紙反覆擦拭**，改用溫水沖洗（免治馬桶或溫水沖洗瓶）後以柔軟紙巾輕輕拍乾。",
+              "紅腫疼痛時，可採**溫水坐浴**（38～40℃ 不燙手的純清水浸泡 **10～15 分鐘**，與本站「痔瘡坐浴怎麼做？」一致，切勿加入優碘或消毒藥水以免刺激傷口），必要時可薄擦凡士林或醫師開立的保護藥膏。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "我本來就有內痔，大便流鮮血還需要照大腸鏡嗎？",
+        "answer": "有痔瘡不代表腸道裡面一定沒事，若醫師評估流血型態改變、有家族史或達篩檢年齡建議做大腸鏡，不建議只靠痔瘡診斷就拒絕檢查。詳細痔瘡就醫判斷見「痔瘡流血要看醫生嗎？」「痔瘡會變成癌症嗎？」。"
+      },
+      {
+        "question": "溫水坐浴要怎麼準備盆子和水溫？",
+        "answer": "可參考本網站步驟圖解「痔瘡坐浴怎麼做？4 步驟：坐浴盆、水溫、時間與擦乾」。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "痔瘡流血要看醫生嗎？看什麼科？",
+        "url": "../cards/hemorrhoids_bleeding.html"
+      },
+      {
+        "title": "痔瘡會變成癌症嗎？",
+        "url": "../cards/hemorrhoids_cancer_worry.html"
+      },
+      {
+        "title": "痔瘡坐浴怎麼做？4 步驟：坐浴盆、水溫、時間與擦乾",
+        "url": "../cards/hemorr_sitbath_1.html"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "臺大醫院健康管理中心《經期與尿液檢查》",
+        "url": "https://hmc.ntuh.gov.tw/qa?xsmsid=0M040405454504746384&qcat=0M249333711220989289"
+      },
+      {
+        "title": "成大醫院病理部《檢體採集注意事項》",
+        "url": "https://pathology.hosp.ncku.edu.tw/p/412-1062-24869.php?Lang=zh-tw"
+      },
+      {
+        "title": "衛福部豐原醫院《糞便潛血檢查（FIT）衛教》",
+        "url": "https://www.fyh.mohw.gov.tw/?aid=509&pid=42&page_name=detail&iid=1618"
+      },
+      {
+        "title": "肝病防治學術基金會《痔瘡與大腸鏡》",
+        "url": "https://www.liver.org.tw/journalView.php?cat=3&sid=41"
+      },
+      {
+        "title": "臺北榮總《痔瘡與便後溫水沖洗／坐浴》",
+        "url": "https://ihealth.vghtpe.gov.tw/media/663"
+      },
+      {
+        "title": "臺北榮總（補充資料）",
+        "url": "https://ihealth.vghtpe.gov.tw/media/624?key=0000000000000000000000000"
+      },
+      {
+        "title": "亞東醫院《溫水坐浴》",
+        "url": "https://www.femh.org.tw/section/sectionHealthedudeail?CID=10210&pageIndex=71&NewsNo=582"
+      },
+      {
+        "title": "萬芳醫院《腹瀉肛周照護》",
+        "url": "https://www.wanfang.gov.tw/departments/education/post/cb86b2f83041b396"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "colonoscopy_prep",
+    "image": "img/colonoscopy_fobt_positive.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/colonoscopy_fobt_positive.html",
+    "title": "糞便潛血陽性一定要做大腸鏡嗎？",
+    "seoTitle": "糞便潛血陽性一定要做大腸鏡嗎？重驗陰性迷思、6個月時限與114年45歲公費資格｜藥局衛教助手",
+    "metaDescription": "國健署統計糞便潛血陽性者每 2 人約 1 人有息肉、每 20 人約 1 人是大腸癌，大多為可處理的良性病灶。因腫瘤與息肉為間歇性出血，不可重驗陰性取代大腸鏡，國健署建議 6 個月內完成大腸鏡；114年起 45～74 歲及 40～44 歲具家族史每 2 年 1 次公費篩檢。",
+    "altText": "糞便潛血陽性一定要做大腸鏡嗎衛教圖卡：先別慌陽性不等於大腸癌國健署統計每 2 人陽性約 1 人有大腸息肉每 20 人陽性約 1 人是大腸癌；不能重驗陰性就算了息肉和腫瘤是間歇性出血不會每次大便都沾血最主要的確診方式是大腸鏡；建議 6 個月內完成大腸鏡早點更好拖超過 6 個月罹癌風險增 30% 晚期風險達 2 倍；114 年起公費篩檢每 2 年 1 次資格為 45 到 74 歲與 40 到 44 歲具家族史，免疫法免禁紅肉鐵劑避開經期和痔瘡流血。",
+    "summary": "看到糞便潛血陽性先別過度恐慌：國健署統計每 2 位陽性者約 1 位是息肉、每 20 位約 1 位才是大腸癌。千萬不要「再驗一次潛血」想碰運氣變陰性，建議在 6 個月內做完大腸鏡確認。",
+    "sections": [
+      {
+        "heading": "為什麼不能「重驗一次糞便潛血」變陰性就算了？",
+        "text": "國健署明確闢謠：大腸息肉或腫瘤表面是因糞便摩擦導致「間歇性出血」，並不是每一段大便都剛好沾到血液。如果第一次篩檢陽性，再驗一次變成陰性，只是沒採到帶血的那一段，會讓人誤以為沒事而延誤切除良性息肉的時機。**陽性後最主要的確診檢查是大腸鏡**（少數無法做大腸鏡的人，醫師會安排其他替代檢查）。"
+      },
+      {
+        "heading": "要在多久內做完大腸鏡？拖太久有什麼風險？",
+        "blocks": [
+          "衛福部與國健署現行宣導統一建議「**於 6 個月內接受大腸鏡檢查**」（若醫院排程許可，能提早到約 3 個月內完成更好）：",
+          {
+            "items": [
+              "超過 **6 個月**不做大腸鏡：罹癌風險增加 **30%**，得到晚期大腸癌的風險達 **2 倍**。",
+              "超過 **1 年以上**才做：罹患晚期大腸癌風險更達 **2.8 倍**；若一直未做確診，大腸癌死亡風險增加 **64%**。"
+            ]
+          },
+          "（部分早年文章曾提「3 個月內」，係援引較早期研究口徑；現行國健署官方指標均以「6 個月內」為基準。）"
+        ]
+      },
+      {
+        "heading": "114 年起擴大公費大腸癌篩檢資格與採檢注意",
+        "blocks": [
+          "自民國 **114 年 1 月 1 日**起，國健署擴大定量免疫法糞便潛血檢查補助對象（每 2 年 1 次）：",
+          {
+            "items": [
+              "**45～74 歲**所有民眾。",
+              "**40～44 歲**具家族病史者（父母、子女或兄弟姊妹曾診斷為大腸癌）。",
+              "**採檢前不用飲食限制**：免疫法只對「人類血紅素」反應，吃紅肉、豬血、鴨血、鐵劑或維他命 C 都不會影響結果；但**務必避開月經期間、明顯痔瘡出血、血尿或嚴重腹瀉**，避免偽陽性。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "糞便潛血指數很高（例如超過 100），代表一定是癌症嗎？",
+        "answer": "指數較高確實會增加發現病灶（如較大息肉或腫瘤）的機會，但仍可能來自良性大型息肉或嚴重痔瘡出血，只有做完大腸鏡直接看到黏膜與切片化驗才能確定，請盡快安排檢查。"
+      },
+      {
+        "question": "以前照過大腸鏡正常，沒幾年又可以做公費篩檢嗎？",
+        "answer": "可以，只要符合 45～74 歲（或 40～44 歲具家族史）且距離上次公費篩檢滿 2 年即可接受篩檢；若先前有切除過腺瘤性息肉，則應直接依腸胃科醫師指示的年限回診做大腸鏡追蹤。另 45～74 歲終身 1 次公費幽門桿菌驗糞便也可同次採檢，見「幽門桿菌檢查前要停胃藥嗎？」。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "大腸鏡前 3 天到當天怎麼準備？一張時間軸看懂",
+        "url": "../cards/colonoscopy_prep_timeline.html"
+      },
+      {
+        "title": "痔瘡會變成癌症嗎？",
+        "url": "../cards/hemorrhoids_cancer_worry.html"
+      },
+      {
+        "title": "幽門桿菌檢查前要停胃藥嗎？吹氣、驗糞便前停 2 週",
+        "url": "../cards/h_pylori_test_before.html"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "衛福部新聞稿《健康台灣–擴展腸癌防護網》",
+        "url": "https://www.mohw.gov.tw/cp-16-81256-1.html"
+      },
+      {
+        "title": "國健署常見問答《誰需要接受大腸癌篩檢？》",
+        "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5053&pid=20022"
+      },
+      {
+        "title": "國健署《腸篩陽性別輕忽》",
+        "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4705&pid=17701"
+      },
+      {
+        "title": "國健署闢謠《大腸癌篩檢陽性免緊張，再篩一次陰性就沒事了?》",
+        "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=17421"
+      },
+      {
+        "title": "常見問答",
+        "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5053&pid=20024"
+      },
+      {
+        "title": "衛福部《國人平均每天有47人罹患大腸癌》",
+        "url": "https://www.mohw.gov.tw/cp-5272-71289-1.html"
+      },
+      {
+        "title": "國健署《擴大癌症篩檢》",
+        "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4878&pid=19153"
+      },
+      {
+        "title": "《別等晚期才驚慌》",
+        "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19928"
+      },
+      {
+        "title": "衛福部《大腸癌防治月》",
+        "url": "https://www.mohw.gov.tw/cp-7397-85816-1.html"
+      },
+      {
+        "title": "衛福部豐原醫院《FIT 免疫法衛教》",
+        "url": "https://www.fyh.mohw.gov.tw/?aid=509&pid=42&page_name=detail&iid=1618"
+      },
+      {
+        "title": "臺東縣衛生局",
+        "url": "https://www.ttshb.gov.tw/FAQ/C000018?ID=01d13abb-282f-47a4-9746-ac37b13f2eb5&PageType=1"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "colonoscopy_prep",
+    "image": "img/colonoscopy_post_polypectomy.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/colonoscopy_post_polypectomy.html",
+    "title": "大腸鏡切息肉後吃什麼？這些警訊快急診",
+    "seoTitle": "大腸鏡切息肉後吃什麼？術後脹氣、1週禁搭機泡澡、抗凝血藥復用與追蹤時間｜藥局衛教助手",
+    "metaDescription": "大腸鏡切息肉後當天清流質、第 2～3 天採溫涼軟質低渣飲食，3～7 天避熱湯生食辛辣酒精與進補；1 週內避免提重物、劇烈運動、泡澡與搭機遠行，抗凝血藥復用須問醫師；若連續出血血塊、劇痛或發燒須立即急診。",
+    "altText": "大腸鏡切息肉後吃什麼這些警訊快急診衛教圖卡：剛做完脹氣悶痛很常見因檢查會打氣多走動排氣就會改善；切息肉後當天清流質、第 2 到 3 天吃溫涼軟質低渣稀飯吐司蒸蛋、3 到 7 天避開熱湯火鍋生食辣酒咖啡與進補；1 週內生活 4 避開不提重物、不劇烈運動、不泡澡、不搭機或遠行，原本的抗凝血藥魚油何時復用務必問醫師；擦拭微血絲常屬正常止血夾會自然排出，連續血塊大量血便黑便劇痛發燒頭暈冷汗馬上急診。",
+    "summary": "切息肉後腸道有個小傷口，延遲性出血最常發生在術後 7 天內。飲食上「前 2～3 天溫涼軟質、少碰太燙辛辣與進補」，生活上「1 週內不提重物、不泡澡、不搭長途飛機」，並確認抗凝血藥何時吃回來。",
+    "sections": [
+      {
+        "heading": "檢查後脹氣與肚子悶痛正常嗎？",
+        "text": "檢查過程中醫師會打入空氣或二氧化碳（CO₂）把腸壁撐開看清楚，所以檢查後感到脹氣、頻繁放屁或輕微腹部悶痛非常常見。下床多散步、順時針輕揉腹部能幫助排氣，通常數小時到 1～2 天內改善。若腹痛劇烈、腹部緊繃按壓反彈痛或持續惡化，則應馬上返院評估。"
+      },
+      {
+        "heading": "切息肉後飲食怎麼過渡？",
+        "blocks": [
+          {
+            "items": [
+              "**檢查當天**：依醫師指示維持清流質（米湯、運動飲料、過濾清湯，仍避開牛奶與豆漿）或溫涼軟質飲食。",
+              "**第 2～3 天**：改為**溫涼或微溫的軟質低渣飲食**，如白稀飯、白吐司、白麵條、蒸蛋、嫩豆腐、去皮魚肉。",
+              "**3 天～1 週內避開**：太燙的食物（火鍋熱湯，熱食易使血管擴張出血）、生冷海鮮與生菜沙拉（防腹瀉）、辛辣、咖啡、酒精，以及人參／當歸等活血中藥與補品。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "為什麼 1 週內不能提重物、泡澡或搭飛機？",
+        "text": "延遲性息肉切除後出血與穿孔風險多集中在術後 7 天內。提重物、抱小孩、爬山重訓與用力解便會讓腹壓瞬間升高；泡湯三溫暖會使血管擴張；而高空機艙壓力變化與長途旅遊不便緊急就醫，因此臺大、南投與新光等醫院衛教均建議 **1 週內避免提重物、泡湯與搭機遠行**（若息肉較大、切除範圍深者可能須延長至 2 週）。"
+      },
+      {
+        "heading": "離院前建議確認的 4 件事（實用檢核）",
+        "blocks": [
+          {
+            "items": [
+              "**大腸鏡有沒有做到底、清腸乾不乾淨？**：確認檢查品質是否完整（若醫師告知沒清乾淨，可能需要提早複檢）。",
+              "**有沒有切息肉或夾止血夾？**：止血夾在傷口癒合後會自然脫落並隨大便排出，不需另外開刀取出。",
+              "**原本停掉的抗凝血藥、阿斯匹靈與魚油何時復用？**：依止血情形與血栓風險而定（例如北榮部分衛教單依醫囑停一週，ACG-CAG / ASGE 與醫學期刊於確認充分止血後常評估於 24～72 小時恢復 DOACs），務必聽檢查醫師當面交代。",
+              "**幾週後看病理報告、幾年再追蹤？**：多數醫院約 **1～2 週**回診看化驗結果。後續追蹤年數依息肉顆數、大小與病理細胞決定；參考美國 USMSTF 2020 共識指引：1～2 顆 <10 mm 管狀腺瘤多為 7～10 年、3～4 顆 <10 mm 為 3～5 年、5～10 顆或 ≥10 mm 或具絨毛／高度異型分化約 3 年（實際追蹤時間由主治醫師決定）。"
+            ],
+            "ordered": true
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "大便擦拭看到一點點血絲正常嗎？什麼情況要馬上掛急診？",
+        "answer": "切息肉或做切片後幾天內，擦屁股有微量血絲多屬正常觀察範圍；但若出現**連續解出鮮紅血塊或大量暗紅血便、解黑便、持續劇烈腹痛、發燒畏寒、頭暈冒冷汗**，請直接前往急診室就醫。"
+      },
+      {
+        "question": "做完大腸鏡三天，肚子有像被踢到瘀青的按壓痛正常嗎？",
+        "answer": "輕微悶脹多在 1～2 天內緩解；若到第 3 天仍有明顯局部壓痛、甚至越來越痛或伴隨發燒，不屬於一般單純脹氣，建議儘快回院讓醫師檢查排除延遲性傷口發炎或併發症。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "做大腸鏡前哪些藥要停？帶藥袋先問醫師",
+        "url": "../cards/colonoscopy_stop_meds.html"
+      },
+      {
+        "title": "糞便潛血陽性一定要做大腸鏡嗎？",
+        "url": "../cards/colonoscopy_fobt_positive.html"
+      }
+    ],
+    "updatedAt": "2026-12-13",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "臺大醫院內視鏡中心《麻醉內視鏡檢查後注意事項》",
+        "url": "https://www.ntuh.gov.tw/DIDT/Fpage.action?muid=6727&fid=7212"
+      },
+      {
+        "title": "臺北榮總大腸直腸外科《息肉切除術後注意事項》",
+        "url": "https://wd.vghtpe.gov.tw/crs/Fpage.action?muid=11806&fid=11007"
+      },
+      {
+        "title": "《檢查暨切片切除說明書》",
+        "url": "https://wd.vghtpe.gov.tw/crs/Fpage.action?muid=11833&fid=11027"
+      },
+      {
+        "title": "臺北榮總護理部《無痛大腸鏡前後注意事項》",
+        "url": "https://ihealth.vghtpe.gov.tw/media/1150"
+      },
+      {
+        "title": "中國附醫《大腸鏡檢查不用怕》",
+        "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=5726"
+      },
+      {
+        "title": "衛福部南投醫院《大腸鏡檢查後 Q&A》",
+        "url": "https://www.nant.mohw.gov.tw/?aid=504&pid=77&page_name=detail&iid=1454"
+      },
+      {
+        "title": "衛福部桃園醫院《下消化道息肉切除注意事項》",
+        "url": "https://www.tygh.mohw.gov.tw/?aid=504&pid=265&page_name=detail&iid=1276"
+      },
+      {
+        "title": "台南市立安南醫院",
+        "url": "https://www.tmanh.org.tw/HealthEdus/Detail?no=5144"
+      },
+      {
+        "title": "新光醫院",
+        "url": "https://www.skh.org.tw/skh/c745406715.html"
+      },
+      {
+        "title": "台東基督教醫院",
+        "url": "https://www.tch.org.tw/OnePage.aspx?tid=226&id=792"
+      },
+      {
+        "title": "肝病防治學術基金會《好心肝會刊：息肉切除後抗凝血藥復用》",
+        "url": "https://www.liver.org.tw/journalView.php?cat=87&sid=1405"
+      },
+      {
+        "title": "台灣無單一公開追蹤年數標準，補充國際指引）ASGE Antithrombotics",
+        "url": "https://www.asge.org/docs/default-source/education/practice_guidelines/doc-antithrombotics.pdf?sfvrsn=8"
+      },
+      {
+        "title": "USMSTF (2020) *Recommendations for Follow-Up After Colonoscopy and Polypectomy*",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32039982/"
       }
     ],
     "matchConfidence": "high",

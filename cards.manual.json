@@ -569,7 +569,8 @@
     "related_series": [
       "stomach_medicine",
       "supplement_drug_qa",
-      "stomach_pain_reflux"
+      "stomach_pain_reflux",
+      "colonoscopy_prep"
     ],
     "showFooter": true,
     "favorite_keys": [
@@ -4193,7 +4194,8 @@
       "hemorr_sitbath",
       "rectal",
       "forlax_macrogol",
-      "adult_bloating"
+      "adult_bloating",
+      "colonoscopy_prep"
     ]
   },
   "forlax_macrogol": {
@@ -5348,6 +5350,9 @@
       "img/bp_meds_fiber_timing.webp",
       "img/sleep_med_taper_supplements.webp",
       "img/contraceptive_pill_vitamin_c.webp"
+    ],
+    "related_series": [
+      "colonoscopy_prep"
     ]
   },
   "japan_meds_myths": {
@@ -5464,7 +5469,8 @@
       "hemorr_sitbath",
       "constipation_medicines",
       "pregnancy_minor_ailments",
-      "breastfeeding_minor_ailments"
+      "breastfeeding_minor_ailments",
+      "colonoscopy_prep"
     ],
     "steps": [
       "img/hemorrhoids_what_to_do.webp",
@@ -5682,7 +5688,8 @@
       "Hpylori_exam",
       "cough_symptoms",
       "sore_throat_otc",
-      "nausea_adult"
+      "nausea_adult",
+      "colonoscopy_prep"
     ],
     "steps": [
       "img/gerd_symptoms.webp",
@@ -5730,6 +5737,49 @@
       "img/anxiety_autonomic_nausea_normal_endoscopy.webp",
       "img/medication_induced_nausea_stop_or_not.webp",
       "img/glp1_mounjaro_wegovy_nausea.webp"
+    ]
+  },
+  "colonoscopy_prep": {
+    "title": "大腸鏡前清腸與檢查準備",
+    "category": "public_education",
+    "topics": [
+      "gastrointestinal"
+    ],
+    "order": 21.08,
+    "hidden": false,
+    "icon": "🩺",
+    "tags": [
+      "大腸鏡",
+      "清腸",
+      "低渣飲食",
+      "清流質",
+      "保可淨",
+      "耐福力散",
+      "腸見淨",
+      "無痛大腸鏡",
+      "停藥評估",
+      "糞便潛血陽性",
+      "切息肉"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "constipation_medicines",
+      "hemorrhoids",
+      "stomach_pain_reflux",
+      "Hpylori_exam",
+      "supplement_drug_qa"
+    ],
+    "steps": [
+      "img/colonoscopy_prep_timeline.webp",
+      "img/colonoscopy_low_residue_diet.webp",
+      "img/colonoscopy_food_traffic_light.webp",
+      "img/colonoscopy_bowel_prep_meds.webp",
+      "img/colonoscopy_prep_troubleshoot.webp",
+      "img/colonoscopy_sedation_guide.webp",
+      "img/colonoscopy_stop_meds.webp",
+      "img/colonoscopy_period_hemorrhoids.webp",
+      "img/colonoscopy_fobt_positive.webp",
+      "img/colonoscopy_post_polypectomy.webp"
     ]
   }
 }
