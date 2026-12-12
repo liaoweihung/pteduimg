@@ -5,6 +5,7 @@ Run: python -B -m unittest discover -s tests -p test_incremental_build.py
 import contextlib
 import io
 import json
+import re
 from pathlib import Path
 import shutil
 import sys
@@ -258,8 +259,22 @@ class IncrementalTests(unittest.TestCase):
         self.assertNotEqual(before, after)
         self.run_build("--incremental", "a0")
         self.assertEqual(after, (self.root / "sw.js").read_bytes())
-        normalize = lambda b: __import__('re').sub(rb"const CACHE_NAME = '.*?';", b"VERSION", b)
-        self.assertEqual(normalize(before), normalize(after))
+        def versions(worker):
+            return json.loads(re.search(rb"const imageVersions = (\{.*?\});", worker, re.S)[1])
+        old, new = versions(before), versions(after)
+        self.assertFalse(self.records)  # No text, review date or imageUpdatedAt required.
+        self.assertEqual(len(new), 7)
+        self.assertEqual(new["./img/a0.webp"], inc.digest(b"new image"))
+        self.assertEqual(new, {**old, "./img/a0.webp": inc.digest(b"new image")})
+        self.assert_matches_full_build()
+
+    def test_worker_rejects_missing_manifest(self):
+        target = self.root / "sw.js"
+        target.write_bytes(target.read_bytes().replace(b"const imageVersions =", b"const missing ="))
+        before = self.state()
+        with self.assertRaisesRegex(ValueError, "imageVersions"):
+            build.update_service_worker(self.cards, [])
+        self.assertEqual(before, self.state())
 
     def test_manual_edit_preserved_on_affected_page(self):
         page = self.root / "cards/a0.html"

@@ -2050,8 +2050,8 @@ def update_service_worker(cards, generated_pages, retired_pages=(), source_root=
     if not sw_path.exists():
         return
 
-    image_files = sorted({
-        os.path.basename(step)
+    image_paths = sorted({
+        step
         for card in cards.values()
         if not is_scheduled_hidden(card)
         for step in card.get("steps", [])
@@ -2115,7 +2115,7 @@ def update_service_worker(cards, generated_pages, retired_pages=(), source_root=
         "./seo.json",
         "./data/recent-changes.json",
     ]
-    cache_items.extend(f"./img/{img}" for img in image_files)
+    cache_items.extend("./" + path for path in image_paths)
     cache_items.extend(f"./{page}" for page in generated_pages)
     cache_items.extend(f"./{page}" for page in retired_pages)
     cache_items.extend(['./retired-cards.html', './css/card-archive.css', './js/card-archive.js'])
@@ -2139,17 +2139,6 @@ def update_service_worker(cards, generated_pages, retired_pages=(), source_root=
     core_cache_array = ",\n  ".join(json.dumps(item, ensure_ascii=False) for item in core_cache_items)
 
     sw_content = sw_path.read_text(encoding="utf-8")
-    revised_images = [
-        "./" + image for image, record in read_card_content().items()
-        if record.get("imageUpdatedAt") and Path(image).name in image_files
-    ]
-    revised_array = json.dumps(revised_images, ensure_ascii=False, indent=2)
-    sw_content = re.sub(
-        r"const revisedImageUrls = \[.*?\];",
-        f"const revisedImageUrls = {revised_array};",
-        sw_content,
-        flags=re.DOTALL,
-    )
     sw_content = re.sub(
         r"const urlsToCache = \[.*?\];",
         f"const urlsToCache = [\n  {cache_array}\n];",
@@ -2162,7 +2151,8 @@ def update_service_worker(cards, generated_pages, retired_pages=(), source_root=
         sw_content,
         flags=re.DOTALL,
     )
-    new_version = worker_version(source_root or ROOT, ROOT, sw_content, cache_items + core_cache_items)
+    new_version, sw_content = worker_version(
+        source_root or ROOT, ROOT, sw_content, cache_items + core_cache_items, image_paths)
     sw_content = re.sub(r"const CACHE_NAME = '.*?';", f"const CACHE_NAME = '{new_version}';", sw_content)
     write_if_changed(sw_path, sw_content)
 

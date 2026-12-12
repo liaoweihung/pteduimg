@@ -219,9 +219,27 @@ def runtime_digest(root, overlay=None, worker=None, extra=(), cache=None):
     return result.hexdigest()
 
 
-def worker_version(root, overlay, worker, extra):
+def worker_version(root, overlay, worker, extra, images):
+    """Images live in the source tree, never in the incremental output overlay."""
+    cache = _ACTIVE_RUNTIME_CACHE
+    if cache is None or cache.root != root.resolve():
+        cache = RuntimeDigestCache(root)
+    versions = {}
+    for name in images:
+        value = cache.file_digest(root, name)
+        if value == b"missing":
+            raise ValueError("Missing service-worker image: " + name)
+        versions["./" + name] = value.hex()
+    manifest = json.dumps(versions, ensure_ascii=False, indent=2)
+    worker, count = re.subn(r"const imageVersions = \{.*?\};",
+                            lambda _: f"const imageVersions = {manifest};", worker, flags=re.DOTALL)
+    if count != 1:
+        raise ValueError("Expected exactly one imageVersions declaration in sw.js")
     normalized = re.sub(r"const CACHE_NAME = '.*?';", "const CACHE_NAME = '';", worker)
-    return "pwa-cache-v" + runtime_digest(root, overlay, normalized, extra)[:24]
+    # A full build has no overlay. Reuse the same byte digests for the release key.
+    overlay = None if overlay == root else overlay
+    version = runtime_digest(root, overlay, normalized, extra, cache=cache)[:24]
+    return "pwa-cache-v" + version, worker
 
 
 def content_index(records):

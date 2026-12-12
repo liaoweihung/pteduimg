@@ -200,6 +200,14 @@ The site intentionally uses a cache-first service-worker strategy for HTML, scri
 
 Only `coreUrlsToCache` is pre-cached during installation. The larger generated `urlsToCache` list is not proof that all images/pages have been downloaded; non-core assets are generally cached when fetched. Preserve the stable runtime cache for previously viewed content.
 
+### Card image updates
+
+Full and incremental builds write a SHA-256 entry in `sw.js` (imageVersions) for every active card image, including cards without a text record. Use a full or incremental build for same-path replacements. The selected-page option (--only) skips global outputs. The site checker compares the inventory with the actual files. Continue recording editorial dates under SOP 4.
+
+Once the new worker controls the page, the next request for each image checks its entry in pwa-runtime-v1. A matching stamped response needs no network. A legacy entry is hashed locally. A miss or mismatch fetches the original URL bypassing the browser HTTP cache. Only verified bytes and their digest are saved together. A failed download or stale CDN response leaves an existing fallback available for the next request. A first visit without any fallback can show the live response without marking it current. Open pages are never forced to reload.
+
+Run `node tests/verify_image_cache.cjs` with Playwright and Chrome on localhost for upgrade, retry and offline checks. For rollback, release a corrected worker built from the current approved images. Keep runtime data, URLs and favorites intact.
+
 Keep the existing update pill (`#update-light`) on both `index.html` and `public.html`. When a new service worker has installed while an older one controls the current page, the pill must appear. The current worker uses `skipWaiting()` and `clients.claim()` to activate/take control automatically; this is distinct from reloading the displayed document. Users choose when to reload via the pill. Do not force reloads or silently replace the displayed page, and do not redesign worker activation as part of unrelated edits.
 
 ## Regression Check

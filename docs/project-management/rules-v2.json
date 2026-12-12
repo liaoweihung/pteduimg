@@ -419,7 +419,7 @@
     "page": "f007c7cafc9746ed3290942658d387b10c435e19c3638e023825b804309b7230",
     "footer": "44b7ee10d89e643b1efe4eb6951b0843a274d210db104c1869092987b31b9f79",
     "retirement": "6d40879d54047e373246556e673ded7a7fa92afa784ba588e4fef9f51e0120bc",
-    "global": "ac189e38d5d8532fea7438aa8c02f5d7b7ac6c7ea331a7084ddc47e5f750786b",
+    "global": "a05103bf3ae925bfc6f02abde00cd591719c7d42f4d14c4efb47cde2280f437c",
     "engine": "2cfb5da1cda5e28a3443a3d7bad89e7b8d30ab5764be788ba3864d3ebc0b2fba"
   },
   "integration_history": [
@@ -859,6 +859,17 @@
         "engine": "02465af2a4707bd7be60bcd63a498b6479f6ac07d033e2adf7ddf08570593595"
       },
       "request_id": "CR-2026-171"
+    },
+    {
+      "source_revision": "d65493e711f36ab1779ab39c51f8ad9442ebb727",
+      "previous_domains": {
+        "page": "f007c7cafc9746ed3290942658d387b10c435e19c3638e023825b804309b7230",
+        "footer": "44b7ee10d89e643b1efe4eb6951b0843a274d210db104c1869092987b31b9f79",
+        "retirement": "6d40879d54047e373246556e673ded7a7fa92afa784ba588e4fef9f51e0120bc",
+        "global": "ac189e38d5d8532fea7438aa8c02f5d7b7ac6c7ea331a7084ddc47e5f750786b",
+        "engine": "2cfb5da1cda5e28a3443a3d7bad89e7b8d30ab5764be788ba3864d3ebc0b2fba"
+      },
+      "request_id": "CR-2026-172"
     }
   ]
 }

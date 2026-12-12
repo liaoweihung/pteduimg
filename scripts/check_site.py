@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from collections import defaultdict
+import hashlib
 import html as html_module
 import json
 import re
@@ -300,13 +301,30 @@ def check_analytics_guards(failures: list[str]) -> None:
         )
 
 
-def check_service_worker(failures: list[str]) -> None:
+def check_service_worker(cards: dict, failures: list[str]) -> None:
     sw = read_text(ROOT / "sw.js")
+    manifests = re.findall(r"const imageVersions = (\{.*?\});", sw, re.DOTALL)
+    try:
+        versions = json.loads(manifests[0]) if len(manifests) == 1 else None
+    except json.JSONDecodeError:
+        versions = None
+    if not isinstance(versions, dict):
+        failures.append("Missing or malformed sw.js imageVersions")
+    else:
+        images = {step for card in cards.values() if not is_scheduled_hidden(card)
+                  for step in card.get("steps", []) if isinstance(step, str) and step.startswith("img/")}
+        stale = set(versions) ^ {"./" + name for name in images}
+        for name in images:
+            path = ROOT / name
+            if not path.is_file() or versions.get("./" + name) != hashlib.sha256(path.read_bytes()).hexdigest():
+                stale.add("./" + name)
+        check(not stale, f"sw.js image versions match {len(images)} active images",
+              f"Rebuild sw.js for missing, stale or extra images: {sorted(stale)[:10]}", failures)
     checks = [
         ("RUNTIME_CACHE", "runtime cache exists", "sw.js is missing runtime cache"),
         ("pwa-runtime-v1", "runtime cache has stable name", "sw.js runtime cache name changed/missing"),
         (
-            "cacheName !== CACHE_NAME && cacheName !== RUNTIME_CACHE",
+            r"name !== CACHE_NAME && /^pwa-cache-v[0-9a-f]{24}$/",
             "runtime cache survives version cleanup",
             "runtime cache may be deleted on each update",
         ),
@@ -596,7 +614,7 @@ def main() -> int:
         check_static_card_template(pages, failures)
         check_static_card_text_content(cards, failures)
         check_analytics_guards(failures)
-        check_service_worker(failures)
+        check_service_worker(cards, failures)
         check_oral_liquid_explorer(failures)
         check_medicine_shell(failures)
         check_medicine_data_regression(failures)

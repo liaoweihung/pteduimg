@@ -22,7 +22,7 @@
 
 | 改動 | 改哪裡 | 注意 |
 |---|---|---|
-| 換圖片 | 新圖（不含 Logo 的 PNG）轉檔加 Logo（做法同作業卡 1 第 3 步），**沿用原路徑與副檔名**覆蓋實際圖片（原圖是 `.png` 就輸出 PNG：把轉檔程式最後一行改成 `im.convert("RGB").save(dst, "PNG")`） | 該頁紀錄加上或更新 `"imageUpdatedAt": "今天"`，否則民眾手機會繼續顯示快取的舊圖。新圖上的文字與該頁文字必須仍然對得上；對不上就停下來問，不要維持 `matchConfidence: "high"` |
+| 換圖片 | 新圖（不含 Logo 的 PNG）轉檔加 Logo（做法同作業卡 1 第 3 步），**沿用原路徑與副檔名**覆蓋實際圖片（原圖是 `.png` 就輸出 PNG：把轉檔程式最後一行改成 `im.convert("RGB").save(dst, "PNG")`） | 該頁紀錄加上或更新 `"imageUpdatedAt": "今天"`，用於內容更新日期。快取版本由建置時的圖片檔案自動決定，無須另填。新圖上的文字與該頁文字必須仍然對得上；對不上就停下來問，不要維持 `matchConfidence: "high"` |
 | 改文字 | 該頁的 `title`、`summary`、`sections` | **醫療內容有改**：更新 `updatedAt`、`sourceCheckedAt`、`references`、`revisionCredit`（依素材填寫，`updatedAt` 和 `revisionCredit` 缺一個，「內容更新」那行就不會顯示），`needsMedicalReview` 設為 `true`。**只改不影響醫療意思的錯字或標點**：日期都不動。藥名、成分、劑量、單位、頻次、年齡或否定詞（不、勿、禁止）的錯字，視為醫療內容修改，須由素材端重新定稿後照「醫療內容有改」處理 |
 | 刪掉某段文字 | 該頁 `sections` 刪掉那一段 | `title`、`summary` 和至少一段 `sections` 必須保留 |
 | 食藥署仿單連結 | `data/label_links.json` 的 `pages` 物件內，以實際圖片路徑為鍵（例如 `img/<頁ID>.webp` 或 `img/<頁ID>.png`）：`[{"name": "品名", "license": "許可證字號", "url": "https://mcp.fda.gov.tw/im_detail_1/<許可證字號>"}]` | 網址只能用食藥署仿單平台，**直接用許可證字號組成**（URL 編碼方式照現有紀錄），**不上網搜尋、不開瀏覽器查核**，由藥師在預覽頁點開確認。只有品名、沒有許可證字號時，停下來問。刪除連結就移除該鍵 |
@@ -53,7 +53,7 @@ python -B build.py --incremental <本次修改的頁ID> ...
 ### 6. 檢查
 照作業卡 0 第 6 步。本卡的**頁面確認**：
 - 開啟修改的頁面，確認改動有出現在 HTML 裡。
-- 換圖時：逐張檢查疊上 Logo 的新圖，有問題照作業卡 1 第 9 步「Logo」的方式回報原因與處理方式，不自行移動、縮小 Logo 或修圖；並確認 `sw.js` 的 `revisedImageUrls` 有這張圖。
+- 換圖時：逐張檢查疊上 Logo 的新圖，有問題照作業卡 1 第 9 步「Logo」的方式回報原因與處理方式，不自行移動、縮小 Logo 或修圖；並確認全站檢查的 `sw.js image versions` 通過（自動逐張比對實際圖檔）。
 - 改仿單連結時：確認新增的網址有出現、刪除的網址已消失。
 
 ### 7. 回報
