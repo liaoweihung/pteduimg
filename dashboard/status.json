@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T09:51:56+08:00",
-  "baseline": "128baa9fee1e7f6001397ce7d1bc6651418cd9c9",
-  "scope": "網站來源快照；版本 128baa9f",
+  "generatedAt": "2026-12-12T11:53:12+08:00",
+  "baseline": "d65493e711f36ab1779ab39c51f8ad9442ebb727",
+  "scope": "網站來源快照；版本 d65493e7",
   "counts": {
     "cards": 608,
     "series": 121,
@@ -3955,7 +3955,7 @@
   },
   "sync": {
     "pages": 612,
-    "fields": 1039,
+    "fields": 1006,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4290,210 +4290,180 @@
       {
         "page": "acne_dailycare",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_05",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_06",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_07",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_08",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_09",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_10",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_qa_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_qa_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_face_wash_qa_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_patch_broken_skin",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_patch_how_to_use",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_patch_when_to_use",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_stage",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_01_basics",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_02_retinoids",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_03_azelaic",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_04_bpo",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_05_clindamycin",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_06_erythromycin",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_07_metronidazole",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_08_salicylic",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_09_combinations",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_10_pairing",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_11_routine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "acne_topicals_12_irritation",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5253,7 +5223,6 @@
       {
         "page": "comedo",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7403,14 +7372,12 @@
       {
         "page": "rosacea_skin_care",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "rosacea_vs_acne_clues",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
