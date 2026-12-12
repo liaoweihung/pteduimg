@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T02:19:08+08:00",
-  "baseline": "65364408f969ba32b6ebc3701151517f3413d665",
-  "scope": "網站來源快照；版本 65364408",
+  "generatedAt": "2026-12-13T02:27:57+08:00",
+  "baseline": "9d49660d573be8cbea10f949174baca690f849a1",
+  "scope": "網站來源快照；版本 9d49660d",
   "counts": {
-    "cards": 610,
-    "series": 121,
-    "allSeries": 125,
+    "cards": 620,
+    "series": 122,
+    "allSeries": 126,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -19,7 +19,7 @@
     "growth": 1,
     "infectious_diseases": 6,
     "eyes": 4,
-    "gastrointestinal": 13,
+    "gastrointestinal": 14,
     "oral_health": 5,
     "insect_repellent": 2,
     "elimination_care": 5,
@@ -1304,6 +1304,16 @@
         "gastrointestinal"
       ],
       "departments": []
+    },
+    {
+      "id": "colonoscopy_prep",
+      "title": "大腸鏡前清腸與檢查準備",
+      "count": 10,
+      "hidden": false,
+      "areas": [
+        "gastrointestinal"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -1978,6 +1988,86 @@
       "issues": [
         "text_status",
         "date_status"
+      ]
+    },
+    {
+      "title": "保可淨、耐福力散等清腸劑怎麼喝？",
+      "path": "cards/colonoscopy_bowel_prep_meds.html",
+      "series": "colonoscopy_prep",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "糞便潛血陽性一定要做大腸鏡嗎？",
+      "path": "cards/colonoscopy_fobt_positive.html",
+      "series": "colonoscopy_prep",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "低渣飲食可以喝咖啡、豆漿、吃香蕉嗎？",
+      "path": "cards/colonoscopy_food_traffic_light.html",
+      "series": "colonoscopy_prep",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "低渣飲食前 3 天吃什麼？外食、超商直接選",
+      "path": "cards/colonoscopy_low_residue_diet.html",
+      "series": "colonoscopy_prep",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "生理期或有痔瘡，可以做大腸鏡嗎？",
+      "path": "cards/colonoscopy_period_hemorrhoids.html",
+      "series": "colonoscopy_prep",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "大腸鏡切息肉後吃什麼？這些警訊快急診",
+      "path": "cards/colonoscopy_post_polypectomy.html",
+      "series": "colonoscopy_prep",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "大腸鏡前 3 天到當天怎麼準備？一張時間軸看懂",
+      "path": "cards/colonoscopy_prep_timeline.html",
+      "series": "colonoscopy_prep",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "清腸劑多久會拉？拉出清水還要喝第 2 劑嗎？",
+      "path": "cards/colonoscopy_prep_troubleshoot.html",
+      "series": "colonoscopy_prep",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "無痛大腸鏡一定要人陪嗎？麻醉與卸甲提醒",
+      "path": "cards/colonoscopy_sedation_guide.html",
+      "series": "colonoscopy_prep",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "做大腸鏡前哪些藥要停？帶藥袋先問醫師",
+      "path": "cards/colonoscopy_stop_meds.html",
+      "series": "colonoscopy_prep",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -3950,28 +4040,28 @@
     "text_status": {
       "machine_pass": 428,
       "missing": 104,
-      "partial": 78
+      "partial": 88
     },
     "reference_status": {
       "missing": 181,
-      "machine_pass": 403,
+      "machine_pass": 413,
       "partial": 26
     },
     "date_status": {
       "missing": 179,
-      "machine_pass": 356,
+      "machine_pass": 366,
       "partial": 75
     },
     "footer_status": {
-      "machine_pass": 610
+      "machine_pass": 620
     },
     "jsonld_status": {
-      "machine_pass": 610
+      "machine_pass": 620
     }
   },
   "sync": {
-    "pages": 614,
-    "fields": 1002,
+    "pages": 624,
+    "fields": 994,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4751,7 +4841,6 @@
       {
         "page": "amlodipine_calcium_supplement",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4980,14 +5069,12 @@
       {
         "page": "bp_meds_anticoagulant_label",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bp_meds_fiber_timing",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5237,6 +5324,66 @@
         ]
       },
       {
+        "page": "colonoscopy_bowel_prep_meds",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "colonoscopy_fobt_positive",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "colonoscopy_food_traffic_light",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "colonoscopy_low_residue_diet",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "colonoscopy_period_hemorrhoids",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "colonoscopy_post_polypectomy",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "colonoscopy_prep_timeline",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "colonoscopy_prep_troubleshoot",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "colonoscopy_sedation_guide",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "colonoscopy_stop_meds",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "comedo",
         "fields": [
           "rules_sha256"
@@ -5362,7 +5509,6 @@
       {
         "page": "constipation_types",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5385,7 +5531,6 @@
       {
         "page": "contraceptive_pill_vitamin_c",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6142,42 +6287,36 @@
       {
         "page": "hemorrhoids_bleeding",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hemorrhoids_cancer_worry",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hemorrhoids_medicines",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hemorrhoids_ointment_how_to",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hemorrhoids_suppository_how_to",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hemorrhoids_what_to_do",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6569,42 +6708,36 @@
       {
         "page": "laxative_bulk",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "laxative_comparison",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "laxative_duration",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "laxative_osmotic",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "laxative_saline",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "laxative_stimulant",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7499,7 +7632,6 @@
       {
         "page": "sleep_med_taper_supplements",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
