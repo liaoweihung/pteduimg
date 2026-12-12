@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T12:45:08+08:00",
-  "baseline": "200b88ca976f1dd6e7ada99676a408b9349ab5ce",
-  "scope": "網站來源快照；版本 200b88ca",
+  "generatedAt": "2026-12-12T09:51:56+08:00",
+  "baseline": "128baa9fee1e7f6001397ce7d1bc6651418cd9c9",
+  "scope": "網站來源快照；版本 128baa9f",
   "counts": {
-    "cards": 597,
-    "series": 120,
-    "allSeries": 124,
+    "cards": 608,
+    "series": 121,
+    "allSeries": 125,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -19,7 +19,7 @@
     "growth": 1,
     "infectious_diseases": 6,
     "eyes": 4,
-    "gastrointestinal": 12,
+    "gastrointestinal": 13,
     "oral_health": 5,
     "insect_repellent": 2,
     "elimination_care": 5,
@@ -1294,6 +1294,16 @@
         "gastrointestinal"
       ],
       "departments": []
+    },
+    {
+      "id": "nausea_adult",
+      "title": "突然噁心想吐怎麼辦？原因、腸胃藥、止吐藥與就醫一次看",
+      "count": 11,
+      "hidden": false,
+      "areas": [
+        "gastrointestinal"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -1757,6 +1767,24 @@
       ]
     },
     {
+      "title": "想吐藥局買得到止吐藥嗎？口服藥、止吐針與塞劑差別一次看",
+      "path": "cards/antiemetics_pharmacy_vs_prescription.html",
+      "series": "nausea_adult",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "胃鏡正常卻天天想吐？自律神經失調、焦慮反胃怎麼分辨與就醫科別",
+      "path": "cards/anxiety_autonomic_nausea_normal_endoscopy.html",
+      "series": "nausea_adult",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "人工皮與石蠟紗布，有什麼不同？",
       "path": "cards/artficial_vs_paraffin.html",
       "series": "wound_dressings",
@@ -2126,6 +2154,15 @@
       ]
     },
     {
+      "title": "頭暈或頭痛又想吐怎麼辦？先分天旋地轉還是偏頭痛再就醫",
+      "path": "cards/dizziness_headache_nausea.html",
+      "series": "nausea_adult",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "乾眼症",
       "path": "cards/dry_eye_comp.html",
       "series": "dry_eye",
@@ -2152,6 +2189,15 @@
       "issues": [
         "text_status",
         "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "一直想吐卻吐不出來、早上刷牙乾嘔？常見原因、安全舒緩與為什麼別自己催吐",
+      "path": "cards/dry_heaving_morning_nausea.html",
+      "series": "nausea_adult",
+      "issues": [
+        "text_status",
         "date_status"
       ]
     },
@@ -2368,6 +2414,15 @@
       "issues": [
         "text_status",
         "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "打瘦瘦針（猛健樂、週纖達）噁心想吐、胃脹氣怎麼辦？飲食與腸胃藥搭配提醒",
+      "path": "cards/glp1_mounjaro_wegovy_nausea.html",
+      "series": "nausea_adult",
+      "issues": [
+        "text_status",
         "date_status"
       ]
     },
@@ -2682,6 +2737,15 @@
       ]
     },
     {
+      "title": "吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則",
+      "path": "cards/medication_induced_nausea_stop_or_not.html",
+      "series": "nausea_adult",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "胃幽門螺旋桿菌檢查原理",
       "path": "cards/methodology_of_exam_Hp.html",
       "series": "Hpylori_exam",
@@ -2747,6 +2811,34 @@
       "issues": [
         "text_status",
         "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "突然噁心想吐怎麼辦？先查近期新吃藥與 4 大常見原因",
+      "path": "cards/nausea_causes_what_to_do.html",
+      "series": "nausea_adult",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "想吐可以吃表飛鳴、太田胃散或正露丸嗎？先看這幾類常見腸胃藥誰才對症",
+      "path": "cards/nausea_otc_gi_meds_comparison.html",
+      "series": "nausea_adult",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "想吐可以吃什麼、喝什麼？先別急著吃酸梅、喝可樂或直接灌舒跑",
+      "path": "cards/nausea_what_to_eat_drink.html",
+      "series": "nausea_adult",
+      "issues": [
+        "text_status",
         "date_status"
       ]
     },
@@ -3429,6 +3521,15 @@
       ]
     },
     {
+      "title": "吃太飽、胃痛胃脹或胃食道逆流一直想吐？空腹與飯後緩解及用藥時機",
+      "path": "cards/stomach_pain_bloating_gerd_nausea.html",
+      "series": "nausea_adult",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "胃痛吃什麼？香蕉可以，牛奶不能顧胃",
       "path": "cards/stomach_pain_food.html",
       "series": "stomach_pain_reflux",
@@ -3718,6 +3819,15 @@
       ]
     },
     {
+      "title": "一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準",
+      "path": "cards/vomiting_which_doctor_red_flags.html",
+      "series": "nausea_adult",
+      "issues": [
+        "text_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "若元益生菌錠：比菲德氏菌＋乳酸菌，和若元錠不一樣",
       "path": "cards/wakamoto_probiotic.html",
       "series": "probiotic_powder",
@@ -3824,28 +3934,28 @@
     "text_status": {
       "machine_pass": 428,
       "missing": 104,
-      "partial": 65
+      "partial": 76
     },
     "reference_status": {
       "missing": 181,
-      "machine_pass": 391,
-      "partial": 25
+      "machine_pass": 401,
+      "partial": 26
     },
     "date_status": {
-      "missing": 180,
+      "missing": 179,
       "machine_pass": 354,
-      "partial": 63
+      "partial": 75
     },
     "footer_status": {
-      "machine_pass": 597
+      "machine_pass": 608
     },
     "jsonld_status": {
-      "machine_pass": 597
+      "machine_pass": 608
     }
   },
   "sync": {
-    "pages": 601,
-    "fields": 1043,
+    "pages": 612,
+    "fields": 1039,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4691,10 +4801,20 @@
         ]
       },
       {
+        "page": "antiemetics_pharmacy_vs_prescription",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "antiphen",
         "fields": [
-          "content_sha256",
-          "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "anxiety_autonomic_nausea_normal_endoscopy",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -5460,6 +5580,12 @@
         ]
       },
       {
+        "page": "dizziness_headache_nausea",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "drug_weight_gain_1",
         "fields": [
           "source_sha256",
@@ -5508,6 +5634,12 @@
       },
       {
         "page": "dry_eye_tx",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "dry_heaving_morning_nausea",
         "fields": [
           "rules_sha256"
         ]
@@ -5613,7 +5745,6 @@
       {
         "page": "emergency_contraceptive_pills_notice",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5798,7 +5929,6 @@
       {
         "page": "flu_oseltamivir_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5898,6 +6028,12 @@
       },
       {
         "page": "girl_height2",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "glp1_mounjaro_wegovy_nausea",
         "fields": [
           "rules_sha256"
         ]
@@ -6112,7 +6248,6 @@
       {
         "page": "idofen_suspension",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6240,7 +6375,6 @@
       {
         "page": "insomnia_card14",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6512,7 +6646,12 @@
       {
         "page": "macsafe_suspension",
         "fields": [
-          "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "medication_induced_nausea_stop_or_not",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -6531,24 +6670,18 @@
       {
         "page": "motion_sickness_meds_1",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "motion_sickness_meds_2",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "motion_sickness_meds_3",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6633,6 +6766,24 @@
         ]
       },
       {
+        "page": "nausea_causes_what_to_do",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "nausea_otc_gi_meds_comparison",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "nausea_what_to_eat_drink",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "norovirus_what_to_do",
         "fields": [
           "rules_sha256"
@@ -6641,8 +6792,6 @@
       {
         "page": "notice_ped_fever_reducer",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7567,6 +7716,12 @@
         ]
       },
       {
+        "page": "stomach_pain_bloating_gerd_nausea",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "stomach_pain_food",
         "fields": [
           "rules_sha256"
@@ -7791,6 +7946,12 @@
       },
       {
         "page": "vag_oint_6",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "vomiting_which_doctor_red_flags",
         "fields": [
           "rules_sha256"
         ]
