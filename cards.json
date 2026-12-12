@@ -694,13 +694,20 @@
       "咬傷",
       "破傷風",
       "傷口感染",
-      "就醫警訊"
+      "就醫警訊",
+      "OK繃",
+      "防水OK繃",
+      "關節OK繃",
+      "液體OK繃",
+      "絆創膏"
     ],
     "texts": [
       "這個傷口，可以自己照顧嗎？",
       "小擦傷、割傷，先這樣處理",
       "傷口清潔與消毒，怎麼分？",
       "傷口一定要擦抗生素嗎？",
+      "OK繃怎麼貼才對？清潔擦乾再貼，每天至少換 1 次",
+      "關節＆防水 OK繃怎麼貼？剪開貼法不卡卡，防水 4 訣竅",
       "受傷後，需要評估破傷風嗎？",
       "傷口正在變好，還是需要就醫？"
     ],
@@ -709,6 +716,8 @@
       "img/slipped_fall_wound.webp",
       "img/wound_4_soln.webp",
       "img/wound_oint.webp",
+      "img/ok_bandage_how_to_apply.webp",
+      "img/ok_bandage_joint_waterproof.webp",
       "img/wound_tetanus.webp",
       "img/wound_healing_signs.webp"
     ],
@@ -717,6 +726,8 @@
       "fall_wound-0",
       "fall_wound-4",
       "fall_wound-1",
+      "fall_wound-ok_bandage_how_to_apply",
+      "fall_wound-ok_bandage_joint_waterproof",
       "wound_tetanus-0",
       "wound_healing_signs-0"
     ],

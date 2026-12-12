@@ -35226,5 +35226,239 @@
     ],
     "matchConfidence": "high",
     "needsMedicalReview": true
+  },
+  {
+    "cardId": "fall_wound",
+    "image": "img/ok_bandage_how_to_apply.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/ok_bandage_how_to_apply.html",
+    "title": "OK繃怎麼貼才對？清潔擦乾再貼，每天至少換 1 次",
+    "seoTitle": "OK繃怎麼貼？正確貼法 3 步驟、多久換一次、哪些傷口不能只貼 OK繃｜藥局衛教助手",
+    "metaDescription": "OK繃先清潔、擦乾再貼：用生理食鹽水沖洗、輕壓吸乾，不用酒精；拿兩側貼布，手指不要碰到中間棉墊；貼平整、不要拉太緊。弄濕、弄髒、滲液、翹起就換，沒弄濕也每天至少換 1 次。傷口深、血止不住、生鏽或髒東西刺傷、動物咬傷、紅腫化膿，要看醫生。",
+    "altText": "OK繃怎麼貼才對衛教圖卡：正確貼法 3 步驟清潔並擦乾生理食鹽水沖洗輕壓吸乾避免酒精、不碰中間棉墊雙手拿兩側貼布、平整不拉太緊以免影響血液循環、弄濕弄髒滲液翹起立刻換沒弄濕每天至少換 1 次、關節處選彈性透氣款需碰水選防水款、傷口太深血流不止生鏽刺傷動物咬傷紅腫熱痛化膿請盡快就醫",
+    "summary": "OK繃要貼在清潔、擦乾的傷口上。手拿兩側貼布，不要碰到中間的吸水棉墊，貼平整、不要拉太緊。弄濕、弄髒就換，沒弄濕也每天至少換 1 次。傷口深、血止不住或被動物咬傷，不要只貼 OK繃。",
+    "sections": [
+      {
+        "heading": "OK繃正確貼法 3 步驟",
+        "blocks": [
+          {
+            "ordered": true,
+            "items": [
+              "**清潔並擦乾**：用生理食鹽水沖洗傷口，再用乾淨紗布輕壓吸乾，不要用力擦。不需要用酒精、雙氧水，會刺激傷口。",
+              "**不碰中間棉墊**：撕開包裝後，雙手拿兩側貼布，手指不要碰到中間的吸水棉墊，棉墊對準傷口貼上。",
+              "**平整不拉太緊**：服貼包覆就好，不要用力拉緊；繞手指貼太緊，會影響血液循環。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "OK繃多久換一次？",
+        "blocks": [
+          {
+            "items": [
+              "弄濕、弄髒、滲液，或邊緣翹起，就立刻換。",
+              "沒弄濕，也建議每天至少換 1 次，順便看看傷口有沒有紅腫、化膿。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "OK繃怎麼選？",
+        "blocks": [
+          {
+            "items": [
+              "**關節處**（手指、手肘、膝蓋）：選彈性、透氣的款式，比較不容易脫落。關節的貼法見下一張。",
+              "**需要碰水**（洗手、洗碗、洗澡）：選防水款，碰水後要檢查有沒有進水。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "哪些傷口不要只貼 OK繃？",
+        "text": "出現下面情況，請盡快就醫：",
+        "blocks": [
+          {
+            "items": [
+              "傷口太深、裂開很大",
+              "壓住止血超過 10～15 分鐘，血還是止不住",
+              "被生鏽或髒的東西刺傷（例如鐵釘），要注意破傷風（見本站破傷風頁）",
+              "被動物或人咬傷",
+              "出現紅腫熱痛、化膿"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "傷口要讓它透氣，還是貼起來比較好？",
+        "answer": "貼起來比較好。食藥署建議傷口照護「沖、擦、敷、看」，保持適當濕潤、蓋住傷口，比讓傷口晾乾好得快，也比較不會弄髒。"
+      },
+      {
+        "question": "OK繃底下可以擦藥膏嗎？",
+        "answer": "小傷口清潔後可以薄擦一層藥膏再貼 OK繃。貼的地方皮膚要先擦乾淨，OK繃邊緣沾到藥膏會黏不住。"
+      },
+      {
+        "question": "被生鏽的鐵釘刺到，要打破傷風嗎？",
+        "answer": "要看最後一次打破傷風疫苗是多久以前。疾管署原則：小而乾淨的傷口，最後一劑超過 10 年要追加；其他傷口（深的穿刺傷、髒污傷口、咬傷等），超過 5 年就要追加；不確定或打不到 3 劑，要給醫師評估。記不得就去看醫生。詳細說明請看本站破傷風頁。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "受傷後，需要評估破傷風嗎？",
+        "url": "../cards/wound_tetanus.html"
+      },
+      {
+        "title": "關節＆防水 OK繃怎麼貼？剪開貼法不卡卡，防水 4 訣竅",
+        "url": "../cards/ok_bandage_joint_waterproof.html"
+      },
+      {
+        "title": "小擦傷、割傷，先這樣處理",
+        "url": "../cards/slipped_fall_wound.html"
+      },
+      {
+        "title": "傷口覆蓋與固定",
+        "url": "../cards/wound_cover.html"
+      }
+    ],
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "衛福部食藥署：傷口護理四步驟「沖、擦、敷、看」",
+        "url": "https://www.mohw.gov.tw/fp-16-22744-1.html"
+      },
+      {
+        "title": "疾病管制署：受傷後傷口之預防破傷風處理措施原則",
+        "url": "https://www.cdc.gov.tw/En/File/Get/pjI-z9VVP5kMgbb80TQCCg"
+      },
+      {
+        "title": "疾病管制署：破傷風常見問答",
+        "url": "https://www.cdc.gov.tw/En/Category/QAPage/Fb6eoaLDn0r0iM5B3TmiuQ"
+      },
+      {
+        "title": "Nationwide Children's Hospital：Taking Care of Cuts and Scrapes",
+        "url": "https://www.nationwidechildrens.org/family-resources-education/family-resources-library/taking-care-of-cuts-and-scrapes"
+      },
+      {
+        "title": "WebMD：How to Treat Minor Cuts and Scrapes",
+        "url": "https://webmd.com/first-aid/qa/what-are-the-signs-of-an-infection-in-a-cut-or-scrape"
+      },
+      {
+        "title": "HSE（愛爾蘭衛生署）：How to apply a plaster",
+        "url": "https://www.hse.ie/conditions/wounds/apply/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "fall_wound",
+    "image": "img/ok_bandage_joint_waterproof.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/ok_bandage_joint_waterproof.html",
+    "title": "關節＆防水 OK繃怎麼貼？剪開貼法不卡卡，防水 4 訣竅",
+    "seoTitle": "手指關節 OK繃怎麼貼不會掉？指尖貼法、防水 OK繃洗澡怎麼貼不進水｜藥局衛教助手",
+    "metaDescription": "關節處把 OK繃兩側貼布從中間剪開、不剪到棉墊，棉墊蓋住傷口，4 條貼布在關節上下交叉貼，彎曲不卡；指尖兩側各剪一個 V 型缺口，交疊包住指頭。防水 OK繃要貼在完全擦乾的皮膚上、壓緊邊緣，碰水後起泡、進水或翹起就換；感染化膿的傷口不要貼。沒弄濕也每天至少換 1 次。",
+    "altText": "關節和防水 OK繃怎麼貼衛教圖卡：關節處貼法兩側剪一刀不剪到中間棉墊、交叉斜向包覆關節上下活動自如、指尖側邊剪 V 型交疊包覆指頭、防水 OK繃 4 訣竅皮膚完全擦乾、手溫輕壓邊緣、碰水後檢查起泡進水翹起立即換、化膿紅腫滲液多的感染傷口別貼、防水 OK繃每天至少換 1 次紅腫熱痛化膿就醫",
+    "summary": "手指關節的 OK繃容易一彎就掉：把兩側貼布從中間剪開，在關節上下交叉貼，彎起來就不卡；指尖則剪 V 型缺口包住指頭。防水 OK繃要貼在完全乾的皮膚上、壓緊邊緣，碰水後檢查，進水就換。",
+    "sections": [
+      {
+        "heading": "手指關節 OK繃怎麼貼不會掉？",
+        "blocks": [
+          {
+            "ordered": true,
+            "items": [
+              "**兩側剪一刀**：撕開前，把左右兩邊的貼布各從中間剪開，變成 4 條。不要剪到中間的吸水棉墊。",
+              "**交叉包覆**：棉墊對準傷口貼上，4 條貼布斜向交叉，分別貼在關節的上方和下方，手指彎曲時不會拉扯脫落。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "指尖 OK繃怎麼貼？",
+        "text": "兩側貼布在靠近棉墊的地方，各剪掉一個小 V 型（小三角形），變成 4 片小翼。棉墊蓋住指尖傷口，前後兩片對折包住指頭，再把兩側交疊貼牢。"
+      },
+      {
+        "heading": "防水 OK繃怎麼貼才不會進水？",
+        "blocks": [
+          {
+            "ordered": true,
+            "items": [
+              "**皮膚完全擦乾**：水分和皮膚油脂都會讓 OK繃黏不牢，貼之前用紗布吸乾。",
+              "**輕壓邊緣**：貼上後用指腹沿著邊緣壓一圈，約 10 秒，讓貼布服貼封住；不同產品依包裝說明。",
+              "**碰水後檢查**：洗澡或碰水後，看到起泡、進水或邊緣翹起，立刻換新的。",
+              "**感染傷口別貼**：傷口已經化膿、紅腫或滲液多，防水 OK繃把傷口封住，會更嚴重，請就醫。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "防水 OK繃要多久換一次？",
+        "text": "防水 OK繃把傷口封住、比較悶，沒弄濕也建議每天至少換 1 次。傷口持續紅腫熱痛、化膿，請盡快就醫。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "防水 OK繃可以泡澡、游泳嗎？",
+        "answer": "有些產品標示可以游泳，但泡水越久越容易進水。泡完一定要檢查，進水或翹起就換；傷口還沒癒合，盡量不要泡澡、泡溫泉。"
+      },
+      {
+        "question": "防水 OK繃和人工皮一樣嗎？",
+        "answer": "不一樣。防水 OK繃中間是吸水棉墊，建議每天換；人工皮（水膠敷料）是整片吸收滲液的敷料，依產品可以貼好幾天。用法請看人工皮相關頁面。"
+      },
+      {
+        "question": "手指關節很難貼，可以用液體 OK繃嗎？",
+        "answer": "可以。食藥署說明，液體 OK繃（液體絆創膏）適合邊緣整齊的小切割傷，以及手指間、指關節這類不好貼的地方；大面積傷口、擦傷、化膿、燙傷不要用。部分產品含樟腦，蠶豆症（G6PD 缺乏症）的人要避免。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "OK繃怎麼貼才對？清潔擦乾再貼，每天至少換 1 次",
+        "url": "../cards/ok_bandage_how_to_apply.html"
+      },
+      {
+        "title": "人工皮多久換一次？什麼時候不用貼？",
+        "url": "../cards/hydrocolloid_how_to_use.html"
+      },
+      {
+        "title": "人工皮怎麼貼？一步一步做",
+        "url": "../cards/hydrocolloid_apply_steps.html"
+      },
+      {
+        "title": "傷口覆蓋與固定",
+        "url": "../cards/wound_cover.html"
+      }
+    ],
+    "updatedAt": "2026-12-12",
+    "sourceCheckedAt": "2026-12-12",
+    "revisionCredit": "藥師提供並確認圖卡與網頁文字；AI 依原廠仿單與國際指引核對整理",
+    "references": [
+      {
+        "title": "衛福部食藥署：液體絆創膏（液體 OK繃）是醫療器材",
+        "url": "https://mohw.gov.tw/cp-16-75837-1.html"
+      },
+      {
+        "title": "衛福部食藥署：傷口護理四步驟「沖、擦、敷、看」",
+        "url": "https://www.mohw.gov.tw/fp-16-22744-1.html"
+      },
+      {
+        "title": "Band-Aid（澳洲）Aquablock 防水 OK繃使用說明：皮膚清潔乾燥後使用、每天更換",
+        "url": "https://band-aid.com.au/products/waterproof/Aquablock40"
+      },
+      {
+        "title": "3M Nexcare 防水 OK繃常見問答：貼前皮膚不要有乳液或藥膏",
+        "url": "https://www.nexcare.3mae.ae/3M/en_AE/Nexcare-CEEMEA/connect/faqs/"
+      },
+      {
+        "title": "iFixit：How to apply an Adhesive Bandage on a Fingertip（指尖剪三角形貼法）",
+        "url": "https://www.ifixit.com/Guide/How+to+apply+an+Adhesive+Bandage+on+a+Fingertip/161860"
+      },
+      {
+        "title": "TVBS 健康 2.0：液體 OK繃適用傷口、蠶豆症不宜（引食藥署）",
+        "url": "https://health.tvbs.com.tw/medical/341808"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
   }
 ]

@@ -570,11 +570,11 @@ def check_wound_regrouping(cards: dict, manual: dict, failures: list[str]) -> No
         if isinstance(record, dict):
             records_by_stem[Path(record.get('image', '')).stem].append(record)
     seo = load_json(ROOT / 'seo.json')
-    for key, size in sizes.items():
+    for key, min_size in sizes.items():
         card = cards.get(key, {})
         steps = card.get('steps', [])
         favorites = card.get('favorite_keys', [])
-        if card != manual.get(key) or len(steps) != size or len(favorites) != size:
+        if card != manual.get(key) or len(steps) < min_size or len(favorites) != len(steps):
             errors.append(key + ': metadata or count mismatch')
             continue
         for image, favorite in zip(steps, favorites):
@@ -593,7 +593,7 @@ def check_wound_regrouping(cards: dict, manual: dict, failures: list[str]) -> No
                 errors.append(image + ': stale share image')
     if any(actual.get(image) != favorite for image, favorite in expected.items()):
         errors.append('original fall_wound-0 through fall_wound-11 no longer map to original images')
-    expected_total = sum(sizes.values())
+    expected_total = sum(len(cards.get(key, {}).get('steps', [])) for key in sizes)
     if len(actual) != expected_total or len(set(actual.values())) != expected_total:
         errors.append('wound images or favorite keys are duplicated')
     check(not errors, 'wound series preserve all 12 legacy favorites and synchronized WebP/text/SEO',

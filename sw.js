@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v1cd3962d32754daa8eea1330';
+const CACHE_NAME = 'pwa-cache-v9136a01c00270ab696b73f8f';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -484,6 +484,8 @@ const urlsToCache = [
   "./img/notice_ped_fever_reducer.webp",
   "./img/ohta_isan.webp",
   "./img/oint_choose.webp",
+  "./img/ok_bandage_how_to_apply.webp",
+  "./img/ok_bandage_joint_waterproof.webp",
   "./img/oneFTU.webp",
   "./img/orabase.webp",
   "./img/oral_hygiene_01.webp",
@@ -768,6 +770,8 @@ const urlsToCache = [
   "./cards/slipped_fall_wound.html",
   "./cards/wound_4_soln.html",
   "./cards/wound_oint.html",
+  "./cards/ok_bandage_how_to_apply.html",
+  "./cards/ok_bandage_joint_waterproof.html",
   "./cards/wound_tetanus.html",
   "./cards/wound_healing_signs.html",
   "./cards/bruising_care_1.html",
@@ -1745,6 +1749,8 @@ const imageVersions = {
   "./img/notice_ped_fever_reducer.webp": "1da4fc890086638928f1049870066b1afd987617c4b25be70035dd22c14087db",
   "./img/ohta_isan.webp": "a9f5d2d74100d8e04471e6103e29db00933845efd7d3fe79b0f1b6d948439a52",
   "./img/oint_choose.webp": "57825e376c28d0187364a719e705bf4f121ad5548b8b61861d730ac5a55f5599",
+  "./img/ok_bandage_how_to_apply.webp": "dfe035c74e944ecd1ae8815b93893fb1972cd549a16b3e607dd696e25380217d",
+  "./img/ok_bandage_joint_waterproof.webp": "459cfa3c5bb3a5e25691d65e6b87863fab4f4da56339f7d31b9629e823e410dd",
   "./img/oneFTU.webp": "3086e24adf3a30583ec619637dc2eaa1204a4ad58ec7f10e85cc596eb931bd53",
   "./img/orabase.webp": "ec047111ae40eba2bbcf4679239df188701556b1fe8c8c760810d19df1a4d393",
   "./img/oral_hygiene_01.webp": "c66e613150e08d51629e4614dca7602d4b37f4892f0b8feccbeb48f4f30137ab",

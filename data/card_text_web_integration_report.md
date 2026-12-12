@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：428
-- 失敗頁數：76
+- 失敗頁數：78
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -509,3 +509,5 @@
 | nausea_adult | 胃鏡正常卻天天想吐？自律神經失調、焦慮反胃怎麼分辨與就醫科別 | https://liaoweihung.github.io/pteduimg/cards/anxiety_autonomic_nausea_normal_endoscopy.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | nausea_adult | 吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則 | https://liaoweihung.github.io/pteduimg/cards/medication_induced_nausea_stop_or_not.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | nausea_adult | 打瘦瘦針（猛健樂、週纖達）噁心想吐、胃脹氣怎麼辦？飲食與腸胃藥搭配提醒 | https://liaoweihung.github.io/pteduimg/cards/glp1_mounjaro_wegovy_nausea.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| fall_wound | OK繃怎麼貼才對？清潔擦乾再貼，每天至少換 1 次 | https://liaoweihung.github.io/pteduimg/cards/ok_bandage_how_to_apply.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| fall_wound | 關節＆防水 OK繃怎麼貼？剪開貼法不卡卡，防水 4 訣竅 | https://liaoweihung.github.io/pteduimg/cards/ok_bandage_joint_waterproof.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
