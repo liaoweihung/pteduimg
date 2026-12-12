@@ -69,37 +69,28 @@ def domains(root):
                           "template": source_hash(root, "templates/site-footer.html"),
                           "styles": re.findall(r'\.site-footer(?: a(?::active)?)?\s*\{[^}]*\}',
                                                text(root, "css/base.css"))}),
-        "acne_topic": closure(root, "scripts/acne_pilot.py", ["is_acne_topic", "render_topic_return"]),
-        "pilot": digest({"code": closure(root, "scripts/acne_pilot.py",
-                                          ["load_navigation", "render_navigation", "STYLES"]),
-                         "navigation": json.loads(text(root, "data/acne_navigation.json"))}),
         "retirement": source_hash(root, "scripts/card_archive.py"),
         # Global generation also consumes page rendering/SEO. Conservative whole-file
         # coverage here retains orchestrator, PWA, index, sitemap and merge safeguards.
         "global": digest({name: source_hash(root, name) for name in [
             "build.py", "scripts/incremental_build.py", "scripts/card_archive.py",
-            "scripts/site_footer.py", "scripts/site_header.py", "scripts/acne_pilot.py",
-            "templates/site-footer.html", "data/acne_navigation.json", "css/base.css"]}),
+            "scripts/site_footer.py", "scripts/site_header.py",
+            "templates/site-footer.html", "css/base.css"]}),
         "engine": source_hash(root, "scripts/rule_fingerprints.py"),
     }
 
 
-def applicable(row, cards, navigation, root):
+def applicable(row, cards, root):
     if row["visibility"] == "retired":
         return ["engine", "retirement"]
     card = cards[row["primary_series_id"]]
     result = ["engine", "page"]
-    acne = "acne" in card.get("topics", []) or row["primary_series_id"] == "rosacea_care"
-    if acne:
-        result.append("acne_topic")
     # Include legacy output actually using the footer as well as generator opt-ins.
     html = text(root, row["page_path"]) if (root / row["page_path"]).is_file() else ""
-    if card.get("showFooter") or acne or 'class="site-footer"' in html:
+    if card.get("showFooter") or 'class="site-footer"' in html:
         result.append("footer")
-    if row["page_id"] in {p["page_id"] for p in navigation["pages"]}:
-        result.extend(["pilot", "footer"])
     return sorted(set(result))
 
 
-def page_hash(row, cards, navigation, root, values):
-    return digest({name: values[name] for name in applicable(row, cards, navigation, root)})
+def page_hash(row, cards, root, values):
+    return digest({name: values[name] for name in applicable(row, cards, root)})

@@ -35,8 +35,6 @@ class IncrementalTests(unittest.TestCase):
         self.put("cards.retired.json", [])
         self.put("seo.json", {})
         self.sources()
-        self.addCleanup(patch.stopall)
-        patch.object(build, "load_navigation", return_value={}).start()
         self.scope = inc.use_root(build, self.root)
         self.scope.__enter__()
         self.addCleanup(self.scope.__exit__, None, None, None)
@@ -67,6 +65,34 @@ class IncrementalTests(unittest.TestCase):
     def append(self):
         self.cards["six"]["steps"].append("img/a6.webp")
         self.sources()
+
+    def test_topic_questions_follow_series_data_without_special_ids(self):
+        other = self.state()["cards/other.html"]
+        hub = self.cards["six"]["topic_hub"] = {
+            "url": "topics/example.html", "label": "Example & home",
+            "next_questions": {"a1": [{"target": "cards/other.html", "label": "Why & how?"}]},
+        }
+        self.sources()
+        self.run_build("--incremental", "a1")
+
+        def render(name):
+            return (self.root / f"cards/{name}.html").read_text(encoding="utf-8")
+
+        self.assertIn('href="../cards/other.html">Why &amp; how?</a>', render("a1"))
+        self.assertIn('href="../topics/example.html">Example &amp; home</a>', render("a0"))
+        self.assertNotIn('class="next-questions"', render("a0"))
+        self.assertEqual(other, self.state()["cards/other.html"])
+        del hub["next_questions"]
+        self.sources()
+        self.run_build("--incremental", "a1")
+        self.assertNotIn('class="next-questions"', render("a1"))
+
+    def test_question_link_guard_rejects_missing_self_and_duplicate(self):
+        hub = self.cards["six"]["topic_hub"] = {"url": "topics/example.html", "label": "Example"}
+        for ids in [("missing",), ("a1",), ("other", "other")]:
+            hub["next_questions"] = {"a1": [{"target": f"cards/{k}.html", "label": "Why?"} for k in ids]}
+            with self.subTest(ids=ids), self.assertRaisesRegex(ValueError, "invalid question link"):
+                build.validate_question_links(self.cards)
 
     def test_append_updates_seven_pages_complete_indexes_and_favorites(self):
         before = self.state()

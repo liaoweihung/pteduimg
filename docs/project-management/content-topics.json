@@ -5,7 +5,7 @@
     "series": "cards.json",
     "card_text": "data/card_content.json",
     "retirement": "cards.retired.json",
-    "pilot_navigation": "data/acne_navigation.json"
+    "question_links": "cards.json"
   },
   "nodes": [
     {
@@ -95,7 +95,7 @@
       "kind": "topic",
       "status": "formal_page",
       "page_path": "topics/acne.html",
-      "evidence": "topics/acne.html|docs/acne-pilot-spec.md",
+      "evidence": "topics/acne.html",
       "note": "正式主題頁已在repository；線上部署未於本次查核"
     },
     {

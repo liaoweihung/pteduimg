@@ -629,23 +629,23 @@
     .card-text-details summary { padding:8px 0; }
     .card-text-details summary::before { content:"▶"; }
     .card-text-details[open] summary::before { transform:rotate(90deg); }
-    .acne-next { margin:22px 0 0; }
-    .acne-next h2 { margin:0 0 4px; font-size:.95rem; font-weight:600; }
-    .acne-questions { list-style:none; margin:0; padding:0; }
-    .acne-questions li + li { border-top:1px solid var(--line); }
-    .acne-questions a { display:flex; align-items:center; justify-content:space-between;
+    .next-questions { margin:22px 0 0; }
+    .next-questions h2 { margin:0 0 4px; font-size:.95rem; font-weight:600; }
+    .question-list { list-style:none; margin:0; padding:0; }
+    .question-list li + li { border-top:1px solid var(--line); }
+    .question-list a { display:flex; align-items:center; justify-content:space-between;
       gap:14px; min-height:48px; padding:11px 0; font-size:.95rem; font-weight:400;
       color:var(--ink); text-decoration:none; line-height:1.5; overflow-wrap:anywhere; }
-    .acne-questions a::after { content:"›"; flex:none; color:var(--muted); font-size:1.2rem; }
-    .acne-questions a:hover { color:var(--brand); text-decoration:underline; text-underline-offset:3px; }
-    .acne-next a:focus-visible, .acne-topic-link a:focus-visible {
+    .question-list a::after { content:"›"; flex:none; color:var(--muted); font-size:1.2rem; }
+    .question-list a:hover { color:var(--brand); text-decoration:underline; text-underline-offset:3px; }
+    .next-questions a:focus-visible, .more-topic-link a:focus-visible {
       outline:2px solid var(--brand); outline-offset:3px; }
-    .acne-topic-link { margin:18px 0 24px; font-size:.84rem; }
-    .acne-topic-link a { color:var(--muted); text-underline-offset:3px;
+    .more-topic-link { margin:18px 0 24px; font-size:.84rem; }
+    .more-topic-link a { color:var(--muted); text-underline-offset:3px;
       display:inline-flex; align-items:center; gap:6px; min-height:44px; padding:8px 0; }
-    .acne-topic-link a::after { content:"→"; }
-    .acne-topic-link a:hover { color:var(--brand); }
-    .acne-pilot-footer { border-top:1px solid var(--line); padding-top:18px; }
+    .more-topic-link a::after { content:"→"; }
+    .more-topic-link a:hover { color:var(--brand); }
+    .more-topic-link + .section-title { border-top:1px solid var(--line); padding-top:18px; }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -709,16 +709,15 @@
           </div>
         </details>
       </article>
-      <nav class="acne-next" aria-labelledby="acne-next-heading">
-        <h2 id="acne-next-heading">你可能想知道</h2>
-        <ul class="acne-questions">
+      <nav class="next-questions" aria-labelledby="next-questions-heading">
+        <h2 id="next-questions-heading">你可能想知道</h2>
+        <ul class="question-list">
           <li><a href="../cards/comedo.html">粉刺很多怎麼處理？</a></li>
           <li><a href="../cards/acne_dailycare.html">輕度發炎痘平常怎麼照顧？</a></li>
           <li><a href="../cards/acne_patch_when_to_use.html">這顆適合貼痘痘貼嗎？</a></li>
         </ul>
       </nav>
-      <p class="acne-topic-link"><a href="../topics/acne.html">查看青春痘完整主題</a></p>
-      <footer class="acne-pilot-footer">
+      <p class="more-topic-link"><a href="../topics/acne.html">查看青春痘完整主題</a></p>
       <div class="section-title">同系列圖卡</div>
       <ol class="related-list" aria-label="同系列圖卡">
         <li><a class="related-item" href="../cards/acne_stage.html" aria-current="page">青春痘嚴重程度外觀</a></li>
@@ -726,7 +725,7 @@
 <li><a class="related-item" href="../cards/acne_dailycare.html">輕度發炎型青春痘日常照護怎麼做</a></li>
       </ol>
       <nav aria-label="相關系列"><div class="section-title">相關系列</div><ul style="line-height:2.4; margin:0; padding-left:20px;"><li><a href="../cards/acne_topicals_02_retinoids.html">A酸、杜鵑花酸、BPO、水楊酸怎麼用？</a></li><li><a href="../cards/acne_topicals_01_basics.html">痘痘藥怎麼搭，才不會越擦越刺激？</a></li><li><a href="../cards/acne_patch_when_to_use.html">痘痘貼與破皮照護</a></li></ul></nav>
-      </footer>
+    </section>
 <footer class="site-footer">
   <div class="page-vote" data-page-vote>
     <style>
@@ -797,7 +796,6 @@
     <a href="../editorial-policy.html">編輯與資料來源政策</a>
   </p>
 </footer>
-    </section>
     <div class="qr-modal" id="qr-modal" hidden>
       <div class="qr-box" role="dialog" aria-modal="true" aria-label="圖卡 QR code">
         <div class="qr-title">請患者掃描開啟這張圖卡</div>

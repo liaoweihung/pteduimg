@@ -37,7 +37,7 @@ SITE_FILES = {
     "404.html", "all-cards.html", "build.py", "cards.json", "cards.manual.json",
     "cards.retired.json", "index.html", "public.html", "manifest.json", "robots.txt",
     "seo.json", "sitemap.xml", "sitemap-main.xml", "retired-cards.html", "sw.js",
-    "data/card_content.json", "data/acne_navigation.json",
+    "data/card_content.json",
 }
 GENERATED_ONLY_FILES = {"sw.js", "dashboard/index.html", "dashboard/status.json"}
 
@@ -107,10 +107,10 @@ def classify_areas(files: set[str]) -> list[str]:
             areas.add("SEO／索引")
         if path in {"sw.js", "manifest.json"}:
             areas.add("PWA／快取")
-        if path.startswith("topics/") or path == "data/acne_navigation.json":
+        if path.startswith("topics/"):
             areas.add("疾病主題")
         if path.startswith(("web/", "calc/", "dashboard/")) or (
-            path.startswith("data/") and path not in {"data/card_content.json", "data/acne_navigation.json"}
+            path.startswith("data/") and path not in {"data/card_content.json"}
         ):
             areas.add("工具／資料庫")
         if path.startswith(".github/workflows/"):

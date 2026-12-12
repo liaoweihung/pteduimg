@@ -35,7 +35,7 @@ PM = "docs/project-management"
 REMOVED_SERIES = f"{PM}/removed-series.json"
 BASE = "https://liaoweihung.github.io/pteduimg/"
 RULE_FILES = ["build.py", "scripts/site_footer.py", "templates/site-footer.html",
-              "scripts/acne_pilot.py", "data/acne_navigation.json", "scripts/site_header.py"]
+              "scripts/site_header.py"]
 MANUAL_FIELDS = ["medical_review_status", "medical_review_evidence", "reviewer",
                  "review_date", "reviewed_content_sha256", "documented_status",
                  "audit_ids", "history_note", "seo_aeo_status", "known_issue_ids",
@@ -170,7 +170,6 @@ def _machine_snapshot(root, checked_at, page_ids=None):
     rules_hash = None if v2 else digest({p: file_hash(root, p) for p in RULE_FILES})
     rule_values = rules_v2.domains(root) if v2 else None
     registry = read_json(root, rules_v2.MANIFEST) if v2 else None
-    navigation = read_json(root, "data/acne_navigation.json")
     requests_path = root / PM / "change-requests.csv"
     card_additions = defaultdict(list)
     card_updates = defaultdict(list)
@@ -311,7 +310,7 @@ def _machine_snapshot(root, checked_at, page_ids=None):
         row["rules_version"] = "2" if v2 else "1"
         row["rules_v1_sha256"] = registry["v1_by_page"].get(pid, "unknown") if v2 else "unknown"
         if v2:
-            row["rules_sha256"] = rules_v2.page_hash(row, cards, navigation, root, rule_values)
+            row["rules_sha256"] = rules_v2.page_hash(row, cards, root, rule_values)
         rows.append(row)
     expected = set()
     for pid in all_live_ids:
@@ -607,34 +606,29 @@ def validate(root, model, live):
         types = REL_TYPES.get(r["relation_type"])
         demand(bool(types) and kind(r["source_id"]) in types[0] and kind(r["target_id"]) in types[1], f"{r['relation_id']}: invalid relation endpoints/type")
         demand(r["status"] in {"source_observed", "documented_proposal", "management_mapping"}, f"{r['relation_id']}: invalid relation status")
-        demand(r["origin"] in {"management", "series_membership", "pilot_navigation", "hub_link"}, f"{r['relation_id']}: invalid origin")
+        demand(r["origin"] in {"management", "series_membership", "question_links", "hub_link"}, f"{r['relation_id']}: invalid origin")
         evidence(r["evidence"], r["relation_id"])
         if r["target_id"].startswith("page:") and r["target_id"][5:] in stored:
             demand(stored[r["target_id"][5:]]["visibility"] != "retired", f"{r['relation_id']}: relation targets retired card")
     expected_members = {("series:"+s, "has_card", "page:"+Path(i).stem) for s,c in cards.items() for i in c.get("steps", [])}
     demand({e for e in edges if e[1] == "has_card"} == expected_members, "series/card relations differ from cards.json")
-    navigation = read_json(root, "data/acne_navigation.json")["pages"]
-    pilot_edges = set()
-    for page in navigation:
-        source = "page:"+page["page_id"]
-        pilot_path = root / f"cards/{page['page_id']}.html"
-        pilot_hrefs = {a.get('href') for a in Page(pilot_path.read_text(encoding='utf-8-sig')).attrs('a')} if pilot_path.is_file() else set()
-        for q in page["next_questions"]:
-            target = "page:"+Path(q["target"]).stem
-            pilot_edges.add((source,"further_reading",target))
-            demand((source,"further_reading",target) in edges, f"{source}: missing Pilot question relation")
-            demand('../'+q['target'] in pilot_hrefs, f"{source}: Pilot HTML link missing: {q['target']}")
-        pilot_edges.add((source,"topic_return","topic:acne"))
-        demand((source,"topic_return","topic:acne") in edges, f"{source}: missing Pilot return")
-        demand('../'+page['topic_hub'] in pilot_hrefs, f"{source}: Pilot HTML topic return missing")
-    pilot_ids = {"page:"+p["page_id"] for p in navigation}
-    observed = {r["source_id"] for r in relations if r["origin"] == "pilot_navigation"}
-    demand(observed == pilot_ids, "Pilot scope differs from authoritative navigation")
-    demand({(r['source_id'],r['relation_type'],r['target_id']) for r in relations if r['origin']=='pilot_navigation'} == pilot_edges, "Pilot relation set differs from authoritative navigation")
-    acne_subtopics = {target for source,typ,target in edges if source == 'topic:acne' and typ == 'has_subtopic'}
-    acne_series = {target[7:] for source,typ,target in edges if source in acne_subtopics and typ == 'contains_series'}
-    authoritative_acne = {sid for sid,c in cards.items() if 'acne' in c.get('topics',[]) or sid == 'rosacea_care'}
-    demand(acne_series == authoritative_acne, "Acne hierarchy series differ from existing topic scope")
+    # Question links are declared by the owning series. A topic URL resolves to
+    # an existing formal topic, without depending on its page ID or layout.
+    hubs = {n["page_path"]: key for key, n in nodes.items()
+            if n["kind"] == "topic" and n["status"] == "formal_page"}
+    expected_links = set()
+    for sid, card in cards.items():
+        hub = card.get("topic_hub") or {}
+        for pid, questions in hub.get("next_questions", {}).items():
+            source = "page:" + pid
+            topic = hubs.get(hub["url"])
+            demand(topic is not None, f"{sid}: missing question topic")
+            expected_links.add((source, "topic_return", topic))
+            for q in questions:
+                expected_links.add((source, "further_reading", "page:" + Path(q["target"]).stem))
+    observed_links = {(r["source_id"], r["relation_type"], r["target_id"])
+                      for r in relations if r["origin"] == "question_links"}
+    demand(observed_links == expected_links, "Question relation set differs from series navigation")
 
     for r in requests:
         rid = r["request_id"]
@@ -772,9 +766,9 @@ SUMMARY_CLASSIFIERS = (
     (re.compile(r"^([^:]+): (pharmacist review is stale;.+|signed review missing .+|invalid (?:medical_review_status|review_date|review_required|last_human_confirmed_at)|review reason missing|conflict needs an issue)$"), "medical_signoff"),
     (re.compile(r"^([^:]+): (missing evidence|evidence path missing: .+|report changed;.+|historical snapshot hash mismatch|documented complete without audit|unknown audit)$"), "evidence_and_audit"),
     (re.compile(r"^rules-v2: (domain drift: [a-z0-9_]+|historical page IDs differ)$"), "rules_fingerprint_drift"),
-    (re.compile(r"^([^:]+): (invalid (?:documented_status|seo_aeo_status|checked_at|text_status|reference_status|date_status|seo_basic_status|jsonld_status|footer_status|kind|topic status|namespace|relation endpoints/type|relation status|origin|request ID|request type|request status|proposed_at|completed_at|priority|approval|needs_pharmacist|author_permission|commercial_disclosure|validity|audit_date|hash normalization)|unknown request .+|missing related target .+|completion needs date and validation|completed without approval|work started without approval|missing (?:series|page) ID in related_ids|completed card request missing completed_at|duplicate .+|empty .+|inventory columns differ|missing formal page|missing section anchor|unpublished collection/proposal must not claim a page|relation targets retired card|missing Pilot .+|Pilot HTML .+|retired page also in active steps|filename stem collision: .+|multiple card_content records|expected HTML missing|scheduled hidden HTML exists|image missing|duplicate image within series)$"), "manual_and_cr_integrity"),
+    (re.compile(r"^([^:]+): (invalid (?:documented_status|seo_aeo_status|checked_at|text_status|reference_status|date_status|seo_basic_status|jsonld_status|footer_status|kind|topic status|namespace|relation endpoints/type|relation status|origin|request ID|request type|request status|proposed_at|completed_at|priority|approval|needs_pharmacist|author_permission|commercial_disclosure|validity|audit_date|hash normalization)|unknown request .+|missing related target .+|completion needs date and validation|completed without approval|work started without approval|missing (?:series|page) ID in related_ids|completed card request missing completed_at|duplicate .+|empty .+|inventory columns differ|missing formal page|missing section anchor|unpublished collection/proposal must not claim a page|relation targets retired card|missing question topic|retired page also in active steps|filename stem collision: .+|multiple card_content records|expected HTML missing|scheduled hidden HTML exists|image missing|duplicate image within series)$"), "manual_and_cr_integrity"),
     (re.compile(r"^removed-series(?: [^:]+)?: .+$"), "manual_and_cr_integrity"),
-    (re.compile(r"^(inventory IDs differ:|removed series still in cards\.json:|series/card relations differ|Pilot scope differs|Pilot relation set differs|Acne hierarchy series differ|duplicate retired page IDs|orphan card HTML: )"), "manual_and_cr_integrity"),
+    (re.compile(r"^(inventory IDs differ:|removed series still in cards\.json:|series/card relations differ|Question relation set differs|duplicate retired page IDs|orphan card HTML: )"), "manual_and_cr_integrity"),
 )
 RESOLVED_DETAIL_LIMIT = 10
 

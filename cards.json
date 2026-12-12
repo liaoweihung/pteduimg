@@ -244,6 +244,11 @@
     ]
   },
   "acne_face_wash": {
+    "topic_hub": {
+      "url": "topics/acne.html",
+      "label": "返回青春痘完整主題頁面",
+      "home_label": "返回首頁"
+    },
     "title": "青春痘的正確洗臉",
     "category": "public_education",
     "topics": [
@@ -1083,6 +1088,28 @@
     "showFooter": true
   },
   "acne": {
+    "topic_hub": {
+      "url": "topics/acne.html",
+      "label": "返回青春痘完整主題頁面",
+      "home_label": "返回首頁",
+      "more_label": "查看青春痘完整主題",
+      "next_questions": {
+        "acne_stage": [
+          {
+            "label": "粉刺很多怎麼處理？",
+            "target": "cards/comedo.html"
+          },
+          {
+            "label": "輕度發炎痘平常怎麼照顧？",
+            "target": "cards/acne_dailycare.html"
+          },
+          {
+            "label": "這顆適合貼痘痘貼嗎？",
+            "target": "cards/acne_patch_when_to_use.html"
+          }
+        ]
+      }
+    },
     "title": "青春痘與粉刺：先認識，再照護",
     "category": "public_education",
     "topics": [
@@ -1128,6 +1155,28 @@
     "showFooter": true
   },
   "acne_topical_medicines": {
+    "topic_hub": {
+      "url": "topics/acne.html",
+      "label": "返回青春痘完整主題頁面",
+      "home_label": "返回首頁",
+      "more_label": "查看青春痘完整主題",
+      "next_questions": {
+        "acne_topicals_02_retinoids": [
+          {
+            "label": "擦 A 酸紅、乾、刺怎麼辦？",
+            "target": "cards/acne_topicals_12_irritation.html"
+          },
+          {
+            "label": "痘痘藥、保濕和防曬怎麼排？",
+            "target": "cards/acne_topicals_11_routine.html"
+          },
+          {
+            "label": "可以和其他痘痘藥一起用嗎？",
+            "target": "cards/acne_topicals_10_pairing.html"
+          }
+        ]
+      }
+    },
     "title": "A酸、杜鵑花酸、BPO、水楊酸怎麼用？",
     "category": "public_education",
     "topics": [
@@ -1177,6 +1226,11 @@
     "showFooter": true
   },
   "acne_antibiotics": {
+    "topic_hub": {
+      "url": "topics/acne.html",
+      "label": "返回青春痘完整主題頁面",
+      "home_label": "返回首頁"
+    },
     "title": "痘痘抗生素與複方藥膏怎麼用？",
     "category": "public_education",
     "topics": [
@@ -1220,6 +1274,11 @@
     "showFooter": true
   },
   "acne_application": {
+    "topic_hub": {
+      "url": "topics/acne.html",
+      "label": "返回青春痘完整主題頁面",
+      "home_label": "返回首頁"
+    },
     "title": "痘痘藥怎麼搭，才不會越擦越刺激？",
     "category": "public_education",
     "topics": [
@@ -1269,6 +1328,11 @@
     "showFooter": true
   },
   "rosacea_care": {
+    "topic_hub": {
+      "url": "topics/acne.html",
+      "label": "返回青春痘完整主題頁面",
+      "home_label": "返回首頁"
+    },
     "title": "臉紅又冒痘：酒糟與用藥",
     "category": "public_education",
     "topics": [
@@ -1313,6 +1377,42 @@
     "showFooter": true
   },
   "acne_patch_use": {
+    "topic_hub": {
+      "url": "topics/acne.html",
+      "label": "返回青春痘完整主題頁面",
+      "home_label": "返回首頁",
+      "more_label": "查看青春痘完整主題",
+      "next_questions": {
+        "acne_patch_when_to_use": [
+          {
+            "label": "痘痘貼怎麼正確使用？",
+            "target": "cards/acne_patch_how_to_use.html"
+          },
+          {
+            "label": "痘痘已經破了怎麼處理？",
+            "target": "cards/acne_patch_broken_skin.html"
+          },
+          {
+            "label": "粉刺很多怎麼處理？",
+            "target": "cards/comedo.html"
+          }
+        ],
+        "acne_patch_broken_skin": [
+          {
+            "label": "痘痘破掉後怎麼清潔？",
+            "target": "cards/wound_4_soln.html"
+          },
+          {
+            "label": "越來越紅、痛，是不是需要就醫？",
+            "target": "cards/wound_healing_signs.html"
+          },
+          {
+            "label": "癒合後留下的是痘印還是痘疤？",
+            "target": "cards/scar_remove_detail.html"
+          }
+        ]
+      }
+    },
     "title": "痘痘貼與破皮照護",
     "category": "public_education",
     "topics": [

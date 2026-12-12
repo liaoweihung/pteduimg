@@ -13,7 +13,7 @@ from scripts import rule_fingerprints as rf
 ROOT = Path(__file__).resolve().parents[1]
 FILES = ['build.py', 'scripts/rule_fingerprints.py', 'scripts/incremental_build.py',
          'scripts/card_archive.py', 'scripts/site_header.py', 'scripts/site_footer.py',
-         'scripts/acne_pilot.py', 'templates/site-footer.html', 'data/acne_navigation.json', 'css/base.css']
+         'templates/site-footer.html', 'css/base.css']
 
 class ScopedRulesTests(unittest.TestCase):
     def setUp(self):
@@ -37,28 +37,20 @@ class ScopedRulesTests(unittest.TestCase):
         after = self.change('build.py', '("", "weekly", "1.0")', '("", "daily", "1.0")')
         self.assertNotEqual(self.before['global'], after['global'])
         self.assertEqual(self.before['page'], after['page'])
-        self.assertEqual(self.before['pilot'], after['pilot'])
 
     def test_footer_invalidates_actual_consumers(self):
         after = self.change('templates/site-footer.html', '<footer', '<footer data-test="changed"')
         self.assertNotEqual(self.before['footer'], after['footer'])
         row = {'page_id':'ordinary', 'page_path':'cards/ordinary.html', 'primary_series_id':'s', 'visibility':'current'}
         cards = {'s':{'showFooter':True}}
-        nav = {'pages':[]}
-        self.assertNotEqual(rf.page_hash(row,cards,nav,self.root,self.before),rf.page_hash(row,cards,nav,self.root,after))
+        self.assertNotEqual(rf.page_hash(row,cards,self.root,self.before),rf.page_hash(row,cards,self.root,after))
         cards['s']['showFooter'] = False
-        self.assertEqual(rf.page_hash(row,cards,nav,self.root,self.before),rf.page_hash(row,cards,nav,self.root,after))
+        self.assertEqual(rf.page_hash(row,cards,self.root,self.before),rf.page_hash(row,cards,self.root,after))
 
-    def test_pilot_does_not_invalidate_general_or_acne_topic(self):
-        after = self.change('scripts/acne_pilot.py', '.acne-next { margin:22px', '.acne-next { margin:23px')
-        self.assertNotEqual(self.before['pilot'], after['pilot'])
-        self.assertEqual(self.before['acne_topic'], after['acne_topic'])
-        self.assertEqual(self.before['page'], after['page'])
-        row={'page_id':'p','page_path':'cards/p.html','primary_series_id':'s','visibility':'current'}
-        cards={'s':{}}; nav={'pages':[]}
-        self.assertEqual(rf.page_hash(row,cards,nav,self.root,self.before),rf.page_hash(row,cards,nav,self.root,after))
-        nav['pages']=[{'page_id':'p'}]
-        self.assertNotEqual(rf.page_hash(row,cards,nav,self.root,self.before),rf.page_hash(row,cards,nav,self.root,after))
+    def test_question_links_use_shared_page_rules(self):
+        after = self.change('build.py', '.next-questions { margin:22px', '.next-questions { margin:23px')
+        self.assertNotEqual(self.before['page'], after['page'])
+        self.assertEqual(self.before['retirement'], after['retirement'])
 
     def test_page_renderer_change_is_not_missed(self):
         after=self.change('build.py','<nav class="page-nav"','<nav data-test="changed" class="page-nav"')
@@ -84,7 +76,6 @@ class MigrationTests(unittest.TestCase):
             (root/pm.PM/'evidence').mkdir(parents=True)
             (root/'data').mkdir()
             (root/'cards.json').write_text('{"s":{}}',encoding='utf-8')
-            (root/'data/acne_navigation.json').write_text('{"pages":[]}',encoding='utf-8')
             row={'page_id':'p','page_path':'cards/p.html','visibility':'current',
                  'primary_series_id':'s','rules_sha256':'a'*64,
                  'medical_review_status':'conflict','content_sha256':'content',

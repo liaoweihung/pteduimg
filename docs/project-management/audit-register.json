@@ -437,8 +437,8 @@
         "dc60f74e8201f7edf6cb3cee8fd23e3ff5b035cd",
         "ae69011781335ab90f6cacc59a253d3744b21c58"
       ],
-      "validity": "current_structural",
-      "current_interpretation": "本次沿用四頁清單；不擴大問題導覽 2026-11-02：Current spec matches committed ae690117 exactly after EOL normalization; initial uncommitted hash unavailable and retained in history.",
+      "validity": "historical_only",
+      "current_interpretation": "CR-2026-171 已改用系列 topic_hub 與共用導覽。保留舊規格及原始雜湊供歷史查核。",
       "last_report_commit": "ae69011781335ab90f6cacc59a253d3744b21c58",
       "last_report_commit_date": "2026-10-10T09:28:11+08:00",
       "working_tree_state": "tracked",

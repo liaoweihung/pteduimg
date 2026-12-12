@@ -26,7 +26,6 @@ def migrate(root):
     assert set(current) == {r['page_id'] for r in rows}
     values = rf.domains(root)
     cards = pm.read_json(root, 'cards.json')
-    navigation = pm.read_json(root, 'data/acne_navigation.json')
     history = {r['page_id']:r['rules_sha256'] for r in rows}
     registry = {'version':2, 'source_revision':subprocess.check_output(
         ['git','rev-parse','HEAD'],cwd=root,text=True).strip(),
@@ -43,12 +42,12 @@ def migrate(root):
             body+=b',rules_version,rules_v1_sha256'
         else:
             row=rows[index-1]; old=row['rules_sha256']
-            new=rf.page_hash(current[row['page_id']],cards,navigation,root,values)
+            new=rf.page_hash(current[row['page_id']],cards,root,values)
             token=b','+old.encode()+b','
             assert body.count(token)==1, row['page_id']
             body=body.replace(token,b','+new.encode()+b',',1)+b',2,'+old.encode()
             changes.append({'page_id':row['page_id'],'v1':old,'v2':new,
-                            'domains':rf.applicable(current[row['page_id']],cards,navigation,root)})
+                            'domains':rf.applicable(current[row['page_id']],cards,root)})
         output.append(body+ending)
     proposed=b''.join(output)
     after=list(csv.DictReader(io.StringIO(proposed.decode('utf-8-sig'))))

@@ -42,5 +42,5 @@
 - 素材規範（文字定稿與製圖，素材階段用）：[docs/material/README.md](docs/material/README.md)
 - 計算器：[docs/medical-calculator-guide-v1.md](docs/medical-calculator-guide-v1.md)
 - 藥局工具與 Hub：[docs/pharmacy-tools-maintenance.md](docs/pharmacy-tools-maintenance.md)
-- 青春痘主題頁（Pilot）：[docs/acne-pilot-spec.md](docs/acne-pilot-spec.md)
+- 主題頁與圖卡導覽：[共用主題導覽](docs/site-build-and-release.md#topic-navigation)
 - 搜尋成效追蹤：[docs/project-management/search-tracking.md](docs/project-management/search-tracking.md)

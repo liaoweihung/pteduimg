@@ -65,7 +65,7 @@ All active pages, not just selected IDs, feed `seo.json`, `all-cards.html`, both
 
 PWA cache versions now use a content fingerprint of public assets and worker logic instead of the current minute. Changes to card HTML, images, homepage data, CSS/JS and referenced runtime assets produce a new version even within the same minute; repeating an unchanged build keeps the version. This changes only version calculation: cache-first, runtime cache, `coreUrlsToCache`, background updates and the user-click update prompt remain unchanged. The first substantive build after adopting the new version scheme migrates the old timestamp version once.
 
-Incremental mode refuses removal, retirement/replacement changes, hidden/publish_at changes, pending additions, series order changes, insertion/reordering/regrouping existing steps, primary-series ownership changes, favorite-key changes, image stem collisions, missing baseline pages/images, shared build/template/footer/Pilot/author changes and manual conflicts. Use a reviewed full build for structural changes. A missing/invalid baseline requires a full build; a mistyped ID, omitted changed series, or manual conflict should be corrected before retrying. It never silently skips a necessary dependency or automatically runs a full build.
+Incremental mode refuses removal, retirement/replacement changes, hidden/publish_at changes, pending additions, series order changes, insertion/reordering/regrouping existing steps, primary-series ownership changes, favorite-key changes, image stem collisions, missing baseline pages/images, shared build/template/footer/author changes and manual conflicts. Use a reviewed full build for structural changes. A missing/invalid baseline requires a full build; a mistyped ID, omitted changed series, or manual conflict should be corrected before retrying. It never silently skips a necessary dependency or automatically runs a full build.
 
 Preparation and merging occur in an ignored temporary directory under `outputs/`. Inputs are checked again before writing. Ordinary write failures trigger rollback; a process crash or power loss is not a transactional filesystem guarantee—inspect the diff and retry after such an interruption. Build modes are mutually exclusive. `--only` retains its existing scope and does not establish a new global baseline.
 
@@ -95,6 +95,33 @@ A full `build.py` run generates/updates:
 - `sw.js`
 
 Generated card pages must keep static Open Graph tags in the HTML head. Do not rely on JavaScript to inject OG tags.
+
+## Topic Navigation
+
+主題頁直接維護在 `topics/`，保留已公開的網址、區段錨點與站內連結。`docs/acne-pilot-spec.md` 只供歷史稽核，舊版檢查與獨立導覽檔已退役。
+
+在 `cards.json` 與 `cards.manual.json` 的同一系列同步設定 `topic_hub`。只需要頂部返回時填 `url`、`label` 即可。需要問題導覽時，可依頁面檔名（不含副檔名）選填 `next_questions`。例如節錄既有設定的一筆：
+
+```json
+{
+  "topic_hub": {
+    "url": "topics/acne.html",
+    "label": "返回青春痘完整主題頁面",
+    "home_label": "返回首頁",
+    "more_label": "查看青春痘完整主題",
+    "next_questions": {
+      "acne_stage": [
+        {"label": "粉刺很多怎麼處理？", "target": "cards/comedo.html"}
+      ]
+    }
+  }
+}
+```
+
+- `home_label` 只指定初始首頁按鈕文字，`more_label` 指定問題下方的主題連結文字。未填時沿用原導覽與主題標籤。
+- 來源頁應屬於本系列，目標為其他有效圖卡，不能重複。保留藥師定稿文字及順序。單頁既有 `topic_hub` 優先於系列設定。
+- 問題來源頁在管理關聯以 `question_links` 記錄 `further_reading` 和 `topic_return`，主題節點指向實際網頁。一般系列返回按鈕不需另建問題關聯。
+- 按作業卡 5 維護系列設定。檢查共用站檢、主題返回、問題連結、收藏與頁尾。主題頁可自行編排，不限制區段數、分享網站或預設收合狀態。
 
 ## Static All Cards Index
 

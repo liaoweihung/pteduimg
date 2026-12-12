@@ -416,13 +416,11 @@
   },
   "v1_mapping_sha256": "a700850aadba98a9af90d4f8c075dd82c0f36e0e4193b176d9f7efa1b75048b2",
   "domains": {
-    "page": "4b192b7c6142bbb08d275a54fa5c0174952d5b7583e7adaa2f489c0fe94a73f8",
+    "page": "f007c7cafc9746ed3290942658d387b10c435e19c3638e023825b804309b7230",
     "footer": "44b7ee10d89e643b1efe4eb6951b0843a274d210db104c1869092987b31b9f79",
-    "acne_topic": "9ab83eb9d18aaf73af9e7040b6dd3d1ab2bf2983f1dd474eb959b6107435057c",
-    "pilot": "847502c16712cd4e60e51c53eeecf92ef14cca508eea47fb01397ae5eedb5130",
     "retirement": "6d40879d54047e373246556e673ded7a7fa92afa784ba588e4fef9f51e0120bc",
-    "global": "beaa6fae8291552882b8d3c876c042b1e6d3b5d1cedca300b247231a460bd50d",
-    "engine": "02465af2a4707bd7be60bcd63a498b6479f6ac07d033e2adf7ddf08570593595"
+    "global": "ac189e38d5d8532fea7438aa8c02f5d7b7ac6c7ea331a7084ddc47e5f750786b",
+    "engine": "2cfb5da1cda5e28a3443a3d7bad89e7b8d30ab5764be788ba3864d3ebc0b2fba"
   },
   "integration_history": [
     {
@@ -848,6 +846,19 @@
         "stomach_medicine_sucralfate": "2d2e02d0df1db70bd85524308ed1ebbcd7c23fd6913684e7ab4ae46280ad2566",
         "stomach_medicine_timing_summary": "2d2e02d0df1db70bd85524308ed1ebbcd7c23fd6913684e7ab4ae46280ad2566"
       }
+    },
+    {
+      "source_revision": "3ace3f261e870e9739ae2714c27fd36fc4696ee0",
+      "previous_domains": {
+        "page": "4b192b7c6142bbb08d275a54fa5c0174952d5b7583e7adaa2f489c0fe94a73f8",
+        "footer": "44b7ee10d89e643b1efe4eb6951b0843a274d210db104c1869092987b31b9f79",
+        "acne_topic": "9ab83eb9d18aaf73af9e7040b6dd3d1ab2bf2983f1dd474eb959b6107435057c",
+        "pilot": "847502c16712cd4e60e51c53eeecf92ef14cca508eea47fb01397ae5eedb5130",
+        "retirement": "6d40879d54047e373246556e673ded7a7fa92afa784ba588e4fef9f51e0120bc",
+        "global": "beaa6fae8291552882b8d3c876c042b1e6d3b5d1cedca300b247231a460bd50d",
+        "engine": "02465af2a4707bd7be60bcd63a498b6479f6ac07d033e2adf7ddf08570593595"
+      },
+      "request_id": "CR-2026-171"
     }
   ]
 }

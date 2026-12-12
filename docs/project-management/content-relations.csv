@@ -374,22 +374,22 @@ REL-c6a283bd57b69cbf,subtopic:maternal-child:pregnancy,contains_series,series:pr
 REL-33c9da8f128fee8a,subtopic:skin-care:hand,contains_series,series:hand_eczema,management_mapping,management,cards.json,
 REL-8a0286471d7642c4,subtopic:rosacea:care,contains_series,series:rosacea_care,management_mapping,management,cards.json,
 REL-2eb56e70bfe78191,subtopic:wound-care:scar,contains_series,series:scar_care,management_mapping,management,cards.json,
-REL-f521fbfcea0e6055,page:acne_stage,further_reading,page:comedo,source_observed,pilot_navigation,data/acne_navigation.json,粉刺很多怎麼處理？
-REL-2555a01c20e30824,page:acne_stage,further_reading,page:acne_dailycare,source_observed,pilot_navigation,data/acne_navigation.json,輕度發炎痘平常怎麼照顧？
-REL-0a9e306cbf72f3ef,page:acne_stage,further_reading,page:acne_patch_when_to_use,source_observed,pilot_navigation,data/acne_navigation.json,這顆適合貼痘痘貼嗎？
-REL-8bb4bd606f278b60,page:acne_stage,topic_return,topic:acne,source_observed,pilot_navigation,data/acne_navigation.json,
-REL-0273ac5f045cdcbc,page:acne_topicals_02_retinoids,further_reading,page:acne_topicals_12_irritation,source_observed,pilot_navigation,data/acne_navigation.json,擦 A 酸紅、乾、刺怎麼辦？
-REL-aa78f73493d42309,page:acne_topicals_02_retinoids,further_reading,page:acne_topicals_11_routine,source_observed,pilot_navigation,data/acne_navigation.json,痘痘藥、保濕和防曬怎麼排？
-REL-e53d239af42f748a,page:acne_topicals_02_retinoids,further_reading,page:acne_topicals_10_pairing,source_observed,pilot_navigation,data/acne_navigation.json,可以和其他痘痘藥一起用嗎？
-REL-dd42f783361837f6,page:acne_topicals_02_retinoids,topic_return,topic:acne,source_observed,pilot_navigation,data/acne_navigation.json,
-REL-ca96819d74d9d09b,page:acne_patch_when_to_use,further_reading,page:acne_patch_how_to_use,source_observed,pilot_navigation,data/acne_navigation.json,痘痘貼怎麼正確使用？
-REL-1877e8629a43640c,page:acne_patch_when_to_use,further_reading,page:acne_patch_broken_skin,source_observed,pilot_navigation,data/acne_navigation.json,痘痘已經破了怎麼處理？
-REL-47ef15f19cafbed1,page:acne_patch_when_to_use,further_reading,page:comedo,source_observed,pilot_navigation,data/acne_navigation.json,粉刺很多怎麼處理？
-REL-4ec1ab8896477526,page:acne_patch_when_to_use,topic_return,topic:acne,source_observed,pilot_navigation,data/acne_navigation.json,
-REL-86a01e6bded18101,page:acne_patch_broken_skin,further_reading,page:wound_4_soln,source_observed,pilot_navigation,data/acne_navigation.json,痘痘破掉後怎麼清潔？
-REL-d2d856aadc4ca757,page:acne_patch_broken_skin,further_reading,page:wound_healing_signs,source_observed,pilot_navigation,data/acne_navigation.json,越來越紅、痛，是不是需要就醫？
-REL-67a67ad70e534765,page:acne_patch_broken_skin,further_reading,page:scar_remove_detail,source_observed,pilot_navigation,data/acne_navigation.json,癒合後留下的是痘印還是痘疤？
-REL-04e4f8ab35e592f1,page:acne_patch_broken_skin,topic_return,topic:acne,source_observed,pilot_navigation,data/acne_navigation.json,
+REL-f521fbfcea0e6055,page:acne_stage,further_reading,page:comedo,source_observed,question_links,cards.json,粉刺很多怎麼處理？
+REL-2555a01c20e30824,page:acne_stage,further_reading,page:acne_dailycare,source_observed,question_links,cards.json,輕度發炎痘平常怎麼照顧？
+REL-0a9e306cbf72f3ef,page:acne_stage,further_reading,page:acne_patch_when_to_use,source_observed,question_links,cards.json,這顆適合貼痘痘貼嗎？
+REL-8bb4bd606f278b60,page:acne_stage,topic_return,topic:acne,source_observed,question_links,cards.json,
+REL-0273ac5f045cdcbc,page:acne_topicals_02_retinoids,further_reading,page:acne_topicals_12_irritation,source_observed,question_links,cards.json,擦 A 酸紅、乾、刺怎麼辦？
+REL-aa78f73493d42309,page:acne_topicals_02_retinoids,further_reading,page:acne_topicals_11_routine,source_observed,question_links,cards.json,痘痘藥、保濕和防曬怎麼排？
+REL-e53d239af42f748a,page:acne_topicals_02_retinoids,further_reading,page:acne_topicals_10_pairing,source_observed,question_links,cards.json,可以和其他痘痘藥一起用嗎？
+REL-dd42f783361837f6,page:acne_topicals_02_retinoids,topic_return,topic:acne,source_observed,question_links,cards.json,
+REL-ca96819d74d9d09b,page:acne_patch_when_to_use,further_reading,page:acne_patch_how_to_use,source_observed,question_links,cards.json,痘痘貼怎麼正確使用？
+REL-1877e8629a43640c,page:acne_patch_when_to_use,further_reading,page:acne_patch_broken_skin,source_observed,question_links,cards.json,痘痘已經破了怎麼處理？
+REL-47ef15f19cafbed1,page:acne_patch_when_to_use,further_reading,page:comedo,source_observed,question_links,cards.json,粉刺很多怎麼處理？
+REL-4ec1ab8896477526,page:acne_patch_when_to_use,topic_return,topic:acne,source_observed,question_links,cards.json,
+REL-86a01e6bded18101,page:acne_patch_broken_skin,further_reading,page:wound_4_soln,source_observed,question_links,cards.json,痘痘破掉後怎麼清潔？
+REL-d2d856aadc4ca757,page:acne_patch_broken_skin,further_reading,page:wound_healing_signs,source_observed,question_links,cards.json,越來越紅、痛，是不是需要就醫？
+REL-67a67ad70e534765,page:acne_patch_broken_skin,further_reading,page:scar_remove_detail,source_observed,question_links,cards.json,癒合後留下的是痘印還是痘疤？
+REL-04e4f8ab35e592f1,page:acne_patch_broken_skin,topic_return,topic:acne,source_observed,question_links,cards.json,
 REL-d59c54a1e9fe61c7,subtopic:acne:other,shares_card,page:scar_remove_detail,source_observed,hub_link,topics/acne.html,
 REL-6d3e7e457d1c0af9,topic:wound-care,shares_card,page:scar_remove_detail,management_mapping,management,cards.json,同一page ID亦供青春痘引用
 REL-5252a7ff84195006,subtopic:acne:other,shares_card,page:scar_remove,source_observed,hub_link,topics/acne.html,

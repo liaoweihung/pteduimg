@@ -124,7 +124,7 @@ class ProjectChangeTrackerTests(unittest.TestCase):
         pages = [ROOT / name for name in sorted(tracker.SITE_FILES) if name.endswith(".html")]
         pages += sorted((ROOT / "cards").glob("*.html")) + sorted((ROOT / "templates").rglob("*.html"))
         pages += [ROOT / "scripts/site_footer.py", ROOT / "scripts/site_header.py",
-                  ROOT / "scripts/card_archive.py", ROOT / "scripts/acne_pilot.py"]
+                  ROOT / "scripts/card_archive.py"]
         pattern = re.compile(r"(?:href|src)=[\"'](?:\.{1,2}/|/)*((?:css|js)/[\w./-]+?\.(?:css|js))")
         unlisted = {}
         for page in pages:

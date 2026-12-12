@@ -137,12 +137,12 @@ class ManagementValidationTests(unittest.TestCase):
                 reviewed_content_sha256="old-content")
         self.corrupt(change, "pharmacist review is stale")
 
-    def test_pilot_extra_edge(self):
+    def test_question_extra_edge(self):
         def change(m):
             m["relations"].append(dict(relation_id="TEST-ONLY", source_id="page:acne_stage",
                 relation_type="further_reading", target_id="page:scar_remove", status="source_observed",
-                origin="pilot_navigation", evidence="data/acne_navigation.json", note=""))
-        self.corrupt(change, "Pilot relation set differs")
+                origin="question_links", evidence="cards.json", note=""))
+        self.corrupt(change, "Question relation set differs")
 
     def test_changed_report(self):
         self.corrupt(lambda m: m["audits"]["reports"][0].update(sha256="outdated"), "report changed")
@@ -201,7 +201,6 @@ class ScopedSnapshotAndApplyTests(unittest.TestCase):
             p = directory / rel
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(f"# fixture {rel}\n", encoding="utf-8")
-        (directory / "data/acne_navigation.json").write_text('{"pages":[]}', encoding="utf-8")
         (directory / "img/page_a.webp").write_bytes(b"IMG-A")
         (directory / "img/page_b.webp").write_bytes(b"IMG-B")
         (directory / "img/page_r.webp").write_bytes(b"IMG-R")

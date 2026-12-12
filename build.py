@@ -12,10 +12,8 @@ from urllib.parse import quote
 from scripts.incremental_build import write_if_changed, run_incremental, save_baseline, worker_version
 
 from scripts.card_archive import read_retired_cards, write_retired_pages
-from scripts.acne_pilot import load_navigation, render_navigation, STYLES as ACNE_PILOT_STYLES
 from scripts.site_footer import render_footer, footer_styles, sync_footer
-from scripts.site_header import HEADER_STYLES, render_header
-from scripts.acne_pilot import is_acne_topic, render_topic_return, TOP_NAV_STYLES
+from scripts.site_header import HEADER_STYLES, RETURN_STYLES, TOPIC_ACTIONS, render_header
 
 
 BASE_URL = "https://liaoweihung.github.io/pteduimg/"
@@ -720,8 +718,8 @@ def render_card_text_content(card_content, h1, category_label, step_number, tota
       </article>"""
 
 
-def show_shared_footer(card_id, card, card_content=None):
-    return bool((card_content or {}).get("showFooter") or card.get("showFooter") or is_acne_topic(card_id, card))
+def show_shared_footer(card, card_content=None):
+    return bool((card_content or {}).get("showFooter") or card.get("showFooter"))
 
 
 def render_next_reads(card_id, card, cards, manual_cards):
@@ -790,7 +788,68 @@ def render_next_reads(card_id, card, cards, manual_cards):
     )
 
 
-def render_card_page(card_id, card, step, step_index, seo, card_content=None, series_links="", series_seo=None, pilot=None, cards=None, manual_cards=None):
+QUESTION_STYLES = """
+    .card-text-content { margin-bottom:0; }
+    .card-text-details { border:0; border-radius:0; background:transparent; }
+    .card-text-details summary { padding:8px 0; }
+    .card-text-details summary::before { content:"▶"; }
+    .card-text-details[open] summary::before { transform:rotate(90deg); }
+    .next-questions { margin:22px 0 0; }
+    .next-questions h2 { margin:0 0 4px; font-size:.95rem; font-weight:600; }
+    .question-list { list-style:none; margin:0; padding:0; }
+    .question-list li + li { border-top:1px solid var(--line); }
+    .question-list a { display:flex; align-items:center; justify-content:space-between;
+      gap:14px; min-height:48px; padding:11px 0; font-size:.95rem; font-weight:400;
+      color:var(--ink); text-decoration:none; line-height:1.5; overflow-wrap:anywhere; }
+    .question-list a::after { content:"›"; flex:none; color:var(--muted); font-size:1.2rem; }
+    .question-list a:hover { color:var(--brand); text-decoration:underline; text-underline-offset:3px; }
+    .next-questions a:focus-visible, .more-topic-link a:focus-visible {
+      outline:2px solid var(--brand); outline-offset:3px; }
+    .more-topic-link { margin:18px 0 24px; font-size:.84rem; }
+    .more-topic-link a { color:var(--muted); text-underline-offset:3px;
+      display:inline-flex; align-items:center; gap:6px; min-height:44px; padding:8px 0; }
+    .more-topic-link a::after { content:"→"; }
+    .more-topic-link a:hover { color:var(--brand); }
+    .more-topic-link + .section-title { border-top:1px solid var(--line); padding-top:18px; }
+"""
+
+
+def validate_question_links(cards):
+    active = {page_for_image(step) for card in cards.values() if not is_scheduled_hidden(card)
+              for step in card.get("steps", []) if step}
+    for series, card in cards.items():
+        hub = card.get("topic_hub") or {}
+        if not isinstance(hub, dict) or "next_questions" not in hub:
+            continue
+        pages = {Path(step).stem for step in card.get("steps", [])}
+        if not hub.get("url") or not hub.get("label") or not isinstance(hub["next_questions"], dict):
+            raise ValueError(f"{series}: invalid topic_hub for next_questions")
+        for page_id, questions in hub["next_questions"].items():
+            if page_id not in pages or not isinstance(questions, list) or not questions:
+                raise ValueError(f"{series}: invalid next_questions for {page_id}")
+            seen = set()
+            for q in questions:
+                target = q.get("target") if isinstance(q, dict) else None
+                if (not isinstance(target, str) or target not in active or target in seen
+                        or target == f"cards/{page_id}.html" or not str(q.get("label") or "").strip()):
+                    raise ValueError(f"{page_id}: invalid question link {target!r}")
+                seen.add(target)
+
+
+def render_questions(questions, hub):
+    items = "\n".join(f'          <li><a href="../{html.escape(q["target"], quote=True)}">'
+                      f'{html.escape(q["label"])}</a></li>' for q in questions)
+    return f'''      <nav class="next-questions" aria-labelledby="next-questions-heading">
+        <h2 id="next-questions-heading">你可能想知道</h2>
+        <ul class="question-list">
+{items}
+        </ul>
+      </nav>
+      <p class="more-topic-link"><a href="../{html.escape(hub["url"], quote=True)}">{esc(hub.get("more_label") or hub["label"])}</a></p>
+'''
+
+
+def render_card_page(card_id, card, step, step_index, seo, card_content=None, series_links="", series_seo=None, cards=None, manual_cards=None):
     if cards is None:
         cards = read_cards()
     if manual_cards is None:
@@ -828,21 +887,16 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
         h1 = clean_seo_text(card_content["title"])
     image_alt = seo["image_alt"]
     page_path = page_for_image(step)
-    acne_topic = is_acne_topic(card_id, card)
-    topic_hub = None
-    if not acne_topic:
-        raw_hub = (card_content or {}).get("topic_hub") or card.get("topic_hub")
-        if isinstance(raw_hub, dict) and raw_hub.get("url") and raw_hub.get("label"):
-            topic_hub = raw_hub
-    has_topic_nav = acne_topic or bool(topic_hub)
-    top_actions_class = "top-actions acne-topic-actions" if has_topic_nav else "top-actions"
-    if acne_topic:
-        return_navigation = render_topic_return(page_path)
-    elif topic_hub:
+    topic_hub = (card_content or {}).get("topic_hub") or card.get("topic_hub")
+    if not isinstance(topic_hub, dict) or not (topic_hub.get("url") and topic_hub.get("label")):
+        topic_hub = {}
+    top_actions_class = TOPIC_ACTIONS if topic_hub else "top-actions"
+    if topic_hub:
+        home_label = topic_hub.get("home_label") or default_btn_text
         hub_href = posixpath.relpath(topic_hub["url"], posixpath.dirname(page_path.replace("\\", "/")) or ".")
         return_navigation = (
             '<nav class="topic-return-nav" aria-label="返回導覽">'
-            f'<button class="pill" type="button" onclick="returnToCardHome()">{default_btn_text}</button>'
+            f'<button class="pill" type="button" onclick="returnToCardHome()">{esc(home_label)}</button>'
             f'<a class="pill" href="{esc(hub_href)}">{esc(topic_hub["label"])}</a></nav>'
         )
     else:
@@ -939,13 +993,13 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
       }
       location.href = "../index.html";
     }"""
-    topic_nav_styles = TOP_NAV_STYLES if has_topic_nav else ""
+    topic_nav_styles = RETURN_STYLES if topic_hub else ""
     mobile_nav_styles = """
     @media (max-width:679px) {
       .image-stage { min-height:0; padding:0; }
       .hero-img { width:auto; max-width:100%; max-height:calc(100svh - var(--top-h, 64px)); }
     }
-""" if has_topic_nav else ""
+""" if topic_hub else ""
     header_html = render_header(return_navigation, '      <div class="action-cluster">\n        <button class="pill icon-pill" type="button" onclick="showQRCode()" aria-label="顯示 QR code">🔲</button>\n        <button class="pill icon-pill" id="favorite-button" type="button" onclick="toggleFavorite()" aria-pressed="false" aria-label="加入收藏">☆</button>\n        <button class="pill icon-pill" type="button" onclick="showSharePanel()" aria-label="分享圖卡">↗</button>\n      </div>', top_actions_class)
     page_url = seo["canonical"]
     image_url = seo["og_image"]
@@ -958,10 +1012,9 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
     links = share_links(page_url, title)
     related_cards = render_related_cards(steps, step, series_seo or {})
     label_links_html = render_label_links(step)
-    pilot_navigation = render_navigation(pilot) if pilot else ""
-    pilot_footer_start = '      <footer class="acne-pilot-footer">\n' if pilot else ""
-    pilot_footer_end = '\n      </footer>\n' + render_footer(ROOT, page_path) if pilot else ""
-    shared_footer = '\n' + render_footer(ROOT, page_path) if show_shared_footer(card_id, card, card_content) and not pilot else ""
+    questions = topic_hub.get("next_questions", {}).get(Path(step).stem)
+    question_nav = render_questions(questions, topic_hub) if questions else ""
+    shared_footer = '\n' + render_footer(ROOT, page_path) if show_shared_footer(card, card_content) else ""
     prev_step = steps[step_index - 1] if total > 1 else step
     next_step = steps[(step_index + 1) % total] if total > 1 else step
     prev_url = f"../{page_for_image(prev_step)}"
@@ -1538,10 +1591,10 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
     </nav>
     <section class="info">
 {info_heading}
-{label_links_html}{pilot_navigation}{pilot_footer_start}      <div class="section-title">同系列圖卡</div>
+{label_links_html}{question_nav}      <div class="section-title">同系列圖卡</div>
       <ol class="related-list" aria-label="同系列圖卡">
         {related_cards}
-      </ol>{next_reads_html}{series_links}{pilot_footer_end}
+      </ol>{next_reads_html}{series_links}
     </section>{shared_footer}
     <div class="qr-modal" id="qr-modal" hidden>
       <div class="qr-box" role="dialog" aria-modal="true" aria-label="圖卡 QR code">
@@ -1798,7 +1851,7 @@ def render_all_cards_page(cards, seo_index):
 
 
 def generate_card_pages(cards, seo_index, card_content_index, only_image_ids=None, render_only=False):
-    pilot_pages = load_navigation(ROOT)
+    validate_question_links(cards)
     if not render_only:
         CARDS_DIR.mkdir(exist_ok=True)
     if only_image_ids is None and not render_only:
@@ -1833,15 +1886,14 @@ def generate_card_pages(cards, seo_index, card_content_index, only_image_ids=Non
             card_content = card_content_index.get(step.replace("\\", "/"))
             page_html = render_card_page(card_id, card, step, index, seo, card_content,
                                         render_series_links(card, cards, card_content), seo_index,
-                                        pilot=pilot_pages.get(image_id),
                                         cards=cards, manual_cards=manual_cards)
             if render_label_links(step):
                 page_html = page_html.replace("  </style>", LABEL_LINK_STYLES + "  </style>", 1)
             if '<div class="table-wrap">' in page_html:
                 page_html = page_html.replace("  </style>", TABLE_STYLES + "  </style>", 1)
-            if image_id in pilot_pages:
-                page_html = page_html.replace("  </style>", ACNE_PILOT_STYLES + footer_styles(ROOT) + "\n  </style>", 1)
-            elif show_shared_footer(card_id, card, card_content):
+            if 'class="next-questions"' in page_html:
+                page_html = page_html.replace("  </style>", QUESTION_STYLES + "  </style>", 1)
+            if show_shared_footer(card, card_content):
                 page_html = page_html.replace("  </style>", footer_styles(ROOT) + "\n  </style>", 1)
             rendered[page_path] = page_html
             if not render_only:

@@ -16,9 +16,9 @@ CARDS_MANUAL = "cards.manual.json"
 LABEL_LINKS = "data/label_links.json"
 CHANGE_REQUESTS = "docs/project-management/change-requests.csv"
 RULES = ("build.py", "scripts/incremental_build.py", "scripts/site_footer.py",
-         "scripts/site_header.py", "scripts/acne_pilot.py", "scripts/card_archive.py",
+         "scripts/site_header.py", "scripts/card_archive.py",
          "templates/site-footer.html", "css/base.css", "author.html",
-         "data/acne_navigation.json", "cards.retired.json")
+         "cards.retired.json")
 GLOBALS = ("seo.json", "all-cards.html", "sitemap.xml", "sitemap-main.xml",
            "sw.js", "robots.txt", "data/card_text_web_integration_report.md",
            "data/recent-changes.json")

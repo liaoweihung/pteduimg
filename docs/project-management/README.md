@@ -16,7 +16,7 @@
 | 圖卡文字、引用、來源查核日期、原始修訂資訊 | `data/card_content.json` | 記錄欄位／HTML 是否存在，引用原紀錄；不再抄存正文 |
 | 退出頁與替代頁 | `cards.retired.json` | 保留 ID/URL，退出頁不計入現行醫療工作量 |
 | 真正的生成頁 | `cards/*.html`、`build.py` | 讀取檔案證據；存在不等於部署完成 |
-| Pilot 問題導覽與規格 | `data/acne_navigation.json`、`docs/acne-pilot-spec.md` | 匯入關聯以供查詢；不取代來源、不擴大四頁範圍 |
+| 問題導覽 | 系列資料的 `topic_hub.next_questions` | 以 `question_links` 核對問題與主題返回關聯，詳見 [共用主題導覽](../site-build-and-release.md#topic-navigation) |
 | 主題公開內容 | `topics/acne.html` | 主題階層只索引現有區塊或明示未建立的提案 |
 | 搜尋輸出與網站技術 | `seo.json`、兩份 sitemap、模板、PWA、既有 scripts/tests | 本次只讀；不以語法／欄位檢查宣稱排名或 AEO 成效 |
 | 藥品資料庫與待核資料 | 原各資料集、final JSON、manual_review_queue 等 | 總控台引用原表；不複製數萬筆藥品資料 |
@@ -52,7 +52,7 @@
 | source_needs_medical_review | 原欄位投影，保留 true/false/"unknown"；false 不推論已藥師審閱 |
 | content_sha256 | 原圖 bytes 與對應原始文字紀錄雜湊；供人工簽核限定版本 |
 | source_sha256 | 個頁 HTML/圖片/文字、所屬系列與 manual、退出資訊雜湊；改動後提出局部同步差異 |
-| rules_sha256 | 共用產生器、頁首／頁尾、Pilot 資料規則指紋；改變時所有適用頁須重新做技術檢測，**不代表重審醫療內容** |
+| rules_sha256 | 共用產生器、頁首／頁尾、共用導覽規則指紋；改變時所有適用頁須重新做技術檢測，**不代表重審醫療內容** |
 | checked_at/evidence_sources | 程式檢測日及實際證據路徑；不是藥師確認日 |
 | medical_review_status/medical_review_evidence/reviewer/review_date/reviewed_content_sha256 | **人工專用**，簽核需實際人員、日期、證據檔與內容指紋；保留歷史簽核，内容改變另開定點複核 |
 | documented_status/audit_ids/history_note | **人工專用**，記錄舊報告範圍及是否過時；不得用報告總數推認個頁通過 |
@@ -136,7 +136,7 @@ python -B scripts/test_project_change_tracker.py
 
 指紋可找出圖片、文字、實際HTML或同系列導覽的相關變動，即使尚未 Commit 也能發現；不依賴不可靠的檔案 mtime。共用规则變動會觸發技術欄位提案，絕不自動改 medical_review_status。報告雜湊改變會要求追加歷史說明；來源查核日期不跟著提案更新。
 
-驗證器檢查頁面集合、stem碰撞、缺圖／缺頁、孤立HTML、退出錯列、所有has_card、關聯目標與型別、Pilot範圍、重複ID、枚舉、證據檔與報告雜湊、簽核欄位和內容版本。它不查網路、不改任何檔案、不保證醫療、法律或搜尋成效。`--propose` 和驗證都只讀網站來源與管理檔案。
+驗證器檢查頁面集合、stem碰撞、缺圖／缺頁、孤立HTML、退出錯列、所有has_card、關聯目標與型別、問題導覽關聯、重複ID、枚舉、證據檔與報告雜湊、簽核欄位和內容版本。它不查網路、不改任何檔案、不保證醫療、法律或搜尋成效。`--propose` 和驗證都只讀網站來源與管理檔案。
 
 ## 避免重複盤點
 
@@ -156,8 +156,7 @@ python -B scripts/test_project_change_tracker.py
 
 - page：build.py 頁面生成、SEO、系列導覽函式的 AST 與遞迴本機相依，及共用頁首。
 - footer：頁尾程式、模板、base.css 的頁尾樣式；套用至產生器選用或現有 HTML 實際使用頁尾的頁面。
-- acne_topic：青春痘主題判定、主題返回導覽；只套用真實適用系列。
-- pilot：四頁 Pilot 導覽、樣式與 navigation 資料；只套用四頁。
+- 主題返回與問題導覽使用 page 共用規則，系列資料計入來源指紋。歷史紀錄中的兩個試點領域已退役。
 - retirement：退出頁產生器，只套用退出頁。
 - engine：指紋機制本身，變更時所有頁面須技術重驗。
 - global：完整建置器、增量執行器及其共用規則，涵蓋索引、sitemap、PWA 與全域生成。

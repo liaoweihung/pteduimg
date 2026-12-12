@@ -6,7 +6,8 @@ import json
 import re
 import sys
 from pathlib import Path
-from acne_pilot import check_pilot
+from html.parser import HTMLParser
+from urllib.parse import urlsplit
 from site_footer import sync_footer
 
 
@@ -439,19 +440,100 @@ def check_retired_cards(cards: dict, manual: dict, failures: list[str]) -> None:
     check(not errors, 'retired URLs stay reachable with notices, replacements and noindex', str(errors), failures)
     check('retired-cards.html' in read_text(ROOT / 'public.html') and 'archive-search' in archive,
           'retirement log is discoverable and searchable', 'retirement log is missing its entry or search', failures)
-    expected = {'acne':3, 'acne_topical_medicines':4, 'acne_antibiotics':3, 'acne_application':4, 'acne_patch_use':3, 'rosacea_care':3}
-    actual_keys = []
-    for key, size in expected.items():
-        card = cards.get(key, {})
-        keys = card.get('favorite_keys') or [f'{key}-{i}' for i in range(size)]
-        check(card == manual.get(key) and len(card.get('steps', [])) == size and len(keys) == size,
-              f'{key} has synchronized data and {size} current cards', f'{key} regrouping mismatch', failures)
-        for i, image in enumerate(card.get('steps', [])):
-            content = read_text(page_for_image(image))
-            if f'var cardFavoriteKey = "{keys[i]}";' not in content:
-                errors.append(image + ': changed favorite identity')
-        actual_keys.extend(keys)
-    check(not errors and len(actual_keys) == len(set(actual_keys)), 'regrouped cards preserve unique favorite identities', 'favorite identity regression', failures)
+
+
+class TopicLinks(HTMLParser):
+    """Read links in their actual navigation region, ignoring inline scripts and styles."""
+    def __init__(self, source):
+        super().__init__(convert_charrefs=True)
+        self.region = None
+        self.href = None
+        self.links = defaultdict(list)
+        self.feed(source)
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag in ("nav", "p"):
+            self.region = attrs.get("class")
+        if tag == "a":
+            self.href = attrs.get("href", "")
+            self.label = []
+
+    def handle_data(self, data):
+        if self.href is not None:
+            self.label.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.href is not None:
+            self.links[self.region].append((self.href, "".join(self.label).strip()))
+            self.href = None
+        if tag in ("nav", "p"):
+            self.region = None
+
+
+def check_topic_navigation(cards, manual, failures):
+    records = {r["image"]: r for r in load_json(ROOT / "data/card_content.json")
+               if r.get("matchConfidence") == "high"}
+    errors, hubs, seen = [], set(), set()
+    favorites = {}
+    active = {page_for_image(step) for c in cards.values() if not is_scheduled_hidden(c)
+              for step in c.get("steps", [])}
+    for sid, card in cards.items():
+        if is_scheduled_hidden(card):
+            continue
+        steps = card.get("steps", [])
+        configured = card.get("topic_hub") or {}
+        if configured and configured != manual.get(sid, {}).get("topic_hub"):
+            errors.append(f"{sid}: inconsistent topic_hub")
+        if set(configured.get("next_questions", {})) - {Path(s).stem for s in steps}:
+            errors.append(f"{sid}: question source is not in this series")
+        keys = card.get("favorite_keys") or [f"{sid}-{i}" for i in range(len(steps))]
+        if len(keys) != len(steps):
+            errors.append(f"{sid}: wrong number of favorite keys")
+            continue
+        for key, step in zip(keys, steps):
+            if favorites.setdefault(key, step) != step:
+                errors.append(f"{sid}: favorite key {key} identifies multiple images")
+            path = page_for_image(step)
+            if path in seen or not path.is_file():
+                continue
+            seen.add(path)
+            source = read_text(path)
+            if f'var cardFavoriteKey = {json.dumps(key)};' not in source:
+                errors.append(f"{path.name}: changed favorite identity")
+            hub = records.get(step, {}).get("topic_hub") or configured
+            if not hub:
+                if 'class="next-questions"' in source or 'class="topic-return-nav"' in source:
+                    errors.append(f"{path.name}: topic links left after removing configuration")
+                continue
+            hubs.add(hub["url"])
+            links = TopicLinks(source).links
+            if links["topic-return-nav"] != [("../" + hub["url"], hub["label"])]:
+                errors.append(f"{path.name}: missing or incorrect topic return")
+            questions = hub.get("next_questions", {}).get(path.stem, [])
+            expected = [("../" + q["target"], q["label"]) for q in questions]
+            if links["next-questions"] != expected:
+                errors.append(f"{path.name}: question labels, links or order differ")
+            for q in questions:
+                if ROOT / q["target"] not in active or ROOT / q["target"] == path:
+                    errors.append(f"{path.name}: invalid question target {q['target']}")
+            if questions:
+                if links["more-topic-link"] != [("../" + hub["url"], hub.get("more_label") or hub["label"])]:
+                    errors.append(f"{path.name}: missing further topic link")
+                if card.get("showFooter") and not sync_footer(ROOT, page=rel(path)):
+                    errors.append(f"{path.name}: footer differs from shared source")
+    for hub in sorted(hubs):
+        page = ROOT / hub
+        if not page.is_file():
+            errors.append(f"Missing topic page: {hub}")
+            continue
+        for group in TopicLinks(read_text(page)).links.values():
+            for href, _ in group:
+                url = urlsplit(href)
+                if not url.scheme and not url.netloc and url.path and not (page.parent / url.path).is_file():
+                    errors.append(f"{hub}: missing destination {href}")
+    check(not errors, "topic returns, question links, destinations and favorite keys",
+          "\n".join(errors), failures)
 
 
 def check_wound_regrouping(cards: dict, manual: dict, failures: list[str]) -> None:
@@ -519,14 +601,10 @@ def main() -> int:
         check_medicine_shell(failures)
         check_medicine_data_regression(failures)
         check_tcm_formula_explorer(failures)
-        pilot_errors = check_pilot(ROOT)
-        for page in ['index.html', 'public.html',
-                     'cards/acne_stage.html', 'cards/acne_topicals_02_retinoids.html',
-                     'cards/acne_patch_when_to_use.html', 'cards/acne_patch_broken_skin.html']:
+        check_topic_navigation(cards, _manual, failures)
+        for page in ['index.html', 'public.html']:
             check(sync_footer(ROOT, page=page), f"{page} footer matches shared source",
                   f"{page} footer differs from templates/site-footer.html", failures)
-        check(not pilot_errors, "acne pilot layout, navigation data and hub links",
-              "\n".join(pilot_errors), failures)
     finally:
         _TEXT_CACHE = None
         _JSON_CACHE = None

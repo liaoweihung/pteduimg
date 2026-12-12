@@ -1,41 +1,12 @@
 """Shared static top navigation for card pages and standalone content pages."""
 import html
-import re
-from pathlib import Path
-
-ROOT = Path(__file__).resolve().parents[1]
+# Keep the existing shared class so all topic-linked pages retain their CSS.
+TOPIC_ACTIONS = 'top-actions acne-topic-actions'
 
 
-def render_header(return_navigation, tools='', css_class='top-actions acne-topic-actions'):
+def render_header(return_navigation, tools='', css_class=TOPIC_ACTIONS):
     content = f'    <div class="{html.escape(css_class, quote=True)}">\n      {return_navigation}\n'
     return content + (tools + '\n' if tools else '') + '    </div>'
-
-
-def render_home_navigation(href):
-    return ('<nav class="topic-return-nav" aria-label="返回導覽">'
-            f'<a class="pill" href="{html.escape(href, quote=True)}">返回首頁</a></nav>')
-
-
-def sync_hub_header(root=ROOT, write=False):
-    path = root / 'topics/acne.html'
-    source = path.read_text(encoding='utf-8')
-    replacements = {
-        r'<!-- shared-header:start -->.*?<!-- shared-header:end -->':
-            '<!-- shared-header:start -->\n' + render_header(render_home_navigation('../public.html')) + '\n  <!-- shared-header:end -->',
-        r'/\* shared-header-styles:start \*/.*?/\* shared-header-styles:end \*/':
-            '/* shared-header-styles:start */\n' + HEADER_STYLES + RETURN_STYLES + '\n    /* shared-header-styles:end */',
-    }
-    updated = source
-    for pattern, replacement in replacements.items():
-        if len(re.findall(pattern, updated, re.S)) != 1:
-            raise ValueError('Hub must have one shared Header and style marker pair')
-        updated = re.sub(pattern, lambda _: replacement, updated, flags=re.S)
-    if updated == source:
-        return True
-    if write:
-        path.write_text(updated, encoding='utf-8', newline='\n')
-        return True
-    return False
 
 
 HEADER_STYLES = """    .top-actions {
@@ -101,9 +72,3 @@ RETURN_STYLES = """
     .topic-return-nav a { white-space:normal; color:#00676e; }
     .topic-return-nav .pill:focus-visible { outline:2px solid var(--brand); outline-offset:2px; }
 """
-
-if __name__ == '__main__':
-    import sys
-    if not sync_hub_header(write='--write' in sys.argv):
-        sys.exit('Hub Header differs from shared source; run with --write')
-    print('Hub Header matches the shared card Header source.')
