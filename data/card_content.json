@@ -35350,7 +35350,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "fall_wound",
@@ -35459,6 +35459,6 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   }
 ]
