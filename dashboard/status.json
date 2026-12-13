@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T01:18:31+08:00",
-  "baseline": "8e7adf813b79a86a4902318545d3a50f231b5e38",
-  "scope": "網站來源快照；版本 8e7adf81",
+  "generatedAt": "2026-12-14T01:40:30+08:00",
+  "baseline": "e8e944ebdef60c924aec351d81174f2a142f7b96",
+  "scope": "網站來源快照；版本 e8e944eb",
   "counts": {
-    "cards": 620,
-    "series": 122,
-    "allSeries": 126,
+    "cards": 632,
+    "series": 123,
+    "allSeries": 127,
     "hidden": 4,
     "retired": 14,
     "areas": 17,
@@ -19,7 +19,7 @@
     "growth": 1,
     "infectious_diseases": 6,
     "eyes": 4,
-    "gastrointestinal": 14,
+    "gastrointestinal": 15,
     "oral_health": 5,
     "insect_repellent": 2,
     "elimination_care": 5,
@@ -1314,6 +1314,16 @@
         "gastrointestinal"
       ],
       "departments": []
+    },
+    {
+      "id": "pinworm_anal_itch",
+      "title": "蟯蟲與肛門癢",
+      "count": 12,
+      "hidden": false,
+      "areas": [
+        "gastrointestinal"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -1734,6 +1744,14 @@
       "title": "吃脈優可以吃鈣片嗎？",
       "path": "cards/amlodipine_calcium_supplement.html",
       "series": "supplement_drug_qa",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "屁股癢可以擦凡士林或美康嗎？四類肛周外用藥怎麼分？",
+      "path": "cards/anal_itch_mycomb_vaseline.html",
+      "series": "pinworm_anal_itch",
       "issues": [
         "text_status"
       ]
@@ -2827,6 +2845,14 @@
       ]
     },
     {
+      "title": "蟯蟲藥（Mebendazole）怎麼吃？為什麼隔兩週再吃？",
+      "path": "cards/mebendazole_two_weeks.html",
+      "series": "pinworm_anal_itch",
+      "issues": [
+        "reference_status"
+      ]
+    },
+    {
       "title": "吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則",
       "path": "cards/medication_induced_nausea_stop_or_not.html",
       "series": "nausea_adult",
@@ -3244,6 +3270,14 @@
       "title": "兒童止吐藥水 Domperidone 怎麼喝？吐必止、平吐寧、胃利空的劑量原則與警訊",
       "path": "cards/ped_gi_domperidone.html",
       "series": "pediatric_gi_syrup",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "家人得蟯蟲，全家都要吃藥嗎？孕婦、哺乳媽媽和幼兒怎麼辦？",
+      "path": "cards/pinworm_family_treatment.html",
+      "series": "pinworm_anal_itch",
       "issues": [
         "text_status"
       ]
@@ -4038,30 +4072,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 428,
+      "machine_pass": 438,
       "missing": 104,
-      "partial": 88
+      "partial": 90
     },
     "reference_status": {
       "missing": 181,
-      "machine_pass": 413,
-      "partial": 26
+      "machine_pass": 424,
+      "partial": 27
     },
     "date_status": {
       "missing": 179,
-      "machine_pass": 366,
+      "machine_pass": 378,
       "partial": 75
     },
     "footer_status": {
-      "machine_pass": 620
+      "machine_pass": 632
     },
     "jsonld_status": {
-      "machine_pass": 620
+      "machine_pass": 632
     }
   },
   "sync": {
-    "pages": 624,
-    "fields": 994,
+    "pages": 636,
+    "fields": 1006,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -4848,6 +4882,24 @@
         "page": "amorolfine",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "anal_itch_after_washing",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "anal_itch_mycomb_vaseline",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "anal_itch_when_to_seek_care",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -6768,6 +6820,12 @@
         ]
       },
       {
+        "page": "mebendazole_two_weeks",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "medication_induced_nausea_stop_or_not",
         "fields": [
           "rules_sha256"
@@ -7331,6 +7389,48 @@
         "page": "ped_myopia_atropine_04",
         "fields": [
           "source_sha256",
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "period_pad_irritation",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "pinworm_at_night",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "pinworm_family_treatment",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "pinworm_home_cleaning",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "pinworm_reinfection",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "pinworm_school",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "pinworm_tape_morning",
+        "fields": [
           "rules_sha256"
         ]
       },
@@ -8103,6 +8203,12 @@
       },
       {
         "page": "wempty_suspension",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "white_thread_in_stool",
         "fields": [
           "rules_sha256"
         ]
