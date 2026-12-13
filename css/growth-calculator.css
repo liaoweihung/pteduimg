@@ -1263,3 +1263,29 @@ body.growth-page[data-sex="girls"] .medical-note { border-color: #f5dce8; }
     color: #6b7a86;
     font-weight: 700;
 }
+
+#history-height { scroll-margin-top: 76px; color: #183a45; }
+#history-height p { line-height: 1.6; font-size: .94rem; }
+#history-height form { display: grid; grid-template-columns: 2fr 3fr; gap: 12px; }
+#history-height label { min-width: 0; font-weight: 600; }
+#history-height :is(input,select,button) {
+    box-sizing: border-box; display: block; min-width: 0; width: 100%;
+    min-height: 46px; background: white; color: inherit; font: inherit;
+    font-size: 16px; padding: 7px; border: 1px solid #abc6ca; border-radius: 10px;
+}
+#history-height :is(input,select) { margin-top: 5px; }
+#history-height button { cursor: pointer; font-weight: bold; }
+#history-height form button, #history-height #hh-save {
+    grid-column: 1/-1; background: #10685e; color: white; border: none;
+}
+#history-height canvas { display: block; width: 100%; max-width: 510px; margin: 12px auto; }
+#hh-list div { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #dae6ea; padding: 5px 0; }
+#hh-list button, #history-height #hh-clear { width: auto; color: #983644; border: none; }
+#hh-clear { margin-left: auto; }
+#hh-status { color: #973821; margin-top: 8px; }
+@media (min-width: 690px) {
+    #history-height form { grid-template-columns: 1fr 1.6fr 1fr 1.6fr; }
+}
+@media (max-width: 370px) {
+    #history-height form { grid-template-columns: 1fr; }
+}

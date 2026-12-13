@@ -66,8 +66,9 @@
       }
     </script>
     <link rel="stylesheet" href="./css/base.css?v=7">
-    <link rel="stylesheet" href="./css/growth-calculator.css?v=10">
-    <script src="./taiwan_child_growth_data.js?v=1"></script>
+    <link rel="stylesheet" href="./css/growth-calculator.css?v=11">
+    <script src='./taiwan_child_growth_data.js?v=1'></script>
+    <script defer src='./js/height-history.js'></script>
 </head>
 <body class="growth-page">
     <header>
@@ -84,6 +85,7 @@
                 <h1 id="growth-title">台灣兒童身高體重對照表<span class="title-sub">生長曲線圖與百分位計算器</span></h1>
                 <p>本站提供圖表對照，或是輸入性別生日，提供目前台灣小孩身高體重的百分位對照。</p>
                 <nav class="jump-links" aria-label="本頁內容">
+                    <a href='#history-height'>記錄身高</a>
                     <a href="#growth-charts" data-jump="charts">看圖</a>
                     <a href="#height-weight-table" data-jump="table">查表</a>
                     <a href="#calculator" data-jump="calculator">輸入性別，生日計算</a>
@@ -126,7 +128,7 @@
 
                 <p class="form-message" id="form-message" role="alert"></p>
                 <button class="primary-action" type="submit">查看結果</button>
-                <p class="privacy-note">輸入的數值只在你的瀏覽器內計算，不會上傳或儲存。</p>
+                <p class="privacy-note">此單次計算的數值只在你的瀏覽器內計算，不會上傳或儲存。</p>
             </form>
         </section>
 
@@ -209,6 +211,28 @@
             </div>
 
             <button class="secondary-action" id="reset-calculator" type="button">清除資料，重新計算</button>
+        </section>
+
+        <section class="form-card" id="history-height" aria-labelledby="history-title">
+            <h2 id="history-title">身高成長曲線圖</h2>
+            <p>每次新增一筆，依測量日期自動排序。只在此瀏覽器保存一位孩子的紀錄，不會上傳。</p>
+            <form autocomplete="off">
+                <label>性別<select id="hh-sex"><option value="boys">男孩</option><option value="girls">女孩</option></select></label>
+                <label>出生日期<input id="hh-birth" type="date" required></label>
+                <label>身高（cm）<input id="hh-value" max="300" type="number" inputmode="decimal" min="0.1" step="0.1" required placeholder="例如 120"></label>
+                <label>測量日期<input id="hh-date" type="date" required></label>
+                <button>＋ 新增紀錄</button>
+            </form>
+            <div role="status" id="hh-status"></div>
+            <div id="hh-output" hidden>
+                <canvas role="img" aria-label="身高與同齡百分位曲線，下方列出各次測量"></canvas>
+                <p id="hh-summary" aria-live="polite"></p>
+                <p>百分位由相鄰資料估算，可能與單次計算結果不同。請搭配歷次測量看趨勢，若對孩子的成長有疑問，可帶紀錄諮詢兒科醫師。</p>
+                <button id="hh-save">下載圖片（PNG）</button>
+                <h3>測量紀錄</h3>
+                <div id="hh-list"></div>
+                <button id="hh-clear">清除紀錄</button>
+            </div>
         </section>
 
         <section class="medical-note growth-ref" id="height-weight-table" aria-labelledby="table-title">
