@@ -5909,5 +5909,36 @@
       "img/colonoscopy_fobt_positive.webp",
       "img/colonoscopy_post_polypectomy.webp"
     ]
+  },
+  "pinworm_anal_itch": {
+    "title": "蟯蟲與肛門癢",
+    "category": "public_education",
+    "topics": [
+      "gastrointestinal"
+    ],
+    "order": 10,
+    "hidden": false,
+    "icon": "🪱",
+    "tags": [
+      "蟯蟲",
+      "肛門癢",
+      "寄生蟲",
+      "衛生"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/pinworm_at_night.webp",
+      "img/white_thread_in_stool.webp",
+      "img/pinworm_reinfection.webp",
+      "img/anal_itch_after_washing.webp",
+      "img/pinworm_tape_morning.webp",
+      "img/mebendazole_two_weeks.webp",
+      "img/pinworm_family_treatment.webp",
+      "img/pinworm_home_cleaning.webp",
+      "img/pinworm_school.webp",
+      "img/anal_itch_mycomb_vaseline.webp",
+      "img/period_pad_irritation.webp",
+      "img/anal_itch_when_to_seek_care.webp"
+    ]
   }
 }

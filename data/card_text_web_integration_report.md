@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：428
+- 成功加入文字頁數：440
 - 失敗頁數：88
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -521,3 +521,15 @@
 | colonoscopy_prep | 生理期或有痔瘡，可以做大腸鏡嗎？ | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_period_hemorrhoids.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | colonoscopy_prep | 糞便潛血陽性一定要做大腸鏡嗎？ | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_fobt_positive.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | colonoscopy_prep | 大腸鏡切息肉後吃什麼？這些警訊快急診 | https://liaoweihung.github.io/pteduimg/cards/colonoscopy_post_polypectomy.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pinworm_anal_itch | 小孩半夜一直抓屁股，是蟯蟲嗎？ | https://liaoweihung.github.io/pteduimg/cards/pinworm_at_night.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pinworm_anal_itch | 大便有白白一條，是蟯蟲還是食物纖維？ | https://liaoweihung.github.io/pteduimg/cards/white_thread_in_stool.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pinworm_anal_itch | 蟯蟲會自己好嗎？為什麼好了又癢？ | https://liaoweihung.github.io/pteduimg/cards/pinworm_reinfection.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pinworm_anal_itch | 屁股越洗越癢？免治馬桶與便後清潔怎麼做 | https://liaoweihung.github.io/pteduimg/cards/anal_itch_after_washing.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pinworm_anal_itch | 蟯蟲貼片怎麼貼？起床後先採檢，再上廁所 | https://liaoweihung.github.io/pteduimg/cards/pinworm_tape_morning.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pinworm_anal_itch | 蟯蟲藥（Mebendazole）怎麼吃？為什麼隔兩週再吃？ | https://liaoweihung.github.io/pteduimg/cards/mebendazole_two_weeks.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pinworm_anal_itch | 家人得蟯蟲，全家都要吃藥嗎？孕婦、哺乳媽媽和幼兒怎麼辦？ | https://liaoweihung.github.io/pteduimg/cards/pinworm_family_treatment.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pinworm_anal_itch | 家裡有蟯蟲，床單、衣物和玩具怎麼清潔？ | https://liaoweihung.github.io/pteduimg/cards/pinworm_home_cleaning.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pinworm_anal_itch | 孩子確診蟯蟲，幼兒園、國小需要請假嗎？ | https://liaoweihung.github.io/pteduimg/cards/pinworm_school.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pinworm_anal_itch | 屁股癢可以擦凡士林或美康嗎？四類肛周外用藥怎麼分？ | https://liaoweihung.github.io/pteduimg/cards/anal_itch_mycomb_vaseline.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pinworm_anal_itch | 月經來屁股癢，怎麼分辨衛生棉刺激或感染？ | https://liaoweihung.github.io/pteduimg/cards/period_pad_irritation.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pinworm_anal_itch | 屁股癢是大腸癌嗎？肛門出血、腫塊該看哪一科？ | https://liaoweihung.github.io/pteduimg/cards/anal_itch_when_to_seek_care.html | 是 | 是 | 是 | 是 | 是 | 無 |
