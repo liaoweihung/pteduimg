@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：440
+- 成功加入文字頁數：442
 - 失敗頁數：88
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -134,16 +134,16 @@
 | acne_patch_use | 痘痘破了怎麼辦？還能擦藥、貼痘痘貼嗎？ | https://liaoweihung.github.io/pteduimg/cards/acne_patch_broken_skin.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | rosacea_care | 青春痘還是酒糟？哪些線索值得就醫確認？ | https://liaoweihung.github.io/pteduimg/cards/rosacea_vs_acne_clues.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | rosacea_care | 酒糟肌如何清潔、保濕、防曬與減少刺激？ | https://liaoweihung.github.io/pteduimg/cards/rosacea_skin_care.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| travel_medication | 出國可以帶藥嗎？ | https://liaoweihung.github.io/pteduimg/cards/01_can_i_bring_medicine.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| travel_medication | 可以帶多少天、多少藥？ | https://liaoweihung.github.io/pteduimg/cards/02_how_much_medicine.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| travel_medication | 哪些藥需要處方或證明？ | https://liaoweihung.github.io/pteduimg/cards/03_prescription_documents.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| travel_medication | 哪些藥要特別注意？ | https://liaoweihung.github.io/pteduimg/cards/04_controlled_medicines.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| travel_medication | 藥放隨身行李還是托運？ | https://liaoweihung.github.io/pteduimg/cards/05_carry_on_or_checked.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| travel_medication | 液體藥、胰島素與針具怎麼帶？ | https://liaoweihung.github.io/pteduimg/cards/06_liquid_insulin_needles.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| travel_medication | 藥品怎麼包裝與標示？ | https://liaoweihung.github.io/pteduimg/cards/07_packaging_and_labels.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| travel_medication | 日本、韓國、新加坡帶藥重點 | https://liaoweihung.github.io/pteduimg/cards/08_japan_korea_singapore.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| travel_medication | 澳洲、美國、中國帶藥重點 | https://liaoweihung.github.io/pteduimg/cards/09_australia_usa_china.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| travel_medication | 出國帶藥常見 Q&A | https://liaoweihung.github.io/pteduimg/cards/10_common_questions.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 出國帶藥，訂好行程就查這三件事 | https://liaoweihung.github.io/pteduimg/cards/01_can_i_bring_medicine.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 常備藥帶哪些？慢性病藥帶多少？ | https://liaoweihung.github.io/pteduimg/cards/02_how_much_medicine.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 出國帶藥，只有藥袋夠嗎？ | https://liaoweihung.github.io/pteduimg/cards/03_prescription_documents.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 安眠藥、身心科用藥，怎麼查有沒有管制？ | https://liaoweihung.github.io/pteduimg/cards/04_controlled_medicines.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 藥放隨身還是托運？ | https://liaoweihung.github.io/pteduimg/cards/05_carry_on_or_checked.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 孩子的藥水超過 100 mL，能隨身帶嗎？ | https://liaoweihung.github.io/pteduimg/cards/06_liquid_insulin_needles.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 出國可以把藥拆盒分裝嗎？ | https://liaoweihung.github.io/pteduimg/cards/07_packaging_and_labels.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 去日本，處方藥帶一個月就可以嗎？ | https://liaoweihung.github.io/pteduimg/cards/08_japan_korea_singapore.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 只是轉機，也要查帶藥規定嗎？ | https://liaoweihung.github.io/pteduimg/cards/09_australia_usa_china.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 買藥回台灣，12 盒、36 盒怎麼算？ | https://liaoweihung.github.io/pteduimg/cards/10_common_questions.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | fall_wound | 小擦傷、割傷，先這樣處理 | https://liaoweihung.github.io/pteduimg/cards/slipped_fall_wound.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | fall_wound | 傷口一定要擦抗生素嗎？ | https://liaoweihung.github.io/pteduimg/cards/wound_oint.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | fall_wound | 傷口清潔與消毒，怎麼分？ | https://liaoweihung.github.io/pteduimg/cards/wound_4_soln.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -533,3 +533,5 @@
 | pinworm_anal_itch | 屁股癢可以擦凡士林或美康嗎？四類肛周外用藥怎麼分？ | https://liaoweihung.github.io/pteduimg/cards/anal_itch_mycomb_vaseline.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pinworm_anal_itch | 月經來屁股癢，怎麼分辨衛生棉刺激或感染？ | https://liaoweihung.github.io/pteduimg/cards/period_pad_irritation.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pinworm_anal_itch | 屁股癢是大腸癌嗎？肛門出血、腫塊該看哪一科？ | https://liaoweihung.github.io/pteduimg/cards/anal_itch_when_to_seek_care.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 胰島素、針頭和保冷袋怎麼帶？ | https://liaoweihung.github.io/pteduimg/cards/travel_insulin_cold_storage.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| travel_medication | 去韓國帶管制藥，什麼時候要申請？ | https://liaoweihung.github.io/pteduimg/cards/korea_controlled_medicine_permit.html | 是 | 是 | 是 | 是 | 是 | 無 |

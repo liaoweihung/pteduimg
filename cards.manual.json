@@ -2572,28 +2572,18 @@
       "中藥",
       "保健食品"
     ],
-    "texts": [
-      "出國可以帶藥嗎？",
-      "可以帶多少天、多少藥？",
-      "哪些藥需要處方或證明？",
-      "哪些藥要特別注意？",
-      "藥放隨身行李還是托運？",
-      "液體藥、胰島素與針具怎麼帶？",
-      "藥品怎麼包裝與標示？",
-      "日本、韓國、新加坡帶藥重點",
-      "澳洲、美國、中國帶藥重點",
-      "出國帶藥常見 Q&A"
-    ],
     "steps": [
       "img/01_can_i_bring_medicine.png",
       "img/02_how_much_medicine.png",
       "img/03_prescription_documents.png",
-      "img/04_controlled_medicines.png",
+      "img/07_packaging_and_labels.png",
       "img/05_carry_on_or_checked.png",
       "img/06_liquid_insulin_needles.png",
-      "img/07_packaging_and_labels.png",
-      "img/08_japan_korea_singapore.png",
+      "img/travel_insulin_cold_storage.webp",
+      "img/04_controlled_medicines.png",
       "img/09_australia_usa_china.png",
+      "img/08_japan_korea_singapore.png",
+      "img/korea_controlled_medicine_permit.webp",
       "img/10_common_questions.png"
     ],
     "related_series": [
@@ -2602,6 +2592,20 @@
     "showFooter": true,
     "departments": [
       "pharmacy_general"
+    ],
+    "favorite_keys": [
+      "travel_medication-0",
+      "travel_medication-1",
+      "travel_medication-2",
+      "travel_medication-6",
+      "travel_medication-4",
+      "travel_medication-5",
+      "travel_medication-travel_insulin_cold_storage",
+      "travel_medication-3",
+      "travel_medication-8",
+      "travel_medication-7",
+      "travel_medication-korea_controlled_medicine_permit",
+      "travel_medication-9"
     ]
   },
   "motion_sickness_meds": {

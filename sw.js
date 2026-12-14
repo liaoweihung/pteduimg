@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-vf544866656be9eddf48247c0';
+const CACHE_NAME = 'pwa-cache-v639172f53ec19cffa0535edf';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -455,6 +455,7 @@ const urlsToCache = [
   "./img/knee_brace_tightness.webp",
   "./img/knee_brace_wrap_steps_1_2.webp",
   "./img/knee_brace_wrap_steps_3_4.webp",
+  "./img/korea_controlled_medicine_permit.webp",
   "./img/kwangdong_mu_yao_fen.webp",
   "./img/lactulose_constipation.webp",
   "./img/lan_1.webp",
@@ -667,6 +668,7 @@ const urlsToCache = [
   "./img/tooth_extraction_normal_vs_warning.webp",
   "./img/tooth_extraction_pain_meds.webp",
   "./img/tooth_extraction_weeks_1_2.webp",
+  "./img/travel_insulin_cold_storage.webp",
   "./img/treatment_of_Hpylore.webp",
   "./img/vag_1.png",
   "./img/vag_2.png",
@@ -1010,12 +1012,14 @@ const urlsToCache = [
   "./cards/01_can_i_bring_medicine.html",
   "./cards/02_how_much_medicine.html",
   "./cards/03_prescription_documents.html",
-  "./cards/04_controlled_medicines.html",
+  "./cards/07_packaging_and_labels.html",
   "./cards/05_carry_on_or_checked.html",
   "./cards/06_liquid_insulin_needles.html",
-  "./cards/07_packaging_and_labels.html",
-  "./cards/08_japan_korea_singapore.html",
+  "./cards/travel_insulin_cold_storage.html",
+  "./cards/04_controlled_medicines.html",
   "./cards/09_australia_usa_china.html",
+  "./cards/08_japan_korea_singapore.html",
+  "./cards/korea_controlled_medicine_permit.html",
   "./cards/10_common_questions.html",
   "./cards/motion_sickness_meds_1.html",
   "./cards/motion_sickness_meds_2.html",
@@ -1367,16 +1371,16 @@ const coreUrlsToCache = [
 
 // Generated from active card image bytes, independently of editorial dates.
 const imageVersions = {
-  "./img/01_can_i_bring_medicine.png": "f2a83c56aab4043438b9c91b8bbdac0d79fc42b4db3dda4f8250a07ea7035e3f",
-  "./img/02_how_much_medicine.png": "e68904dafc278e7c8ef8cd0190e86f6862e0c8aab13e6c1a04c39a63a095358f",
-  "./img/03_prescription_documents.png": "2a25ccec79ae58ad8c48151fa05d889a5bae4d9b903d8ec8bc38a15588035c6d",
-  "./img/04_controlled_medicines.png": "d08c9513d38991274a494c4fe805d8ec3a60565863cb484d8bdfae2ba46e3143",
-  "./img/05_carry_on_or_checked.png": "fed6eaaf4745bef812d506ed899b1a927ca6d42e18f8ca2ee49d37039e3f00c0",
-  "./img/06_liquid_insulin_needles.png": "a1be2faa1f3b17ff10a6e35f967b691b52b9521929ce79d5ee5a23e1654ed5fb",
-  "./img/07_packaging_and_labels.png": "2ebfd402c1d996ae899946d73c8f7964c57455e10bd54184293059106828f22a",
-  "./img/08_japan_korea_singapore.png": "9212921048c759dbb6d44b580fb1dee9fa18ad368f4dad40fe1e22f597fd1c49",
-  "./img/09_australia_usa_china.png": "01011ef03dd274c335c3da662f44e586e3dd9840330b7c6626dd004a9bbf7929",
-  "./img/10_common_questions.png": "0003acbae3f6afcd6b12cdb10500061c91d1fc4ef85169984b44d6743bdeb1f1",
+  "./img/01_can_i_bring_medicine.png": "34a4a33e5041ec06eb388bfdb026f1bed2b0f00b7056e677932ba9d1f8d428c7",
+  "./img/02_how_much_medicine.png": "70edadbd3b0bcd8efcdd035eda94c9e353918714059884b9d5596f014f44293d",
+  "./img/03_prescription_documents.png": "bcf889a406ae5e71961e87f3b1d01bdb7dd402a4a4c1ddd467ced333ccd3d591",
+  "./img/04_controlled_medicines.png": "fc9b7249c2844d11e58d9d6ecd6be400a83befb7336710f23838119a44f0ae68",
+  "./img/05_carry_on_or_checked.png": "1c9c924ca215641a2b7e59c63869db0ee40f91a360e11fd4ce9c65e762c28676",
+  "./img/06_liquid_insulin_needles.png": "4d15730b89d1e858d7035d82acabb03f87fb1519afece6d62edc746c6ebfd009",
+  "./img/07_packaging_and_labels.png": "21d5b42fee4e7d5eb27a80b8e61be7a539a9eba3b06e2d4821afa8c0e81de8be",
+  "./img/08_japan_korea_singapore.png": "cd1503d27c75f8825a10d4e38e262761a3e83d75770ab9e3aee01043b14ccbfa",
+  "./img/09_australia_usa_china.png": "8192417d5502caeda34c2fde9d337dc33d995ee1d926e08d4130b53e0c8f3d02",
+  "./img/10_common_questions.png": "5fd85015e54b390f0554aa73287231b5ab8fdb78b9fa2ee6b0b1dfa05a1c4ff1",
   "./img/5_ways_stomatch.webp": "4178108bf0dec0712834fca4d2c93857536f790f8ecc71ef046a43624006e2c9",
   "./img/AugmentinSyrup.png": "323b4d69e7a3128c17fd27b2b1b6218a74318b1f4e0dd8549ec696a6829ba8dc",
   "./img/Champix.webp": "8b5b76261836373e144556e05814992b608c04baf44f944ea8403b49c200f938",
@@ -1764,6 +1768,7 @@ const imageVersions = {
   "./img/knee_brace_tightness.webp": "bd082b3894261ead383309eaee88c296b9b04a32857292a1c0f13abdba117fd2",
   "./img/knee_brace_wrap_steps_1_2.webp": "64790a80d60a83bc1b1c22c37e9764c639f17df315dba1f53045456d19aa0c24",
   "./img/knee_brace_wrap_steps_3_4.webp": "9aea7a83953dfcfd7f24304b5d60793ab85619d5cbed141613e4afc3aa7506c1",
+  "./img/korea_controlled_medicine_permit.webp": "51ee2be0f14486d1ab12c8a61325e7a1bec317e31203ac3d3205ea554c262fc5",
   "./img/kwangdong_mu_yao_fen.webp": "601a738e4fff8fcde4ef5841665dd17b0dd1e5e94dba4e2d5602d1c54a3c66ee",
   "./img/lactulose_constipation.webp": "12fea6ac28ecd10bc8d724082d896ebf0c872e74fb22aa6cf04662e530ca1457",
   "./img/lan_1.webp": "f1b0610c1656ad2af1f5ed1100e9dde73522d401cd6c9d7fc11116ba3e46b70e",
@@ -1976,6 +1981,7 @@ const imageVersions = {
   "./img/tooth_extraction_normal_vs_warning.webp": "2570d9687d65fb2f459f867e26e50c623eb7c06b91d466921eee0c62791da141",
   "./img/tooth_extraction_pain_meds.webp": "8e301ffe31f3a19f6bb8e3b5fa8b2ebff760ad22e25932c4b83e39b0317db239",
   "./img/tooth_extraction_weeks_1_2.webp": "41758d671c6047ac40728d02c38af3d7b906cc1dcbdc767dfb8cb88971a43558",
+  "./img/travel_insulin_cold_storage.webp": "00f627d5017fad3e82ff8a5cbd7a932bdee18d2ba0bd9969616d4d5318d2abc7",
   "./img/treatment_of_Hpylore.webp": "a371aef03a879a46b19bef191c06bd1021355b0dea40fb52ba2bdf09e6dd43db",
   "./img/vag_1.png": "ef0de2936c7593e561e6aea8464ba052b0b5259e4827a6e4f35277552d2f3a1c",
   "./img/vag_2.png": "7ec4c661916e0d7ca1d4484f4ab804246999996c13c736f7f0d08c2e02c83e5d",

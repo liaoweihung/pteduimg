@@ -5225,267 +5225,723 @@
   },
   {
     "cardId": "travel_medication",
-    "title": "出國可以帶藥嗎？",
+    "title": "出國帶藥，訂好行程就查這三件事",
     "image": "img/01_can_i_bring_medicine.png",
     "url": "https://liaoweihung.github.io/pteduimg/cards/01_can_i_bring_medicine.html",
-    "summary": "出國通常可以攜帶自用藥，但是否准許入境仍取決於目的地對成分、劑型與數量的規定。",
+    "summary": "出國帶藥是否要申報，取決於沿途各地對藥品成分、劑型和總量的規定。有些藥必須在入境前取得許可，訂好行程就可以開始查。",
     "sections": [
       {
-        "heading": "先查英文學名",
-        "text": "用英文學名查目的地官方規定；感冒藥、安眠藥、止痛藥與 ADHD 藥尤其要逐項確認成分。"
+        "heading": "從藥袋整理一份清單",
+        "text": "每種藥分一行，寫下英文成分名、每顆或每毫升的含量、劑型、每天怎麼用、預計攜帶總量。複方藥要列出每個有效成分。藥袋只有商品名時，帶著藥袋或外盒請藥師協助。"
       },
       {
-        "heading": "備藥量不是法律額度",
-        "text": "依旅程天數準備並多留少量備用，是避免延誤或遺失的旅行建議；實際可攜數量仍以目的地規定為準。"
+        "heading": "把轉機也列進行程",
+        "text": "依機票記下每次抵達和離開的日期。若中途要領行李或換機場，先向航空公司確認是否辦理入境，再查當地藥政機關或海關的規定。"
       },
       {
-        "heading": "行前準備",
-        "text": "列出藥品英文學名、劑量與用法，查目的地主管機關；高風險藥先向醫師、藥師及官方窗口確認。"
+        "heading": "把手續分成三個時間點",
+        "text": "出發前先辦必要的許可。搭機當天依安檢規定出示藥液或針具。抵達後再按當地海關規定申報。即使藥品可以帶上飛機，也要確認能否帶進當地。"
       }
     ],
-    "altText": "出國攜帶自用藥的基本原則與行前查詢提醒",
+    "altText": "旅客對照機票和藥袋，依路線、藥品資料與許可期限做行前檢查。",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": false,
+    "needsMedicalReview": true,
     "related_links": [
       {
-        "title": "從日本買藥回來，吃之前先看這 4 點",
-        "url": "../cards/japan_meds_before_taking.html"
+        "title": "安眠藥、身心科用藥，怎麼查有沒有管制？",
+        "url": "../cards/04_controlled_medicines.html"
+      },
+      {
+        "title": "去日本，處方藥帶一個月就可以嗎？",
+        "url": "../cards/08_japan_korea_singapore.html"
+      },
+      {
+        "title": "去韓國帶管制藥，什麼時候要申請？",
+        "url": "../cards/korea_controlled_medicine_permit.html"
+      },
+      {
+        "title": "買藥回台灣，12 盒、36 盒怎麼算？",
+        "url": "../cards/10_common_questions.html"
       }
-    ]
+    ],
+    "keywords": "出國帶藥、出國帶藥要申報嗎、出國帶藥品規定、出國帶藥清單",
+    "references": [
+      {
+        "title": "美國 CDC｜攜帶受限制藥物旅行",
+        "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html"
+      },
+      {
+        "title": "新加坡 HSA｜個人藥品入境與轉機",
+        "url": "https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-medications/"
+      },
+      {
+        "title": "日本麻藥取締部｜管制成分與許可申請",
+        "url": "https://www.ncd.mhlw.go.jp/en/application2.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "出國只帶幾顆藥，還要查嗎？",
+        "answer": "要。先確認成分有沒有被禁止或管制，再看數量門檻。遇到管制成分，即使只帶幾天的量也可能要先申請。"
+      },
+      {
+        "question": "向國外主管機關詢問時要寫什麼？",
+        "answer": "提供入境日期、停留天數、是否轉機、英文成分名、劑型、單位含量和總量，並問清楚許可、文件語言和申報方式。"
+      }
+    ],
+    "seoTitle": "出國帶藥要申報嗎？行前清單與許可怎麼查｜藥局衛教助手",
+    "metaDescription": "出國帶藥是否要申報，取決於沿途各地對藥品成分、劑型和總量的規定。有些藥必須在入境前取得許可，訂好行程就可以開始查。",
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "imageUpdatedAt": "2026-12-15"
   },
   {
     "cardId": "travel_medication",
-    "title": "可以帶多少天、多少藥？",
+    "title": "常備藥帶哪些？慢性病藥帶多少？",
     "image": "img/02_how_much_medicine.png",
     "url": "https://liaoweihung.github.io/pteduimg/cards/02_how_much_medicine.html",
-    "summary": "各國數量規定不同；慢性病藥可按旅程天數多備約一週，常用 OTC 備用藥可準備約 3–5 天，但這些都是備藥建議，不是入境額度。",
+    "summary": "先算固定用藥能不能用到回家，再按行程挑備用藥。若碰上慢性病連續處方箋的領藥日，出發前就向原院所或藥局詢問。",
     "sections": [
       {
-        "heading": "慢性病藥",
-        "text": "可按出國天數多準備約一週，並攜帶印有本人姓名、藥名與用法的藥袋或處方文件。"
+        "heading": "算到返家那一天",
+        "text": "依原處方計算。例如原本每天固定吃 2 顆，7 天共需 14 顆。若回程延誤可能斷藥，先和醫師或藥師討論備用量，並把備用量算進攜帶總數，核對目的地限量。"
       },
       {
-        "heading": "OTC 備用藥",
-        "text": "感冒、腹瀉等備用藥可保留完整包裝，準備約 3–5 天用量；錠劑可保留可辨識的一至兩排包裝。"
+        "heading": "按行程和過去經驗備藥",
+        "text": "想想這趟會不會長途搭車、以往是否容易暈車或過敏。把固定用藥、已知過敏和同行孩子的年齡告訴藥師，再挑適合的退燒止痛或其他備用藥，核對有沒有重複成分。"
       },
       {
-        "heading": "仍要查目的地規定",
-        "text": "韓國、中國等地常以個人自用與合理數量判定；備藥建議不能取代目的地的成分、數量或申報要求。"
-      },
-      {
-        "heading": "回台灣限量",
-        "text": "非處方藥每種最多 12 件、合計不超過 36 件；處方藥無證明以 2 個月為限，有處方或證明則以合理用量且最多 6 個月為限。"
+        "heading": "帶中藥粉或保健品",
+        "text": "保留原包裝和成分標示。含動植物原料的產品可能還涉及檢疫，例如前往澳洲可先查澳洲農業部的入境物品指引。長期停留也要事先安排後續看診和補藥。"
       }
     ],
-    "altText": "出國慢性病藥與常用成藥的備藥量及回台灣限量提醒",
+    "altText": "七天日曆每天兩顆共十四顆，另示範備用藥、中藥及保健品的準備。",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": true,
+    "keywords": "出國常備藥、慢性病藥出國、慢箋出國、中藥粉出國、保健品出國",
+    "references": [
+      {
+        "title": "美國 CDC｜旅行藥包",
+        "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travel-health-kits.html"
+      },
+      {
+        "title": "美國 CDC｜攜帶受限制藥物旅行",
+        "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html"
+      },
+      {
+        "title": "全國法規資料庫｜全民健康保險醫療辦法第 25 條",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060009"
+      },
+      {
+        "title": "健保署｜慢性病連續處方箋切結書參考格式",
+        "url": "https://www.nhi.gov.tw/ch/dl-51259-cf5b2b37da664066aefaca376c185861-1.pdf"
+      },
+      {
+        "title": "澳洲農業部｜旅客入境物品與檢疫",
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/travelling/bringing-mailing-goods"
+      }
+    ],
+    "faq": [
+      {
+        "question": "出國能一次領完慢箋嗎？",
+        "answer": "出國期間無法按時領藥，可先向領藥院所或藥局詢問能否依健保醫療辦法第 25 條辦理。建議提供出國和返台日期，確認適用條件及所需切結文件。"
+      },
+      {
+        "question": "家人習慣吃的藥，可以直接當全家的常備藥嗎？",
+        "answer": "建議依每個人的年齡、病史、過敏與用藥分別準備。處方藥依原開立對象使用，尤其要分清孩子和成人的藥。"
+      }
+    ],
+    "seoTitle": "出國常備藥怎麼準備？慢性病用藥與慢箋領藥｜藥局衛教助手",
+    "metaDescription": "先算固定用藥能不能用到回家，再按行程挑備用藥。若碰上慢性病連續處方箋的領藥日，出發前就向原院所或藥局詢問。",
+    "related_links": [
+      {
+        "title": "出國帶藥，只有藥袋夠嗎？",
+        "url": "../cards/03_prescription_documents.html"
+      },
+      {
+        "title": "買藥回台灣，12 盒、36 盒怎麼算？",
+        "url": "../cards/10_common_questions.html"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "imageUpdatedAt": "2026-12-15"
   },
   {
     "cardId": "travel_medication",
-    "title": "哪些藥需要處方或證明？",
+    "title": "出國帶藥，只有藥袋夠嗎？",
     "image": "img/03_prescription_documents.png",
     "url": "https://liaoweihung.github.io/pteduimg/cards/03_prescription_documents.html",
-    "summary": "一般 OTC 與慢性病處方藥的文件準備不同；針劑、胰島素、醫療器材及受管制成分通常需要更完整資料。",
+    "summary": "只有藥袋是否足夠，要看目的地接受哪些文件。先確認要求的語言、內容和格式，再向醫療院所申請，才能少跑一趟。",
     "sections": [
       {
-        "heading": "一般 OTC",
-        "text": "常見退燒、腸胃或外用藥通常不需處方，但仍應保留原包裝並符合目的地成分與合理用量規定。"
+        "heading": "藥袋和處方箋各看哪裡？",
+        "text": "藥袋可用來辨認使用者、藥名、數量和用法。處方箋則記錄醫師開立的藥品與用量。核對姓名和護照是否容易對照，也要找得到英文成分、劑量與攜帶數量。"
       },
       {
-        "heading": "慢性病處方藥",
-        "text": "建議準備英文處方或醫師證明，列出姓名、診斷簡述、英文學名、劑量、每日用法、總量及醫療院所聯絡資訊。"
+        "heading": "需要醫師說明治療原因時",
+        "text": "把目的地的文件要求帶去回診。若要求醫師證明，請醫師按要求列出病情、使用該藥的必要性、治療期間和藥量，並確認簽名與院所資訊是否齊全。"
       },
       {
-        "heading": "高風險藥品",
-        "text": "針劑、胰島素、受管制藥品或數量較多時，先確認是否需要醫師證明、處方或事前核准。"
+        "heading": "還需要主管機關核准嗎？",
+        "text": "有些成分要另辦入境許可。本人治療用的第一至三級管制藥品，可向台灣食藥署申請出入境證明。目的地若要求當地許可，仍須分別辦理。"
       }
     ],
-    "altText": "出國攜帶一般成藥、慢性病處方藥與高風險藥品所需文件",
+    "altText": "藥袋、處方箋、診斷證明和入境許可四種文件的用途對照。",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": true,
+    "keywords": "出國帶藥證明、英文處方箋、英文診斷證明、出國帶藥需要處方簽嗎",
+    "references": [
+      {
+        "title": "新加坡 HSA｜個人藥品入境與轉機",
+        "url": "https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-medications/"
+      },
+      {
+        "title": "台灣食藥署｜管制藥品出入境證明書",
+        "url": "https://www.fda.gov.tw/tc/siteContent.aspx?sid=196"
+      },
+      {
+        "title": "日本麻藥取締部｜管制成分與許可申請",
+        "url": "https://www.ncd.mhlw.go.jp/en/application2.html"
+      },
+      {
+        "title": "美國 CDC｜攜帶受限制藥物旅行",
+        "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "藥袋上有英文藥名，還要英文文件嗎？",
+        "answer": "先看當地要求的是藥名、完整處方，還是醫師說明。若要求英文醫師證明，藥袋上的英文品名無法說明治療原因。"
+      },
+      {
+        "question": "領藥時處方箋被收走怎麼辦？",
+        "answer": "先把目的地的文件清單交給原開立院所，詢問可提供的處方紀錄或證明、語言與辦理時間。若提供的格式不同，再向目的地確認能否接受。"
+      }
+    ],
+    "seoTitle": "出國帶藥只有藥袋夠嗎？英文處方箋與診斷證明｜藥局衛教助手",
+    "metaDescription": "只有藥袋是否足夠，要看目的地接受哪些文件。先確認要求的語言、內容和格式，再向醫療院所申請，才能少跑一趟。",
+    "related_links": [
+      {
+        "title": "出國可以把藥拆盒分裝嗎？",
+        "url": "../cards/07_packaging_and_labels.html"
+      },
+      {
+        "title": "安眠藥、身心科用藥，怎麼查有沒有管制？",
+        "url": "../cards/04_controlled_medicines.html"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "imageUpdatedAt": "2026-12-15"
   },
   {
     "cardId": "travel_medication",
-    "title": "哪些藥要特別注意？",
+    "title": "安眠藥、身心科用藥，怎麼查有沒有管制？",
     "image": "img/04_controlled_medicines.png",
     "url": "https://liaoweihung.github.io/pteduimg/cards/04_controlled_medicines.html",
-    "summary": "安眠藥、鎮靜或抗焦慮藥、鴉片類止痛藥、ADHD 藥及含 codeine 或 pseudoephedrine 的感冒藥，須按英文學名逐項查目的地規定。",
+    "summary": "帶安眠藥或身心科用藥出國，先確認英文成分名，再分別查台灣、目的地和轉機地的規定。藥品用途相似，管制方式仍可能不同。",
     "sections": [
       {
-        "heading": "ADHD 藥",
-        "text": "含 methylphenidate、amphetamine、dexamphetamine 或 lisdexamfetamine 的藥品須逐項查詢；日本禁止 amphetamine 類入境，部分其他成分可能需要事前許可。"
+        "heading": "先把成分和用量查齊",
+        "text": "拿藥袋問藥師每一種藥的英文成分、單位含量及劑型。若主管機關按成分總量列門檻，請藥師協助換算整趟攜帶量，包含備用藥。"
       },
       {
-        "heading": "感冒藥",
-        "text": "含 codeine 或 pseudoephedrine 的複方在各國限制差異很大。攜帶藥袋或原裝藥盒有助辨識，但仍須先確認是否禁止、限量或需要核准。"
+        "heading": "台灣端的證明怎麼辦？",
+        "text": "為治療本人疾病，隨身攜帶第一至三級管制藥品出入境，可依食藥署規定檢附聲明書和醫師診斷證明，申請出入境證明書。建議隨身攜帶藥袋及醫師處方箋或診斷證明。"
       },
       {
-        "heading": "管制藥文件與數量",
-        "text": "備妥有本人姓名、藥名及用法用量的藥袋、處方箋或醫師證明；攜帶量須符合目的地許可或數量門檻，不能只用旅程天數加幾天概括所有國家。"
-      },
-      {
-        "heading": "事前核准",
-        "text": "日本、新加坡、韓國對部分管制成分設有事前核准程序；出發前依英文學名向官方機關確認並預留申請時間。"
+        "heading": "再查境外的許可",
+        "text": "逐項查目的地如何分類、是否禁止、需要哪些證明及何時送件。若規定須先核准，請在出發前確認許可已取得，並核對文件上的姓名、品項、數量和日期。"
       }
     ],
-    "altText": "出國攜帶管制藥、ADHD 藥及含 codeine 或 pseudoephedrine 感冒藥的提醒",
+    "altText": "從英文成分名分別查台灣管制級別與目的地的入境文件要求。",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": true,
+    "keywords": "安眠藥出國、身心科藥物出國、管制藥品出入境證明、第四級管制藥出國",
+    "references": [
+      {
+        "title": "台灣食藥署｜管制藥品出入境證明書",
+        "url": "https://www.fda.gov.tw/tc/siteContent.aspx?sid=196"
+      },
+      {
+        "title": "美國 CDC｜攜帶受限制藥物旅行",
+        "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html"
+      },
+      {
+        "title": "日本麻藥取締部｜管制成分與許可申請",
+        "url": "https://www.ncd.mhlw.go.jp/en/application2.html"
+      },
+      {
+        "title": "韓國駐德館處｜個人治療用管制藥品申請指引",
+        "url": "https://overseas.mofa.go.kr/de-ko/brd/m_7199/view.do?seq=1218279"
+      }
+    ],
+    "faq": [
+      {
+        "question": "台灣第四級管制藥去國外也免申請嗎？",
+        "answer": "台灣食藥署上述證明書程序適用第一至三級。第四級藥品在其他地方如何管理，要按當地成分清單另查。"
+      },
+      {
+        "question": "明天就出發，才知道可能要許可怎麼辦？",
+        "answer": "盡快向當地主管機關確認能否攜入，同時請開藥醫師協助安排用藥。避免自行停藥或改用別人的藥。"
+      }
+    ],
+    "seoTitle": "安眠藥、身心科用藥能帶出國嗎？管制藥查詢與證明｜藥局衛教助手",
+    "metaDescription": "帶安眠藥或身心科用藥出國，先確認英文成分名，再分別查台灣、目的地和轉機地的規定。藥品用途相似，管制方式仍可能不同。",
+    "related_links": [
+      {
+        "title": "去日本，處方藥帶一個月就可以嗎？",
+        "url": "../cards/08_japan_korea_singapore.html"
+      },
+      {
+        "title": "去韓國帶管制藥，什麼時候要申請？",
+        "url": "../cards/korea_controlled_medicine_permit.html"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "imageUpdatedAt": "2026-12-15"
   },
   {
     "cardId": "travel_medication",
-    "title": "藥放隨身行李還是托運？",
+    "title": "藥放隨身還是托運？",
     "image": "img/05_carry_on_or_checked.png",
     "url": "https://liaoweihung.github.io/pteduimg/cards/05_carry_on_or_checked.html",
-    "summary": "每天使用的處方藥、胰島素、急救藥、吸入劑與少量備用量宜放隨身行李，降低托運延誤、遺失或溫度不穩的風險。",
+    "summary": "每天固定用的藥、急救藥和吸入劑建議放在隨身行李內，連同需要的處方或許可文件一起帶。打包時先想想，行李晚一天到會缺哪一種藥。",
     "sections": [
       {
-        "heading": "隨身行李優先",
-        "text": "必需藥、醫療證明及可辨識的原包裝放在隨身行李；不急用的備用藥可分散放置。"
+        "heading": "從家門算到住宿地點",
+        "text": "把前往機場、候機、轉機和抵達後的交通時間都算進去。途中可能要用的藥放在伸手可取的位置，避免臨時翻找。"
       },
       {
-        "heading": "保存條件",
-        "text": "不要把藥留在高溫車內或曝曬；冷藏藥依藥袋或仿單條件保存，保冷袋不能取代藥品指定方式。"
+        "heading": "登機口臨時要求托運怎麼辦？",
+        "text": "建議先把必需藥和文件裝成一個小袋。若登機箱須交運，交出前取出藥袋，並向地勤確認特殊用品的攜帶方式。"
+      },
+      {
+        "heading": "另查液體、針頭和保冷用品",
+        "text": "藥水、噴劑和針具有各自的安檢條件。需控溫的藥還要確認保存方式。無論放在哪一件行李裡，都要符合目的地入境規定。"
       }
     ],
-    "altText": "出國藥品放隨身行李或托運行李的實用分裝方式",
+    "altText": "旅客從隨身包拿取必需藥，並檢查藥液、針具及保冷需求。",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": true,
+    "keywords": "藥可以托運嗎、藥隨身行李、藥品上飛機、出國帶藥托運",
+    "references": [
+      {
+        "title": "美國 CDC｜攜帶受限制藥物旅行",
+        "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html"
+      },
+      {
+        "title": "交通部民航局｜第 3 項旅客及組員可攜帶或託運上機之危險物品",
+        "url": "https://www.caa.gov.tw/article.aspx?a=1273&lang=1"
+      },
+      {
+        "title": "航警局｜胰島素及針具安檢",
+        "url": "https://www.apb.npa.gov.tw/ch/app/faq/view?id=2392&module=faq&serno=56bca039-72d4-43f1-a6d6-fb9c4ed0deaa"
+      }
+    ],
+    "faq": [
+      {
+        "question": "處方放身上，藥放托運行李可以嗎？",
+        "answer": "建議把必需藥與文件放在一起隨身帶，方便查驗，也能降低行李延誤時無藥可用的風險。"
+      },
+      {
+        "question": "放托運就不用向海關申報嗎？",
+        "answer": "是否申報取決於目的地和攜帶物品。當地要求申報的藥品，放在托運行李也要照規定辦理。"
+      }
+    ],
+    "seoTitle": "藥品搭飛機放隨身還是托運？行李延誤也能按時用藥｜藥局衛教助手",
+    "metaDescription": "每天固定用的藥、急救藥和吸入劑建議放在隨身行李內，連同需要的處方或許可文件一起帶。打包時先想想，行李晚一天到會缺哪一種藥。",
+    "related_links": [
+      {
+        "title": "孩子的藥水超過 100 mL，能隨身帶嗎？",
+        "url": "../cards/06_liquid_insulin_needles.html"
+      },
+      {
+        "title": "胰島素、針頭和保冷袋怎麼帶？",
+        "url": "../cards/travel_insulin_cold_storage.html"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "imageUpdatedAt": "2026-12-15"
   },
   {
     "cardId": "travel_medication",
-    "title": "液體藥、胰島素與針具怎麼帶？",
+    "title": "孩子的藥水超過 100 mL，能隨身帶嗎？",
     "image": "img/06_liquid_insulin_needles.png",
     "url": "https://liaoweihung.github.io/pteduimg/cards/06_liquid_insulin_needles.html",
-    "summary": "一般隨身液體受 100 mL 容器與 1 L 透明袋規則限制；醫療必需液體、胰島素與針具有例外，但應主動申報並備妥證明。",
+    "summary": "從台灣搭國際線，旅途中必要的藥水若超過一般液體限量，請在安檢時主動向航警申報。經同意後才可例外隨身帶上機。",
     "sections": [
       {
-        "heading": "一般液體",
-        "text": "通常每個容器不超過 100 mL，全部放入 1 L 透明可密封袋；判斷以容器容量為準。"
+        "heading": "一般液體看容器容量",
+        "text": "藥水、眼藥水、藥膏和噴劑等液態、膠狀或噴霧類物品，一般每個容器最多 100 mL。全部集中在一個容量不超過 1 公升、約 20 × 20 公分的透明可重複密封夾鏈袋，每人限一袋。"
       },
       {
-        "heading": "醫療必需液體",
-        "text": "超過 100 mL 時應在安檢前主動申報，提出藥品或醫療證明並配合查驗；實際程序依機場與當地規定。"
+        "heading": "藥瓶較大，安檢時怎麼說？",
+        "text": "可先把藥瓶、藥袋和可說明用途的文件放在一起。告訴安檢人員誰要用、旅途中為什麼需要，以及帶了多少，配合現場查驗。"
       },
       {
-        "heading": "胰島素與針具",
-        "text": "依醫療需要攜帶，保留原包裝、藥袋、處方或醫師證明；用過針具放入硬殼針具盒。"
+        "heading": "在台灣轉機有何不同？",
+        "text": "在台過境或轉機，若搭機必需的醫療液體超過一般限量，航警局指引要求先洽航空公司，再於安檢時申報並取得同意。外國機場再次安檢時，請查當地規定。"
       }
     ],
-    "altText": "出國攜帶液體藥、胰島素、針頭與注射筆的航空安檢提醒",
+    "altText": "以剩下 50 mL 的 150 mL 藥瓶說明容器限量及醫療必要液體申報。",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": true,
+    "keywords": "藥水可以帶上飛機嗎、兒童藥水出國、眼藥水隨身、藥品100ml",
+    "references": [
+      {
+        "title": "交通部民航局｜第 3 項旅客及組員可攜帶或託運上機之危險物品",
+        "url": "https://www.caa.gov.tw/article.aspx?a=1273&lang=1"
+      },
+      {
+        "title": "航警局｜在台轉機液體管制措施",
+        "url": "https://www.apb.npa.gov.tw/ch/app/artwebsite/view?id=1607&module=artwebsite&serno=9b78befc-87d2-49bc-bba1-a1cc1aa3de6f"
+      }
+    ],
+    "faq": [
+      {
+        "question": "150 mL 的瓶子只剩 50 mL，算超量嗎？",
+        "answer": "按一般液體規定仍超量，因為看的是瓶子標示的容量。若屬旅途必需的藥物，可向航警申報並接受查驗。"
+      },
+      {
+        "question": "噴劑符合 100 mL 就一定能帶嗎？",
+        "answer": "壓力噴罐還要符合航空危險物品規定。請保留產品標示和保護蓋，向航空公司確認該產品能否攜帶。"
+      }
+    ],
+    "seoTitle": "兒童藥水超過 100 mL 能上飛機嗎？台灣國際線安檢｜藥局衛教助手",
+    "metaDescription": "從台灣搭國際線，旅途中必要的藥水若超過一般液體限量，請在安檢時主動向航警申報。經同意後才可例外隨身帶上機。",
+    "related_links": [
+      {
+        "title": "胰島素、針頭和保冷袋怎麼帶？",
+        "url": "../cards/travel_insulin_cold_storage.html"
+      },
+      {
+        "title": "只是轉機，也要查帶藥規定嗎？",
+        "url": "../cards/09_australia_usa_china.html"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "imageUpdatedAt": "2026-12-15"
   },
   {
     "cardId": "travel_medication",
-    "title": "藥品怎麼包裝與標示？",
+    "title": "出國可以把藥拆盒分裝嗎？",
     "image": "img/07_packaging_and_labels.png",
     "url": "https://liaoweihung.github.io/pteduimg/cards/07_packaging_and_labels.html",
-    "summary": "保留可辨識的原包裝、藥袋或藥盒，讓查驗人員看得出藥品屬於誰、是什麼藥及如何使用。",
+    "summary": "出國帶藥建議保留有標示的原包裝。想用一週藥盒時，先確認目的地的包裝要求，並確保查驗時每種藥都能對回藥名和含量。",
     "sections": [
       {
-        "heading": "標示內容",
-        "text": "最好包含本人姓名、英文學名、劑量或濃度、用法、藥局或醫療院所資訊。"
+        "heading": "剪鋁箔前，先看看背面",
+        "text": "有些藥板只在一端印藥名、含量和效期。剪下兩三顆後，剩下的鋁箔可能看不出裝的是什麼。建議保留完整藥板和外盒，尤其是標示只印在外盒的產品。"
       },
       {
-        "heading": "不要混裝",
-        "text": "不要把不同藥物混進無標籤小罐；若保留鋁箔片，至少連同可辨識品名、成分與批號的外盒或藥袋。"
+        "heading": "診所已經分成一包一包",
+        "text": "保留院所分包，帶上原藥袋和用藥明細。若一包裡有多種藥，請藥師協助列出每種成分、含量和數量，方便對照目的地的文件要求。"
       },
       {
-        "heading": "建立藥品清單",
-        "text": "列出中英文藥名、劑量、用途、每日用法、攜帶總量與開立醫師或藥局聯絡資料。"
+        "heading": "平常靠藥盒提醒服藥",
+        "text": "可以把空藥盒帶在身邊，抵達後再確認藥品是否適合事先分裝。容易受潮或需要避光的藥，先向藥師確認保存方式。"
       }
     ],
-    "altText": "出國藥品保留原包裝、藥袋與英文藥品清單的標示原則",
+    "altText": "原盒和完整鋁箔藥板、七格藥盒、診所分包與手機照片的攜帶情境。",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": true,
+    "keywords": "出國藥盒、出國帶藥分裝、藥品分裝海關、診所藥包出國",
+    "references": [
+      {
+        "title": "美國 CDC｜攜帶受限制藥物旅行",
+        "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html"
+      },
+      {
+        "title": "新加坡 HSA｜個人藥品入境與轉機",
+        "url": "https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-medications/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "只拍藥袋照片可以過關嗎？",
+        "answer": "照片可留作備份。若想用手機照片替代紙本或原包裝，先向當地主管機關確認。線上申請能上傳照片，入境時仍要依查驗要求準備。"
+      },
+      {
+        "question": "外盒太大，可以只帶整排藥板嗎？",
+        "answer": "先查是否要求原包裝，再確認藥板上能否辨認藥名與含量。若標示不完整，建議連外盒一起帶。"
+      }
+    ],
+    "seoTitle": "出國帶藥可以分裝嗎？藥盒、鋁箔和診所藥包｜藥局衛教助手",
+    "metaDescription": "出國帶藥建議保留有標示的原包裝。想用一週藥盒時，先確認目的地的包裝要求，並確保查驗時每種藥都能對回藥名和含量。",
+    "related_links": [
+      {
+        "title": "出國帶藥，只有藥袋夠嗎？",
+        "url": "../cards/03_prescription_documents.html"
+      },
+      {
+        "title": "藥放隨身還是托運？",
+        "url": "../cards/05_carry_on_or_checked.html"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "imageUpdatedAt": "2026-12-15"
   },
   {
     "cardId": "travel_medication",
-    "title": "日本、韓國、新加坡帶藥重點",
+    "title": "去日本，處方藥帶一個月就可以嗎？",
     "image": "img/08_japan_korea_singapore.png",
     "url": "https://liaoweihung.github.io/pteduimg/cards/08_japan_korea_singapore.html",
-    "summary": "日本、韓國與新加坡對一般處方藥及管制成分的處理不同，應以英文學名查詢，並事先完成需要的核准。",
+    "summary": "一般處方藥帶進日本，在一個月用量以內通常可免辦輸入確認。若含特殊管制成分，即使只有幾天的量，也要另查禁止、許可和證明要求。",
     "sections": [
       {
-        "heading": "日本",
-        "text": "多數處方藥以 1 個月為常見免申請範圍；麻醉藥或醫藥品覺醒劑原料可能需事前許可，amphetamine 類禁止攜入。"
+        "heading": "先查日本麻藥取締部的成分表",
+        "text": "以英文成分名核對清單。有些成分禁止攜入，有些須事先取得許可。若屬日本規定的精神藥，還要核對該成分的總量表及是否為注射劑。"
       },
       {
-        "heading": "韓國",
-        "text": "含麻醉藥或精神作用管制成分的藥品，入境前需向 MFDS 申請許可；一般藥也應保留英文文件與原包裝。"
+        "heading": "再查厚生勞動省的輸入確認",
+        "text": "一般處方藥超過一個月用量，請出發前辦理適用的輸入確認手續。一般非處方外用藥在排除毒藥、劇藥後，每品項可免辦的上限為 24 個。其他藥品要按官方分類查對應數量。"
       },
       {
-        "heading": "新加坡",
-        "text": "不需核准且不含禁止成分的個人用藥，通常可攜最多 3 個月；受管制成分須依 HSA 規定申請。"
+        "heading": "如果還要把剩藥帶離日本",
+        "text": "部分管制藥品另有輸出手續。申請前請把抵達、離開日本的日期和機場列好，並確認返程是否也要申請。另在日本買藥回台時，請依台灣的自用藥品規定計算。"
       }
     ],
-    "altText": "前往日本、韓國與新加坡攜帶一般藥及管制藥的規定重點",
+    "altText": "赴日攜藥先核對管制成分，再按藥品類別和攜帶量查輸入確認。",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": true,
+    "keywords": "日本帶藥、日本入境藥品限制、日本處方藥一個月、日本安眠藥、日本輸入確認",
+    "references": [
+      {
+        "title": "日本麻藥取締部｜管制成分與許可申請",
+        "url": "https://www.ncd.mhlw.go.jp/en/application2.html"
+      },
+      {
+        "title": "日本麻藥取締部｜精神藥成分總量表",
+        "url": "https://www.ncd.mhlw.go.jp/dl_data/keitai/total.pdf"
+      },
+      {
+        "title": "日本厚生勞動省｜自用藥品輸入確認",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1_00001.html"
+      },
+      {
+        "title": "韓國駐德館處｜個人治療用管制藥品申請指引",
+        "url": "https://overseas.mofa.go.kr/de-ko/brd/m_7199/view.do?seq=1218279"
+      }
+    ],
+    "faq": [
+      {
+        "question": "帶一週的安眠藥去日本，要醫師證明嗎？",
+        "answer": "先查成分。若屬日本精神藥總量表所列藥物，超過表列總量或屬注射劑時，應備醫師證明。其他管制類別另有規定。"
+      },
+      {
+        "question": "我要去日本和韓國，辦一份許可就好嗎？",
+        "answer": "兩地分別審查。日本請查麻藥取締部及厚生勞動省，韓國請查 MFDS 的自用管制藥品許可程序。"
+      }
+    ],
+    "seoTitle": "去日本帶藥限制怎麼查？處方藥一個月與輸入確認｜藥局衛教助手",
+    "metaDescription": "一般處方藥帶進日本，在一個月用量以內通常可免辦輸入確認。若含特殊管制成分，即使只有幾天的量，也要另查禁止、許可和證明要求。",
+    "related_links": [
+      {
+        "title": "只是轉機，也要查帶藥規定嗎？",
+        "url": "../cards/09_australia_usa_china.html"
+      },
+      {
+        "title": "去韓國帶管制藥，什麼時候要申請？",
+        "url": "../cards/korea_controlled_medicine_permit.html"
+      },
+      {
+        "title": "買藥回台灣，12 盒、36 盒怎麼算？",
+        "url": "../cards/10_common_questions.html"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "imageUpdatedAt": "2026-12-15"
   },
   {
     "cardId": "travel_medication",
-    "title": "澳洲、美國、中國帶藥重點",
+    "title": "只是轉機，也要查帶藥規定嗎？",
     "image": "img/09_australia_usa_china.png",
     "url": "https://liaoweihung.github.io/pteduimg/cards/09_australia_usa_china.html",
-    "summary": "澳洲、美國與中國都要求自用與合理數量；原包裝、處方或醫師證明有助查驗，但仍需遵守各地的禁止成分、申報與檢疫規定。",
+    "summary": "轉機帶藥先確認兩件事。人和藥品是否會入境？中途是否要再過安檢？即使全程留在轉機區，也要查當地的過境攜藥規定。",
     "sections": [
       {
-        "heading": "澳洲",
-        "text": "旅客豁免通常以不超過 3 個月為限，保留原包裝並攜帶處方或醫師信；食品及動植物成分也可能需要申報或檢疫。"
+        "heading": "先確認行李怎麼走",
+        "text": "若分開買票、換機場、要領行李重新報到或住機場旅館，先向航空公司確認是否需辦入境。帶藥入境要查當地藥政與海關要求，再次安檢則另查液體、針具和保冷用品。"
       },
       {
-        "heading": "美國",
-        "text": "90 天常被用作個人用量參考，但不保證所有藥物均可入境；受管制藥品及各州規定應個別確認。"
+        "heading": "新加坡轉機的例子",
+        "text": "新加坡衛生科學局（HSA）說明，只留在轉機區、不辦入境時，攜帶含管制成分的個人用藥可免向 HSA 申請核准。禁帶品仍受限制。若要帶藥入境，請重新查 HSA 的申請條件。"
       },
       {
-        "heading": "中國",
-        "text": "以個人自用、少量與合理數量為原則；攜帶可辨識包裝與處方資料，有疑問時主動申報。"
+        "heading": "泰國、越南和澳洲查哪裡？",
+        "text": "泰國依成分查泰國 FDA 的旅客用藥指引。越南可從駐澳使館的攜藥說明開始，再向越南主管機關確認申報條件。澳洲先查 TGA 旅客自用藥規定，另帶中藥或保健品時也查農業部的生物安全規定。"
       },
       {
-        "heading": "中藥與保健食品",
-        "text": "維生素、草本、中藥及含動植物成分產品可能同時受藥品、食品與檢疫規定限制。保留標有商品名、成分及使用方式的原始包裝。"
+        "heading": "美國、中國大陸和香港查哪裡？",
+        "text": "美國 FDA 的個人輸入說明可用來查一般藥品，管制成分另向美國緝毒局確認。中國大陸先查海關行李物品管理規定，香港查海關禁運及受管制物品清單。特殊藥品請提供成分和數量，向當地主管機關確認個人攜帶條件。"
       }
     ],
-    "altText": "前往澳洲、美國與中國攜帶藥品、中藥和保健食品的規定重點",
+    "altText": "兩條轉機路線分別示範留在轉機區及需要入境時的查詢步驟。",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": true,
+    "keywords": "轉機帶藥、各國藥品入境規定、新加坡轉機帶藥、泰國帶藥、越南帶藥、澳洲帶藥、美國帶藥",
+    "references": [
+      {
+        "title": "新加坡 HSA｜個人藥品入境與轉機",
+        "url": "https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-medications/"
+      },
+      {
+        "title": "泰國 FDA｜管制藥品旅客指引",
+        "url": "https://en.fda.moph.go.th/entrepreneurs-narcotic-drugs-and-psychotropic-substances/guidance-for-travelers-under-treatment-carrying-01"
+      },
+      {
+        "title": "泰國 FDA｜旅客攜帶健康產品",
+        "url": "https://en.fda.moph.go.th/import-inspection-service/bringing-of-health-products-02"
+      },
+      {
+        "title": "越南駐澳使館｜攜藥入境說明",
+        "url": "https://vietnamembassy.org.au/en/bring-medication-viet-nam"
+      },
+      {
+        "title": "澳洲 TGA｜帶藥及醫療器材入境",
+        "url": "https://www.tga.gov.au/resources/consumer-information-and-resources/travelling-medicines-and-medical-devices/entering-australia"
+      },
+      {
+        "title": "澳洲農業部｜旅客入境物品與檢疫",
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/travelling/bringing-mailing-goods"
+      },
+      {
+        "title": "美國 FDA｜個人輸入指引",
+        "url": "https://www.fda.gov/industry/import-basics/personal-importation"
+      },
+      {
+        "title": "中國政府網｜海關進出境行李物品監管辦法",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202502/content_7005697.htm"
+      },
+      {
+        "title": "香港海關｜禁運及受管制物品",
+        "url": "https://www.customs.gov.hk/en/service-enforcement-information/passenger-clearance/prohibited-controlled-items/index.html"
+      },
+      {
+        "title": "美國 CDC｜攜帶受限制藥物旅行",
+        "url": "https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/traveling-with-prohibited-or-restricted-medications.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "行李直掛，藥水還會被檢查嗎？",
+        "answer": "仍有可能。建議先問航空公司轉機時是否要再過安檢，並查轉機機場對隨身藥水的規定。"
+      },
+      {
+        "question": "詢問時只提供中文藥名可以嗎？",
+        "answer": "建議附上英文成分、劑型、含量、總量、入境和離境日期，以及是否會帶藥離開轉機區，方便主管機關判斷。"
+      }
+    ],
+    "seoTitle": "轉機帶藥要申報嗎？各國入境規定與官方查詢入口｜藥局衛教助手",
+    "metaDescription": "轉機帶藥先確認兩件事。人和藥品是否會入境？中途是否要再過安檢？即使全程留在轉機區，也要查當地的過境攜藥規定。",
+    "related_links": [
+      {
+        "title": "去日本，處方藥帶一個月就可以嗎？",
+        "url": "../cards/08_japan_korea_singapore.html"
+      },
+      {
+        "title": "去韓國帶管制藥，什麼時候要申請？",
+        "url": "../cards/korea_controlled_medicine_permit.html"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "imageUpdatedAt": "2026-12-15"
   },
   {
     "cardId": "travel_medication",
-    "title": "出國帶藥常見 Q&A",
+    "title": "買藥回台灣，12 盒、36 盒怎麼算？",
     "image": "img/10_common_questions.png",
     "url": "https://liaoweihung.github.io/pteduimg/cards/10_common_questions.html",
-    "summary": "出發前確認英文學名、目的地規定、藥品文件、原包裝、隨身必需藥、液體針具及返台限量。",
+    "summary": "旅客攜帶自用非處方西藥回台灣，每人每種最多 12 瓶、盒、罐、條或支，合計最多 36 個原包裝。兩個上限都要符合。針劑須備醫師處方箋或證明文件。",
     "sections": [
       {
-        "heading": "藥物與文件",
-        "text": "列出英文學名、劑量、每日用法及總量；攜帶原包裝、藥袋及需要的處方或英文醫師證明。"
+        "heading": "先按每種算，再把全部加起來",
+        "text": "同一種買 13 盒，已超過單種上限。四種各買 10 盒，每種都在 12 盒內，但總共 40 盒，仍超過合計上限。計算時看原包裝，不能用拆盒後的顆數來算。"
       },
       {
-        "heading": "特殊項目",
-        "text": "高風險藥先確認核准；必需藥、胰島素與吸入劑放隨身行李；液體與針具按航空安檢規定整理。"
+        "heading": "一般處方藥和針劑",
+        "text": "一般處方藥未帶醫師處方箋或證明文件，以兩個月用量為限。有文件時不得超過開立的合理用量，且最多六個月。針劑須備處方箋或證明文件，即使只帶少量也要準備。"
       },
       {
-        "heading": "中藥與返台",
-        "text": "中藥、保健食品與動植物成分需確認藥品、食品及檢疫規定；回台灣前再次核對 TFDA 最新限量。"
+        "heading": "管制藥、中藥與保健品分開看",
+        "text": "管制藥品限本人治療，須有醫療院所醫師處方箋或證明文件，攜帶量不得超過文件開立量，且最多六個月。中藥材、中藥製劑和錠狀或膠囊狀食品各有規定，請依臺北關限量表分項核對。"
+      },
+      {
+        "heading": "超過限量，怎麼走海關？",
+        "text": "西藥超量須事先取得食藥署的個人自用藥品專案進口許可證，入境走紅線申報。對品項或數量有疑問，也可走紅線向海關諮詢。"
       }
     ],
-    "altText": "出國攜帶藥品的行前文件、包裝、安檢與返台限量檢查清單",
+    "altText": "用同一種十三盒及四種共四十盒，分別示範單項超量和合計超量。",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": true,
+    "keywords": "日本買藥帶回台灣、藥品入境台灣申報、非處方藥12盒36盒、處方藥回台灣、針劑入境",
+    "references": [
+      {
+        "title": "財政部臺北關｜藥物及醫療器材入境限量",
+        "url": "https://web.customs.gov.tw/taipei/singlehtml/3392?OpBrowser=1&cntId=cus2_3392_3392_1347"
+      },
+      {
+        "title": "財政部關務署｜入境旅客紅綠線通關",
+        "url": "https://web.customs.gov.tw/singlehtml/2597?cntId=cus1_114543_2597"
+      }
+    ],
+    "faq": [
+      {
+        "question": "台灣要處方，在國外屬非處方藥，怎麼算？",
+        "answer": "依臺北關說明，台灣以處方藥管理、在國外以非處方藥管理的藥品，適用非處方藥限量。另有管制或禁止規定的成分，仍需分別確認。"
+      },
+      {
+        "question": "能把家人的額度加在一起嗎？",
+        "answer": "限量以每位旅客個人自用計算。若需要替同行家人保管藥品，建議事先向海關說明使用者、品項和數量，確認應如何攜帶。"
+      }
+    ],
+    "seoTitle": "國外買藥帶回台灣限量多少？12 盒、36 盒與海關申報｜藥局衛教助手",
+    "metaDescription": "旅客攜帶自用非處方西藥回台灣，每人每種最多 12 瓶、盒、罐、條或支，合計最多 36 個原包裝。兩個上限都要符合。針劑須備醫師處方箋或證明文件。",
+    "related_links": [
+      {
+        "title": "出國帶藥，訂好行程就查這三件事",
+        "url": "../cards/01_can_i_bring_medicine.html"
+      },
+      {
+        "title": "常備藥帶哪些？慢性病藥帶多少？",
+        "url": "../cards/02_how_much_medicine.html"
+      },
+      {
+        "title": "安眠藥、身心科用藥，怎麼查有沒有管制？",
+        "url": "../cards/04_controlled_medicines.html"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "imageUpdatedAt": "2026-12-15"
   },
   {
     "cardId": "fall_wound",
@@ -37873,5 +38329,133 @@
     ],
     "matchConfidence": "high",
     "needsMedicalReview": false
+  },
+  {
+    "cardId": "travel_medication",
+    "image": "img/travel_insulin_cold_storage.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/travel_insulin_cold_storage.html",
+    "title": "胰島素、針頭和保冷袋怎麼帶？",
+    "summary": "從台灣出境攜帶胰島素和針頭，請備妥醫師診斷證明及旅程所需數量，通過安檢時主動申報。建議胰島素隨身帶，途中避免受熱或結凍。",
+    "sections": [
+      {
+        "heading": "回診時把旅程說清楚",
+        "text": "告訴醫師旅行日期、航程和轉機時間，核對胰島素、針頭和其他用品的數量。出發前把文件和用品放在容易取出的位置。"
+      },
+      {
+        "heading": "未開封和使用中的針劑分開問",
+        "text": "帶著實際藥盒請藥師核對開封前、開始使用後的保存溫度和期限。可把開始使用的日期記下來，連同旅店是否能妥善存放一起確認。"
+      },
+      {
+        "heading": "保冷袋裡留一道隔層",
+        "text": "需要保冷時，將冰袋和藥品隔開，避免胰島素直接接觸冰塊。途中也要避開陽光直射和高溫車廂。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "凝膠保冷劑可以直接過安檢嗎？",
+        "answer": "建議先向出發及轉機機場說明保冷劑的種類、容量及醫療用途。過安檢時和藥品一起主動出示，依現場查驗結果辦理。"
+      },
+      {
+        "question": "其他注射筆也能照胰島素的方式保存嗎？",
+        "answer": "請依該產品的仿單和藥師指示確認。即使外觀相似，開封後能放多久、是否需要冷藏，都要看實際品項。"
+      }
+    ],
+    "seoTitle": "胰島素搭飛機怎麼帶？針頭、保冷袋與安檢準備｜藥局衛教助手",
+    "metaDescription": "從台灣出境攜帶胰島素和針頭，請備妥醫師診斷證明及旅程所需數量，通過安檢時主動申報。建議胰島素隨身帶，途中避免受熱或結凍。",
+    "keywords": "胰島素搭飛機、針頭上飛機、冷藏藥出國、保冷劑安檢",
+    "altText": "保冷袋剖面顯示冰袋和胰島素筆之間的隔層，以及針頭和診斷證明。",
+    "references": [
+      {
+        "title": "航警局｜胰島素及針具安檢",
+        "url": "https://www.apb.npa.gov.tw/ch/app/faq/view?id=2392&module=faq&serno=56bca039-72d4-43f1-a6d6-fb9c4ed0deaa"
+      },
+      {
+        "title": "美國 CDC｜糖尿病旅客攜藥與保存",
+        "url": "https://www.cdc.gov/diabetes/about/tips-for-traveling-with-diabetes.html"
+      },
+      {
+        "title": "交通部民航局｜第 3 項旅客及組員可攜帶或託運上機之危險物品",
+        "url": "https://www.caa.gov.tw/article.aspx?a=1273&lang=1"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "needsMedicalReview": true,
+    "related_links": [
+      {
+        "title": "孩子的藥水超過 100 mL，能隨身帶嗎？",
+        "url": "../cards/06_liquid_insulin_needles.html"
+      },
+      {
+        "title": "買藥回台灣，12 盒、36 盒怎麼算？",
+        "url": "../cards/10_common_questions.html"
+      }
+    ],
+    "matchConfidence": "high"
+  },
+  {
+    "cardId": "travel_medication",
+    "image": "img/korea_controlled_medicine_permit.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/korea_controlled_medicine_permit.html",
+    "title": "去韓國帶管制藥，什麼時候要申請？",
+    "summary": "攜帶韓國列管的麻醉藥品或精神作用藥品供本人治療，須事先取得韓國食品醫藥品安全處（MFDS）許可。官方公告列出的審理時間為 10 個工作日，建議另留備件和補件時間。",
+    "sections": [
+      {
+        "heading": "第一步，核對實際攜帶的成分",
+        "text": "整理每種藥的英文成分、含量、每日用法及預計帶入韓國的總數。即使在台灣有處方，仍要查該成分在韓國是否受管制。"
+      },
+      {
+        "heading": "第二步，按行程備妥文件",
+        "text": "先準備護照資料、入出境航班與日期、醫師文件及處方資料。進入下方 MFDS 線上申請入口，按當次表單核對檔案內容與語言要求。"
+      },
+      {
+        "heading": "第三步，送件後確認結果",
+        "text": "留意補件通知。取得許可後，逐項核對核准日期、藥品和數量，並把許可文件與藥品隨身帶好。行程有變時，請先向 MFDS 確認原許可能否使用。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "申請頁選不到真正的入境日怎麼辦？",
+        "answer": "請向 MFDS 說明預定入境日與遇到的問題，避免填入不符行程的日期。時間緊迫時，同步聯絡開藥醫師討論安排，別自行停藥。"
+      },
+      {
+        "question": "診所分包、只帶上次剩下的幾顆，要怎麼填？",
+        "answer": "建議把藥袋、原處方數量、實際攜帶量及分包方式整理好，向 MFDS 確認怎麼填寫及需要哪些附件。"
+      }
+    ],
+    "seoTitle": "韓國帶藥怎麼申請？管制藥品入境許可與 10 個工作日｜藥局衛教助手",
+    "metaDescription": "攜帶韓國列管的麻醉藥品或精神作用藥品供本人治療，須事先取得韓國食品醫藥品安全處（MFDS）許可。官方公告列出的審理時間為 10 個工作日，建議另留備件和補件時間。",
+    "keywords": "韓國帶藥、韓國管制藥品申請、韓國安眠藥申報、韓國MFDS入境許可",
+    "altText": "韓國管制藥申請流程，從查成分、備文件到核對許可及臨行前求助。",
+    "references": [
+      {
+        "title": "韓國 MFDS｜個人治療用管制藥品線上申請",
+        "url": "https://nedrug.mfds.go.kr/CCAAI01/init"
+      },
+      {
+        "title": "韓國駐德館處｜個人治療用管制藥品申請指引",
+        "url": "https://overseas.mofa.go.kr/de-ko/brd/m_7199/view.do?seq=1218279"
+      },
+      {
+        "title": "韓國駐大阪總領事館｜申請手冊與常見問題",
+        "url": "https://www.mofa.go.kr/jp-osaka-ko/brd/m_20878/view.do?seq=1344812"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-14",
+    "revisionCredit": "Codex 協助整理",
+    "needsMedicalReview": true,
+    "related_links": [
+      {
+        "title": "安眠藥、身心科用藥，怎麼查有沒有管制？",
+        "url": "../cards/04_controlled_medicines.html"
+      },
+      {
+        "title": "只是轉機，也要查帶藥規定嗎？",
+        "url": "../cards/09_australia_usa_china.html"
+      }
+    ],
+    "matchConfidence": "high"
   }
 ]
