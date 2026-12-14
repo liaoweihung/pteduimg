@@ -477,7 +477,8 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
     const topicHubs = [
         { title: '青春痘', icon: '😊', href: './topics/acne.html', topics: ['acne', 'skin_wound'], departments: ['dermatology'] },
         { title: '媽媽專屬', icon: '🤱', href: './topics/mom.html', topics: ['pregnancy'], departments: ['obstetrics_gynecology'] },
-        { title: '兒科用藥總整理', icon: '🧸', href: './topics/pediatric-medicine.html', topics: ['infant_care'], departments: ['pediatrics'] }
+        { title: '兒科用藥總整理', icon: '🧸', href: './topics/pediatric-medicine.html', topics: ['infant_care'], departments: ['pediatrics'] },
+        { title: '腸胃道問題總整理', icon: '🩺', href: './topics/gastrointestinal.html', topics: ['gastrointestinal', 'elimination_care'], departments: ['gastroenterology', 'colorectal_surgery'] }
     ];
 
     // 主題順序隨機並存在本機；每次進站都重新計時，持續有在看就維持原順序，
@@ -1192,7 +1193,8 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
         let visibleFavCount = 0;
         const topicHubFavorites = {
             'topic:mom': { title: '媽媽專屬', icon: '🤱', label: '主題頁', href: './topics/mom.html' },
-            'topic:pediatric-medicine': { title: '兒科用藥總整理', icon: '🧸', label: '主題頁', href: './topics/pediatric-medicine.html' }
+            'topic:pediatric-medicine': { title: '兒科用藥總整理', icon: '🧸', label: '主題頁', href: './topics/pediatric-medicine.html' },
+            'topic:gastrointestinal': { title: '腸胃道問題總整理', icon: '🩺', label: '主題頁', href: './topics/gastrointestinal.html' }
         };
         favoriteImages.forEach(favKey => {
             const hub = topicHubFavorites[favKey];

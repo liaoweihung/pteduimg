@@ -2172,6 +2172,7 @@ def update_sitemap(generated_pages, card_content_index):
         ("topics/acne.html", "weekly", "0.8"),
         ("topics/mom.html", "weekly", "0.8"),
         ("topics/pediatric-medicine.html", "weekly", "0.8"),
+        ("topics/gastrointestinal.html", "weekly", "0.8"),
         ("all-cards.html", "weekly", "0.8"),
         ("retired-cards.html", "monthly", "0.3"),
         ("calc.html", "monthly", "0.7"),
