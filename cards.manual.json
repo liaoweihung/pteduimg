@@ -3,7 +3,7 @@
     "title": "營養品怎麼選",
     "category": "public_education",
     "topics": [
-      "chronic_conditions"
+      "elderly_care"
     ],
     "order": 2.1,
     "hidden": false,
@@ -55,13 +55,16 @@
       "img/diabetes_nutrition_formula.webp",
       "img/kidney_nutrition_formula.webp",
       "img/elderly_appetite_medical_alerts.webp"
+    ],
+    "departments": [
+      "family_medicine"
     ]
   },
   "compression_stockings": {
     "title": "彈性襪",
     "category": "public_education",
     "topics": [
-      "chronic_conditions"
+      "elderly_care"
     ],
     "order": 0,
     "hidden": false,
@@ -107,13 +110,17 @@
       "img/compression_stockings_wear_3.webp",
       "img/compression_stockings_care.webp",
       "img/compression_stockings_safety.webp"
+    ],
+    "departments": [
+      "cardiology",
+      "orthopedics"
     ]
   },
   "knee_brace_use": {
     "title": "護膝怎麼穿?",
     "category": "public_education",
     "topics": [
-      "chronic_conditions"
+      "sports_injury"
     ],
     "order": 0.1,
     "hidden": false,
@@ -154,6 +161,9 @@
       "img/knee_brace_wrap_steps_3_4.webp",
       "img/knee_brace_tightness.webp",
       "img/knee_brace_safety.webp"
+    ],
+    "departments": [
+      "orthopedics"
     ]
   },
   "hand_eczema": {
@@ -193,6 +203,9 @@
       "img/hand_eczema_moisturizers.webp",
       "img/hand_eczema_handwashing_gloves.webp",
       "img/hand_eczema_treatment.webp"
+    ],
+    "departments": [
+      "dermatology"
     ]
   },
   "facial_spots": {
@@ -241,6 +254,9 @@
       "img/facial_spots_skincare_routine.webp",
       "img/facial_spots_sun_protection.webp",
       "img/facial_spots_when_to_see_dermatologist.webp"
+    ],
+    "departments": [
+      "dermatology"
     ]
   },
   "acne_face_wash": {
@@ -307,6 +323,9 @@
     "related_series": [
       "acne",
       "acne_application"
+    ],
+    "departments": [
+      "dermatology"
     ]
   },
   "nasal_rinse": {
@@ -314,7 +333,7 @@
     "category": "pharmacist_general",
     "departments": [
       "ent",
-      "pharmacy_general"
+      "pediatrics"
     ],
     "order": 82,
     "hidden": false,
@@ -364,6 +383,10 @@
       "img/nasal_rinse_4.webp",
       "img/nasal_rinse_5.webp",
       "img/nasal_rinse_6.webp"
+    ],
+    "topics": [
+      "throat",
+      "infant_care"
     ]
   },
   "child_height_weight": {
@@ -375,7 +398,7 @@
       "url": "../growth-calculator.html"
     },
     "topics": [
-      "growth"
+      "infant_care"
     ],
     "order": 23,
     "hidden": false,
@@ -408,13 +431,17 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "departments": [
+      "pediatrics"
+    ]
   },
   "Prevent_Enterovirus": {
     "title": "預防腸病毒",
     "category": "public_education",
     "topics": [
-      "infectious_diseases"
+      "infectious_diseases",
+      "infant_care"
     ],
     "order": 6,
     "hidden": false,
@@ -458,7 +485,11 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "departments": [
+      "pediatrics",
+      "infectious_disease"
+    ]
   },
   "dry_eye": {
     "title": "乾眼症",
@@ -486,13 +517,16 @@
       "img/dry_eye_tx.webp",
       "img/dry_eye_dailycare.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "ophthalmology"
+    ]
   },
   "burn_first_aid": {
     "title": "燙傷怎麼辦？",
     "category": "public_education",
     "topics": [
-      "skin_wound"
+      "wound_care"
     ],
     "order": 8,
     "hidden": false,
@@ -541,7 +575,11 @@
       "wound_dressings",
       "scar_care"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "plastic_surgery",
+      "general_surgery"
+    ]
   },
   "Hpylori_exam": {
     "title": "胃幽門螺旋桿菌檢查",
@@ -580,6 +618,9 @@
       "Hpylori_exam-2",
       "Hpylori_exam-h_pylori_treatment_how_to_take",
       "Hpylori_exam-3"
+    ],
+    "departments": [
+      "gastroenterology"
     ]
   },
   "Hantaviridae": {
@@ -598,7 +639,11 @@
     "tags": [
       "漢他病毒"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "infectious_disease",
+      "family_medicine"
+    ]
   },
   "oral_hygiene": {
     "showFooter": true,
@@ -619,6 +664,9 @@
       "img/oral_hygiene_06.webp",
       "img/oral_hygiene_07.webp",
       "img/oral_hygiene_08.webp"
+    ],
+    "departments": [
+      "dentistry"
     ]
   },
   "bugspray": {
@@ -638,7 +686,10 @@
     "tags": [
       "防蚊液"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "family_medicine"
+    ]
   },
   "Ped_susp": {
     "title": "安滅菌糖漿泡製",
@@ -653,27 +704,35 @@
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
     },
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "infant_care"
+    ]
   },
   "Champix": {
     "title": "戒必適Champix",
     "showFooter": true,
     "category": "pharmacist_product",
     "departments": [
-      "chest_medicine_smoking_cessation"
+      "chest_medicine",
+      "family_medicine"
     ],
     "order": 15,
     "hidden": false,
     "icon": "🚭",
     "steps": [
       "img/Champix.webp"
+    ],
+    "topics": [
+      "smoking_cessation"
     ]
   },
   "Osteo_tooth": {
     "title": "骨鬆藥與拔牙",
     "category": "pharmacist_general",
     "departments": [
-      "dentistry"
+      "dentistry",
+      "orthopedics"
     ],
     "order": 120,
     "hidden": false,
@@ -694,7 +753,11 @@
       "吃骨鬆藥可以拔牙嗎？拔牙後的風險",
       "吃骨鬆藥可以拔牙嗎？判斷流程"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "oral_health",
+      "chronic_conditions"
+    ]
   },
   "eye": {
     "title": "眼藥膏",
@@ -713,14 +776,17 @@
       "眼藥膏怎麼擦？步驟五：閉眼休息，按壓眼角",
       "眼藥膏怎麼擦？步驟六：擦拭多餘藥膏，旋緊瓶蓋"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "eyes"
+    ]
   },
   "fall_wound": {
     "title": "小傷口怎麼處理？",
     "showFooter": true,
     "category": "public_education",
     "topics": [
-      "skin_wound"
+      "wound_care"
     ],
     "order": 3,
     "hidden": false,
@@ -783,13 +849,18 @@
       "wound_dressings",
       "scar_care",
       "burn_first_aid"
+    ],
+    "departments": [
+      "general_surgery",
+      "family_medicine"
     ]
   },
   "bruising_care": {
     "title": "瘀青藥膏使用",
     "category": "pharmacist_general",
     "departments": [
-      "plastic_surgery"
+      "family_medicine",
+      "orthopedics"
     ],
     "order": 124,
     "hidden": false,
@@ -828,13 +899,18 @@
     "related_series": [
       "bruise_care",
       "fall_wound"
+    ],
+    "topics": [
+      "wound_care",
+      "sports_injury"
     ]
   },
   "common_trauma_tcm": {
     "title": "常用外傷用中成藥",
     "category": "pharmacist_product",
     "departments": [
-      "chinese_medicine"
+      "chinese_medicine",
+      "orthopedics"
     ],
     "order": 1,
     "hidden": false,
@@ -882,7 +958,11 @@
       "img/jin_huang_san.webp",
       "img/qili_san.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "wound_care",
+      "sports_injury"
+    ]
   },
   "chinese_powder_prep": {
     "title": "中藥散劑怎麼調",
@@ -920,14 +1000,24 @@
       "img/paste_prep_3.webp",
       "img/paste_prep_4.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "medication_basics"
+    ]
   },
   "ZithromaxPOS": {
     "title": "日舒泡製",
     "category": "pharmacist_product",
     "order": 20,
     "hidden": true,
-    "icon": "🍼"
+    "icon": "🍼",
+    "topics": [
+      "infant_care"
+    ],
+    "departments": [
+      "pediatrics",
+      "infectious_disease"
+    ]
   },
   "multi_lang": {
     "title": "多語服藥與飲食衛教",
@@ -983,13 +1073,16 @@
       "呼吸困難",
       "119"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "medication_basics"
+    ]
   },
   "adult_diaper": {
     "title": "成人紙尿布",
     "category": "public_education",
     "topics": [
-      "elimination_care"
+      "elderly_care"
     ],
     "order": 29,
     "hidden": false,
@@ -1013,18 +1106,27 @@
       "img/adult_diaper_3.webp",
       "img/adult_diaper_4.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "urology",
+      "family_medicine"
+    ]
   },
   "Wet_Wrap": {
     "title": "濕敷療法",
     "category": "public_education",
     "topics": [
-      "skin_wound"
+      "skin_wound",
+      "infant_care"
     ],
     "order": 30,
     "hidden": false,
     "icon": "💦",
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology",
+      "pediatrics"
+    ]
   },
   "Nicotine": {
     "title": "尼古丁貼片",
@@ -1037,6 +1139,13 @@
     ],
     "related_series": [
       "drug_weight_gain"
+    ],
+    "topics": [
+      "smoking_cessation"
+    ],
+    "departments": [
+      "chest_medicine",
+      "family_medicine"
     ]
   },
   "ear": {
@@ -1056,6 +1165,9 @@
       "步驟四：懸空滴入藥水",
       "步驟五：輕按耳珠",
       "步驟六：保持姿勢與按摩"
+    ],
+    "topics": [
+      "medication_basics"
     ]
   },
   "DM_damage": {
@@ -1067,7 +1179,11 @@
     "order": 2,
     "hidden": false,
     "icon": "🍭",
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "metabolism",
+      "family_medicine"
+    ]
   },
   "hair_wash": {
     "title": "洗去頭皮油膏",
@@ -1078,7 +1194,10 @@
     "order": 31,
     "hidden": false,
     "icon": "💆",
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology"
+    ]
   },
   "nasal": {
     "title": "鼻噴劑",
@@ -1096,14 +1215,16 @@
       "鼻噴劑怎麼噴？步驟四：交叉手噴藥，噴頭朝外側",
       "鼻噴劑怎麼噴？步驟五：配合呼吸，蓋回瓶蓋"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "throat"
+    ]
   },
   "throat_spray": {
     "title": "喉嚨噴劑",
     "category": "pharmacist_general",
     "departments": [
-      "ent",
-      "pharmacy_general"
+      "ent"
     ],
     "order": 45,
     "hidden": false,
@@ -1145,21 +1266,34 @@
       "img/throat_spray_step_5.webp",
       "img/throat_spray_precautions.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "throat"
+    ]
   },
   "Neupro": {
     "title": "Neupro 貼片",
     "category": "pharmacist_product",
     "order": 40,
     "hidden": true,
-    "icon": "🩹"
+    "icon": "🩹",
+    "topics": [
+      "chronic_conditions"
+    ],
+    "departments": []
   },
   "Lidopat": {
     "title": "Lidopat 貼片",
     "category": "pharmacist_product",
     "order": 50,
     "hidden": true,
-    "icon": "🩹"
+    "icon": "🩹",
+    "topics": [
+      "sports_injury"
+    ],
+    "departments": [
+      "orthopedics"
+    ]
   },
   "NTG": {
     "showFooter": true,
@@ -1175,6 +1309,9 @@
       "胸痛時先坐下，將 NTG 放在舌下含服",
       "含服 NTG 後觀察症狀，未緩解立即求救",
       "NTG 原瓶避光保存，定期檢查效期"
+    ],
+    "topics": [
+      "chronic_conditions"
     ]
   },
   "contraceptive_pills": {
@@ -1230,13 +1367,17 @@
       "img/contraceptive_pills_missed_dose.webp",
       "img/emergency_contraceptive_pills_how_to_take.webp",
       "img/emergency_contraceptive_pills_notice.webp"
+    ],
+    "topics": [
+      "intimate_health"
     ]
   },
   "MDI": {
     "title": "MDI 吸入器",
     "category": "pharmacist_general",
     "departments": [
-      "chest_medicine_smoking_cessation"
+      "chest_medicine",
+      "pediatrics"
     ],
     "order": 60,
     "hidden": false,
@@ -1250,6 +1391,10 @@
       "步驟五：移開吸入器並閉氣",
       "步驟六：恢復呼吸，等待下一口",
       "吸入器操作重點：吐氣、按壓吸入與閉氣"
+    ],
+    "topics": [
+      "chronic_conditions",
+      "infant_care"
     ]
   },
   "hem_oint": {
@@ -1269,13 +1414,18 @@
       "痔瘡藥膏怎麼擦？步驟五：撤出注入管並清潔",
       "痔瘡軟膏注入管的組裝與使用圖解"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "elimination_care"
+    ]
   },
   "rectal": {
     "title": "肛門塞劑",
     "category": "pharmacist_general",
     "departments": [
-      "colorectal_surgery"
+      "colorectal_surgery",
+      "pediatrics",
+      "pharmacy_general"
     ],
     "order": 80,
     "hidden": false,
@@ -1290,7 +1440,11 @@
       "肛門塞劑怎麼塞？步驟七：夾緊臀部，保持側臥休息",
       "肛門塞劑怎麼塞？步驟八：丟棄包裝並再次洗手"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "elimination_care",
+      "infant_care"
+    ]
   },
   "vaginal": {
     "title": "陰道塞劑",
@@ -1307,7 +1461,10 @@
       "陰道塞劑怎麼塞？步驟三：將藥錠推入陰道",
       "陰道塞劑怎麼塞？步驟四：使用衛生棉並躺下休息"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "intimate_health"
+    ]
   },
   "vag_oint": {
     "title": "陰道軟膏",
@@ -1326,7 +1483,10 @@
       "陰道藥膏怎麼擦？步驟五：清潔投藥器並休息",
       "完成陰道軟膏療程，留意經期與使用禁忌"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "intimate_health"
+    ]
   },
   "Ped_abx_susp": {
     "title": "兒科抗生素藥水泡製",
@@ -1354,6 +1514,9 @@
     "showFooter": true,
     "related_series": [
       "ped_abx"
+    ],
+    "topics": [
+      "infant_care"
     ]
   },
   "ped_fever_reducer": {
@@ -1424,7 +1587,10 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "topics": [
+      "infant_care"
+    ]
   },
   "pediatric_cold_syrup": {
     "title": "兒科感冒藥水",
@@ -1667,6 +1833,10 @@
     },
     "related_series": [
       "cough_drugs"
+    ],
+    "topics": [
+      "infant_care",
+      "throat"
     ]
   },
   "pediatric_gi_syrup": {
@@ -1684,7 +1854,8 @@
       ]
     },
     "departments": [
-      "pediatrics"
+      "pediatrics",
+      "gastroenterology"
     ],
     "order": 17.5,
     "hidden": false,
@@ -1790,7 +1961,11 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "topics": [
+      "infant_care",
+      "gastrointestinal"
+    ]
   },
   "smecta_diarrhea": {
     "title": "舒腹達與腹瀉",
@@ -1805,7 +1980,7 @@
     },
     "departments": [
       "pediatrics",
-      "pharmacy_general"
+      "gastroenterology"
     ],
     "order": 17.6,
     "hidden": false,
@@ -1847,7 +2022,11 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "topics": [
+      "gastrointestinal",
+      "infant_care"
+    ]
   },
   "kidsolone_oral_solution": {
     "title": "必爾生口服液",
@@ -1861,8 +2040,7 @@
       ]
     },
     "departments": [
-      "pediatrics",
-      "pharmacy_general"
+      "pediatrics"
     ],
     "order": 17.7,
     "hidden": false,
@@ -1891,13 +2069,17 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "topics": [
+      "infant_care"
+    ]
   },
   "enema_use": {
     "title": "浣腸使用",
     "category": "pharmacist_general",
     "departments": [
-      "colorectal_surgery"
+      "colorectal_surgery",
+      "gastroenterology"
     ],
     "order": 81,
     "hidden": false,
@@ -1936,13 +2118,16 @@
       "img/enema_clinical_cond.webp",
       "img/constipation_cate.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "elimination_care"
+    ]
   },
   "heat_exhaustion": {
     "title": "中暑",
     "category": "public_education",
     "topics": [
-      "heat_illness"
+      "insect_repellent"
     ],
     "order": 9,
     "hidden": false,
@@ -1960,7 +2145,10 @@
       "img/heat_exhaustion.webp",
       "img/heat_exhaustion_water_vs_electrolytes.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "family_medicine"
+    ]
   },
   "artificial_tears": {
     "title": "人工淚液與常見眼藥水",
@@ -2049,7 +2237,10 @@
     "related_series": [
       "ped_myopia_atropine"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "ophthalmology"
+    ]
   },
   "contact_lens_eye_drops": {
     "title": "戴隱形眼怎麼選眼藥水",
@@ -2099,7 +2290,10 @@
       "img/contact_lens_eye_drops_1.webp",
       "img/contact_lens_eye_drops_2.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "ophthalmology"
+    ]
   },
   "sore_throat_otc": {
     "title": "喉嚨痛用藥與就醫警訊",
@@ -2161,7 +2355,11 @@
       "Res3_ABCovid",
       "stomach_pain_reflux"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "ent",
+      "family_medicine"
+    ]
   },
   "fungal_foot_nail": {
     "title": "香港腳與灰指甲",
@@ -2244,7 +2442,10 @@
       "diabetic_foot",
       "onitment_general"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology"
+    ]
   },
   "common_skin_conditions": {
     "title": "常見皮膚狀況",
@@ -2301,7 +2502,10 @@
       "bugspray",
       "oral_patch_use"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology"
+    ]
   },
   "insomnia_sleep_aids": {
     "title": "常見助眠藥物分類",
@@ -2330,7 +2534,10 @@
     "steps": [
       "img/bzd_z_sleep_aids.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "psychiatry"
+    ]
   },
   "travel_medication": {
     "title": "出國帶藥",
@@ -2392,7 +2599,10 @@
     "related_series": [
       "japan_meds_myths"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "pharmacy_general"
+    ]
   },
   "motion_sickness_meds": {
     "title": "暈車/船/機藥",
@@ -2443,6 +2653,9 @@
     ],
     "related_series": [
       "nausea_adult"
+    ],
+    "departments": [
+      "family_medicine"
     ]
   },
   "angular_cheilitis": {
@@ -2480,6 +2693,9 @@
       "img/angular_cheilitis_01.webp",
       "img/angular_cheilitis_02.webp",
       "img/angular_cheilitis_03.webp"
+    ],
+    "departments": [
+      "dermatology"
     ]
   },
   "tooth_extraction_meds": {
@@ -2533,7 +2749,10 @@
       "img/tooth_extraction_pain_meds.webp",
       "img/tooth_extraction_antibiotics.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dentistry"
+    ]
   },
   "tooth_extraction_daily_changes": {
     "title": "拔牙後每天變化",
@@ -2590,7 +2809,10 @@
       "img/tooth_extraction_weeks_1_2.webp",
       "img/tooth_extraction_normal_vs_warning.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dentistry"
+    ]
   },
   "common_skin_redness_causes": {
     "title": "常見五種皮膚紅腫的原因",
@@ -2646,7 +2868,10 @@
       "img/hives_s.webp",
       "img/psoriasis_s.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology"
+    ]
   },
   "acne": {
     "topic_hub": {
@@ -2713,7 +2938,10 @@
       "acne_application",
       "acne_patch_use"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology"
+    ]
   },
   "acne_topical_medicines": {
     "topic_hub": {
@@ -2784,7 +3012,10 @@
       "acne_antibiotics"
     ],
     "image_numbering_note": "圖片上的「／12」是原始大系列編號；本系列閱讀順序請以網頁翻頁列為準。",
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology"
+    ]
   },
   "acne_antibiotics": {
     "topic_hub": {
@@ -2832,7 +3063,10 @@
       "acne_topical_medicines"
     ],
     "image_numbering_note": "圖片上的「／12」是原始大系列編號；本系列閱讀順序請以網頁翻頁列為準。",
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology"
+    ]
   },
   "acne_application": {
     "topic_hub": {
@@ -2886,7 +3120,10 @@
       "acne_patch_use"
     ],
     "image_numbering_note": "圖片上的「／12」是原始大系列編號；本系列閱讀順序請以網頁翻頁列為準。",
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology"
+    ]
   },
   "rosacea_care": {
     "topic_hub": {
@@ -2897,7 +3134,8 @@
     "title": "臉紅又冒痘：酒糟與用藥",
     "category": "public_education",
     "topics": [
-      "skin_wound"
+      "skin_wound",
+      "acne"
     ],
     "order": 1.4,
     "hidden": false,
@@ -2935,7 +3173,10 @@
       "acne"
     ],
     "image_numbering_note": "圖片上的「／12」是原始大系列編號；本系列閱讀順序請以網頁翻頁列為準。",
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology"
+    ]
   },
   "acne_patch_use": {
     "topic_hub": {
@@ -3035,7 +3276,10 @@
       "acne_application",
       "wound_dressings"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology"
+    ]
   },
   "japan_otc_drug_classification": {
     "title": "日本成藥的分級",
@@ -3073,6 +3317,9 @@
     ],
     "related_series": [
       "japan_meds_myths"
+    ],
+    "departments": [
+      "pharmacy_general"
     ]
   },
   "oral_patch_use": {
@@ -3110,7 +3357,10 @@
       "img/oral_patch_use_2.webp",
       "img/oral_patch_use_3.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dentistry"
+    ]
   },
   "eye_wash_solution": {
     "title": "洗眼液",
@@ -3150,7 +3400,10 @@
       "img/eye_wash_rinse_steps.webp",
       "img/eye_wash_precautions.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "eyes"
+    ]
   },
   "pregnancy_test_use": {
     "title": "驗孕筆如何用?",
@@ -3196,13 +3449,17 @@
       "img/pregnancy_test_result_reading.webp",
       "img/pregnancy_test_faq.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "pregnancy"
+    ]
   },
   "condom_use": {
     "title": "保險套如何使用",
     "category": "pharmacist_general",
     "departments": [
-      "obstetrics_gynecology"
+      "obstetrics_gynecology",
+      "urology"
     ],
     "order": 126,
     "hidden": false,
@@ -3261,7 +3518,10 @@
       "img/condom_common_mistakes.webp",
       "img/condom_faq.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "intimate_health"
+    ]
   },
   "diosmin_use": {
     "title": "Diosmin/MPFF使用說明",
@@ -3271,7 +3531,7 @@
     "icon": "💊",
     "departments": [
       "colorectal_surgery",
-      "plastic_surgery"
+      "cardiology"
     ],
     "tags": [
       "Diosmin",
@@ -3338,7 +3598,10 @@
       "img/diosmin_use.webp",
       "img/mpff_use.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "elimination_care"
+    ]
   },
   "pregnancy_minor_ailments": {
     "title": "懷孕期間小毛病",
@@ -3348,7 +3611,6 @@
     "icon": "🫄",
     "topics": [
       "pregnancy",
-      "chronic_conditions",
       "gastrointestinal"
     ],
     "tags": [
@@ -3491,13 +3753,16 @@
     ],
     "related_series": [
       "stomach_pain_reflux"
+    ],
+    "departments": [
+      "obstetrics_gynecology"
     ]
   },
   "knee_brace_guide": {
     "title": "護膝怎麼選？",
     "category": "public_education",
     "topics": [
-      "chronic_conditions"
+      "sports_injury"
     ],
     "order": 34,
     "hidden": false,
@@ -3544,7 +3809,10 @@
       "img/knee_brace_4.webp",
       "img/knee_brace_5.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "orthopedics"
+    ]
   },
   "hemorr_sitbath": {
     "title": "痔瘡坐浴",
@@ -3581,13 +3849,17 @@
       "pregnancy_minor_ailments",
       "hemorrhoids"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "colorectal_surgery"
+    ]
   },
   "Res3_ABCovid": {
     "title": "三合一快篩",
     "category": "public_education",
     "topics": [
-      "infectious_diseases"
+      "infectious_diseases",
+      "throat"
     ],
     "order": 13,
     "hidden": false,
@@ -3609,13 +3881,18 @@
       "三合一快篩怎麼做？快篩結果怎麼看",
       "三合一快篩結果判讀：陽性、陰性與無效"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "family_medicine",
+      "infectious_disease"
+    ]
   },
   "over_one_oint": {
     "title": "藥膏一起擦",
     "category": "public_education",
     "topics": [
-      "skin_wound"
+      "skin_wound",
+      "medication_basics"
     ],
     "order": 32,
     "hidden": false,
@@ -3632,13 +3909,17 @@
       "img/over_one_oint_03.webp",
       "img/over_one_oint_04.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology",
+      "pharmacy_general"
+    ]
   },
   "wound_dressings": {
     "title": "敷料怎麼選、怎麼換？",
     "category": "public_education",
     "topics": [
-      "skin_wound"
+      "wound_care"
     ],
     "order": 3.1,
     "hidden": false,
@@ -3691,13 +3972,17 @@
       "burn_first_aid",
       "acne_patch_use"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "general_surgery",
+      "plastic_surgery"
+    ]
   },
   "scar_care": {
     "title": "傷口好了，如何照顧疤痕？",
     "category": "public_education",
     "topics": [
-      "skin_wound"
+      "wound_care"
     ],
     "order": 3.2,
     "hidden": false,
@@ -3737,13 +4022,17 @@
       "burn_first_aid",
       "stretch_marks_care"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "plastic_surgery",
+      "dermatology"
+    ]
   },
   "silicone_scar_care": {
     "title": "除疤凝膠和貼片如何使用",
     "category": "public_education",
     "topics": [
-      "skin_wound"
+      "wound_care"
     ],
     "order": 3.25,
     "hidden": false,
@@ -3785,13 +4074,18 @@
       "scar_care",
       "postoperative_wound",
       "burn_first_aid"
+    ],
+    "departments": [
+      "plastic_surgery",
+      "dermatology"
     ]
   },
   "bruise_care": {
     "title": "瘀青怎麼處理？",
     "category": "public_education",
     "topics": [
-      "skin_wound"
+      "wound_care",
+      "sports_injury"
     ],
     "order": 3.3,
     "hidden": false,
@@ -3821,7 +4115,11 @@
       "bruising_care",
       "fall_wound"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "family_medicine",
+      "orthopedics"
+    ]
   },
   "stretch_marks_care": {
     "title": "妊娠紋與肥胖紋",
@@ -3857,13 +4155,17 @@
     "related_series": [
       "scar_care"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "dermatology",
+      "obstetrics_gynecology"
+    ]
   },
   "postoperative_wound": {
     "title": "縫合／術後傷口，回家怎麼照顧？",
     "category": "public_education",
     "topics": [
-      "skin_wound"
+      "wound_care"
     ],
     "order": 3.5,
     "hidden": false,
@@ -3891,13 +4193,17 @@
       "scar_care",
       "fall_wound"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "general_surgery",
+      "plastic_surgery"
+    ]
   },
   "diabetic_foot": {
     "title": "糖尿病足：腳有傷口，不痛也要處理",
     "category": "public_education",
     "topics": [
-      "skin_wound",
+      "wound_care",
       "chronic_conditions"
     ],
     "order": 3.6,
@@ -3925,13 +4231,18 @@
       "fall_wound",
       "wound_dressings"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "metabolism",
+      "plastic_surgery"
+    ]
   },
   "elderly_skin_tear": {
     "title": "長者皮膚撕裂傷，先保護掀起的皮",
     "category": "public_education",
     "topics": [
-      "skin_wound"
+      "wound_care",
+      "elderly_care"
     ],
     "order": 3.7,
     "hidden": false,
@@ -3957,13 +4268,17 @@
       "wound_dressings",
       "fall_wound"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "general_surgery",
+      "plastic_surgery"
+    ]
   },
   "adult_diaper_operation": {
     "title": "成人尿布操作圖卡",
     "category": "public_education",
     "topics": [
-      "elimination_care"
+      "elderly_care"
     ],
     "order": 29.1,
     "hidden": false,
@@ -4011,14 +4326,19 @@
       "adult_diaper_pants_last-0",
       "adult_diaper_pants_overview-0"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "urology",
+      "family_medicine"
+    ]
   },
   "baby_nasal_aspirator": {
     "title": "使用吸鼻器與注意事項",
     "category": "public_education",
     "showFooter": true,
     "topics": [
-      "infant_care"
+      "infant_care",
+      "throat"
     ],
     "order": 35,
     "hidden": false,
@@ -4067,7 +4387,11 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "departments": [
+      "pediatrics",
+      "ent"
+    ]
   },
   "stomach_medicine": {
     "title": "胃藥怎麼吃？",
@@ -4143,6 +4467,10 @@
       "probiotic_powder",
       "stomach_pain_reflux",
       "nausea_adult"
+    ],
+    "departments": [
+      "gastroenterology",
+      "family_medicine"
     ]
   },
   "constipation_medicines": {
@@ -4196,6 +4524,11 @@
       "forlax_macrogol",
       "adult_bloating",
       "colonoscopy_prep"
+    ],
+    "departments": [
+      "gastroenterology",
+      "colorectal_surgery",
+      "family_medicine"
     ]
   },
   "forlax_macrogol": {
@@ -4231,6 +4564,11 @@
     ],
     "related_series": [
       "constipation_medicines"
+    ],
+    "departments": [
+      "gastroenterology",
+      "colorectal_surgery",
+      "pediatrics"
     ]
   },
   "diarrhea_care": {
@@ -4304,6 +4642,11 @@
       "probiotic_powder",
       "adult_bloating",
       "gastroenteritis"
+    ],
+    "departments": [
+      "gastroenterology",
+      "family_medicine",
+      "pediatrics"
     ]
   },
   "diarrhea_drugs": {
@@ -4361,6 +4704,10 @@
       "pediatric_gi_syrup",
       "probiotic_powder",
       "gastroenteritis"
+    ],
+    "departments": [
+      "gastroenterology",
+      "family_medicine"
     ]
   },
   "breastfeeding_minor_ailments": {
@@ -4371,7 +4718,6 @@
     "icon": "🤱",
     "topics": [
       "pregnancy",
-      "infant_care",
       "gastrointestinal"
     ],
     "tags": [
@@ -4455,7 +4801,11 @@
       "img/breastfeeding_minor_insomnia.webp",
       "img/breastfeeding_minor_engorgement.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "obstetrics_gynecology",
+      "gastroenterology"
+    ]
   },
   "skin_glue_care": {
     "title": "皮膚組織膠返家照護",
@@ -4464,7 +4814,7 @@
     "hidden": false,
     "icon": "🩹",
     "topics": [
-      "skin_wound"
+      "wound_care"
     ],
     "tags": [
       "皮膚組織膠",
@@ -4493,7 +4843,11 @@
       "scar_care",
       "fall_wound"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "general_surgery",
+      "plastic_surgery"
+    ]
   },
   "sports_sprain": {
     "title": "運動扭傷",
@@ -4534,7 +4888,10 @@
       "img/sports_sprain_2.webp",
       "img/sports_sprain_3.webp"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "departments": [
+      "orthopedics"
+    ]
   },
   "insomnia_public": {
     "title": "失眠怎麼辦？睡眠與用藥入門",
@@ -4566,13 +4923,18 @@
       "img/insomnia_card01.webp",
       "img/insomnia_card02.webp",
       "img/insomnia_card03.webp"
+    ],
+    "departments": [
+      "psychiatry",
+      "family_medicine"
     ]
   },
   "insomnia_medication": {
     "title": "失眠藥物：代表產品與安全提醒",
     "category": "pharmacist_product",
     "departments": [
-      "pharmacy_general"
+      "psychiatry",
+      "family_medicine"
     ],
     "order": 17.8,
     "hidden": false,
@@ -4638,13 +5000,17 @@
       "insomnia_medication-insomnia_card12",
       "insomnia_medication-insomnia_card13",
       "insomnia_medication-insomnia_card14"
+    ],
+    "topics": [
+      "sleep"
     ]
   },
   "liquid_medicine_storage": {
     "title": "藥水要不要冰？",
     "category": "public_education",
     "topics": [
-      "travel_medication"
+      "medication_basics",
+      "infant_care"
     ],
     "order": 24.1,
     "hidden": false,
@@ -4667,13 +5033,17 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "departments": [
+      "pharmacy_general"
+    ]
   },
   "child_medicine_feeding": {
     "title": "兒童餵藥技巧",
     "category": "public_education",
     "topics": [
-      "infant_care"
+      "infant_care",
+      "medication_basics"
     ],
     "order": 36.1,
     "hidden": false,
@@ -4714,13 +5084,17 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "departments": [
+      "pediatrics"
+    ]
   },
   "drug_weight_gain": {
     "title": "吃藥會讓我變胖嗎？",
     "category": "public_education",
     "topics": [
-      "chronic_conditions"
+      "medication_basics",
+      "smoking_cessation"
     ],
     "order": 10.2,
     "hidden": false,
@@ -4792,6 +5166,9 @@
     ],
     "related_series": [
       "smoking_cessation_meds"
+    ],
+    "departments": [
+      "pharmacy_general"
     ]
   },
   "diaper_rash": {
@@ -4836,6 +5213,10 @@
       "img/diaper_rash_03.webp",
       "img/diaper_rash_04.webp",
       "img/diaper_rash_05.webp"
+    ],
+    "departments": [
+      "pediatrics",
+      "dermatology"
     ]
   },
   "insect_bites": {
@@ -4880,6 +5261,10 @@
       "img/insect_bites_03.webp",
       "img/insect_bites_04.webp",
       "img/insect_bites_05.webp"
+    ],
+    "departments": [
+      "dermatology",
+      "family_medicine"
     ]
   },
   "atopic_dermatitis": {
@@ -4926,6 +5311,10 @@
       "img/atopic_dermatitis_04.webp",
       "img/atopic_dermatitis_05.webp",
       "img/atopic_dermatitis_06.webp"
+    ],
+    "departments": [
+      "dermatology",
+      "pediatrics"
     ]
   },
   "allergic_rhinitis": {
@@ -4933,7 +5322,7 @@
     "category": "public_education",
     "topics": [
       "infant_care",
-      "chronic_conditions"
+      "throat"
     ],
     "order": 36.4,
     "hidden": false,
@@ -4983,13 +5372,18 @@
       "allergic_rhinitis-4",
       "allergic_rhinitis-5",
       "allergic_rhinitis-allergic_rhinitis_07"
+    ],
+    "departments": [
+      "pediatrics",
+      "ent"
     ]
   },
   "ped_abx": {
     "title": "兒科抗生素與抗黴菌藥水",
     "category": "pharmacist_product",
     "departments": [
-      "pediatrics"
+      "pediatrics",
+      "infectious_disease"
     ],
     "order": 17.4,
     "hidden": false,
@@ -5025,13 +5419,18 @@
       "img/ped_abx_03.webp",
       "img/ped_abx_04.webp",
       "img/ped_abx_05.webp"
+    ],
+    "topics": [
+      "infant_care"
     ]
   },
   "flu_oseltamivir": {
     "title": "克流感（Oseltamivir）怎麼吃、怎麼泡",
     "category": "pharmacist_product",
     "departments": [
-      "pediatrics"
+      "pediatrics",
+      "family_medicine",
+      "infectious_disease"
     ],
     "order": 17.3,
     "hidden": false,
@@ -5078,14 +5477,18 @@
       "img/flu_oseltamivir_01.webp",
       "img/flu_oseltamivir_02.webp",
       "img/flu_oseltamivir_03.webp"
+    ],
+    "topics": [
+      "infectious_diseases",
+      "throat",
+      "infant_care"
     ]
   },
   "smoking_cessation_meds": {
     "title": "戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥",
     "category": "public_education",
     "topics": [
-      "chronic_conditions",
-      "travel_medication"
+      "smoking_cessation"
     ],
     "order": 10.3,
     "hidden": false,
@@ -5124,13 +5527,18 @@
       "img/smoking_cessation_meds_08.webp",
       "img/smoking_cessation_meds_09.webp",
       "img/smoking_cessation_meds_10.webp"
+    ],
+    "departments": [
+      "family_medicine",
+      "chest_medicine"
     ]
   },
   "ped_myopia_atropine": {
     "title": "兒童近視阿托平眼藥水：濃度、點法、保存與警訊",
     "category": "public_education",
     "topics": [
-      "eyes"
+      "eyes",
+      "infant_care"
     ],
     "order": 18.5,
     "hidden": false,
@@ -5173,14 +5581,18 @@
       "img/ped_myopia_atropine_02.webp",
       "img/ped_myopia_atropine_03.webp",
       "img/ped_myopia_atropine_04.webp"
+    ],
+    "departments": [
+      "ophthalmology",
+      "pediatrics"
     ]
   },
   "probiotic_powder": {
     "title": "益生菌與整腸藥：妙利散、表飛鳴、若元錠",
     "category": "pharmacist_product",
     "departments": [
-      "pediatrics",
-      "pharmacy_general"
+      "gastroenterology",
+      "pediatrics"
     ],
     "order": 17.65,
     "hidden": false,
@@ -5236,14 +5648,18 @@
       "probiotic_powder-2",
       "probiotic_powder-wakamoto_strong",
       "probiotic_powder-wakamoto_probiotic"
+    ],
+    "topics": [
+      "gastrointestinal",
+      "infant_care"
     ]
   },
   "adult_cold": {
     "title": "成人感冒用藥",
     "category": "public_education",
     "topics": [
-      "infectious_diseases",
-      "throat"
+      "throat",
+      "infectious_diseases"
     ],
     "order": 13.5,
     "hidden": false,
@@ -5277,13 +5693,17 @@
       "japan_meds_myths",
       "cough_drugs",
       "cough_symptoms"
+    ],
+    "departments": [
+      "family_medicine",
+      "ent"
     ]
   },
   "adult_cold_brands": {
     "title": "成人感冒指示藥品牌介紹",
     "category": "pharmacist_product",
     "departments": [
-      "pharmacy_general",
+      "family_medicine",
       "ent"
     ],
     "order": 17.2,
@@ -5314,13 +5734,16 @@
     ],
     "related_series": [
       "cough_drugs"
+    ],
+    "topics": [
+      "throat"
     ]
   },
   "supplement_drug_qa": {
     "title": "保健品與藥能一起吃嗎？",
     "category": "public_education",
     "topics": [
-      "travel_medication",
+      "medication_basics",
       "chronic_conditions"
     ],
     "order": 10.3,
@@ -5353,13 +5776,17 @@
     ],
     "related_series": [
       "colonoscopy_prep"
+    ],
+    "departments": [
+      "pharmacy_general"
     ]
   },
   "japan_meds_myths": {
     "title": "日本藥比較有效嗎？",
     "category": "public_education",
     "topics": [
-      "travel_medication"
+      "travel_medication",
+      "medication_basics"
     ],
     "order": 28.5,
     "hidden": false,
@@ -5393,6 +5820,9 @@
       "img/eve_vs_taiwan_ibuprofen.webp",
       "img/alinamin_taiwan_vs_japan.webp",
       "img/japan_meds_before_taking.webp"
+    ],
+    "departments": [
+      "pharmacy_general"
     ]
   },
   "adult_bloating": {
@@ -5431,13 +5861,17 @@
       "img/bloating_food.webp",
       "img/bloating_from_medicines.webp",
       "img/ohta_isan.webp"
+    ],
+    "departments": [
+      "gastroenterology",
+      "family_medicine"
     ]
   },
   "hemorrhoids": {
     "title": "痔瘡怎麼辦？",
     "category": "public_education",
     "topics": [
-      "gastrointestinal"
+      "elimination_care"
     ],
     "order": 0.08,
     "hidden": false,
@@ -5479,6 +5913,9 @@
       "img/hemorrhoids_medicines.webp",
       "img/hemorrhoids_ointment_how_to.webp",
       "img/hemorrhoids_suppository_how_to.webp"
+    ],
+    "departments": [
+      "colorectal_surgery"
     ]
   },
   "gastroenteritis": {
@@ -5555,15 +5992,20 @@
     "topic_hub": {
       "url": "topics/pediatric-medicine.html",
       "label": "兒科用藥總整理"
-    }
+    },
+    "departments": [
+      "family_medicine",
+      "gastroenterology",
+      "pediatrics"
+    ]
   },
   "cough_drugs": {
     "title": "咳嗽藥品介紹（成人）",
     "category": "pharmacist_product",
     "departments": [
-      "pharmacy_general",
+      "family_medicine",
       "ent",
-      "chest_medicine_smoking_cessation"
+      "chest_medicine"
     ],
     "order": 17.3,
     "hidden": false,
@@ -5595,13 +6037,15 @@
       "adult_cold",
       "pediatric_cold_syrup",
       "cough_symptoms"
+    ],
+    "topics": [
+      "throat"
     ]
   },
   "cough_symptoms": {
     "title": "咳嗽怎麼辦？有痰、乾咳、久咳、夜咳一次看",
     "category": "public_education",
     "topics": [
-      "infectious_diseases",
       "throat"
     ],
     "order": 10,
@@ -5630,13 +6074,19 @@
       "img/cough_at_night.webp",
       "img/cough_what_to_eat.webp",
       "img/cough_without_cold.webp"
+    ],
+    "departments": [
+      "family_medicine",
+      "chest_medicine",
+      "ent"
     ]
   },
   "onitment_general": {
     "title": "藥膏的使用",
     "category": "pharmacist_general",
     "departments": [
-      "dermatology"
+      "dermatology",
+      "pharmacy_general"
     ],
     "order": 25,
     "hidden": false,
@@ -5661,7 +6111,11 @@
       "",
       "藥膏怎麼擦？不同藥膏一起擦注意重點"
     ],
-    "showFooter": true
+    "showFooter": true,
+    "topics": [
+      "skin_wound",
+      "medication_basics"
+    ]
   },
   "stomach_pain_reflux": {
     "title": "胃痛與胃食道逆流",
@@ -5699,6 +6153,9 @@
       "img/stomach_pain_what_to_do.webp",
       "img/stomach_pain_food.webp",
       "img/stomach_endoscopy_when.webp"
+    ],
+    "departments": [
+      "gastroenterology"
     ]
   },
   "nausea_adult": {
@@ -5737,13 +6194,18 @@
       "img/anxiety_autonomic_nausea_normal_endoscopy.webp",
       "img/medication_induced_nausea_stop_or_not.webp",
       "img/glp1_mounjaro_wegovy_nausea.webp"
+    ],
+    "departments": [
+      "gastroenterology",
+      "family_medicine"
     ]
   },
   "colonoscopy_prep": {
     "title": "大腸鏡前清腸與檢查準備",
     "category": "public_education",
     "topics": [
-      "gastrointestinal"
+      "gastrointestinal",
+      "elimination_care"
     ],
     "order": 21.08,
     "hidden": false,
@@ -5780,13 +6242,19 @@
       "img/colonoscopy_period_hemorrhoids.webp",
       "img/colonoscopy_fobt_positive.webp",
       "img/colonoscopy_post_polypectomy.webp"
+    ],
+    "departments": [
+      "gastroenterology",
+      "colorectal_surgery"
     ]
   },
   "pinworm_anal_itch": {
     "title": "蟯蟲與肛門癢",
     "category": "public_education",
     "topics": [
-      "gastrointestinal"
+      "elimination_care",
+      "infant_care",
+      "infectious_diseases"
     ],
     "order": 10,
     "hidden": false,
@@ -5811,6 +6279,12 @@
       "img/anal_itch_mycomb_vaseline.webp",
       "img/period_pad_irritation.webp",
       "img/anal_itch_when_to_seek_care.webp"
+    ],
+    "departments": [
+      "family_medicine",
+      "pediatrics",
+      "infectious_disease",
+      "colorectal_surgery"
     ]
   }
 }

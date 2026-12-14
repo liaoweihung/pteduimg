@@ -142,7 +142,7 @@
           return;
         }
         var stateRaw = sessionStorage.getItem('pteduimgReturnState');
-        var topicTitles = {"sports_injury": "運動傷害", "skin_wound": "皮膚與傷口", "acne": "痘痘／粉刺", "eyes": "眼睛", "oral_health": "口腔", "throat": "喉嚨", "infectious_diseases": "傳染病", "heat_illness": "中暑", "insect_repellent": "防蚊液", "gastrointestinal": "胃腸相關", "elimination_care": "排泄與照護", "infant_care": "嬰幼兒照護", "growth": "成長", "chronic_conditions": "慢性病", "sleep": "睡眠", "pregnancy": "懷孕與哺乳", "travel_medication": "旅遊與用藥常識"};
+        var topicTitles = {"skin_wound": "皮膚問題", "wound_care": "傷口疤痕", "acne": "痘痘粉刺", "eyes": "眼睛保健", "oral_health": "口腔牙齒", "throat": "感冒相關", "gastrointestinal": "腸胃不適", "elimination_care": "排便肛門", "infectious_diseases": "傳染疾病", "infant_care": "兒童照護", "pregnancy": "懷孕哺乳", "elderly_care": "長者照護", "chronic_conditions": "慢性疾病", "sleep": "睡眠問題", "sports_injury": "運動關節", "insect_repellent": "中暑蚊蟲", "travel_medication": "出國旅遊", "medication_basics": "藥品雜問", "intimate_health": "私密相關", "smoking_cessation": "戒菸相關"};
         if (stateRaw) {
           var state = JSON.parse(stateRaw);
           if (state && state.url && !state.hub) {
@@ -161,7 +161,7 @@
             return;
           }
         }
-        btn.textContent = "\u2039 \u56de\u5230\u300e\u6162\u6027\u75c5\u300f";
+        btn.textContent = "\u2039 \u770b\u66f4\u591a\u885b\u6559\u5716\u5361";
       } catch (err) {}
     }
     if (document.readyState === 'loading') {
@@ -181,7 +181,7 @@
           }
         }
       } catch (err) {}
-      location.href = "../public.html?topic=chronic_conditions";
+      location.href = "../public.html";
     }
     var cardFavoriteKey = "drug_weight_gain-4";
     var cardShareUrl = "https://liaoweihung.github.io/pteduimg/cards/drug_weight_gain_5.html";
@@ -723,7 +723,7 @@
 <body>
   <main>
     <div class="top-actions">
-      <button class="pill" type="button" onclick="returnToCardHome()">‹ 回到『慢性病』</button>
+      <button class="pill" type="button" onclick="returnToCardHome()">‹ 看更多衛教圖卡</button>
       <div class="action-cluster">
         <button class="pill icon-pill" type="button" onclick="showQRCode()" aria-label="顯示 QR code">🔲</button>
         <button class="pill icon-pill" id="favorite-button" type="button" onclick="toggleFavorite()" aria-pressed="false" aria-label="加入收藏">☆</button>
@@ -794,11 +794,18 @@
       <div class="next-series-section">
         <div class="section-title">接下來可以看</div>
         <div class="next-topic-group">
-          <div class="next-topic-title">主題：慢性病</div>
+          <div class="next-topic-title">主題：藥品雜問</div>
           <ul class="next-series-list">
-            <li><a href="../cards/elderly_appetite_causes.html">營養品怎麼選</a></li><li><a href="../cards/compression_stockings_benefits.html">彈性襪</a></li><li><a href="../cards/knee_brace_fit.html">護膝怎麼穿?</a></li>
+            <li><a href="../cards/over_one_oint_01.html">藥膏一起擦</a></li><li><a href="../cards/liquid_medicine_storage_01.html">藥水要不要冰？</a></li><li><a href="../cards/child_medicine_feeding_01.html">兒童餵藥技巧</a></li>
           </ul>
-          <div class="next-topic-return"><a href="../public.html?topic=chronic_conditions">‹ 回到『慢性病』主題</a></div>
+          <div class="next-topic-return"><a href="../public.html?topic=medication_basics">‹ 回到『藥品雜問』主題</a></div>
+        </div>
+        <div class="next-topic-group">
+          <div class="next-topic-title">主題：戒菸相關</div>
+          <ul class="next-series-list">
+            <li><a href="../cards/smoking_cessation_meds_01.html">戒菸藥品怎麼用？口香糖、噴霧、貼片與口服藥</a></li>
+          </ul>
+          <div class="next-topic-return"><a href="../public.html?topic=smoking_cessation">‹ 回到『戒菸相關』主題</a></div>
         </div>
       </div>
       <nav aria-label="推薦閱讀"><div class="section-title">推薦閱讀</div><ul style="line-height:2.4; margin:0; padding-left:20px;"><li><a href="../cards/Nicotine_1.html">尼古丁貼片</a></li><li><a href="../cards/drug_weight_gain_4.html">不想因為吃藥變胖？5 個生活調整</a></li><li><a href="../cards/drug_weight_gain_1.html">吃藥會讓我變胖嗎？情緒、精神與神經用藥</a></li><li><a href="../cards/smoking_cessation_meds_01.html">戒菸藥品四大類怎麼選？</a></li></ul></nav>

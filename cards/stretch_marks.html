@@ -102,7 +102,7 @@
           return;
         }
         var stateRaw = sessionStorage.getItem('pteduimgReturnState');
-        var topicTitles = {"sports_injury": "運動傷害", "skin_wound": "皮膚與傷口", "acne": "痘痘／粉刺", "eyes": "眼睛", "oral_health": "口腔", "throat": "喉嚨", "infectious_diseases": "傳染病", "heat_illness": "中暑", "insect_repellent": "防蚊液", "gastrointestinal": "胃腸相關", "elimination_care": "排泄與照護", "infant_care": "嬰幼兒照護", "growth": "成長", "chronic_conditions": "慢性病", "sleep": "睡眠", "pregnancy": "懷孕與哺乳", "travel_medication": "旅遊與用藥常識"};
+        var topicTitles = {"skin_wound": "皮膚問題", "wound_care": "傷口疤痕", "acne": "痘痘粉刺", "eyes": "眼睛保健", "oral_health": "口腔牙齒", "throat": "感冒相關", "gastrointestinal": "腸胃不適", "elimination_care": "排便肛門", "infectious_diseases": "傳染疾病", "infant_care": "兒童照護", "pregnancy": "懷孕哺乳", "elderly_care": "長者照護", "chronic_conditions": "慢性疾病", "sleep": "睡眠問題", "sports_injury": "運動關節", "insect_repellent": "中暑蚊蟲", "travel_medication": "出國旅遊", "medication_basics": "藥品雜問", "intimate_health": "私密相關", "smoking_cessation": "戒菸相關"};
         if (stateRaw) {
           var state = JSON.parse(stateRaw);
           if (state && state.url && !state.hub) {
@@ -687,18 +687,18 @@
       <div class="next-series-section">
         <div class="section-title">接下來可以看</div>
         <div class="next-topic-group">
-          <div class="next-topic-title">主題：皮膚與傷口</div>
+          <div class="next-topic-title">主題：皮膚問題</div>
           <ul class="next-series-list">
             <li><a href="../cards/hand_eczema_symptoms.html">富貴手</a></li><li><a href="../cards/facial_spots_types_sun_freckles.html">臉部斑點</a></li><li><a href="../cards/acne_face_wash_01.html">青春痘的正確洗臉</a></li>
           </ul>
-          <div class="next-topic-return"><a href="../public.html?topic=skin_wound">‹ 回到『皮膚與傷口』主題</a></div>
+          <div class="next-topic-return"><a href="../public.html?topic=skin_wound">‹ 回到『皮膚問題』主題</a></div>
         </div>
         <div class="next-topic-group">
-          <div class="next-topic-title">主題：懷孕與哺乳</div>
+          <div class="next-topic-title">主題：懷孕哺乳</div>
           <ul class="next-series-list">
             <li><a href="../cards/pregnancy_minor_fever_pain.html">懷孕期間小毛病</a></li><li><a href="../cards/breastfeeding_minor_fever_pain.html">哺乳期間小毛病</a></li>
           </ul>
-          <div class="next-topic-return"><a href="../public.html?topic=pregnancy">‹ 回到『懷孕與哺乳』主題</a></div>
+          <div class="next-topic-return"><a href="../public.html?topic=pregnancy">‹ 回到『懷孕哺乳』主題</a></div>
         </div>
       </div>
       <nav aria-label="相關系列"><div class="section-title">相關系列</div><ul style="line-height:2.4; margin:0; padding-left:20px;"><li><a href="../cards/prevent_scar.html">傷口好了，如何照顧疤痕？</a></li></ul></nav>

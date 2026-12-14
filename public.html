@@ -448,23 +448,26 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
     let openTopicSections = new Set();
 
     const publicTopicMeta = [
-        { id: 'sports_injury', title: '運動傷害', icon: '🏃' },
-        { id: 'skin_wound', title: '皮膚與傷口', icon: '🩹' },
-        { id: 'acne', title: '痘痘／粉刺', icon: '🧴' },
-        { id: 'eyes', title: '眼睛', icon: '👁️' },
-        { id: 'oral_health', title: '口腔', icon: '🦷' },
-        { id: 'throat', title: '喉嚨', icon: '🗣️' },
-        { id: 'infectious_diseases', title: '傳染病', icon: '🦠' },
-        { id: 'heat_illness', title: '中暑', icon: '☀️' },
-        { id: 'insect_repellent', title: '防蚊液', icon: '🦟' },
-        { id: 'gastrointestinal', title: '胃腸相關', icon: '🍽️' },
-        { id: 'elimination_care', title: '排泄與照護', icon: '🚽' },
-        { id: 'infant_care', title: '嬰幼兒照護', icon: '👶' },
-        { id: 'growth', title: '成長', icon: '📏' },
-        { id: 'chronic_conditions', title: '慢性病', icon: '❤️' },
-        { id: 'sleep', title: '睡眠', icon: '🌙' },
-        { id: 'pregnancy', title: '懷孕', icon: '🤰' },
-        { id: 'travel_medication', title: '旅遊與用藥常識', icon: '✈️' }
+        { id: 'skin_wound', title: '皮膚問題', icon: '🧴' },
+        { id: 'wound_care', title: '傷口疤痕', icon: '🩹' },
+        { id: 'acne', title: '痘痘粉刺', icon: '😊' },
+        { id: 'eyes', title: '眼睛保健', icon: '👁️' },
+        { id: 'oral_health', title: '口腔牙齒', icon: '🦷' },
+        { id: 'throat', title: '感冒相關', icon: '🤧' },
+        { id: 'gastrointestinal', title: '腸胃不適', icon: '🍽️' },
+        { id: 'elimination_care', title: '排便肛門', icon: '🚽' },
+        { id: 'infectious_diseases', title: '傳染疾病', icon: '🦠' },
+        { id: 'infant_care', title: '兒童照護', icon: '👶' },
+        { id: 'pregnancy', title: '懷孕哺乳', icon: '🤰' },
+        { id: 'elderly_care', title: '長者照護', icon: '🧓' },
+        { id: 'chronic_conditions', title: '慢性疾病', icon: '❤️' },
+        { id: 'sleep', title: '睡眠問題', icon: '🌙' },
+        { id: 'sports_injury', title: '運動關節', icon: '🏃' },
+        { id: 'insect_repellent', title: '中暑蚊蟲', icon: '☀️' },
+        { id: 'travel_medication', title: '出國旅遊', icon: '✈️' },
+        { id: 'medication_basics', title: '藥品雜問', icon: '💊' },
+        { id: 'intimate_health', title: '私密相關', icon: '🔒' },
+        { id: 'smoking_cessation', title: '戒菸相關', icon: '🚭' }
     ];
 
     // 固定在主題列表最前面的兩區：最近新增、主題專區
@@ -472,9 +475,9 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
     const HUB_SECTION_ID = 'hubs';
     const RECENT_LIMIT = 5;
     const topicHubs = [
-        { title: '青春痘', icon: '😊', href: './topics/acne.html' },
-        { title: '媽媽專屬', icon: '🤱', href: './topics/mom.html' },
-        { title: '兒科用藥總整理', icon: '🧸', href: './topics/pediatric-medicine.html' }
+        { title: '青春痘', icon: '😊', href: './topics/acne.html', topics: ['acne', 'skin_wound'], departments: ['dermatology'] },
+        { title: '媽媽專屬', icon: '🤱', href: './topics/mom.html', topics: ['pregnancy'], departments: ['obstetrics_gynecology'] },
+        { title: '兒科用藥總整理', icon: '🧸', href: './topics/pediatric-medicine.html', topics: ['infant_care'], departments: ['pediatrics'] }
     ];
 
     // 主題順序隨機並存在本機；每次進站都重新計時，持續有在看就維持原順序，
@@ -509,9 +512,14 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
         }
         return list;
     }
+    // 熱門主題固定排最前面（依搜尋熱度），其餘照上面的規則隨機
+    const PINNED_TOPIC_IDS = ['gastrointestinal', 'throat', 'skin_wound', 'acne'];
     function getOrderedTopics() {
         const byId = Object.fromEntries(publicTopicMeta.map(topic => [topic.id, topic]));
-        const ordered = topicOrder.map(id => byId[id]).filter(Boolean);
+        const ordered = [
+            ...PINNED_TOPIC_IDS.map(id => byId[id]),
+            ...topicOrder.filter(id => !PINNED_TOPIC_IDS.includes(id)).map(id => byId[id])
+        ].filter(Boolean);
         publicTopicMeta.forEach(topic => { if (!ordered.includes(topic)) ordered.push(topic); });
         return ordered;
     }
@@ -1150,10 +1158,13 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
         getOrderedTopics().forEach(topic => {
             const list = sortByOrder(topicSeries.filter(({ item }) => Array.isArray(item.topics) && item.topics.includes(topic.id)));
             if (!list.length) return;
+            const hubs = cardSearchTerm ? [] : topicHubs.filter(hub => (hub.topics || []).includes(topic.id));
+            const hubTiles = hubs.map(hub => `<a class="menu-item series-tile" href="${hub.href}">
+            <span class="icon" aria-hidden="true">${hub.icon}</span><strong>${escapeCardText(hub.title)}</strong><small>主題頁</small></a>`).join('');
             const peek = list.slice(0, 3).map(({ item }) => item.title.replace(/[？?：:（(].*$/, '')).join('、');
             sections.push(renderTopicSection(topic.id, topic.icon, topic.title,
                 `${list.length} 個系列 · ${escapeCardText(peek)}${list.length > 3 ? '…' : ''}`,
-                `<div class="menu-grid">${list.map(({ key, item }) => getSeriesTileHtml(key, item)).join('')}</div>`,
+                `<div class="menu-grid">${hubTiles}${list.map(({ key, item }) => getSeriesTileHtml(key, item)).join('')}</div>`,
                 !!cardSearchTerm));
         });
         const untagged = sortByOrder(topicSeries.filter(({ item }) => !Array.isArray(item.topics) || !item.topics.length));

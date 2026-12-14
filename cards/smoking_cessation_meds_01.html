@@ -134,7 +134,7 @@
           return;
         }
         var stateRaw = sessionStorage.getItem('pteduimgReturnState');
-        var topicTitles = {"sports_injury": "運動傷害", "skin_wound": "皮膚與傷口", "acne": "痘痘／粉刺", "eyes": "眼睛", "oral_health": "口腔", "throat": "喉嚨", "infectious_diseases": "傳染病", "heat_illness": "中暑", "insect_repellent": "防蚊液", "gastrointestinal": "胃腸相關", "elimination_care": "排泄與照護", "infant_care": "嬰幼兒照護", "growth": "成長", "chronic_conditions": "慢性病", "sleep": "睡眠", "pregnancy": "懷孕與哺乳", "travel_medication": "旅遊與用藥常識"};
+        var topicTitles = {"skin_wound": "皮膚問題", "wound_care": "傷口疤痕", "acne": "痘痘粉刺", "eyes": "眼睛保健", "oral_health": "口腔牙齒", "throat": "感冒相關", "gastrointestinal": "腸胃不適", "elimination_care": "排便肛門", "infectious_diseases": "傳染疾病", "infant_care": "兒童照護", "pregnancy": "懷孕哺乳", "elderly_care": "長者照護", "chronic_conditions": "慢性疾病", "sleep": "睡眠問題", "sports_injury": "運動關節", "insect_repellent": "中暑蚊蟲", "travel_medication": "出國旅遊", "medication_basics": "藥品雜問", "intimate_health": "私密相關", "smoking_cessation": "戒菸相關"};
         if (stateRaw) {
           var state = JSON.parse(stateRaw);
           if (state && state.url && !state.hub) {
@@ -153,7 +153,7 @@
             return;
           }
         }
-        btn.textContent = "\u2039 \u770b\u66f4\u591a\u885b\u6559\u5716\u5361";
+        btn.textContent = "\u2039 \u56de\u5230\u300e\u6212\u83f8\u76f8\u95dc\u300f";
       } catch (err) {}
     }
     if (document.readyState === 'loading') {
@@ -173,7 +173,7 @@
           }
         }
       } catch (err) {}
-      location.href = "../public.html";
+      location.href = "../public.html?topic=smoking_cessation";
     }
     var cardFavoriteKey = "smoking_cessation_meds-0";
     var cardShareUrl = "https://liaoweihung.github.io/pteduimg/cards/smoking_cessation_meds_01.html";
@@ -663,7 +663,7 @@
 <body>
   <main>
     <div class="top-actions">
-      <button class="pill" type="button" onclick="returnToCardHome()">‹ 看更多衛教圖卡</button>
+      <button class="pill" type="button" onclick="returnToCardHome()">‹ 回到『戒菸相關』</button>
       <div class="action-cluster">
         <button class="pill icon-pill" type="button" onclick="showQRCode()" aria-label="顯示 QR code">🔲</button>
         <button class="pill icon-pill" id="favorite-button" type="button" onclick="toggleFavorite()" aria-pressed="false" aria-label="加入收藏">☆</button>

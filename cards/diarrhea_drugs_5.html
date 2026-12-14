@@ -102,7 +102,7 @@
           return;
         }
         var stateRaw = sessionStorage.getItem('pteduimgReturnState');
-        var topicTitles = {"sports_injury": "運動傷害", "skin_wound": "皮膚與傷口", "acne": "痘痘／粉刺", "eyes": "眼睛", "oral_health": "口腔", "throat": "喉嚨", "infectious_diseases": "傳染病", "heat_illness": "中暑", "insect_repellent": "防蚊液", "gastrointestinal": "胃腸相關", "elimination_care": "排泄與照護", "infant_care": "嬰幼兒照護", "growth": "成長", "chronic_conditions": "慢性病", "sleep": "睡眠", "pregnancy": "懷孕與哺乳", "travel_medication": "旅遊與用藥常識"};
+        var topicTitles = {"skin_wound": "皮膚問題", "wound_care": "傷口疤痕", "acne": "痘痘粉刺", "eyes": "眼睛保健", "oral_health": "口腔牙齒", "throat": "感冒相關", "gastrointestinal": "腸胃不適", "elimination_care": "排便肛門", "infectious_diseases": "傳染疾病", "infant_care": "兒童照護", "pregnancy": "懷孕哺乳", "elderly_care": "長者照護", "chronic_conditions": "慢性疾病", "sleep": "睡眠問題", "sports_injury": "運動關節", "insect_repellent": "中暑蚊蟲", "travel_medication": "出國旅遊", "medication_basics": "藥品雜問", "intimate_health": "私密相關", "smoking_cessation": "戒菸相關"};
         if (stateRaw) {
           var state = JSON.parse(stateRaw);
           if (state && state.url && !state.hub) {
@@ -121,7 +121,7 @@
             return;
           }
         }
-        btn.textContent = "\u2039 \u56de\u5230\u300e\u80c3\u8178\u76f8\u95dc\u300f";
+        btn.textContent = "\u2039 \u56de\u5230\u300e\u8178\u80c3\u4e0d\u9069\u300f";
       } catch (err) {}
     }
     if (document.readyState === 'loading') {
@@ -631,7 +631,7 @@
 <body>
   <main>
     <div class="top-actions">
-      <button class="pill" type="button" onclick="returnToCardHome()">‹ 回到『胃腸相關』</button>
+      <button class="pill" type="button" onclick="returnToCardHome()">‹ 回到『腸胃不適』</button>
       <div class="action-cluster">
         <button class="pill icon-pill" type="button" onclick="showQRCode()" aria-label="顯示 QR code">🔲</button>
         <button class="pill icon-pill" id="favorite-button" type="button" onclick="toggleFavorite()" aria-pressed="false" aria-label="加入收藏">☆</button>
@@ -696,11 +696,11 @@
       <div class="next-series-section">
         <div class="section-title">接下來可以看</div>
         <div class="next-topic-group">
-          <div class="next-topic-title">主題：胃腸相關</div>
+          <div class="next-topic-title">主題：腸胃不適</div>
           <ul class="next-series-list">
             <li><a href="../cards/Exame_Hpylore.html">胃幽門螺旋桿菌檢查</a></li><li><a href="../cards/pregnancy_minor_fever_pain.html">懷孕期間小毛病</a></li><li><a href="../cards/stomach_medicine_guide.html">胃藥怎麼吃？</a></li>
           </ul>
-          <div class="next-topic-return"><a href="../public.html?topic=gastrointestinal">‹ 回到『胃腸相關』主題</a></div>
+          <div class="next-topic-return"><a href="../public.html?topic=gastrointestinal">‹ 回到『腸胃不適』主題</a></div>
         </div>
       </div>
       <nav aria-label="推薦閱讀"><div class="section-title">推薦閱讀</div><ul style="line-height:2.4; margin:0; padding-left:20px;"><li><a href="../cards/diarrhea_drugs_1.html">常見止瀉藥怎麼選？5 類腹瀉藥物重點與使用原則</a></li><li><a href="../cards/diarrhea_care_2.html">拉肚子何時要看醫生？成人腹瀉警訊</a></li><li><a href="../cards/lecotin_solution.html">兒童劑型：痢克停液（Loperamide 0.2 mg/mL）仿單劑量與禁忌</a></li><li><a href="../cards/bloating_from_medicines.html">吃藥後開始脹氣，要停藥嗎？先問藥師</a></li><li><a href="../cards/gastroenteritis_medicines.html">腸胃炎要吃什麼藥？藥局可以買嗎？</a></li></ul></nav>

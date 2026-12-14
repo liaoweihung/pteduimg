@@ -360,17 +360,25 @@
 
     const pharmacistDepartmentMeta = [
         { id: 'all', title: '全部圖卡' },
-        { id: 'ophthalmology', title: '眼科' },
-        { id: 'ent', title: '耳鼻喉科' },
-        { id: 'dermatology', title: '皮膚科' },
-        { id: 'plastic_surgery', title: '整形外科' },
-        { id: 'colorectal_surgery', title: '直腸外科' },
-        { id: 'dentistry', title: '牙科' },
-        { id: 'obstetrics_gynecology', title: '婦產科' },
+        { id: 'family_medicine', title: '家醫科' },
         { id: 'pediatrics', title: '兒科' },
-        { id: 'chest_medicine_smoking_cessation', title: '胸腔內科／戒菸' },
-        { id: 'cardiology', title: '心臟內科' },
-        { id: 'chinese_medicine', title: '中醫／中藥' },
+        { id: 'gastroenterology', title: '腸胃科' },
+        { id: 'colorectal_surgery', title: '大腸直腸外科' },
+        { id: 'general_surgery', title: '外科' },
+        { id: 'plastic_surgery', title: '整形外科' },
+        { id: 'orthopedics', title: '骨科／復健科' },
+        { id: 'ent', title: '耳鼻喉科' },
+        { id: 'ophthalmology', title: '眼科' },
+        { id: 'dermatology', title: '皮膚科' },
+        { id: 'obstetrics_gynecology', title: '婦產科' },
+        { id: 'urology', title: '泌尿科' },
+        { id: 'chest_medicine', title: '胸腔內科' },
+        { id: 'cardiology', title: '心臟血管科' },
+        { id: 'metabolism', title: '新陳代謝科' },
+        { id: 'psychiatry', title: '身心科' },
+        { id: 'infectious_disease', title: '感染科' },
+        { id: 'dentistry', title: '牙科' },
+        { id: 'chinese_medicine', title: '中醫' },
         { id: 'pharmacy_general', title: '藥事通用' }
     ];
 
@@ -389,24 +397,34 @@
         }
     ];
 
-    const departmentRelatedPublicTopics = {
-        ophthalmology: ['eyes'],
-        ent: ['throat'],
-        dermatology: ['skin_wound'],
-        plastic_surgery: ['skin_wound'],
-        colorectal_surgery: ['elimination_care'],
-        dentistry: ['oral_health'],
-        obstetrics_gynecology: ['pregnancy'],
-        pediatrics: ['growth', 'infectious_diseases'],
-        cardiology: ['chronic_conditions'],
-        pharmacy_general: ['travel_medication']
+    const publicTopicTitles = {
+        skin_wound: '皮膚問題',
+        wound_care: '傷口疤痕',
+        acne: '痘痘粉刺',
+        eyes: '眼睛保健',
+        oral_health: '口腔牙齒',
+        throat: '感冒相關',
+        gastrointestinal: '腸胃不適',
+        elimination_care: '排便肛門',
+        infectious_diseases: '傳染疾病',
+        infant_care: '兒童照護',
+        pregnancy: '懷孕哺乳',
+        elderly_care: '長者照護',
+        chronic_conditions: '慢性疾病',
+        sleep: '睡眠問題',
+        sports_injury: '運動關節',
+        insect_repellent: '中暑蚊蟲',
+        travel_medication: '出國旅遊',
+        medication_basics: '藥品雜問',
+        intimate_health: '私密相關',
+        smoking_cessation: '戒菸相關'
     };
 
-    const publicTopicTitles = {
-        eyes: '眼睛', skin_wound: '皮膚與傷口', oral_health: '口腔', throat: '喉嚨',
-        infectious_diseases: '傳染病', elimination_care: '排泄與照護', growth: '成長',
-        chronic_conditions: '慢性病', pregnancy: '懷孕', travel_medication: '旅遊與用藥常識'
-    };
+    const topicHubs = [
+        { title: '青春痘', icon: '😊', href: './topics/acne.html', departments: ['dermatology'] },
+        { title: '媽媽專屬', icon: '🤱', href: './topics/mom.html', departments: ['obstetrics_gynecology'] },
+        { title: '兒科用藥總整理', icon: '🧸', href: './topics/pediatric-medicine.html', departments: ['pediatrics'] }
+    ];
 
     const pageMeta = {
         pharmacist: {
@@ -422,7 +440,7 @@
     const categoryMeta = {
         pharmacist_general: { title: '🧴 通用藥品使用說明', order: 10, page: 'pharmacist' },
         pharmacist_product: { title: '💊 特定產品衛教', order: 20, page: 'pharmacist' },
-        public_education: { title: '🩹 民眾疾病衛教圖卡', order: 10, page: 'public' },
+        public_education: { title: '🩹 可給民眾看的衛教圖卡', order: 30, page: 'public' },
         uncategorized: { title: '📦 其他圖卡', order: 99, page: 'pharmacist' },
         site_guide: { title: '🧭 網站使用說明', order: 999, page: 'all' }
     };
@@ -930,8 +948,11 @@
 
     function renderRelatedPublicNavigation() {
         const root = document.getElementById('related-public-navigation');
-        const topics = departmentRelatedPublicTopics[activeDepartment]
-            || Object.keys(publicTopicTitles);
+        const topics = activeDepartment === 'all'
+            ? Object.keys(publicTopicTitles)
+            : Object.keys(publicTopicTitles).filter(topicId => Object.values(educationData).some(item =>
+                !item.hidden && Array.isArray(item.departments) && item.departments.includes(activeDepartment)
+                && Array.isArray(item.topics) && item.topics.includes(topicId)));
         root.innerHTML = `<h2 class="related-navigation-title">👥 可給民眾看的相關衛教</h2><div class="related-navigation-list">${topics.map(topicId =>
             `<a class="related-navigation-link" href="./public.html?topic=${encodeURIComponent(topicId)}">${publicTopicTitles[topicId]}</a>`
         ).join('')}</div>`;
@@ -980,7 +1001,8 @@
         Object.keys(educationData).forEach(key => {
             const item = educationData[key];
             if (item.hidden) return;   // 👈 加這一行（關鍵！）
-            if (!isVisibleOnPage(item)) return;
+            const isPublicInDepartment = activeDepartment !== 'all' && item.category === 'public_education';
+            if (!isVisibleOnPage(item) && !isPublicInDepartment) return;
             if (!matchesPharmacistDepartment(item)) return;
             const cat = item.category || 'uncategorized';
             if (!categories[cat]) categories[cat] = [];
@@ -1010,6 +1032,19 @@
                             </div>`;
                     });
             });
+
+        if (activeDepartment !== 'all') {
+            const publicGrid = document.getElementById('grid-public_education');
+            const hubs = topicHubs.filter(hub => hub.departments.includes(activeDepartment));
+            if (publicGrid && hubs.length) {
+                publicGrid.insertAdjacentHTML('afterbegin', hubs.map(hub => `
+                            <a class="menu-item" href="${hub.href}">
+                                <span class="icon">${hub.icon}</span>
+                                <div style="font-weight:bold; font-size:1.1rem;">${hub.title}</div>
+                                <div class="fav-label">主題頁</div>
+                            </a>`).join(''));
+            }
+        }
 
         renderDepartmentTools(sectionRoot);
         renderRelatedPublicNavigation();
