@@ -2,7 +2,7 @@
     const root = document.querySelector('#history-height');
     const get = id => root.querySelector('#hh-' + id);
     const sex = get('sex'), birth = get('birth'), date = get('date'), value = get('value');
-    const status = get('status'), canvas = root.querySelector('canvas');
+    const status = get('status'), canvas = get('output').querySelector('canvas');
     const key = 'pteduimg.height.v1';
     const today = () => new Date().toLocaleDateString('sv-SE');
     date.value = birth.max = date.max = today();
@@ -40,9 +40,27 @@
     function draw() {
         const rows = window.TAIWAN_CHILD_GROWTH_DATA.data[sex.value].height;
         const points = records.map(r => ({...r, a: age(r.day)}));
-        const latest = points.at(-1);
-        const rank = estimate(rows, latest);
+        const rank = estimate(rows, points.at(-1));
         get('summary').textContent = '最新身高' + rank.replace('約第', '約為同齡、同性別孩子的第') + '。';
+        plot(canvas, rows, points, sex.selectedOptions[0].text + '身高成長曲線', rank);
+    }
+
+    function drawExample() {
+        const rows = window.TAIWAN_CHILD_GROWTH_DATA.data.boys.height;
+        const points = [20, 20, 20, 50, 65, 65].map((p, i) => {
+            const a = 7 + i;
+            const [low, high] = p < 50 ? [15, 25] : [50, 75];
+            const base = interpolate(rows, a, low);
+            const h = base + (interpolate(rows, a, high) - base) * (p - low) / (high - low);
+            return {a, h, p};
+        });
+        plot(get('example').querySelector('canvas'), rows, points, '男孩身高示例', '7～12 歲');
+        get('example').hidden = false;
+    }
+
+    function plot(canvas, rows, points, title, rank) {
+        const latest = points.at(-1);
+        const example = latest.p !== undefined;
         const start = Math.max(0, Math.floor(points[0].a - .5));
         const end = Math.min(17, Math.ceil(latest.a + .5));
         const ages = [start, ...rows.map(r => r.age_years).filter(a => a > start && a < end), end];
@@ -64,6 +82,11 @@
             c.fillStyle = color;
             c.font = (bold ? 'bold ' : '') + size + 'px sans-serif';
             c.textAlign = align;
+            if (example && bold && /^P\d+$/.test(text)) {
+                c.strokeStyle = '#fff';
+                c.lineWidth = 4;
+                c.strokeText(text,left,top);
+            }
             c.fillText(text,left,top);
         }
         function line(coords, color, width=1) {
@@ -73,11 +96,11 @@
             c.lineWidth = width;
             c.stroke();
         }
-        label(sex.selectedOptions[0].text + '身高成長曲線',10,25,18,ink,'left',true);
+        label(title,10,25,18,ink,'left',true);
         label(rank,350,25,17,accent,'right',true);
-        label('最新測量  ' + latest.day + '   ·   ' + latest.h + ' cm',10,51,15,accent);
+        label(example ? '虛構紀錄，每年測量一次' : '最新測量  ' + latest.day + '   ·   ' + latest.h + ' cm',10,51,15,accent);
         label('身高 (cm)',8,78);
-        label('● 孩子的身高',350,78,13,accent,'right');
+        label(example ? '● 示例身高' : '● 孩子的身高',350,78,13,accent,'right');
         for (let h=min; h<=max; h+=step) {
             line([[34,y(h)],[300,y(h)]],'#dce7eb');
             label(h,29,y(h)+4,12,ink,'right');
@@ -108,16 +131,20 @@
             c.strokeStyle='white';
             c.lineWidth=1.4;
             c.stroke();
+            if (example) {
+                label('P' + pt.p, x(pt.a)-5, y(pt.h)-13, 13, accent, 'center', true);
+            }
         });
         label('資料來源｜國健署《兒童生長曲線摺頁之圖表原始數據》',8,389,12);
-        label('本站繪製・百分位為估算值　產生日期 ' + today(),8,412,12);
+        label(example ? '示例不會存入紀錄。新增第一筆後會顯示孩子的曲線。' : '本站繪製・百分位為估算值　產生日期 ' + today(),8,412,12);
     }
 
     function render() {
         birth.disabled = sex.disabled = Boolean(records.length);
         get('output').hidden = !records.length;
         get('list').replaceChildren();
-        if (!records.length) return;
+        if (!records.length) return drawExample();
+        get('example').hidden = true;
         draw();
         for (const r of records.slice().reverse()) {
             const row = document.createElement('div');
@@ -174,8 +201,8 @@
             birth.value = stored.birth;
             sex.value = stored.sex;
             records = stored.records;
-            render();
         }
+        render();
     } catch {
         status.textContent = '無法讀取本機紀錄。';
     }
