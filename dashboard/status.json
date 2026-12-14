@@ -1,35 +1,38 @@
 {
-  "generatedAt": "2026-12-14T13:04:31+08:00",
-  "baseline": "95573d7dd3f0276c606269ecc8dd089915342afa",
-  "scope": "網站來源快照；版本 95573d7d",
+  "generatedAt": "2026-12-14T13:09:19+08:00",
+  "baseline": "9184c27b3ed7fa217afa923a348dbc2c0db35383",
+  "scope": "網站來源快照；版本 9184c27b",
   "counts": {
     "cards": 632,
     "series": 123,
     "allSeries": 127,
     "hidden": 4,
     "retired": 14,
-    "areas": 17,
+    "areas": 20,
     "topics": 1,
     "tools": 7
   },
   "areas": {
-    "chronic_conditions": 11,
-    "skin_wound": 30,
-    "acne": 6,
-    "growth": 1,
-    "infectious_diseases": 6,
-    "eyes": 4,
-    "gastrointestinal": 15,
-    "oral_health": 5,
-    "insect_repellent": 2,
-    "elimination_care": 5,
-    "heat_illness": 1,
-    "throat": 3,
-    "sleep": 2,
-    "travel_medication": 7,
-    "pregnancy": 3,
-    "infant_care": 8,
-    "sports_injury": 1
+    "elderly_care": 5,
+    "sports_injury": 6,
+    "skin_wound": 21,
+    "acne": 7,
+    "throat": 13,
+    "infant_care": 26,
+    "infectious_diseases": 7,
+    "eyes": 6,
+    "wound_care": 12,
+    "gastrointestinal": 16,
+    "oral_health": 6,
+    "insect_repellent": 3,
+    "medication_basics": 10,
+    "smoking_cessation": 3,
+    "chronic_conditions": 6,
+    "intimate_health": 4,
+    "elimination_care": 10,
+    "sleep": 3,
+    "travel_medication": 4,
+    "pregnancy": 4
   },
   "series": [
     {
@@ -38,9 +41,11 @@
       "count": 9,
       "hidden": false,
       "areas": [
-        "chronic_conditions"
+        "elderly_care"
       ],
-      "departments": []
+      "departments": [
+        "family_medicine"
+      ]
     },
     {
       "id": "compression_stockings",
@@ -48,9 +53,12 @@
       "count": 8,
       "hidden": false,
       "areas": [
-        "chronic_conditions"
+        "elderly_care"
       ],
-      "departments": []
+      "departments": [
+        "cardiology",
+        "orthopedics"
+      ]
     },
     {
       "id": "knee_brace_use",
@@ -58,9 +66,11 @@
       "count": 7,
       "hidden": false,
       "areas": [
-        "chronic_conditions"
+        "sports_injury"
       ],
-      "departments": []
+      "departments": [
+        "orthopedics"
+      ]
     },
     {
       "id": "hand_eczema",
@@ -70,7 +80,9 @@
       "areas": [
         "skin_wound"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "facial_spots",
@@ -80,7 +92,9 @@
       "areas": [
         "skin_wound"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "acne_face_wash",
@@ -91,17 +105,22 @@
         "skin_wound",
         "acne"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "nasal_rinse",
       "title": "如何使用洗鼻器",
       "count": 6,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "throat",
+        "infant_care"
+      ],
       "departments": [
         "ent",
-        "pharmacy_general"
+        "pediatrics"
       ]
     },
     {
@@ -110,9 +129,11 @@
       "count": 6,
       "hidden": false,
       "areas": [
-        "growth"
+        "infant_care"
       ],
-      "departments": []
+      "departments": [
+        "pediatrics"
+      ]
     },
     {
       "id": "Prevent_Enterovirus",
@@ -120,9 +141,13 @@
       "count": 3,
       "hidden": false,
       "areas": [
-        "infectious_diseases"
+        "infectious_diseases",
+        "infant_care"
       ],
-      "departments": []
+      "departments": [
+        "pediatrics",
+        "infectious_disease"
+      ]
     },
     {
       "id": "dry_eye",
@@ -132,7 +157,9 @@
       "areas": [
         "eyes"
       ],
-      "departments": []
+      "departments": [
+        "ophthalmology"
+      ]
     },
     {
       "id": "burn_first_aid",
@@ -140,9 +167,12 @@
       "count": 6,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "wound_care"
       ],
-      "departments": []
+      "departments": [
+        "plastic_surgery",
+        "general_surgery"
+      ]
     },
     {
       "id": "Hpylori_exam",
@@ -152,7 +182,9 @@
       "areas": [
         "gastrointestinal"
       ],
-      "departments": []
+      "departments": [
+        "gastroenterology"
+      ]
     },
     {
       "id": "Hantaviridae",
@@ -162,7 +194,10 @@
       "areas": [
         "infectious_diseases"
       ],
-      "departments": []
+      "departments": [
+        "infectious_disease",
+        "family_medicine"
+      ]
     },
     {
       "id": "Res3_ABCovid",
@@ -170,9 +205,13 @@
       "count": 4,
       "hidden": false,
       "areas": [
-        "infectious_diseases"
+        "infectious_diseases",
+        "throat"
       ],
-      "departments": []
+      "departments": [
+        "family_medicine",
+        "infectious_disease"
+      ]
     },
     {
       "id": "oral_hygiene",
@@ -182,7 +221,9 @@
       "areas": [
         "oral_health"
       ],
-      "departments": []
+      "departments": [
+        "dentistry"
+      ]
     },
     {
       "id": "bugspray",
@@ -192,7 +233,9 @@
       "areas": [
         "insect_repellent"
       ],
-      "departments": []
+      "departments": [
+        "family_medicine"
+      ]
     },
     {
       "id": "fall_wound",
@@ -200,18 +243,25 @@
       "count": 8,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "wound_care"
       ],
-      "departments": []
+      "departments": [
+        "general_surgery",
+        "family_medicine"
+      ]
     },
     {
       "id": "bruising_care",
       "title": "瘀青藥膏使用",
       "count": 4,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "wound_care",
+        "sports_injury"
+      ],
       "departments": [
-        "plastic_surgery"
+        "family_medicine",
+        "orthopedics"
       ]
     },
     {
@@ -219,9 +269,13 @@
       "title": "常用外傷用中成藥",
       "count": 7,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "wound_care",
+        "sports_injury"
+      ],
       "departments": [
-        "chinese_medicine"
+        "chinese_medicine",
+        "orthopedics"
       ]
     },
     {
@@ -229,7 +283,9 @@
       "title": "中藥散劑怎麼調",
       "count": 4,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "medication_basics"
+      ],
       "departments": [
         "chinese_medicine"
       ]
@@ -239,7 +295,9 @@
       "title": "安滅菌糖漿泡製",
       "count": 1,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "infant_care"
+      ],
       "departments": [
         "pediatrics"
       ]
@@ -249,9 +307,12 @@
       "title": "戒必適Champix",
       "count": 1,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "smoking_cessation"
+      ],
       "departments": [
-        "chest_medicine_smoking_cessation"
+        "chest_medicine",
+        "family_medicine"
       ]
     },
     {
@@ -259,9 +320,13 @@
       "title": "骨鬆藥與拔牙",
       "count": 3,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "oral_health",
+        "chronic_conditions"
+      ],
       "departments": [
-        "dentistry"
+        "dentistry",
+        "orthopedics"
       ]
     },
     {
@@ -269,7 +334,9 @@
       "title": "眼藥膏",
       "count": 6,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "eyes"
+      ],
       "departments": [
         "ophthalmology"
       ]
@@ -287,7 +354,9 @@
       "title": "多語服藥與飲食衛教",
       "count": 5,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "medication_basics"
+      ],
       "departments": [
         "pharmacy_general"
       ]
@@ -305,8 +374,13 @@
       "title": "日舒泡製",
       "count": 1,
       "hidden": true,
-      "areas": [],
-      "departments": []
+      "areas": [
+        "infant_care"
+      ],
+      "departments": [
+        "pediatrics",
+        "infectious_disease"
+      ]
     },
     {
       "id": "adult_diaper",
@@ -314,9 +388,12 @@
       "count": 4,
       "hidden": false,
       "areas": [
-        "elimination_care"
+        "elderly_care"
       ],
-      "departments": []
+      "departments": [
+        "urology",
+        "family_medicine"
+      ]
     },
     {
       "id": "Wet_Wrap",
@@ -324,9 +401,13 @@
       "count": 1,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "skin_wound",
+        "infant_care"
       ],
-      "departments": []
+      "departments": [
+        "dermatology",
+        "pediatrics"
+      ]
     },
     {
       "id": "acne",
@@ -337,7 +418,9 @@
         "skin_wound",
         "acne"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "acne_topical_medicines",
@@ -348,7 +431,9 @@
         "skin_wound",
         "acne"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "acne_antibiotics",
@@ -359,7 +444,9 @@
         "skin_wound",
         "acne"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "acne_application",
@@ -370,7 +457,9 @@
         "skin_wound",
         "acne"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "rosacea_care",
@@ -378,9 +467,12 @@
       "count": 3,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "skin_wound",
+        "acne"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "acne_patch_use",
@@ -391,16 +483,22 @@
         "skin_wound",
         "acne"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "onitment_general",
       "title": "藥膏的使用",
       "count": 6,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "skin_wound",
+        "medication_basics"
+      ],
       "departments": [
-        "dermatology"
+        "dermatology",
+        "pharmacy_general"
       ]
     },
     {
@@ -408,15 +506,22 @@
       "title": "尼古丁貼片",
       "count": 1,
       "hidden": true,
-      "areas": [],
-      "departments": []
+      "areas": [
+        "smoking_cessation"
+      ],
+      "departments": [
+        "chest_medicine",
+        "family_medicine"
+      ]
     },
     {
       "id": "ear",
       "title": "耳滴劑",
       "count": 6,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "medication_basics"
+      ],
       "departments": [
         "ent"
       ]
@@ -429,14 +534,19 @@
       "areas": [
         "chronic_conditions"
       ],
-      "departments": []
+      "departments": [
+        "metabolism",
+        "family_medicine"
+      ]
     },
     {
       "id": "Neupro",
       "title": "Neupro 貼片",
       "count": 1,
       "hidden": true,
-      "areas": [],
+      "areas": [
+        "chronic_conditions"
+      ],
       "departments": []
     },
     {
@@ -447,7 +557,9 @@
       "areas": [
         "skin_wound"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "over_one_oint",
@@ -455,16 +567,22 @@
       "count": 4,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "skin_wound",
+        "medication_basics"
       ],
-      "departments": []
+      "departments": [
+        "dermatology",
+        "pharmacy_general"
+      ]
     },
     {
       "id": "nasal",
       "title": "鼻噴劑",
       "count": 5,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "throat"
+      ],
       "departments": [
         "ent"
       ]
@@ -474,10 +592,11 @@
       "title": "喉嚨噴劑",
       "count": 6,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "throat"
+      ],
       "departments": [
-        "ent",
-        "pharmacy_general"
+        "ent"
       ]
     },
     {
@@ -485,15 +604,21 @@
       "title": "Lidopat 貼片",
       "count": 1,
       "hidden": true,
-      "areas": [],
-      "departments": []
+      "areas": [
+        "sports_injury"
+      ],
+      "departments": [
+        "orthopedics"
+      ]
     },
     {
       "id": "NTG",
       "title": "NTG 舌下錠",
       "count": 3,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "chronic_conditions"
+      ],
       "departments": [
         "cardiology"
       ]
@@ -503,7 +628,9 @@
       "title": "避孕藥",
       "count": 4,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "intimate_health"
+      ],
       "departments": [
         "obstetrics_gynecology"
       ]
@@ -513,9 +640,13 @@
       "title": "MDI 吸入器",
       "count": 7,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "chronic_conditions",
+        "infant_care"
+      ],
       "departments": [
-        "chest_medicine_smoking_cessation"
+        "chest_medicine",
+        "pediatrics"
       ]
     },
     {
@@ -526,14 +657,18 @@
       "areas": [
         "elimination_care"
       ],
-      "departments": []
+      "departments": [
+        "colorectal_surgery"
+      ]
     },
     {
       "id": "hem_oint",
       "title": "痔瘡軟膏(內)",
       "count": 6,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "elimination_care"
+      ],
       "departments": [
         "colorectal_surgery"
       ]
@@ -543,9 +678,14 @@
       "title": "肛門塞劑",
       "count": 8,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "elimination_care",
+        "infant_care"
+      ],
       "departments": [
-        "colorectal_surgery"
+        "colorectal_surgery",
+        "pediatrics",
+        "pharmacy_general"
       ]
     },
     {
@@ -553,7 +693,9 @@
       "title": "陰道塞劑",
       "count": 4,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "intimate_health"
+      ],
       "departments": [
         "obstetrics_gynecology"
       ]
@@ -563,7 +705,9 @@
       "title": "陰道軟膏",
       "count": 6,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "intimate_health"
+      ],
       "departments": [
         "obstetrics_gynecology"
       ]
@@ -573,7 +717,9 @@
       "title": "兒科抗生素藥水泡製",
       "count": 8,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "infant_care"
+      ],
       "departments": [
         "pediatrics"
       ]
@@ -583,7 +729,9 @@
       "title": "兒科退燒藥水",
       "count": 5,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "infant_care"
+      ],
       "departments": [
         "pediatrics"
       ]
@@ -593,7 +741,10 @@
       "title": "兒科感冒藥水",
       "count": 20,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "infant_care",
+        "throat"
+      ],
       "departments": [
         "pediatrics"
       ]
@@ -603,9 +754,13 @@
       "title": "兒科腸胃藥水",
       "count": 6,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "infant_care",
+        "gastrointestinal"
+      ],
       "departments": [
-        "pediatrics"
+        "pediatrics",
+        "gastroenterology"
       ]
     },
     {
@@ -613,10 +768,13 @@
       "title": "舒腹達與腹瀉",
       "count": 3,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "gastrointestinal",
+        "infant_care"
+      ],
       "departments": [
         "pediatrics",
-        "pharmacy_general"
+        "gastroenterology"
       ]
     },
     {
@@ -624,10 +782,11 @@
       "title": "必爾生口服液",
       "count": 1,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "infant_care"
+      ],
       "departments": [
-        "pediatrics",
-        "pharmacy_general"
+        "pediatrics"
       ]
     },
     {
@@ -635,9 +794,12 @@
       "title": "浣腸使用",
       "count": 10,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "elimination_care"
+      ],
       "departments": [
-        "colorectal_surgery"
+        "colorectal_surgery",
+        "gastroenterology"
       ]
     },
     {
@@ -646,9 +808,11 @@
       "count": 2,
       "hidden": false,
       "areas": [
-        "heat_illness"
+        "insect_repellent"
       ],
-      "departments": []
+      "departments": [
+        "family_medicine"
+      ]
     },
     {
       "id": "artificial_tears",
@@ -658,7 +822,9 @@
       "areas": [
         "eyes"
       ],
-      "departments": []
+      "departments": [
+        "ophthalmology"
+      ]
     },
     {
       "id": "contact_lens_eye_drops",
@@ -668,7 +834,9 @@
       "areas": [
         "eyes"
       ],
-      "departments": []
+      "departments": [
+        "ophthalmology"
+      ]
     },
     {
       "id": "sore_throat_otc",
@@ -678,7 +846,10 @@
       "areas": [
         "throat"
       ],
-      "departments": []
+      "departments": [
+        "ent",
+        "family_medicine"
+      ]
     },
     {
       "id": "fungal_foot_nail",
@@ -688,7 +859,9 @@
       "areas": [
         "skin_wound"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "common_skin_conditions",
@@ -698,7 +871,9 @@
       "areas": [
         "skin_wound"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "insomnia_sleep_aids",
@@ -708,7 +883,9 @@
       "areas": [
         "sleep"
       ],
-      "departments": []
+      "departments": [
+        "psychiatry"
+      ]
     },
     {
       "id": "travel_medication",
@@ -718,7 +895,9 @@
       "areas": [
         "travel_medication"
       ],
-      "departments": []
+      "departments": [
+        "pharmacy_general"
+      ]
     },
     {
       "id": "motion_sickness_meds",
@@ -728,7 +907,9 @@
       "areas": [
         "travel_medication"
       ],
-      "departments": []
+      "departments": [
+        "family_medicine"
+      ]
     },
     {
       "id": "angular_cheilitis",
@@ -739,7 +920,9 @@
         "skin_wound",
         "oral_health"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "tooth_extraction_meds",
@@ -749,7 +932,9 @@
       "areas": [
         "oral_health"
       ],
-      "departments": []
+      "departments": [
+        "dentistry"
+      ]
     },
     {
       "id": "tooth_extraction_daily_changes",
@@ -759,7 +944,9 @@
       "areas": [
         "oral_health"
       ],
-      "departments": []
+      "departments": [
+        "dentistry"
+      ]
     },
     {
       "id": "common_skin_redness_causes",
@@ -769,7 +956,9 @@
       "areas": [
         "skin_wound"
       ],
-      "departments": []
+      "departments": [
+        "dermatology"
+      ]
     },
     {
       "id": "japan_otc_drug_classification",
@@ -779,7 +968,9 @@
       "areas": [
         "travel_medication"
       ],
-      "departments": []
+      "departments": [
+        "pharmacy_general"
+      ]
     },
     {
       "id": "oral_patch_use",
@@ -789,14 +980,18 @@
       "areas": [
         "oral_health"
       ],
-      "departments": []
+      "departments": [
+        "dentistry"
+      ]
     },
     {
       "id": "eye_wash_solution",
       "title": "洗眼液",
       "count": 4,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "eyes"
+      ],
       "departments": [
         "ophthalmology"
       ]
@@ -806,7 +1001,9 @@
       "title": "驗孕筆如何用?",
       "count": 5,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "pregnancy"
+      ],
       "departments": [
         "obstetrics_gynecology"
       ]
@@ -816,9 +1013,12 @@
       "title": "保險套如何使用",
       "count": 6,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "intimate_health"
+      ],
       "departments": [
-        "obstetrics_gynecology"
+        "obstetrics_gynecology",
+        "urology"
       ]
     },
     {
@@ -826,10 +1026,12 @@
       "title": "Diosmin/MPFF使用說明",
       "count": 2,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "elimination_care"
+      ],
       "departments": [
         "colorectal_surgery",
-        "plastic_surgery"
+        "cardiology"
       ]
     },
     {
@@ -839,10 +1041,11 @@
       "hidden": false,
       "areas": [
         "pregnancy",
-        "chronic_conditions",
         "gastrointestinal"
       ],
-      "departments": []
+      "departments": [
+        "obstetrics_gynecology"
+      ]
     },
     {
       "id": "knee_brace_guide",
@@ -850,9 +1053,11 @@
       "count": 5,
       "hidden": false,
       "areas": [
-        "chronic_conditions"
+        "sports_injury"
       ],
-      "departments": []
+      "departments": [
+        "orthopedics"
+      ]
     },
     {
       "id": "wound_dressings",
@@ -860,9 +1065,12 @@
       "count": 7,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "wound_care"
       ],
-      "departments": []
+      "departments": [
+        "general_surgery",
+        "plastic_surgery"
+      ]
     },
     {
       "id": "scar_care",
@@ -870,9 +1078,12 @@
       "count": 3,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "wound_care"
       ],
-      "departments": []
+      "departments": [
+        "plastic_surgery",
+        "dermatology"
+      ]
     },
     {
       "id": "silicone_scar_care",
@@ -880,9 +1091,12 @@
       "count": 6,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "wound_care"
       ],
-      "departments": []
+      "departments": [
+        "plastic_surgery",
+        "dermatology"
+      ]
     },
     {
       "id": "bruise_care",
@@ -890,9 +1104,13 @@
       "count": 1,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "wound_care",
+        "sports_injury"
       ],
-      "departments": []
+      "departments": [
+        "family_medicine",
+        "orthopedics"
+      ]
     },
     {
       "id": "stretch_marks_care",
@@ -903,7 +1121,10 @@
         "skin_wound",
         "pregnancy"
       ],
-      "departments": []
+      "departments": [
+        "dermatology",
+        "obstetrics_gynecology"
+      ]
     },
     {
       "id": "postoperative_wound",
@@ -911,9 +1132,12 @@
       "count": 1,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "wound_care"
       ],
-      "departments": []
+      "departments": [
+        "general_surgery",
+        "plastic_surgery"
+      ]
     },
     {
       "id": "diabetic_foot",
@@ -921,10 +1145,13 @@
       "count": 1,
       "hidden": false,
       "areas": [
-        "skin_wound",
+        "wound_care",
         "chronic_conditions"
       ],
-      "departments": []
+      "departments": [
+        "metabolism",
+        "plastic_surgery"
+      ]
     },
     {
       "id": "elderly_skin_tear",
@@ -932,9 +1159,13 @@
       "count": 1,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "wound_care",
+        "elderly_care"
       ],
-      "departments": []
+      "departments": [
+        "general_surgery",
+        "plastic_surgery"
+      ]
     },
     {
       "id": "adult_diaper_operation",
@@ -942,9 +1173,12 @@
       "count": 10,
       "hidden": false,
       "areas": [
-        "elimination_care"
+        "elderly_care"
       ],
-      "departments": []
+      "departments": [
+        "urology",
+        "family_medicine"
+      ]
     },
     {
       "id": "baby_nasal_aspirator",
@@ -952,9 +1186,13 @@
       "count": 7,
       "hidden": false,
       "areas": [
-        "infant_care"
+        "infant_care",
+        "throat"
       ],
-      "departments": []
+      "departments": [
+        "pediatrics",
+        "ent"
+      ]
     },
     {
       "id": "stomach_medicine",
@@ -964,7 +1202,10 @@
       "areas": [
         "gastrointestinal"
       ],
-      "departments": []
+      "departments": [
+        "gastroenterology",
+        "family_medicine"
+      ]
     },
     {
       "id": "constipation_medicines",
@@ -975,7 +1216,11 @@
         "gastrointestinal",
         "elimination_care"
       ],
-      "departments": []
+      "departments": [
+        "gastroenterology",
+        "colorectal_surgery",
+        "family_medicine"
+      ]
     },
     {
       "id": "forlax_macrogol",
@@ -986,7 +1231,11 @@
         "gastrointestinal",
         "elimination_care"
       ],
-      "departments": []
+      "departments": [
+        "gastroenterology",
+        "colorectal_surgery",
+        "pediatrics"
+      ]
     },
     {
       "id": "diarrhea_care",
@@ -997,7 +1246,11 @@
         "gastrointestinal",
         "infant_care"
       ],
-      "departments": []
+      "departments": [
+        "gastroenterology",
+        "family_medicine",
+        "pediatrics"
+      ]
     },
     {
       "id": "diarrhea_drugs",
@@ -1007,7 +1260,10 @@
       "areas": [
         "gastrointestinal"
       ],
-      "departments": []
+      "departments": [
+        "gastroenterology",
+        "family_medicine"
+      ]
     },
     {
       "id": "breastfeeding_minor_ailments",
@@ -1016,10 +1272,12 @@
       "hidden": false,
       "areas": [
         "pregnancy",
-        "infant_care",
         "gastrointestinal"
       ],
-      "departments": []
+      "departments": [
+        "obstetrics_gynecology",
+        "gastroenterology"
+      ]
     },
     {
       "id": "skin_glue_care",
@@ -1027,9 +1285,12 @@
       "count": 1,
       "hidden": false,
       "areas": [
-        "skin_wound"
+        "wound_care"
       ],
-      "departments": []
+      "departments": [
+        "general_surgery",
+        "plastic_surgery"
+      ]
     },
     {
       "id": "sports_sprain",
@@ -1039,7 +1300,9 @@
       "areas": [
         "sports_injury"
       ],
-      "departments": []
+      "departments": [
+        "orthopedics"
+      ]
     },
     {
       "id": "insomnia_public",
@@ -1049,16 +1312,22 @@
       "areas": [
         "sleep"
       ],
-      "departments": []
+      "departments": [
+        "psychiatry",
+        "family_medicine"
+      ]
     },
     {
       "id": "insomnia_medication",
       "title": "失眠藥物：代表產品與安全提醒",
       "count": 11,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "sleep"
+      ],
       "departments": [
-        "pharmacy_general"
+        "psychiatry",
+        "family_medicine"
       ]
     },
     {
@@ -1067,9 +1336,12 @@
       "count": 2,
       "hidden": false,
       "areas": [
-        "travel_medication"
+        "medication_basics",
+        "infant_care"
       ],
-      "departments": []
+      "departments": [
+        "pharmacy_general"
+      ]
     },
     {
       "id": "child_medicine_feeding",
@@ -1077,9 +1349,12 @@
       "count": 6,
       "hidden": false,
       "areas": [
-        "infant_care"
+        "infant_care",
+        "medication_basics"
       ],
-      "departments": []
+      "departments": [
+        "pediatrics"
+      ]
     },
     {
       "id": "drug_weight_gain",
@@ -1087,9 +1362,12 @@
       "count": 5,
       "hidden": false,
       "areas": [
-        "chronic_conditions"
+        "medication_basics",
+        "smoking_cessation"
       ],
-      "departments": []
+      "departments": [
+        "pharmacy_general"
+      ]
     },
     {
       "id": "diaper_rash",
@@ -1100,7 +1378,10 @@
         "infant_care",
         "skin_wound"
       ],
-      "departments": []
+      "departments": [
+        "pediatrics",
+        "dermatology"
+      ]
     },
     {
       "id": "insect_bites",
@@ -1111,7 +1392,10 @@
         "skin_wound",
         "insect_repellent"
       ],
-      "departments": []
+      "departments": [
+        "dermatology",
+        "family_medicine"
+      ]
     },
     {
       "id": "atopic_dermatitis",
@@ -1122,7 +1406,10 @@
         "skin_wound",
         "infant_care"
       ],
-      "departments": []
+      "departments": [
+        "dermatology",
+        "pediatrics"
+      ]
     },
     {
       "id": "allergic_rhinitis",
@@ -1131,18 +1418,24 @@
       "hidden": false,
       "areas": [
         "infant_care",
-        "chronic_conditions"
+        "throat"
       ],
-      "departments": []
+      "departments": [
+        "pediatrics",
+        "ent"
+      ]
     },
     {
       "id": "ped_abx",
       "title": "兒科抗生素與抗黴菌藥水",
       "count": 5,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "infant_care"
+      ],
       "departments": [
-        "pediatrics"
+        "pediatrics",
+        "infectious_disease"
       ]
     },
     {
@@ -1150,9 +1443,15 @@
       "title": "克流感（Oseltamivir）怎麼吃、怎麼泡",
       "count": 3,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "infectious_diseases",
+        "throat",
+        "infant_care"
+      ],
       "departments": [
-        "pediatrics"
+        "pediatrics",
+        "family_medicine",
+        "infectious_disease"
       ]
     },
     {
@@ -1161,10 +1460,12 @@
       "count": 10,
       "hidden": false,
       "areas": [
-        "chronic_conditions",
-        "travel_medication"
+        "smoking_cessation"
       ],
-      "departments": []
+      "departments": [
+        "family_medicine",
+        "chest_medicine"
+      ]
     },
     {
       "id": "ped_myopia_atropine",
@@ -1172,19 +1473,26 @@
       "count": 4,
       "hidden": false,
       "areas": [
-        "eyes"
+        "eyes",
+        "infant_care"
       ],
-      "departments": []
+      "departments": [
+        "ophthalmology",
+        "pediatrics"
+      ]
     },
     {
       "id": "probiotic_powder",
       "title": "益生菌與整腸藥：妙利散、表飛鳴、若元錠",
       "count": 5,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "gastrointestinal",
+        "infant_care"
+      ],
       "departments": [
-        "pediatrics",
-        "pharmacy_general"
+        "gastroenterology",
+        "pediatrics"
       ]
     },
     {
@@ -1193,19 +1501,24 @@
       "count": 6,
       "hidden": false,
       "areas": [
-        "infectious_diseases",
-        "throat"
+        "throat",
+        "infectious_diseases"
       ],
-      "departments": []
+      "departments": [
+        "family_medicine",
+        "ent"
+      ]
     },
     {
       "id": "adult_cold_brands",
       "title": "成人感冒指示藥品牌介紹",
       "count": 8,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "throat"
+      ],
       "departments": [
-        "pharmacy_general",
+        "family_medicine",
         "ent"
       ]
     },
@@ -1215,10 +1528,12 @@
       "count": 8,
       "hidden": false,
       "areas": [
-        "travel_medication",
+        "medication_basics",
         "chronic_conditions"
       ],
-      "departments": []
+      "departments": [
+        "pharmacy_general"
+      ]
     },
     {
       "id": "japan_meds_myths",
@@ -1226,9 +1541,12 @@
       "count": 5,
       "hidden": false,
       "areas": [
-        "travel_medication"
+        "travel_medication",
+        "medication_basics"
       ],
-      "departments": []
+      "departments": [
+        "pharmacy_general"
+      ]
     },
     {
       "id": "adult_bloating",
@@ -1238,7 +1556,10 @@
       "areas": [
         "gastrointestinal"
       ],
-      "departments": []
+      "departments": [
+        "gastroenterology",
+        "family_medicine"
+      ]
     },
     {
       "id": "hemorrhoids",
@@ -1246,9 +1567,11 @@
       "count": 6,
       "hidden": false,
       "areas": [
-        "gastrointestinal"
+        "elimination_care"
       ],
-      "departments": []
+      "departments": [
+        "colorectal_surgery"
+      ]
     },
     {
       "id": "gastroenteritis",
@@ -1260,18 +1583,24 @@
         "infant_care",
         "infectious_diseases"
       ],
-      "departments": []
+      "departments": [
+        "family_medicine",
+        "gastroenterology",
+        "pediatrics"
+      ]
     },
     {
       "id": "cough_drugs",
       "title": "咳嗽藥品介紹（成人）",
       "count": 6,
       "hidden": false,
-      "areas": [],
+      "areas": [
+        "throat"
+      ],
       "departments": [
-        "pharmacy_general",
+        "family_medicine",
         "ent",
-        "chest_medicine_smoking_cessation"
+        "chest_medicine"
       ]
     },
     {
@@ -1280,10 +1609,13 @@
       "count": 7,
       "hidden": false,
       "areas": [
-        "infectious_diseases",
         "throat"
       ],
-      "departments": []
+      "departments": [
+        "family_medicine",
+        "chest_medicine",
+        "ent"
+      ]
     },
     {
       "id": "stomach_pain_reflux",
@@ -1293,7 +1625,9 @@
       "areas": [
         "gastrointestinal"
       ],
-      "departments": []
+      "departments": [
+        "gastroenterology"
+      ]
     },
     {
       "id": "nausea_adult",
@@ -1303,7 +1637,10 @@
       "areas": [
         "gastrointestinal"
       ],
-      "departments": []
+      "departments": [
+        "gastroenterology",
+        "family_medicine"
+      ]
     },
     {
       "id": "colonoscopy_prep",
@@ -1311,9 +1648,13 @@
       "count": 10,
       "hidden": false,
       "areas": [
-        "gastrointestinal"
+        "gastrointestinal",
+        "elimination_care"
       ],
-      "departments": []
+      "departments": [
+        "gastroenterology",
+        "colorectal_surgery"
+      ]
     },
     {
       "id": "pinworm_anal_itch",
@@ -1321,9 +1662,16 @@
       "count": 12,
       "hidden": false,
       "areas": [
-        "gastrointestinal"
+        "elimination_care",
+        "infant_care",
+        "infectious_diseases"
       ],
-      "departments": []
+      "departments": [
+        "family_medicine",
+        "pediatrics",
+        "infectious_disease",
+        "colorectal_surgery"
+      ]
     }
   ],
   "issues": [
@@ -4095,75 +4443,65 @@
   },
   "sync": {
     "pages": 636,
-    "fields": 1006,
+    "fields": 646,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "02_how_much_medicine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "03_prescription_documents",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "04_controlled_medicines",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "05_carry_on_or_checked",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "06_liquid_insulin_needles",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "07_packaging_and_labels",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "08_japan_korea_singapore",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "09_australia_usa_china",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "10_common_questions",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4218,91 +4556,78 @@
       {
         "page": "Lidopat_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "MDI_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "MDI_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "MDI_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "MDI_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "MDI_5",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "MDI_6",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "MDI_7",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "NTG_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "NTG_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "NTG_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Neupro",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "Nicotine_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4423,7 +4748,6 @@
       {
         "page": "ZithromaxPOS",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4668,35 +4992,30 @@
       {
         "page": "adult_cold_brands_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_05",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4709,14 +5028,12 @@
       {
         "page": "adult_cold_brands_07",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_08",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4747,80 +5064,60 @@
       {
         "page": "adult_diaper_bed_overview",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_clean_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_clean_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_clean_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_fit_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_fit_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_fit_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_pants_first",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_pants_last",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_diaper_pants_overview",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4881,7 +5178,6 @@
       {
         "page": "amorolfine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -4948,8 +5244,6 @@
       {
         "page": "artficial_vs_paraffin",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5016,63 +5310,54 @@
       {
         "page": "atopic_dermatitis_care",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "baby_nasal_aspirator_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "baby_nasal_aspirator_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "baby_nasal_aspirator_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "baby_nasal_aspirator_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "baby_nasal_aspirator_5",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "baby_nasal_aspirator_6",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "baby_nasal_aspirator_7",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "balanced_nutrition_supplement",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5133,49 +5418,42 @@
       {
         "page": "breastfeeding_minor_constipation",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "breastfeeding_minor_cough",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "breastfeeding_minor_diarrhea",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "breastfeeding_minor_engorgement",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "breastfeeding_minor_fever_pain",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "breastfeeding_minor_insomnia",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "breastfeeding_minor_itch",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5188,7 +5466,6 @@
       {
         "page": "breastfeeding_minor_rhinitis",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5201,43 +5478,36 @@
       {
         "page": "bruise_be_gone",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bruising_care_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bruising_care_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bruising_care_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bruising_care_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bug_bite",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5262,56 +5532,42 @@
       {
         "page": "burn_first_aid_01",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "burn_first_aid_02",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "burn_first_aid_03",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "burn_first_aid_04",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "burn_first_aid_05",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "burn_first_aid_06",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "bzd_z_sleep_aids",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5324,42 +5580,36 @@
       {
         "page": "child_medicine_feeding_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "child_medicine_feeding_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "child_medicine_feeding_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "child_medicine_feeding_04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "child_medicine_feeding_05",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "child_medicine_feeding_06",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5450,111 +5700,90 @@
       {
         "page": "compression_stockings_benefits",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "compression_stockings_care",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "compression_stockings_measurement",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "compression_stockings_pressure",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "compression_stockings_safety",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "compression_stockings_wear_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "compression_stockings_wear_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "compression_stockings_wear_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "condom_after_use",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "condom_check_before_use",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "condom_common_mistakes",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "condom_faq",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "condom_lubricant_use",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "condom_wearing_steps_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "constipation_cate",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5567,16 +5796,12 @@
       {
         "page": "contact_lens_eye_drops_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "contact_lens_eye_drops_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5589,14 +5814,12 @@
       {
         "page": "contraceptive_pills_how_to_take",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "contraceptive_pills_missed_dose",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5645,15 +5868,12 @@
       {
         "page": "diabetes_nutrition_formula",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "diabetic_foot",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5756,8 +5976,6 @@
       {
         "page": "diosmin_use",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5770,35 +5988,30 @@
       {
         "page": "drug_weight_gain_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "drug_weight_gain_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "drug_weight_gain_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "drug_weight_gain_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "drug_weight_gain_5",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5829,42 +6042,36 @@
       {
         "page": "ear_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ear_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ear_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ear_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ear_5",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ear_6",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5877,50 +6084,42 @@
       {
         "page": "elderly_appetite_causes",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "elderly_appetite_meal_tips",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "elderly_appetite_medical_alerts",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "elderly_nutrition_supplements_choose",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "elderly_protein_needs",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "elderly_skin_tear",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "emergency_contraceptive_pills_how_to_take",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5933,63 +6132,54 @@
       {
         "page": "enema_clinical_cond",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "enema_step_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "enema_step_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "enema_step_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "enema_step_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "enema_step_5",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "enema_step_6",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "enema_step_7",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "enema_steps",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6002,7 +6192,6 @@
       {
         "page": "excilor",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6069,42 +6258,36 @@
       {
         "page": "facial_spots_brightening_ingredients",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "facial_spots_skincare_routine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "facial_spots_sun_protection",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "facial_spots_types_melasma_acne_marks",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "facial_spots_types_sun_freckles",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "facial_spots_when_to_see_dermatologist",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6117,28 +6300,24 @@
       {
         "page": "flu_oseltamivir_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "flu_oseltamivir_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "forlax_macrogol",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "fungal_nail",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6235,44 +6414,36 @@
       {
         "page": "hand_eczema_handwashing_gloves",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hand_eczema_moisturizers",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hand_eczema_symptoms",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hand_eczema_treatment",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "heat_exhaustion",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "heat_exhaustion_water_vs_electrolytes",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6375,7 +6546,6 @@
       {
         "page": "high_protein_supplement",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6388,30 +6558,24 @@
       {
         "page": "hk_foot",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hydrocolloid_apply_steps",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hydrocolloid_change_steps",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "hydrocolloid_how_to_use",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6460,91 +6624,78 @@
       {
         "page": "insomnia_card01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card05",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card06",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card07",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card08",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card09",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card10",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card11",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card12",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "insomnia_card13",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6587,127 +6738,102 @@
       {
         "page": "jin_huang_san",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "jinchuang_ointment",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "kidney_nutrition_formula",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "kidsolone_oral_solution",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_5",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_fit",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_safety",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_sleeve_steps_1_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_sleeve_steps_3_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_tightness",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_wrap_steps_1_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "knee_brace_wrap_steps_3_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "kwangdong_mu_yao_fen",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6720,40 +6846,30 @@
       {
         "page": "lan_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "lan_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "lan_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "lan_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "lan_5",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6802,14 +6918,12 @@
       {
         "page": "liquid_medicine_storage_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "liquid_medicine_storage_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6864,8 +6978,6 @@
       {
         "page": "mpff_use",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6902,42 +7014,36 @@
       {
         "page": "nasal_rinse_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "nasal_rinse_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "nasal_rinse_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "nasal_rinse_4",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "nasal_rinse_5",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "nasal_rinse_6",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6980,8 +7086,6 @@
       {
         "page": "oint_choose",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7006,7 +7110,6 @@
       {
         "page": "orabase",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7061,21 +7164,18 @@
       {
         "page": "oral_patch_use",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "oral_patch_use_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "oral_patch_use_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7172,81 +7272,66 @@
       {
         "page": "ped_abx_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_abx_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_abx_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_abx_04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_abx_05",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_asthma_meptin_liquid",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_butamirate",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cetirizine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cough_mixture",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cypromin",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_exdila_liquid",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7261,88 +7346,72 @@
       {
         "page": "ped_cold_koko_sou_syrup",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_levocetirizine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_loratadine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_mintapp_syrup",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_muco",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_musco_solution",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_nocough_syrup",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_peace_syrup",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_secorine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_soltan",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_sortuss",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_triprolidine_pse",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7367,28 +7436,24 @@
       {
         "page": "ped_myopia_atropine_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_myopia_atropine_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_myopia_atropine_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_myopia_atropine_04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7437,8 +7502,6 @@
       {
         "page": "postoperative_wound",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7517,48 +7580,36 @@
       {
         "page": "pregnancy_test_faq",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_test_result_reading",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_test_steps_1_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_test_steps_3_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "pregnancy_test_timing",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "prevent_scar",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7577,8 +7628,6 @@
       {
         "page": "qili_san",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7651,58 +7700,48 @@
       {
         "page": "scar_remove",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "scar_remove_detail",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "silicone_scar_duration_care",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "silicone_scar_errors_alerts",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "silicone_scar_gel_steps",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "silicone_scar_gel_vs_sheet",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "silicone_scar_sheet_steps",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "silicone_scar_when_to_start",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7725,7 +7764,6 @@
       {
         "page": "skin_glue_care_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7762,70 +7800,60 @@
       {
         "page": "smoking_cessation_meds_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_03",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_05",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_06",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_07",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_08",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_09",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "smoking_cessation_meds_10",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7850,28 +7878,24 @@
       {
         "page": "spiz_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "sports_sprain_1",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "sports_sprain_2",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "sports_sprain_3",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7968,29 +7992,24 @@
       {
         "page": "stretch_marks",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "terbinafine_7_days",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "terbinafine_daily_cream",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "terbinafine_once_treatment",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8003,48 +8022,36 @@
       {
         "page": "throat_spray_precautions",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "throat_spray_step_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "throat_spray_step_2",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "throat_spray_step_3",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "throat_spray_step_4",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "throat_spray_step_5",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8057,16 +8064,12 @@
       {
         "page": "tooth_extraction_aftercare_1",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "tooth_extraction_antibiotics",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8097,8 +8100,6 @@
       {
         "page": "tooth_extraction_pain_meds",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8141,8 +8142,6 @@
       {
         "page": "vag_oint_1",
         "fields": [
-          "content_sha256",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8197,7 +8196,6 @@
       {
         "page": "wart",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8222,16 +8220,12 @@
       {
         "page": "wound_care",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "wound_cover",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8262,24 +8256,18 @@
       {
         "page": "yunnan_baiyao",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "zheng_gu_shui",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "zi_yun_gao",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       }
