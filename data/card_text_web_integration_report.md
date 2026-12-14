@@ -246,7 +246,7 @@
 | baby_nasal_aspirator | 吸鼻器常見問題 Q&A：次數、生理食鹽水與鼻塞 | https://liaoweihung.github.io/pteduimg/cards/baby_nasal_aspirator_7.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_cold_syrup | 滅喘淨液（Meptin Liquid）兒童用藥指南 | https://liaoweihung.github.io/pteduimg/cards/ped_asthma_meptin_liquid.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_cold_syrup | 「杏輝」安咳糖漿（Nocough Syrup）兒童用藥指南 | https://liaoweihung.github.io/pteduimg/cards/ped_cold_nocough_syrup.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| pediatric_gi_syrup | 乳果糖藥水怎麼吃？杜化液、樂多差異與便祕用藥指南 | https://liaoweihung.github.io/pteduimg/cards/lactulose_constipation.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_gi_syrup | 杜化液、樂多糖漿怎麼吃？乳果糖差異、成人與兒童劑量及注意事項 | https://liaoweihung.github.io/pteduimg/cards/lactulose_constipation.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_gi_syrup | 瀉必寧 Hidrasec 怎麼吃？兒童劑量、服用方法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/ped_diarrhea_hidrasec.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | NTG | NTG 舌下錠怎麼用？先坐下，再放在舌下溶解 | https://liaoweihung.github.io/pteduimg/cards/NTG_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | NTG | NTG 含服後仍胸痛怎麼辦？5 分鐘未改善就求救 | https://liaoweihung.github.io/pteduimg/cards/NTG_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
