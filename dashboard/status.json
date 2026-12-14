@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T17:47:49+08:00",
-  "baseline": "e7f72c746d2e7d866b22d21211a1285b7f25cad7",
-  "scope": "網站來源快照；版本 e7f72c74",
+  "generatedAt": "2026-12-15T01:07:24+08:00",
+  "baseline": "6b0a19cbda6609f3e6b33a917b0ed01fdc8e9473",
+  "scope": "網站來源快照；版本 6b0a19cb",
   "counts": {
-    "cards": 632,
+    "cards": 634,
     "series": 123,
     "allSeries": 127,
     "hidden": 4,
@@ -890,7 +890,7 @@
     {
       "id": "travel_medication",
       "title": "出國帶藥",
-      "count": 10,
+      "count": 12,
       "hidden": false,
       "areas": [
         "travel_medication"
@@ -1675,96 +1675,6 @@
     }
   ],
   "issues": [
-    {
-      "title": "出國可以帶藥嗎？",
-      "path": "cards/01_can_i_bring_medicine.html",
-      "series": "travel_medication",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "可以帶多少天、多少藥？",
-      "path": "cards/02_how_much_medicine.html",
-      "series": "travel_medication",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "哪些藥需要處方或證明？",
-      "path": "cards/03_prescription_documents.html",
-      "series": "travel_medication",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "哪些藥要特別注意？",
-      "path": "cards/04_controlled_medicines.html",
-      "series": "travel_medication",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "藥放隨身行李還是托運？",
-      "path": "cards/05_carry_on_or_checked.html",
-      "series": "travel_medication",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "液體藥、胰島素與針具怎麼帶？",
-      "path": "cards/06_liquid_insulin_needles.html",
-      "series": "travel_medication",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "藥品怎麼包裝與標示？",
-      "path": "cards/07_packaging_and_labels.html",
-      "series": "travel_medication",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "日本、韓國、新加坡帶藥重點",
-      "path": "cards/08_japan_korea_singapore.html",
-      "series": "travel_medication",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "澳洲、美國、中國帶藥重點",
-      "path": "cards/09_australia_usa_china.html",
-      "series": "travel_medication",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "出國帶藥常見 Q&A",
-      "path": "cards/10_common_questions.html",
-      "series": "travel_medication",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
     {
       "title": "安滅菌糖漿泡製",
       "path": "cards/AugmentinSyrup.html",
@@ -4420,30 +4330,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 438,
+      "machine_pass": 440,
       "missing": 104,
       "partial": 90
     },
     "reference_status": {
-      "missing": 181,
-      "machine_pass": 424,
+      "machine_pass": 436,
+      "missing": 171,
       "partial": 27
     },
     "date_status": {
-      "missing": 179,
-      "machine_pass": 378,
+      "machine_pass": 390,
+      "missing": 169,
       "partial": 75
     },
     "footer_status": {
-      "machine_pass": 632
+      "machine_pass": 634
     },
     "jsonld_status": {
-      "machine_pass": 632
+      "machine_pass": 634
     }
   },
   "sync": {
-    "pages": 636,
-    "fields": 644,
+    "pages": 638,
+    "fields": 646,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -6832,6 +6742,12 @@
         ]
       },
       {
+        "page": "korea_controlled_medicine_permit",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "kwangdong_mu_yao_fen",
         "fields": [
           "rules_sha256"
@@ -8103,6 +8019,12 @@
       },
       {
         "page": "tooth_extraction_weeks_1_2",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "travel_insulin_cold_storage",
         "fields": [
           "rules_sha256"
         ]
