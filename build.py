@@ -246,6 +246,13 @@ def normalize_card_seo(raw_seo, fallback):
     return seo
 
 
+def card_content_keywords(card_content):
+    """Per-page search keywords from data/card_content.json (`keywords`: "詞一、詞二" or a list)."""
+    value = (card_content or {}).get("keywords")
+    items = value if isinstance(value, list) else re.split(r"[、,，]", value or "")
+    return "、".join(word for word in (clean_seo_text(item) for item in items) if word)
+
+
 def apply_card_content_seo(seo, card_content):
     if not card_content:
         return seo
@@ -263,6 +270,9 @@ def apply_card_content_seo(seo, card_content):
         seo["og_description"] = summary
     if alt_text:
         seo["image_alt"] = alt_text
+    keywords = card_content_keywords(card_content)
+    if keywords:
+        seo["keywords"] = keywords
     related_title = clean_seo_text(card_content.get("relatedTitle"))
     if related_title:
         seo["related_title"] = related_title
@@ -273,6 +283,7 @@ def build_seo_index(cards, card_content_index, write_output=True, existing_seo=N
     existing_seo = read_seo() if existing_seo is None else existing_seo
     seo_index = {}
     used_ids = set()
+    missing_keywords = []
 
     for card_id, card in cards.items():
         if is_scheduled_hidden(card):
@@ -291,7 +302,15 @@ def build_seo_index(cards, card_content_index, write_output=True, existing_seo=N
             seo = normalize_card_seo(raw_seo, fallback)
             seo.pop("related_title", None)  # Derived from current card content, never from the last build.
             card_content = card_content_index.get(step.replace("\\", "/"))
+            if existing_seo and raw_seo is None and len(steps) > 1 and not card_content_keywords(card_content):
+                missing_keywords.append(image_id)
             seo_index[page_path] = apply_card_content_seo(seo, card_content)
+
+    if missing_keywords:
+        raise ValueError(
+            "新頁缺少逐頁關鍵字：多張卡的系列，新頁須在 data/card_content.json 填 keywords"
+            "（不要把單頁關鍵字加到系列 tags）：" + ", ".join(sorted(missing_keywords))
+        )
 
     if write_output:
         write_if_changed(SEO_JSON,

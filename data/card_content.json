@@ -3984,7 +3984,8 @@
     "sourceMessageId": "79658bbc-76a7-42ac-8c42-65d3305fd452",
     "sourceType": "chatgpt_history",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "keywords": "保險套、保險套怎麼戴、保險套正確使用、避孕、性傳染病、性病預防、安全性行為、使用前檢查、有效期限、包裝破損、全程使用、使用後處理、水性潤滑液"
   },
   {
     "cardId": "condom_use",
@@ -4007,7 +4008,8 @@
     "sourceMessageId": "79658bbc-76a7-42ac-8c42-65d3305fd452",
     "sourceType": "chatgpt_history",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "keywords": "保險套、儲精囊、排出空氣"
   },
   {
     "cardId": "condom_use",
@@ -4030,7 +4032,8 @@
     "sourceMessageId": "79658bbc-76a7-42ac-8c42-65d3305fd452",
     "sourceType": "chatgpt_history",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "keywords": "保險套、矽性潤滑液"
   },
   {
     "cardId": "condom_use",
@@ -4053,7 +4056,8 @@
     "sourceMessageId": "79658bbc-76a7-42ac-8c42-65d3305fd452",
     "sourceType": "chatgpt_history",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "keywords": "保險套"
   },
   {
     "cardId": "condom_use",
@@ -4076,7 +4080,8 @@
     "sourceMessageId": "79658bbc-76a7-42ac-8c42-65d3305fd452",
     "sourceType": "chatgpt_history",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "keywords": "保險套、避孕、儲精囊、油性潤滑液、保險套破裂、保險套滑落、緊急避孕、杜蕾斯、岡本、相模、不二乳膠、SKYN、Durex、Okamoto、Sagami"
   },
   {
     "cardId": "pregnancy_minor_ailments",
@@ -5181,7 +5186,8 @@
     "altText": "青春痘與酒糟外觀線索及眼睛就醫警訊比較衛教圖卡",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "keywords": "酒糟、眼睛症狀"
   },
   {
     "cardId": "rosacea_care",
@@ -5214,7 +5220,8 @@
     "altText": "酒糟肌溫和清潔、保濕、防曬與減少刺激衛教圖卡",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "keywords": "酒糟、酒糟肌、清潔、保濕、防曬、減少刺激"
   },
   {
     "cardId": "travel_medication",
@@ -7640,7 +7647,8 @@
     "revisionCredit": "AI 協助資料整理與文字修訂",
     "expandText": true,
     "matchConfidence": "high",
-    "altText": "眼睛為什麼會乾？衛教圖卡"
+    "altText": "眼睛為什麼會乾？衛教圖卡",
+    "keywords": "人工淚液、乾眼症、眼藥水、OTC眼藥水、止癢眼藥水、抗過敏眼藥水、退紅眼藥水、血管收縮劑、抗菌眼藥水、疲勞眼藥水、涼感眼藥水、洗眼液、眼睛痠、眼睛紅、眼睛疲勞、眼睛分泌物、Ketotifen、Antazoline、Tetrahydrozoline、Naphazoline、Sulfamethoxazole、Chloramphenicol、Vitamin B6、Vitamin B12、Menthol、Camphor"
   },
   {
     "cardId": "artificial_tears",
@@ -7681,7 +7689,8 @@
     "revisionCredit": "AI 協助資料整理與文字修訂",
     "expandText": true,
     "matchConfidence": "high",
-    "altText": "人工淚液有什麼差別？衛教圖卡"
+    "altText": "人工淚液有什麼差別？衛教圖卡",
+    "keywords": "人工淚液、防腐劑、玻尿酸、乾眼症、OTC眼藥水、止癢眼藥水、抗過敏眼藥水、退紅眼藥水、血管收縮劑、抗菌眼藥水、疲勞眼藥水、涼感眼藥水、洗眼液、眼睛痠、眼睛紅、眼睛疲勞、眼睛分泌物、Ketotifen、Antazoline、Tetrahydrozoline、Naphazoline、Sulfamethoxazole、Chloramphenicol、Vitamin B6、Vitamin B12、Menthol、Camphor"
   },
   {
     "cardId": "artificial_tears",
@@ -7730,7 +7739,8 @@
     "revisionCredit": "AI 協助資料整理與文字修訂",
     "expandText": true,
     "matchConfidence": "high",
-    "altText": "人工淚液含防腐劑，可以用嗎？衛教圖卡"
+    "altText": "人工淚液含防腐劑，可以用嗎？衛教圖卡",
+    "keywords": "人工淚液、防腐劑、乾眼症、OTC眼藥水、止癢眼藥水、抗過敏眼藥水、退紅眼藥水、血管收縮劑、抗菌眼藥水、疲勞眼藥水、涼感眼藥水、洗眼液、眼睛痠、眼睛紅、眼睛疲勞、眼睛分泌物、Ketotifen、Antazoline、Tetrahydrozoline、Naphazoline、Sulfamethoxazole、Chloramphenicol、Vitamin B6、Vitamin B12、Menthol、Camphor"
   },
   {
     "cardId": "artificial_tears",
@@ -7783,7 +7793,8 @@
     "revisionCredit": "AI 協助資料整理與文字修訂",
     "expandText": true,
     "matchConfidence": "high",
-    "altText": "人工淚液怎麼選？衛教圖卡"
+    "altText": "人工淚液怎麼選？衛教圖卡",
+    "keywords": "人工淚液、防腐劑、玻尿酸、乾眼症、眼藥水、OTC眼藥水、止癢眼藥水、抗過敏眼藥水、退紅眼藥水、血管收縮劑、抗菌眼藥水、疲勞眼藥水、涼感眼藥水、洗眼液、眼睛痠、眼睛紅、眼睛疲勞、眼睛分泌物、Ketotifen、Antazoline、Tetrahydrozoline、Naphazoline、Sulfamethoxazole、Chloramphenicol、Vitamin B6、Vitamin B12、Menthol、Camphor"
   },
   {
     "cardId": "artificial_tears",
@@ -8061,7 +8072,8 @@
     "revisionCredit": "AI 協助資料整理與文字修訂",
     "expandText": true,
     "matchConfidence": "high",
-    "altText": "色甘酸鈉眼藥水：規律使用，協助控制眼睛過敏衛教圖卡"
+    "altText": "色甘酸鈉眼藥水：規律使用，協助控制眼睛過敏衛教圖卡",
+    "keywords": "眼藥水、Taurine、止癢型眼藥水、過敏性結膜炎、退紅型眼藥水、眼睛充血、抗菌型眼藥水、抗生素眼藥水、細菌性結膜炎、疲勞型眼藥水、營養補充型眼藥水、涼感型眼藥水、清涼眼藥水、眼睛乾澀、Chomolyn、Cromolyn Sodium、色甘酸鈉、預防型眼藥水、肥大細胞穩定劑、眼睛癢、流眼淚、季節性過敏"
   },
   {
     "cardId": "adult_diaper_operation",
@@ -9307,7 +9319,8 @@
         "answer": "三者都含 Triprolidine 與 Pseudoephedrine，不要同時或重複服用。各自的每次用量請看仿單與藥袋，不要互相套用毫升數。"
       }
     ],
-    "imageUpdatedAt": "2026-12-09"
+    "imageUpdatedAt": "2026-12-09",
+    "keywords": "小孩、抗組織胺、鼻福糖漿、鼻福藥水、Peace Syrup、Pseudoephedrine、Triprolidine、兒童鼻塞藥水、兒童流鼻水藥水、兒童鼻炎藥水、鼻福糖漿劑量、鼻福糖漿副作用"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -9370,7 +9383,8 @@
         "answer": "本品含 Aspartame，苯酮尿症患者不可使用。若咳嗽持續超過一週，或伴隨高燒、皮疹、持續頭痛，應就醫評估。"
       }
     ],
-    "imageUpdatedAt": "2026-12-09"
+    "imageUpdatedAt": "2026-12-09",
+    "keywords": "咳酚糖漿、咳酚藥水、Guaphen Syrup、Guaifenesin、兒童化痰藥水、兒童祛痰藥、小兒化痰藥、咳酚糖漿劑量、咳酚糖漿副作用、小孩有痰"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -9433,7 +9447,8 @@
         "answer": "喘解液不能取代急性氣喘發作時依醫師指示使用的急救吸入藥物。若兒童呼吸困難加劇、說話困難、嘴唇發紫或精神狀態異常，應立即就醫。"
       }
     ],
-    "imageUpdatedAt": "2026-12-09"
+    "imageUpdatedAt": "2026-12-09",
+    "keywords": "喘解液、喘解藥水、Exdila Liquid、Procaterol、兒童支氣管擴張劑、兒童氣喘藥水、小兒喘鳴、喘解液劑量、喘解液體重換算、喘解液副作用"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -9482,7 +9497,8 @@
         "url": "https://liaoweihung.github.io/pteduimg/cards/ped_cold_loratadine.html"
       }
     ],
-    "imageUpdatedAt": "2026-12-09"
+    "imageUpdatedAt": "2026-12-09",
+    "keywords": "過敏、勝克敏、抗組織胺、第二代抗組織胺、敏達糖漿、Mintapp Syrup、Loratadine、兒童過敏性鼻炎藥水、敏達糖漿劑量"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -9529,7 +9545,8 @@
       }
     ],
     "revisionCredit": "使用者提供圖卡文字；AI進行網站文字整理與來源連結核對",
-    "imageUpdatedAt": "2026-12-09"
+    "imageUpdatedAt": "2026-12-09",
+    "keywords": "過敏、兒童祛痰藥、美舒咳液、Musco Solution、Ambroxol、兒童祛痰藥水、美舒咳液劑量"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -9568,7 +9585,8 @@
       }
     ],
     "revisionCredit": "使用者提供圖卡文字；AI進行網站文字整理與來源連結核對",
-    "imageUpdatedAt": "2026-12-09"
+    "imageUpdatedAt": "2026-12-09",
+    "keywords": "咳酚糖漿、Guaifenesin、可克嗽糖漿、Koko Sou Syrup、Dextromethorphan、兒童止咳藥水、可克嗽糖漿劑量"
   },
   {
     "cardId": "pediatric_gi_syrup",
@@ -9656,7 +9674,8 @@
         "answer": "可能出現口乾、頭痛、腹瀉，且 Domperidone 與 QT 間期延長及心律不整風險有關，若心悸或暈厥應立即就醫。此外，若兒童持續嘔吐無法補水、尿量明顯減少、精神活動力下降、吐出綠色膽汁或嚴重腹痛，應儘速就醫。"
       }
     ],
-    "imageUpdatedAt": "2026-12-09"
+    "imageUpdatedAt": "2026-12-09",
+    "keywords": "胃利空、胃利空懸液、胃利空懸液劑、Wempty Suspension、Domperidone、Domperidone 1mg/mL、胃利空兒童劑量、胃利空用法用量、胃利空副作用、兒童止吐藥、止吐藥水、胃利空體重劑量、胃利空飯前吃、Domperidone心律不整"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -9735,7 +9754,8 @@
       }
     ],
     "revisionCredit": "本站依使用者提供內容整理",
-    "imageUpdatedAt": "2026-12-09"
+    "imageUpdatedAt": "2026-12-09",
+    "keywords": "過敏、Ambroxol、Dextromethorphan、生達、鎮咳袪痰液、Cough Mixture、桔梗流浸膏、兒科感冒藥水、咳嗽、袪痰"
   },
   {
     "cardId": "smecta_diarrhea",
@@ -10129,7 +10149,8 @@
         "url": "../cards/drug_weight_gain_2.html"
       }
     ],
-    "imageUpdatedAt": "2026-12-09"
+    "imageUpdatedAt": "2026-12-09",
+    "keywords": "過敏、希普利敏、抗組織胺、第一代抗組織胺"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -10226,7 +10247,8 @@
         "question": "勝克敏液需要冰嗎？怎麼保存？",
         "answer": "依本品仿單，密封保存於 25°C 以下，不需冷藏，避免陽光直射並放在兒童無法取得處；開封後保存期限應依產品標示或藥師指示確認。"
       }
-    ]
+    ],
+    "keywords": "過敏、勝克敏、抗組織胺、第二代抗組織胺"
   },
   {
     "cardId": "baby_nasal_aspirator",
@@ -10636,7 +10658,8 @@
         "url": "https://www.cth.org.tw/?aid=606&iid=1155&page_name=detail&pid=0"
       }
     ],
-    "imageUpdatedAt": "2026-12-09"
+    "imageUpdatedAt": "2026-12-09",
+    "keywords": "過敏、Procaterol、滅喘淨液、Meptin Liquid、滅喘淨液用法、滅喘淨液劑量、滅喘淨液兒童、支氣管擴張藥水、兒童喘藥水、滅喘淨液副作用、滅喘淨液怎麼喝、滅喘淨液 5ug/mL、滅喘淨液 仿單、小兒氣喘藥水、Procaterol Hydrochloride、兒童喘鳴藥水、慢性支氣管炎 藥水、肺氣腫 支氣管擴張藥、滅喘淨液兒童劑量怎麼算、滅喘淨液未滿六歲怎麼喝、滅喘淨液是不是止咳藥、滅喘淨液副作用有哪些、滅喘淨液可以自己加量嗎、Meptin liquid dosage child、Procaterol syrup for children"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -10719,7 +10742,8 @@
         "title": "衛生福利部食品藥物管理署：「杏輝」安咳糖漿核准電子仿單（衛署藥製字第029634號）",
         "url": "https://mcp.fda.gov.tw/exportpdf/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC029634%E8%99%9F"
       }
-    ]
+    ],
+    "keywords": "過敏、抗組織胺、Dextromethorphan、咳嗽、袪痰、安咳糖漿、杏輝安咳糖漿、Nocough Syrup、兒童複方感冒藥水、Glyceryl Guaiacolate、Phenylephrine、Chlorpheniramine、安咳糖漿劑量、安咳糖漿兒童、安咳糖漿副作用、安咳糖漿怎麼喝、安咳糖漿與安咳液不同、衛署藥製字第029634號"
   },
   {
     "cardId": "pediatric_gi_syrup",
@@ -10867,7 +10891,8 @@
         "title": "兒童用藥衛教專題",
         "url": "../topics/pediatric-medicine.html"
       }
-    ]
+    ],
+    "keywords": "乳果糖、Lactulose、乳果糖藥水、杜化液、樂多糖漿、便祕藥水、杜化液怎麼吃、樂多糖漿劑量、乳果糖多久有效、乳果糖副作用、乳果糖兒童劑量、便祕軟便藥、Lactul、Duphalac、乳果糖孕婦、乳果糖糖尿病、杜化液兒童劑量"
   },
   {
     "cardId": "pediatric_gi_syrup",
@@ -10966,7 +10991,8 @@
         "question": "吃了瀉必寧還需要補充電解質水嗎？",
         "answer": "需要。瀉必寧只是輔助治療，無法取代口服水分補充與支持療法。兒童急性腹瀉最首要的任務依然是密切注意脫水徵兆並持續補充水分與電解質。"
       }
-    ]
+    ],
+    "keywords": "瀉必寧、Hidrasec、Racecadotril、瀉必寧怎麼吃、瀉必寧劑量、兒童腹瀉藥、瀉必寧10mg、瀉必寧30mg、瀉必寧顆粒怎麼泡、瀉必寧一天吃幾次、瀉必寧吃幾天、瀉必寧副作用、小朋友拉肚子止瀉藥、Racecadotril 兒童劑量、Hidrasec granules"
   },
   {
     "cardId": "NTG",
@@ -13394,7 +13420,8 @@
         "question": "喝息咳寧會想睡嗎？",
         "answer": "可能引起嗜睡，也可能出現頭暈、噁心等不適。超過建議量可能焦慮、暈眩或失眠，兒童可能躁動，不要自行加量，也不要用來讓孩子入睡。"
       }
-    ]
+    ],
+    "keywords": "過敏、小孩、幼童、息咳寧、抗組織胺、綜合感冒藥水、第一代抗組織胺"
   },
   {
     "cardId": "diarrhea_care",
@@ -16051,7 +16078,8 @@
         "question": "喝了高克痢還需要補水嗎？什麼情況要就醫？",
         "answer": "高克痢不能補回流失的水分與電解質，仍需少量多次補充口服電解質液（ORS）。若未滿 3 歲、出現血便、黑便、高燒、嚴重腹痛、持續嘔吐、6–8 小時無排尿等脫水徵象，或使用 2 天未改善應立即就醫。"
       }
-    ]
+    ],
+    "keywords": "高克痢、高克痢懸乳液、Pecolin、高克痢劑量、高克痢 幾歲、高克痢 間隔、小孩拉肚子 止瀉藥水、高嶺土 果膠、Kaolin、Pectin"
   },
   {
     "cardId": "child_medicine_feeding",
@@ -17267,7 +17295,8 @@
         "title": "兒童餵藥 6 大實用關鍵：確認藥品、選對方法與工具，餵藥更安全",
         "url": "../cards/child_medicine_feeding_02.html"
       }
-    ]
+    ],
+    "keywords": "過敏、小孩、兒童化痰藥水、Ambroxol、咳嗽、舒痰液、Soltan、舒痰液 劑量、舒痰液 幾歲、Ambroxol 藥水、安布索、小孩 化痰藥水、舒痰液 副作用"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -17375,7 +17404,8 @@
         "title": "兒童餵藥 6 大實用關鍵：確認藥品、選對方法與工具，餵藥更安全",
         "url": "../cards/child_medicine_feeding_02.html"
       }
-    ]
+    ],
+    "keywords": "過敏、小孩、幼童、咳嗽、莫喀糖漿、Muco、莫喀 劑量、Carbocisteine、羧甲半胱胺酸、小孩 化痰糖漿、莫喀糖漿 一次喝多少"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -17510,7 +17540,8 @@
         "title": "兒童餵藥 6 大實用關鍵：確認藥品、選對方法與工具，餵藥更安全",
         "url": "../cards/child_medicine_feeding_02.html"
       }
-    ]
+    ],
+    "keywords": "過敏、小孩、息咳寧、抗組織胺、Guaifenesin、Dextromethorphan、咳嗽、Glyceryl Guaiacolate、息咳液、Sortuss、息咳液 劑量、息咳液 息咳寧 差別、Dextromethorphan 藥水、息咳液 副作用"
   },
   {
     "cardId": "drug_weight_gain",
@@ -21461,7 +21492,8 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": false,
+    "keywords": "過敏、小孩、兒童止咳藥水、咳嗽、小孩 化痰藥水、小孩 止咳藥水"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -21597,7 +21629,8 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": false,
+    "keywords": "過敏、小孩、抗組織胺、綜合感冒藥水、第一代抗組織胺、第二代抗組織胺、鼻福糖漿、Pseudoephedrine、Triprolidine、兒童鼻塞藥水"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -21735,7 +21768,8 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": false,
+    "keywords": "過敏、幼童、勝克敏、抗組織胺、第二代抗組織胺"
   },
   {
     "cardId": "pediatric_cold_syrup",
@@ -21886,7 +21920,8 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": false
+    "needsMedicalReview": false,
+    "keywords": "過敏、希普利敏、抗組織胺、敏達糖漿、Loratadine"
   },
   {
     "cardId": "pediatric_gi_syrup",
@@ -22062,7 +22097,8 @@
         "question": "喝 Domperidone 止吐藥水出現哪些紅旗警訊要立即停藥就醫？",
         "answer": "若出現錐體外症候群（EPS，如眼球上吊、歪頭斜頸、牙關緊閉、舌頭伸出、手腳僵硬抽搐）、心悸、暈厥、持續噴射狀嘔吐、血便，或尿量減少、哭無眼淚等脫水症狀，請立即停藥就醫。"
       }
-    ]
+    ],
+    "keywords": "吐必止、平吐寧、胃利空、胃利空懸液、胃利空懸液劑、Domperidone、Domperidone 1mg/mL、兒童止吐藥、止吐藥水"
   },
   {
     "cardId": "ped_liquid",
@@ -23719,7 +23755,8 @@
         "question": "兒童使用痢克停液出現哪些警訊要立即停藥就醫？",
         "answer": "若出現異常嗜睡、叫不太醒、呼吸異常、明顯腹脹或劇烈腹痛，或出現尿量明顯減少、哭無眼淚、嘴唇乾裂等脫水徵象，應立即停藥就醫。"
       }
-    ]
+    ],
+    "keywords": "痢克停液、痢克停、Lecotin、Lecotin Solution、Loperamide、Loperamide 藥水、兒童止瀉藥水、痢克停液劑量、痢克停 幾歲、鹽酸樂必寧"
   },
   {
     "cardId": "forlax_macrogol",
@@ -24970,7 +25007,8 @@
         "title": "腸胃炎要吃什麼藥？藥局可以買嗎？",
         "url": "../cards/gastroenteritis_medicines.html"
       }
-    ]
+    ],
+    "keywords": "妙利散、妙利散 BM、Miyarisan、宮入菌、表飛鳴、表飛鳴樂散、益生菌、整腸、腹瀉、便秘"
   },
   {
     "cardId": "probiotic_powder",
@@ -25060,7 +25098,8 @@
         "title": "脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪",
         "url": "../cards/bloating_medicines.html"
       }
-    ]
+    ],
+    "keywords": "妙利散、妙利散 BM、表飛鳴、Biofermin-R、耐性乳酸菌、益生菌、整腸、腹瀉"
   },
   {
     "cardId": "probiotic_powder",
@@ -25134,7 +25173,8 @@
         "title": "小孩吃藥後吐了要補嗎？先看時間、吐出多少和孩子狀態再決定",
         "url": "../cards/child_medicine_feeding_06.html"
       }
-    ]
+    ],
+    "keywords": "妙利散、妙利散 BM、表飛鳴、整腸、整腸粉包、抗生素腹瀉"
   },
   {
     "cardId": "adult_cold",
@@ -32417,7 +32457,8 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "keywords": "妙利散、表飛鳴、益生菌、整腸、若元錠、若元胃腸錠、Wakamoto、強力わかもと、若元益生菌錠、比菲德氏菌、消化酵素、消化不良、食慾不振、日本益生菌"
   },
   {
     "cardId": "probiotic_powder",
@@ -32555,7 +32596,8 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "keywords": "益生菌、整腸、腹瀉、若元錠、Wakamoto、若元益生菌錠、比菲德氏菌、消化酵素、消化不良、食慾不振"
   },
   {
     "cardId": "stomach_pain_reflux",

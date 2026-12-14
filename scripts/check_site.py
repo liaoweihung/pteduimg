@@ -257,6 +257,41 @@ def check_static_card_text_content(cards: dict, failures: list[str]) -> None:
     )
 
 
+# data/card_content.json fields the site actually uses. A field missing here is written
+# but never read (e.g. per-page `keywords` before 2026-12-14). Supporting a new field
+# means adding code that reads it AND listing it here (code change: pharmacist approval).
+CARD_CONTENT_FIELDS = {
+    # rendered by build.py
+    "cardId", "image", "url", "title", "seoTitle", "summary", "metaDescription", "altText",
+    "keywords", "sections", "faq", "references", "related_links", "relatedTitle", "article",
+    "updatedAt", "imageUpdatedAt", "sourceCheckedAt", "publishedAt", "revisionCredit", "author",
+    "reviewStatus", "showEditorialDetails", "expandText", "showFooter", "topic_hub",
+    # management / provenance only (not rendered)
+    "matchConfidence", "needsMedicalReview", "sourceType", "sourceConversationId", "sourceMessageId",
+}
+CARD_CONTENT_SECTION_FIELDS = {"heading", "text", "blocks", "table", "textAfterBlocks", "emphasize"}
+
+
+def check_card_content_fields(failures: list[str]) -> None:
+    records = load_json(ROOT / "data" / "card_content.json")
+    unknown = []
+    for record in records if isinstance(records, list) else []:
+        if not isinstance(record, dict):
+            continue
+        image = record.get("image", "?")
+        unknown += [f"{image}: {key}" for key in record if key not in CARD_CONTENT_FIELDS]
+        for section in record.get("sections") or []:
+            if isinstance(section, dict):
+                unknown += [f"{image}: sections.{key}" for key in section if key not in CARD_CONTENT_SECTION_FIELDS]
+    check(
+        not unknown,
+        "card_content.json uses only fields the site reads",
+        f"card_content.json has fields the site never reads (typo, or needs code support first): {unknown[:8]}"
+        + (f" (+{len(unknown) - 8} more)" if len(unknown) > 8 else ""),
+        failures,
+    )
+
+
 def check_analytics_guards(failures: list[str]) -> None:
     protected_pages = [
         "index.html",
@@ -613,6 +648,7 @@ def main() -> int:
         check_home_viewer(failures)
         check_static_card_template(pages, failures)
         check_static_card_text_content(cards, failures)
+        check_card_content_fields(failures)
         check_analytics_guards(failures)
         check_service_worker(cards, failures)
         check_oral_liquid_explorer(failures)

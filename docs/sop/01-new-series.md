@@ -76,6 +76,7 @@ def convert(src, dst, color=None):  # color 可指定 "black" 或 "white"，預�
 - 藥師系列：`category` 用 `pharmacist_general` 或 `pharmacist_product`，用 `departments` 取代 `topics`。
 - 有相關系列時加 `"related_series": ["<另一系列ID>"]`，兩邊都要加。
 - 不設 `thumbnail`。
+- `tags` 只放整個系列共用的搜尋詞（首頁搜尋用），不放單頁的藥名或研究關鍵字；單頁關鍵字寫在第 5 步的 `keywords`。
 - `data/card_content.json` 很大，只能在尾端新增或搜尋特定頁，不要整份讀取。
 
 ## 5. 逐頁文字（data/card_content.json，每張圖一筆）
@@ -90,6 +91,7 @@ def convert(src, dst, color=None):  # color 可指定 "black" 或 "white"，預�
   "title": "", "summary": "",
   "sections": [{"heading": "", "text": ""}],
   "altText": "<系列標題>衛教圖卡第 N 張：<標題>",
+  "keywords": "關鍵字1、關鍵字2",
   "updatedAt": "YYYY-MM-DD", "sourceCheckedAt": "YYYY-MM-DD",
   "revisionCredit": "",
   "references": [{"title": "", "url": "https://"}],
@@ -101,6 +103,7 @@ def convert(src, dst, color=None):  # color 可指定 "black" 或 "white"，預�
 - `updatedAt` 和 `revisionCredit` **兩個都要填**，頁面上的「內容更新」那一行才會顯示。素材沒有修訂歸屬就停下來問，不要自己編。
 - `matchConfidence` 填 `"high"` 前，確認這段文字確實屬於這張圖：圖上的標題與文字標題一致、張數順序沒有錯位。這只代表圖文配對正確，不代表醫療內容已複核。配對有疑問就停下來問，不要填 `high`（程式只收 `high` 的紀錄）。
 - `altText` 是一句圖片描述，不要把整段內文塞進去。
+- `keywords`：這一頁的搜尋研究關鍵字，照素材填入，用「、」分隔。系列有兩張以上卡時每頁都必須填，缺了建置會停下；素材沒有就停下來問。
 - `needsMedicalReview` 一律為 `true`；只有藥師複核（作業卡 0 第 5 步或作業卡 7）才可以改。
 - 新卡不放「民眾常這樣問」／真人提問截圖，截圖只留在研究資料夾。
 
