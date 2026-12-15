@@ -4613,7 +4613,13 @@
       "img/stomach_medicine_alginate.webp",
       "img/stomach_medicine_sucralfate.webp",
       "img/painkiller_need_stomach_medicine.webp",
-      "img/stomach_medicine_timing_summary.webp"
+      "img/stomach_medicine_timing_summary.webp",
+      "img/chang_kuo_chou_stomach_powder.webp",
+      "img/golden_cross_stomach_powder.webp",
+      "img/chang_kuo_chou_vs_golden_cross.webp",
+      "img/alginos_chewable.webp",
+      "img/calcium_carbonate_antacid.webp",
+      "img/ningshih_tablets.webp"
     ],
     "favorite_keys": [
       "stomach_medicine-0",
@@ -4628,7 +4634,13 @@
       "stomach_medicine-4",
       "stomach_medicine-5",
       "stomach_medicine-painkiller_need_stomach_medicine",
-      "stomach_medicine-6"
+      "stomach_medicine-6",
+      "stomach_medicine-chang_kuo_chou_stomach_powder",
+      "stomach_medicine-golden_cross_stomach_powder",
+      "stomach_medicine-chang_kuo_chou_vs_golden_cross",
+      "stomach_medicine-alginos_chewable",
+      "stomach_medicine-calcium_carbonate_antacid",
+      "stomach_medicine-ningshih_tablets"
     ],
     "related_series": [
       "supplement_drug_qa",
@@ -4675,7 +4687,8 @@
       "img/laxative_bulk.webp",
       "img/laxative_osmotic.webp",
       "img/laxative_duration.webp",
-      "img/laxative_comparison.webp"
+      "img/laxative_comparison.webp",
+      "img/magnesium_oxide_constipation.webp"
     ],
     "favorite_keys": [
       "constipation_medicines-0",
@@ -4684,7 +4697,8 @@
       "constipation_medicines-3",
       "constipation_medicines-4",
       "constipation_medicines-5",
-      "constipation_medicines-6"
+      "constipation_medicines-6",
+      "constipation_medicines-magnesium_oxide_constipation"
     ],
     "related_series": [
       "stomach_medicine",
@@ -4861,14 +4875,16 @@
       "img/diarrhea_drugs_2.webp",
       "img/diarrhea_drugs_3.webp",
       "img/diarrhea_drugs_4.webp",
-      "img/diarrhea_drugs_5.webp"
+      "img/diarrhea_drugs_5.webp",
+      "img/seirogan_pills.webp"
     ],
     "favorite_keys": [
       "diarrhea_drugs-0",
       "diarrhea_drugs-1",
       "diarrhea_drugs-2",
       "diarrhea_drugs-3",
-      "diarrhea_drugs-4"
+      "diarrhea_drugs-4",
+      "diarrhea_drugs-seirogan_pills"
     ],
     "related_series": [
       "diarrhea_care",
@@ -5801,7 +5817,10 @@
       "img/biofermin_r_02.webp",
       "img/intestinal_powder_03.webp",
       "img/wakamoto_strong.webp",
-      "img/wakamoto_probiotic.webp"
+      "img/wakamoto_probiotic.webp",
+      "img/antibiophilus_capsules.webp",
+      "img/shin_biofermin_s.webp",
+      "img/wakamoto_vs_biofermin.webp"
     ],
     "related_series": [
       "diarrhea_care",
@@ -5819,7 +5838,10 @@
       "probiotic_powder-1",
       "probiotic_powder-2",
       "probiotic_powder-wakamoto_strong",
-      "probiotic_powder-wakamoto_probiotic"
+      "probiotic_powder-wakamoto_probiotic",
+      "probiotic_powder-antibiophilus_capsules",
+      "probiotic_powder-shin_biofermin_s",
+      "probiotic_powder-wakamoto_vs_biofermin"
     ],
     "topics": [
       "gastrointestinal",
@@ -5933,7 +5955,11 @@
       "纖維粉 藥",
       "抗凝血 保健品",
       "褪黑激素 安眠藥",
-      "避孕藥 維他命"
+      "避孕藥 維他命",
+      "鳳梨酵素",
+      "Bromelain",
+      "鳳梨酵素消腫",
+      "鳳梨酵素 抗凝血藥"
     ],
     "showFooter": true,
     "steps": [
@@ -5944,13 +5970,25 @@
       "img/ppi_vitamin_b.webp",
       "img/bp_meds_fiber_timing.webp",
       "img/sleep_med_taper_supplements.webp",
-      "img/contraceptive_pill_vitamin_c.webp"
+      "img/contraceptive_pill_vitamin_c.webp",
+      "img/bromelain_enzyme.webp"
     ],
     "related_series": [
       "colonoscopy_prep"
     ],
     "departments": [
       "pharmacy_general"
+    ],
+    "favorite_keys": [
+      "supplement_drug_qa-0",
+      "supplement_drug_qa-1",
+      "supplement_drug_qa-2",
+      "supplement_drug_qa-3",
+      "supplement_drug_qa-4",
+      "supplement_drug_qa-5",
+      "supplement_drug_qa-6",
+      "supplement_drug_qa-7",
+      "supplement_drug_qa-bromelain_enzyme"
     ]
   },
   "japan_meds_myths": {
@@ -6032,11 +6070,22 @@
       "img/bloating_medicines.webp",
       "img/bloating_food.webp",
       "img/bloating_from_medicines.webp",
-      "img/ohta_isan.webp"
+      "img/ohta_isan.webp",
+      "img/kascoal_tablets.webp",
+      "img/dimethicone_simethicone_brands.webp"
     ],
     "departments": [
       "gastroenterology",
       "family_medicine"
+    ],
+    "favorite_keys": [
+      "adult_bloating-0",
+      "adult_bloating-1",
+      "adult_bloating-2",
+      "adult_bloating-3",
+      "adult_bloating-4",
+      "adult_bloating-kascoal_tablets",
+      "adult_bloating-dimethicone_simethicone_brands"
     ]
   },
   "hemorrhoids": {
@@ -6068,7 +6117,10 @@
       "淨脈舒",
       "痔瘡藥膏怎麼擦",
       "痔瘡塞劑",
-      "痔瘡塞劑怎麼用"
+      "痔瘡塞劑怎麼用",
+      "保能痔",
+      "保能痔注入軟膏",
+      "保能痔栓劑"
     ],
     "showFooter": true,
     "related_series": [
