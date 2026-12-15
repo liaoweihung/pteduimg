@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T01:07:24+08:00",
-  "baseline": "6b0a19cbda6609f3e6b33a917b0ed01fdc8e9473",
-  "scope": "網站來源快照；版本 6b0a19cb",
+  "generatedAt": "2026-12-15T11:22:02+08:00",
+  "baseline": "756585aa5868959bc91c60a2bda4afbb2ef48db5",
+  "scope": "網站來源快照；版本 756585aa",
   "counts": {
-    "cards": 634,
+    "cards": 648,
     "series": 123,
     "allSeries": 127,
     "hidden": 4,
@@ -1197,7 +1197,7 @@
     {
       "id": "stomach_medicine",
       "title": "胃藥怎麼吃？",
-      "count": 13,
+      "count": 19,
       "hidden": false,
       "areas": [
         "gastrointestinal"
@@ -1210,7 +1210,7 @@
     {
       "id": "constipation_medicines",
       "title": "排便不順，可以怎麼做？",
-      "count": 7,
+      "count": 8,
       "hidden": false,
       "areas": [
         "gastrointestinal",
@@ -1255,7 +1255,7 @@
     {
       "id": "diarrhea_drugs",
       "title": "常見腹瀉藥物",
-      "count": 5,
+      "count": 6,
       "hidden": false,
       "areas": [
         "gastrointestinal"
@@ -1484,7 +1484,7 @@
     {
       "id": "probiotic_powder",
       "title": "益生菌與整腸藥：妙利散、表飛鳴、若元錠",
-      "count": 5,
+      "count": 8,
       "hidden": false,
       "areas": [
         "gastrointestinal",
@@ -1525,7 +1525,7 @@
     {
       "id": "supplement_drug_qa",
       "title": "保健品與藥能一起吃嗎？",
-      "count": 8,
+      "count": 9,
       "hidden": false,
       "areas": [
         "medication_basics",
@@ -1551,7 +1551,7 @@
     {
       "id": "adult_bloating",
       "title": "脹氣怎麼辦？",
-      "count": 5,
+      "count": 7,
       "hidden": false,
       "areas": [
         "gastrointestinal"
@@ -2924,8 +2924,7 @@
       "series": "hemorrhoids",
       "issues": [
         "text_status",
-        "reference_status",
-        "date_status"
+        "reference_status"
       ]
     },
     {
@@ -3240,8 +3239,7 @@
       "path": "cards/ohta_isan.html",
       "series": "adult_bloating",
       "issues": [
-        "text_status",
-        "date_status"
+        "text_status"
       ]
     },
     {
@@ -3554,8 +3552,7 @@
       "series": "stomach_medicine",
       "issues": [
         "text_status",
-        "reference_status",
-        "date_status"
+        "reference_status"
       ]
     },
     {
@@ -3564,8 +3561,7 @@
       "series": "stomach_medicine",
       "issues": [
         "text_status",
-        "reference_status",
-        "date_status"
+        "reference_status"
       ]
     },
     {
@@ -4226,7 +4222,7 @@
       ]
     },
     {
-      "title": "若元益生菌錠：比菲德氏菌＋乳酸菌，和若元錠不一樣",
+      "title": "若元益生菌錠（Wakamoto）：比菲德氏菌＋乳酸菌，和若元錠不一樣",
       "path": "cards/wakamoto_probiotic.html",
       "series": "probiotic_powder",
       "issues": [
@@ -4235,7 +4231,7 @@
       ]
     },
     {
-      "title": "若元錠是益生菌嗎？其實是「消化酵素＋乳酸菌＋酵母」的胃腸藥",
+      "title": "若元錠（Wakamoto）是益生菌嗎？其實是「消化酵素＋乳酸菌＋酵母」的胃腸藥",
       "path": "cards/wakamoto_strong.html",
       "series": "probiotic_powder",
       "issues": [
@@ -4330,30 +4326,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 440,
+      "machine_pass": 454,
       "missing": 104,
       "partial": 90
     },
     "reference_status": {
-      "machine_pass": 436,
+      "machine_pass": 450,
       "missing": 171,
       "partial": 27
     },
     "date_status": {
-      "machine_pass": 390,
+      "machine_pass": 408,
       "missing": 169,
-      "partial": 75
+      "partial": 71
     },
     "footer_status": {
-      "machine_pass": 634
+      "machine_pass": 648
     },
     "jsonld_status": {
-      "machine_pass": 634
+      "machine_pass": 648
     }
   },
   "sync": {
-    "pages": 638,
-    "fields": 646,
+    "pages": 652,
+    "fields": 660,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -5032,6 +5028,12 @@
         ]
       },
       {
+        "page": "alginos_chewable",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "alinamin_taiwan_vs_japan",
         "fields": [
           "rules_sha256"
@@ -5123,6 +5125,12 @@
       },
       {
         "page": "angular_cheilitis_03",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "antibiophilus_capsules",
         "fields": [
           "rules_sha256"
         ]
@@ -5380,6 +5388,12 @@
         ]
       },
       {
+        "page": "bromelain_enzyme",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "brown_mixture",
         "fields": [
           "rules_sha256"
@@ -5483,6 +5497,24 @@
       },
       {
         "page": "cabagin_kowa",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "calcium_carbonate_antacid",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "chang_kuo_chou_stomach_powder",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "chang_kuo_chou_vs_golden_cross",
         "fields": [
           "rules_sha256"
         ]
@@ -5879,6 +5911,12 @@
       },
       {
         "page": "diarrhea_drugs_5",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "dimethicone_simethicone_brands",
         "fields": [
           "rules_sha256"
         ]
@@ -6310,6 +6348,12 @@
         ]
       },
       {
+        "page": "golden_cross_stomach_powder",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "h_pylori_test_before",
         "fields": [
           "rules_sha256"
@@ -6658,6 +6702,12 @@
         ]
       },
       {
+        "page": "kascoal_tablets",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "kidney_nutrition_formula",
         "fields": [
           "rules_sha256"
@@ -6850,6 +6900,12 @@
         ]
       },
       {
+        "page": "magnesium_oxide_constipation",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "mebendazole_two_weeks",
         "fields": [
           "rules_sha256"
@@ -6977,6 +7033,12 @@
       },
       {
         "page": "nausea_what_to_eat_drink",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "ningshih_tablets",
         "fields": [
           "rules_sha256"
         ]
@@ -7624,6 +7686,18 @@
         ]
       },
       {
+        "page": "seirogan_pills",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "shin_biofermin_s",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "silicone_scar_duration_care",
         "fields": [
           "rules_sha256"
@@ -8109,6 +8183,12 @@
       },
       {
         "page": "wakamoto_strong",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "wakamoto_vs_biofermin",
         "fields": [
           "rules_sha256"
         ]
