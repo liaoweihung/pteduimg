@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-188",
+    "completed_at": "2026-12-17",
+    "request_type": "新增系列",
+    "series_id": "gout_uric_acid",
+    "series_title": "痛風與尿酸",
+    "card_count": 10,
+    "first_page_id": "gout_causes_uric_acid_crystals",
+    "first_step_index": 0,
+    "first_image": "img/gout_causes_uric_acid_crystals.webp"
+  },
+  {
     "request_id": "CR-2026-183",
     "completed_at": "2026-12-15",
     "request_type": "系列追加圖卡",

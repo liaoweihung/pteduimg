@@ -41290,5 +41290,941 @@
     ],
     "matchConfidence": "high",
     "needsMedicalReview": true
+  },
+  {
+    "cardId": "gout_uric_acid",
+    "image": "img/gout_causes_uric_acid_crystals.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_causes_uric_acid_crystals.html",
+    "title": "痛風是怎麼來的？尿酸太高結晶卡在關節，喝酒、脫水、斷食都會誘發",
+    "seoTitle": "痛風原因是什麼？尿酸高原因、痛風成因與常見誘發因素｜藥局衛教助手",
+    "metaDescription": "痛風是尿酸太高、結晶卡在關節引起的發炎。空腹血尿酸超過 7.0 mg/dL 稱高尿酸血症。喝酒（尤其啤酒）、含糖飲料、大吃內臟海鮮、脫水、快速減重都會誘發，部分利尿劑和阿斯匹靈也會讓尿酸升高。",
+    "summary": "痛風是血中尿酸太高，形成尿酸結晶卡在關節，引起紅、腫、熱、痛。尿酸高可能是身體做太多，也可能是腎臟排不掉。喝酒、含糖飲料、脫水、快速減重等，常是發作的導火線。",
+    "sections": [
+      {
+        "heading": "尿酸是什麼？為什麼會升高？",
+        "text": "尿酸是身體分解普林後的產物，大部分由腎臟從尿液排出。身體做太多，或腎臟排不掉，血中尿酸就會升高。空腹血尿酸超過 7.0 mg/dL，稱為高尿酸血症。"
+      },
+      {
+        "heading": "尿酸高為什麼會痛風？",
+        "text": "尿酸超過血液能溶解的量，就會形成細小結晶，沉積在關節。免疫系統把結晶當成異物攻擊，關節就紅、腫、熱、痛，這就是痛風發作。尿酸高不一定會痛風，但數字愈高、愈久，機會愈大。"
+      },
+      {
+        "heading": "痛風發作常見的誘發因素",
+        "blocks": [
+          {
+            "items": [
+              "喝酒，尤其啤酒",
+              "含糖飲料、果汁",
+              "大吃內臟、海鮮",
+              "脫水（流汗多、喝水少）",
+              "受傷、手術",
+              "快速減重或斷食"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "哪些藥會讓尿酸升高？",
+        "blocks": [
+          "部分利尿劑（常用在高血壓、水腫）和阿斯匹靈，可能讓尿酸升高。**不要自己停藥**，尤其醫師開的低劑量阿斯匹靈是用來保護心臟血管，先問醫師或藥師。"
+        ]
+      },
+      {
+        "heading": "哪些人容易痛風？",
+        "text": "痛風常和肥胖、高血壓、腎臟病、糖尿病一起出現，有這些問題的人更要注意尿酸。"
+      }
+    ],
+    "altText": "痛風是怎麼來的衛教圖卡：身體做太多或腎臟排不掉使血中尿酸升高，空腹血尿酸超過 7.0 mg/dL 稱高尿酸血症；尿酸結晶卡在關節引起紅腫熱痛；常見誘發因素喝酒尤其啤酒、含糖飲料、大吃內臟和海鮮、脫水、受傷或手術、快速減重或斷食；部分利尿劑、阿斯匹靈會讓尿酸升高不要自己停藥；痛風常和肥胖、高血壓、腎臟病、糖尿病一起出現",
+    "keywords": "痛風原因、痛風成因、尿酸高原因、尿酸過高的原因、尿酸是什麼、尿酸高 痛風、痛風發作原因、什麼原因造成痛風",
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "references": [
+      {
+        "title": "中華民國風濕病醫學會：台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "Yu KH, et al. Management of gout and hyperuricemia: Multidisciplinary consensus in Taiwan. Int J Rheum Dis 2018;21:772-787",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29363262/"
+      },
+      {
+        "title": "臺大醫院健康電子報 220 期：認識痛風性關節炎",
+        "url": "https://epaper.ntuh.gov.tw/health/202603/PDF/認識痛風性關節炎-冬天吃補讓你補得安心-不補出毛病.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "怎麼知道是痛風？半夜突然關節紅腫劇痛，大腳趾最常見",
+        "url": "../cards/gout_symptoms_and_diagnosis.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "尿酸高是什麼引起的？",
+        "answer": "常見是吃喝（酒、含糖飲料、內臟海鮮）、體重過重、腎臟排得慢，以及部分藥物。"
+      },
+      {
+        "question": "尿酸高一定會痛風嗎？",
+        "answer": "不一定。很多人尿酸高卻一輩子沒發作；數字愈高、愈久，風險愈高。"
+      },
+      {
+        "question": "吃阿斯匹靈會痛風嗎？",
+        "answer": "阿斯匹靈可能讓尿酸升高。醫師為了心臟血管開的，不要自己停，回診時告訴醫師你有痛風。"
+      }
+    ]
+  },
+  {
+    "cardId": "gout_uric_acid",
+    "image": "img/gout_symptoms_and_diagnosis.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_symptoms_and_diagnosis.html",
+    "title": "怎麼知道是痛風？半夜突然關節紅腫劇痛，大腳趾最常見",
+    "seoTitle": "痛風症狀有哪些？痛風前兆、位置、手指會痛嗎、會自己好嗎、怎麼分辨｜藥局衛教助手",
+    "metaDescription": "痛風常在半夜或清晨突然發作，關節劇痛、紅、腫、熱。超過一半的人第一次在大腳趾根部，也會在腳踝、膝蓋、手腕、手肘、手指。沒治療約一週會好轉但會再發作。發作時約 3 成人抽血尿酸正常，確定診斷要靠醫師。",
+    "summary": "痛風的典型樣子是半夜或清晨突然發作，關節痛到不能碰，又紅又腫又熱。最常在大腳趾根部，手指也可能。發作時抽血尿酸可能正常，所以不能只看數字判斷。",
+    "sections": [
+      {
+        "heading": "痛風症狀是什麼樣子？",
+        "text": "常在半夜或清晨突然發作，一兩天內痛到最高點，關節劇痛、紅、腫、熱，連被子碰到都痛。"
+      },
+      {
+        "heading": "痛風常發作在哪裡？手指也會嗎？",
+        "text": "最常見在大腳趾根部，超過一半的人第一次在這裡。也會在腳踝、膝蓋、手腕、手肘、手指。"
+      },
+      {
+        "heading": "痛風會自己好嗎？",
+        "text": "會好轉，但會再發作。沒治療通常約一週好轉，很少超過兩週。不治療尿酸，發作會愈來愈頻繁。"
+      },
+      {
+        "heading": "發作時尿酸正常，就不是痛風嗎？",
+        "text": "不一定。發作時約 3 成的人抽血尿酸是正常的，正常不代表不是痛風，醫師會綜合症狀判斷，必要時之後再驗一次。"
+      },
+      {
+        "heading": "怎麼分辨痛風和其他關節痛？",
+        "text": "最確定的方法是醫師抽關節液，在顯微鏡下看到尿酸結晶。症狀很典型時，醫師也常先治療再追蹤。"
+      }
+    ],
+    "altText": "怎麼知道是痛風衛教圖卡：常在半夜或清晨突然發作關節劇痛紅腫熱；最常見位置大腳趾根部超過一半的人第一次在這裡，也會在腳踝、膝蓋、手腕、手肘、手指；沒治療通常約一週會好轉很少超過兩週但會再發作；發作時抽血尿酸可能正常約 3 成，正常不代表不是痛風；最確定的診斷是醫師抽關節液看到尿酸結晶",
+    "keywords": "痛風症狀、尿酸高症狀、痛風發作前兆、痛風發作位置、痛風 手指、如何分辨痛風、痛風可以自己好嗎、怎麼知道自己有痛風",
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "references": [
+      {
+        "title": "台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "臺大醫院健康電子報 220 期：認識痛風性關節炎",
+        "url": "https://epaper.ntuh.gov.tw/health/202603/PDF/認識痛風性關節炎-冬天吃補讓你補得安心-不補出毛病.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "尿酸多少算高？超過 7.0 mg/dL 是高尿酸，痛風要降到 6.0 以下",
+        "url": "../cards/gout_uric_acid_levels.html"
+      },
+      {
+        "title": "痛風發作怎麼辦？儘早就醫、冰敷多喝水，已在吃的降尿酸藥不要停",
+        "url": "../cards/gout_flare_first_aid.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "痛風有前兆嗎？",
+        "answer": "有些人發作前關節會先有點緊、刺刺的不舒服，但很多人是睡醒就突然痛。"
+      },
+      {
+        "question": "怎麼知道自己尿酸高？",
+        "answer": "抽血驗才知道。尿酸高通常沒有症狀，見「尿酸多少算高？」。"
+      },
+      {
+        "question": "痛風看什麼科？",
+        "answer": "一般內科、家醫科、骨科、風濕免疫科、新陳代謝科都可以，見「痛風發作怎麼辦？」。"
+      }
+    ]
+  },
+  {
+    "cardId": "gout_uric_acid",
+    "image": "img/gout_uric_acid_levels.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_uric_acid_levels.html",
+    "title": "尿酸多少算高？超過 7.0 mg/dL 是高尿酸，痛風要降到 6.0 以下",
+    "seoTitle": "尿酸正常值是多少？尿酸多少會痛風、危險值、尿酸 8、9 要緊嗎｜藥局衛教助手",
+    "metaDescription": "空腹血尿酸超過 7.0 mg/dL 稱高尿酸血症，男女相同。約 6.8 mg/dL 以上就可能形成結晶。已經有痛風的人治療目標是低於 6.0 mg/dL，有痛風石初期低於 5.0。看報告記得看單位，台灣多用 mg/dL。",
+    "summary": "空腹血尿酸超過 7.0 mg/dL 就是高尿酸血症，男女標準一樣。已經痛風的人，要把尿酸長期壓在 6.0 mg/dL 以下；有痛風石的人，初期目標更低，5.0 以下。",
+    "sections": [
+      {
+        "heading": "尿酸正常值是多少？",
+        "text": "空腹血尿酸 7.0 mg/dL 以下。超過 7.0 稱為高尿酸血症，男女相同。"
+      },
+      {
+        "heading": "尿酸多少會痛風？",
+        "text": "約 6.8 mg/dL 以上，尿酸就可能超過血液能溶解的量，開始形成結晶。數字愈高、持續愈久，痛風機會愈大。"
+      },
+      {
+        "heading": "已經痛風，尿酸要降到多少？",
+        "blocks": [
+          {
+            "items": [
+              "一般目標：低於 6.0 mg/dL",
+              "有痛風石：初期低於 5.0 mg/dL，幫助痛風石溶解"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "看報告要注意什麼？",
+        "text": "看單位。台灣多用 mg/dL；有些國外報告用 µmol/L，數字看起來大很多，不能直接比。"
+      }
+    ],
+    "altText": "尿酸多少算高衛教圖卡：高尿酸血症空腹血尿酸超過 7.0 mg/dL 男女相同；尿酸約 6.8 mg/dL 以上就可能形成結晶數字愈高愈久風險愈高；已經有痛風的人治療目標尿酸低於 6.0 mg/dL；有痛風石初期目標低於 5.0 mg/dL 幫助痛風石溶解；看報告記得看單位台灣多用 mg/dL",
+    "keywords": "尿酸正常值、尿酸值多少正常、尿酸值多少會痛風、尿酸的危險值、尿酸指數、尿酸值範圍、尿酸值8、尿酸值9、尿酸過高",
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "references": [
+      {
+        "title": "台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "FitzGerald JD, et al. 2020 American College of Rheumatology Guideline for the Management of Gout. Arthritis Care Res 2020;72:744-760",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+      },
+      {
+        "title": "Yu KH, et al. Management of gout and hyperuricemia: Multidisciplinary consensus in Taiwan. Int J Rheum Dis 2018",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29363262/"
+      },
+      {
+        "title": "臺大醫院健康電子報 220 期：認識痛風性關節炎",
+        "url": "https://epaper.ntuh.gov.tw/health/202603/PDF/認識痛風性關節炎-冬天吃補讓你補得安心-不補出毛病.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "降尿酸藥要吃一輩子嗎？通常要長期吃，剛開始吃反而容易發作",
+        "url": "../cards/gout_urate_lowering_long_term.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "尿酸 8、尿酸 9 要不要緊？",
+        "answer": "都已經超過 7.0，屬於高尿酸血症；數字愈高、愈久，結晶和痛風的風險愈高。請把報告帶給醫師看。"
+      },
+      {
+        "question": "尿酸的危險值是多少？",
+        "answer": "沒有單一「危險值」。超過 7.0 就算高；已經痛風的人，超過 6.0 就表示還沒達標。"
+      },
+      {
+        "question": "驗尿酸要空腹嗎？",
+        "answer": "診斷高尿酸血症用的是空腹血尿酸，抽血前照院所指示。"
+      }
+    ]
+  },
+  {
+    "cardId": "gout_uric_acid",
+    "image": "img/gout_flare_first_aid.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_flare_first_aid.html",
+    "title": "痛風發作怎麼辦？儘早就醫、冰敷多喝水，已在吃的降尿酸藥不要停",
+    "seoTitle": "痛風發作怎麼辦？痛風怎麼止痛、多久會好、藥局買得到藥嗎、看什麼科｜藥局衛教助手",
+    "metaDescription": "痛風發作要儘早就醫，愈早用消炎止痛藥效果愈好。醫師常用秋水仙素、消炎止痛藥、類固醇。自己可以冰敷、多喝水、不喝酒。已在吃降尿酸藥不要停；還沒吃的不要自己開始。秋水仙素是處方藥，藥局止痛藥只能暫時緩解。",
+    "summary": "痛風發作要儘早就醫，愈早消炎效果愈好。等看醫生前，可以冰敷痛的關節、多喝水、不喝酒。已經在吃的降尿酸藥不要停；還沒吃的，發作期間不要自己開始。",
+    "sections": [
+      {
+        "heading": "痛風發作當下先做什麼？",
+        "blocks": [
+          {
+            "items": [
+              "儘早就醫：愈早開始消炎止痛，效果愈好。",
+              "冰敷痛的關節（輔助止痛），讓關節休息。",
+              "多喝水、不喝酒。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "痛風發作吃什麼藥？醫師常用哪些？",
+        "text": "醫師常用 3 類：秋水仙素、消炎止痛藥、類固醇。會依你的腎臟、胃、心臟狀況選，不是每個人都適合同一種。"
+      },
+      {
+        "heading": "正在吃降尿酸藥，發作了要停嗎？",
+        "text": "不要停。降尿酸藥照常吃，發作另外處理。"
+      },
+      {
+        "heading": "還沒吃降尿酸藥，可以趁發作開始吃嗎？",
+        "text": "不要自己開始，也不要自己改劑量。什麼時候開始降尿酸藥，由醫師決定。"
+      },
+      {
+        "heading": "痛風藥局買得到嗎？可以吃止痛藥嗎？",
+        "text": "秋水仙素是處方藥，要醫師開立。藥局的止痛藥只能暫時緩解，有胃潰瘍、腎臟病、心臟病，或正在吃抗凝血藥，先問藥師。止痛藥和胃的關係見「[吃止痛藥一定要配胃藥嗎？](../cards/painkiller_need_stomach_medicine.html)」。"
+      },
+      {
+        "heading": "痛風發作多久會好？",
+        "text": "沒治療通常約一週好轉，很少超過兩週；儘早治療會好得比較快。"
+      },
+      {
+        "heading": "痛風看什麼科？",
+        "text": "一般內科、家醫科、骨科、風濕免疫科、新陳代謝科都可以。"
+      }
+    ],
+    "altText": "痛風發作怎麼辦衛教圖卡：儘早就醫愈早用消炎止痛藥效果愈好；醫師常用的藥秋水仙素、消炎止痛藥、類固醇依你的腎胃心臟狀況選；自己可以冰敷痛的關節輔助、多喝水、不喝酒；已經在吃降尿酸藥發作時不要停藥；還沒吃降尿酸藥發作期間不要自己開始或改劑量；秋水仙素是處方藥要醫師開立，藥局止痛藥只能暫時緩解，有胃潰瘍腎臟病心臟病或在吃抗凝血藥先問藥師；看哪一科一般內科、家醫科、骨科、風濕免疫科、新陳代謝科都可以",
+    "keywords": "痛風發作怎麼辦、痛風發作吃什麼藥、痛風如何止痛、痛風發作舒緩、痛風發作多久會好、急性痛風多久會好、痛風可以吃止痛藥嗎、藥局買的到痛風藥嗎、痛風 看什麼科、尿酸過高要看哪一科",
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "references": [
+      {
+        "title": "台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "2020 ACR Guideline for the Management of Gout",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+      },
+      {
+        "title": "食藥署：秋季痛風易發作，正確治療才有解（2023-09-27）",
+        "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t622145"
+      },
+      {
+        "title": "食藥署藥品仿單查詢平台：健喬秋水仙鹼片 0.5 毫克（內衛藥製字第006271號，須由醫師處方使用）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/內衛藥製字第006271號"
+      },
+      {
+        "title": "食藥署藥品仿單查詢平台：福避痛膜衣錠 80 毫克（衛署藥輸字第025427號：治療中痛風發作不需停藥）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/衛署藥輸字第025427號"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "秋水仙素怎麼吃？發作時第一天最多 1.5 mg，預防時每天最多 1 mg",
+        "url": "../cards/colchicine_use_and_safety.html"
+      },
+      {
+        "title": "痛風飲食禁忌表：內臟、酒、含糖飲料要避免，蛋、奶、蔬果可以吃",
+        "url": "../cards/gout_diet_food_choices.html"
+      },
+      {
+        "title": "吃止痛藥、類固醇一定要配胃藥嗎？多數人短期吃不用，這些人要",
+        "url": "../cards/painkiller_need_stomach_medicine.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "痛風發作可以熱敷嗎？",
+        "answer": "建議冰敷，不要熱敷；冰敷是輔助，還是要就醫。"
+      },
+      {
+        "question": "痛風發作要多喝水嗎？",
+        "answer": "要。心臟、腎臟病需要限水的人，照醫師指示。"
+      },
+      {
+        "question": "痛風發作吃什麼？",
+        "answer": "選低普林食物，例如蛋、奶、米飯、蔬菜，不要節食，見「痛風飲食①」。"
+      }
+    ]
+  },
+  {
+    "cardId": "gout_uric_acid",
+    "image": "img/colchicine_use_and_safety.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/colchicine_use_and_safety.html",
+    "title": "秋水仙素怎麼吃？發作時第一天最多 1.5 mg，預防時每天最多 1 mg",
+    "seoTitle": "秋水仙素怎麼吃？一天幾顆、可以每天吃嗎、副作用、傷腎嗎、藥局買得到嗎｜藥局衛教助手",
+    "metaDescription": "秋水仙素是處方藥，用來治療和預防痛風發作，不是一般止痛藥。發作時常見先吃 1 mg、1 小時後再 0.5 mg，第一天最多 1.5 mg；預防時每天 0.5 mg 一到兩次，最多 1 mg。拉肚子、噁心先停藥；葡萄柚汁和部分藥物會互相影響。",
+    "summary": "秋水仙素是治療和預防痛風發作的處方藥，不是一般止痛藥。發作時和預防時吃法不同，一定照醫師處方。吃了拉肚子、噁心、嘔吐，先停藥再問醫師或藥師。",
+    "sections": [
+      {
+        "heading": "秋水仙素是止痛藥嗎？",
+        "text": "不是。秋水仙素是減少尿酸結晶引起的發炎，用來治療和預防痛風發作，對一般頭痛、肌肉痛沒有用。"
+      },
+      {
+        "heading": "痛風發作時，秋水仙素一天吃幾顆？",
+        "text": "依醫師處方。台灣仿單的常見用法（每顆 0.5 mg）：",
+        "blocks": [
+          {
+            "items": [
+              "第一天：先吃 1 mg（2 顆），1 小時後再吃 0.5 mg（1 顆），第一天最多 1.5 mg（3 顆）。",
+              "第二天起：每天 0.5 mg 一到兩次，直到緩解。",
+              "再來一次療程，要間隔至少 3 天。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "秋水仙素可以每天吃嗎？",
+        "text": "可以，但那是「預防」用法：剛開始吃降尿酸藥的前 3 到 6 個月，醫師常會同時開，每天 0.5 mg 一到兩次，每天最多 1 mg。尿酸達標、一段時間沒發作，醫師會評估停掉。"
+      },
+      {
+        "heading": "秋水仙素傷腎嗎？哪些人要減量？",
+        "text": "70 歲以上、腎功能或肝功能不好的人，藥比較容易累積，醫師會調低劑量或拉長療程間隔。長期吃要定期抽血檢查。"
+      },
+      {
+        "heading": "秋水仙素副作用有哪些？",
+        "blocks": [
+          {
+            "items": [
+              "最常見：拉肚子、噁心、嘔吐、肚子痛 → 先停藥，問醫師或藥師。",
+              "長期吃：少數人會肌肉無力、手腳麻，或血球變少 → 告訴醫師，定期抽血。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "秋水仙素不能和什麼一起吃？",
+        "text": "葡萄柚汁、某些抗生素（如 clarithromycin）、抗黴菌藥、部分心臟或血壓藥，會讓秋水仙素濃度升高。看診、買藥時告訴醫師或藥師你在吃秋水仙素。"
+      },
+      {
+        "heading": "秋水仙素禁忌：兒童、懷孕可以吃嗎？",
+        "text": "兒童、青少年不建議使用。懷孕或計畫懷孕先告訴醫師。"
+      },
+      {
+        "heading": "其他用法說明（不是目前建議的常規用法）",
+        "blocks": [
+          {
+            "items": [
+              "**指引的經驗性用法**：2016 台灣痛風指引提到「預感要發作時，每小時 0.5 mg，共 3～6 顆」。這是經驗性使用方式，請依醫師處方，不要自己照這樣吃。",
+              "**仿單舊文字**：健喬仿單警語段仍寫「每 3～4 小時 0.5 mg，直到腹瀉、嘔吐為止，一日以 3～4 mg 為限」。這是仿單內容，但現在認為劑量偏高；國際指引（ACR 2020）強烈建議用低劑量。"
+            ]
+          }
+        ]
+      }
+    ],
+    "altText": "秋水仙素怎麼吃衛教圖卡：秋水仙素是處方藥用來治療和預防痛風發作不是一般止痛藥；發作時依醫師處方常見先吃 1 mg 1 小時後再吃 0.5 mg 第一天最多 1.5 mg 之後每天 0.5 mg 一到兩次直到緩解；再次療程間隔至少 3 天；預防時剛開始吃降尿酸藥的前 3 到 6 個月每天 0.5 mg 一到兩次每天最多 1 mg；70 歲以上肝腎功能不好醫師會調低劑量；拉肚子噁心嘔吐肚子痛先停藥問醫師或藥師；長期吃要定期抽血肌肉無力手腳麻告訴醫師；葡萄柚汁某些抗生素抗黴菌藥部分心臟或血壓藥會互相影響；兒童青少年不建議使用懷孕或計畫懷孕先告訴醫師",
+    "keywords": "秋水仙素怎麼吃、秋水仙素一天可以吃幾顆、秋水仙素一天吃幾次、秋水仙素可以每天吃嗎、秋水仙素多久吃一次、秋水仙素長期服用、秋水仙素傷腎、秋水仙素副作用、秋水仙素禁忌、秋水仙素是止痛藥嗎、秋水仙素藥局買的到嗎、秋水仙素功效",
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "references": [
+      {
+        "title": "食藥署藥品仿單查詢平台：健喬秋水仙鹼片 0.5 毫克（內衛藥製字第006271號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/內衛藥製字第006271號"
+      },
+      {
+        "title": "台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "2020 ACR Guideline for the Management of Gout",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "痛風發作怎麼辦？儘早就醫、冰敷多喝水，已在吃的降尿酸藥不要停",
+        "url": "../cards/gout_flare_first_aid.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "秋水仙素藥局買得到嗎？",
+        "answer": "買不到，秋水仙素是處方藥，要醫師開立。"
+      },
+      {
+        "question": "秋水仙素多久吃一次？",
+        "answer": "發作時見上方第一天用法；預防時每天一到兩次，照藥袋。"
+      },
+      {
+        "question": "吃秋水仙素沒有拉肚子，正常嗎？",
+        "answer": "正常。低劑量很多人不會拉肚子；拉肚子反而是要停藥的訊號。"
+      },
+      {
+        "question": "秋水仙素可以長期吃嗎？",
+        "answer": "預防用通常 3 到 6 個月，由醫師評估；長期吃要定期抽血。"
+      }
+    ]
+  },
+  {
+    "cardId": "gout_uric_acid",
+    "image": "img/urate_lowering_medicines_safety.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/urate_lowering_medicines_safety.html",
+    "title": "降尿酸藥有哪些？allopurinol、febuxostat、benzbromarone 副作用與會不會傷肝腎",
+    "seoTitle": "降尿酸藥有哪些？降尿酸藥名、副作用、會傷腎傷肝嗎（欣律、福避痛、優力康）｜藥局衛教助手",
+    "metaDescription": "降尿酸藥分兩類：減少尿酸製造的 allopurinol、febuxostat，和幫助排出的 benzbromarone。allopurinol 前幾個月注意皮膚過敏；febuxostat 要驗肝功能、評估心血管；benzbromarone 前 6 個月定期驗肝。尿酸長期太高才傷腎。",
+    "summary": "降尿酸藥分兩類：減少尿酸製造（allopurinol、febuxostat）和幫助尿酸排出（benzbromarone）。三種藥要注意的副作用不同，照醫師安排抽血追蹤。真正傷腎的，是尿酸長期太高。",
+    "sections": [
+      {
+        "heading": "降尿酸藥有哪些？",
+        "text": "市面上還有其他廠牌，以處方上的藥名為準。",
+        "textAfterBlocks": true,
+        "table": {
+          "headers": [
+            "類別",
+            "成分",
+            "藥品舉例（台灣許可證）"
+          ],
+          "rows": [
+            [
+              "減少尿酸製造",
+              "allopurinol",
+              "欣律錠 100 毫克（衛署藥製字第040106號）"
+            ],
+            [
+              "減少尿酸製造",
+              "febuxostat",
+              "福避痛膜衣錠 80 毫克（衛署藥輸字第025427號）"
+            ],
+            [
+              "幫助尿酸排出",
+              "benzbromarone",
+              "優力康錠 100 毫克（衛署藥製字第042147號）"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "allopurinol（欣律）要注意什麼？",
+        "text": "開始後前幾個月最要注意皮膚。出疹、發燒、嘴破、眼睛紅、像感冒一樣，立刻停藥就醫，可能是嚴重皮膚過敏。台灣人帶 HLA-B*5801 基因的比例比歐洲、日本高，帶這個基因的人比較容易發生，用藥前可以和醫師討論檢測。"
+      },
+      {
+        "heading": "febuxostat（福避痛）要注意什麼？",
+        "text": "要定期檢查肝功能。本身有心血管疾病的人，醫師會評估風險再決定。"
+      },
+      {
+        "heading": "benzbromarone（優力康）要注意什麼？",
+        "blocks": [
+          {
+            "items": [
+              "開始用藥前先驗肝功能；開始後前 6 個月定期驗肝功能。",
+              "食慾不振、全身倦怠、尿色變深、眼白變黃，停藥就醫。",
+              "記得多喝水，減少尿酸結石。",
+              "懷孕或可能懷孕的女性不可使用。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "降尿酸藥會傷腎嗎？",
+        "text": "尿酸長期太高才會傷腎（腎結石、尿酸沉積在腎臟）。腎功能不好的人，醫師會調整藥物或劑量，不要因為怕傷腎就自己停藥。"
+      },
+      {
+        "heading": "降尿酸藥會和哪些藥互相影響？",
+        "text": "正在吃 azathioprine 或 mercaptopurine（免疫抑制、血液疾病用藥），一定要告訴醫師：福避痛不能併用，allopurinol 也要調整。allopurinol 也會增強部分抗凝血藥的作用。"
+      }
+    ],
+    "altText": "降尿酸藥有哪些會傷肝腎嗎衛教圖卡：減少尿酸製造 allopurinol、febuxostat；allopurinol 開始後前幾個月最要注意皮膚，出疹發燒嘴破眼睛紅類似感冒立刻停藥就醫，台灣人帶 HLA-B*5801 基因比例較高用藥前可和醫師討論檢測；febuxostat 要定期檢查肝功能，有心血管疾病醫師會評估風險；幫助尿酸排出 benzbromarone 開始用藥前先驗肝功能開始後前 6 個月定期驗肝功能；尿酸長期太高才會傷腎，腎功能不好醫師會調整藥物或劑量；正在吃 azathioprine 或 mercaptopurine 一定要告訴醫師",
+    "keywords": "降尿酸藥物有哪些、降尿酸藥名、降尿酸藥推薦、降尿酸藥物副作用、降尿酸藥會傷腎嗎、benzbromarone、allopurinol、febuxostat、欣律、福避痛、優力康、哪些藥物可以降低尿酸",
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "references": [
+      {
+        "title": "食藥署藥品仿單查詢平台：欣律錠 100 毫克（衛署藥製字第040106號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/衛署藥製字第040106號"
+      },
+      {
+        "title": "食藥署藥品仿單查詢平台：福避痛膜衣錠 80 毫克（衛署藥輸字第025427號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/衛署藥輸字第025427號"
+      },
+      {
+        "title": "食藥署藥品仿單查詢平台：優力康錠 100 毫克（衛署藥製字第042147號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/衛署藥製字第042147號"
+      },
+      {
+        "title": "台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "降尿酸藥要吃一輩子嗎？通常要長期吃，剛開始吃反而容易發作",
+        "url": "../cards/gout_urate_lowering_long_term.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "降尿酸藥哪一種比較好？",
+        "answer": "沒有一定。醫師會看你的腎功能、肝功能、心血管病史和過敏史選擇。"
+      },
+      {
+        "question": "降尿酸藥副作用會不會很多？",
+        "answer": "大部分人可以長期使用，重點是照時間抽血、看到上面的警訊立刻就醫。"
+      },
+      {
+        "question": "降尿酸藥推薦哪一種？",
+        "answer": "降尿酸藥都是處方藥，要醫師評估後開立。"
+      }
+    ]
+  },
+  {
+    "cardId": "gout_uric_acid",
+    "image": "img/gout_urate_lowering_long_term.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_urate_lowering_long_term.html",
+    "title": "降尿酸藥要吃一輩子嗎？通常要長期吃，剛開始吃反而容易發作",
+    "seoTitle": "降尿酸藥要吃多久？可以自己停嗎、痛風可以根治嗎、吃藥為什麼還發作、痛風石會消嗎｜藥局衛教助手",
+    "metaDescription": "降尿酸藥通常要長期持續吃，即使不再發作也一樣，想停先和醫師討論。剛開始吃的前幾個月結晶在溶解移動，反而容易發作，醫師常同時開秋水仙素 3 到 6 個月。尿酸長期低於 6.0，痛風石會慢慢變小。",
+    "summary": "降尿酸藥通常要長期吃，即使很久沒發作也一樣；想停藥先和醫師討論。剛開始吃的幾個月反而容易發作，這是結晶在溶解，不是藥沒效。尿酸長期壓低，痛風石才會越來越小。",
+    "sections": [
+      {
+        "heading": "降尿酸藥要吃多久？",
+        "text": "通常要長期持續吃。目標是尿酸長期低於 6.0 mg/dL（有痛風石低於 5.0）。即使不再發作，指引也建議持續吃；想停藥，先和醫師討論。"
+      },
+      {
+        "heading": "降尿酸藥可以痛才吃嗎？",
+        "text": "不行。降尿酸藥要每天吃，靠的是把尿酸長期壓低；痛的時候才吃，尿酸忽高忽低，反而容易發作。"
+      },
+      {
+        "heading": "為什麼吃了降尿酸藥還會發作？",
+        "blocks": [
+          {
+            "items": [
+              "**剛開始的前幾個月**：關節裡的結晶在溶解、移動，反而容易發作。醫師常同時開秋水仙素，預防 3 到 6 個月。",
+              "**尿酸還沒達標**：也會繼續發作。定期抽血，讓醫師調整劑量。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "發作時降尿酸藥要停嗎？",
+        "text": "不要停，另外處理發作，見「[痛風發作怎麼辦？](../cards/gout_flare_first_aid.html)」。"
+      },
+      {
+        "heading": "痛風石會消嗎？",
+        "text": "會慢慢變小。尿酸長期控制得好，痛風石會慢慢溶解；尿酸愈低，痛風石才會越來越小。"
+      }
+    ],
+    "altText": "降尿酸藥要吃一輩子嗎衛教圖卡：目標尿酸長期低於 6.0 mg/dL 有痛風石低於 5.0；指引建議長期持續吃即使不再發作也一樣想停藥先和醫師討論；吃了為什麼還發作剛開始降尿酸的前幾個月關節裡的結晶在溶解移動反而容易發作醫師常同時開秋水仙素預防 3 到 6 個月；發作時降尿酸藥不要停另外處理發作；尿酸還沒達標也會繼續發作定期抽血讓醫師調整劑量；痛風石會消嗎尿酸長期控制得好痛風石會慢慢變小尿酸低痛風石才會越來越小；降尿酸藥要每天吃不是痛才吃",
+    "keywords": "降尿酸藥要吃多久、尿酸藥要吃一輩子嗎、降尿酸藥可以長期吃嗎、長期吃降尿酸藥、降尿酸藥何時吃、痛風可以根治嗎、痛風會一輩子嗎、為什麼痛風一直發作、痛風石會消嗎",
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "references": [
+      {
+        "title": "台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "Yu KH, et al. Management of gout and hyperuricemia: Multidisciplinary consensus in Taiwan. Int J Rheum Dis 2018",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29363262/"
+      },
+      {
+        "title": "2020 ACR Guideline for the Management of Gout",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+      },
+      {
+        "title": "食藥署藥品仿單查詢平台：福避痛膜衣錠 80 毫克（衛署藥輸字第025427號：開始用藥時易發作、發作不需停藥）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/衛署藥輸字第025427號"
+      },
+      {
+        "title": "食藥署藥品仿單查詢平台：欣律錠 100 毫克（衛署藥製字第040106號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/衛署藥製字第040106號"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "降尿酸藥有哪些？allopurinol、febuxostat、benzbromarone 副作用與會不會傷肝腎",
+        "url": "../cards/urate_lowering_medicines_safety.html"
+      },
+      {
+        "title": "秋水仙素怎麼吃？發作時第一天最多 1.5 mg，預防時每天最多 1 mg",
+        "url": "../cards/colchicine_use_and_safety.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "痛風可以根治嗎？",
+        "answer": "痛風是慢性病，目前沒有吃幾天就斷根的方法；尿酸長期達標，可以大幅減少發作、讓痛風石變小。"
+      },
+      {
+        "question": "吃了三年尿酸都正常，可以停藥嗎？",
+        "answer": "先和醫師討論。自己停藥後尿酸常會再升高，發作跟著回來。"
+      },
+      {
+        "question": "降尿酸藥什麼時候吃？",
+        "answer": "照藥袋，每天固定時間吃，比較不會忘。"
+      }
+    ]
+  },
+  {
+    "cardId": "gout_uric_acid",
+    "image": "img/gout_diet_food_choices.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_diet_food_choices.html",
+    "title": "痛風飲食禁忌表：內臟、酒、含糖飲料要避免，蛋、奶、蔬果可以吃",
+    "seoTitle": "痛風飲食禁忌表：痛風不能吃什麼、可以吃什麼、尿酸高吃什麼好、早餐吃什麼｜藥局衛教助手",
+    "metaDescription": "痛風飲食要避免內臟、濃肉湯、肉汁、雞精、酒（尤其啤酒）、含糖飲料和果汁；海鮮、紅肉、魚少吃；豆製品和肉類適量。米飯麵食、蛋、牛奶、大多數蔬菜和新鮮水果可以吃，咖啡、茶可以喝。發作期不要節食。",
+    "summary": "痛風飲食不用什麼都不敢吃。內臟、濃肉湯、酒、含糖飲料要避免；海鮮紅肉少吃；豆類、肉類適量；米飯、蛋、奶、蔬菜、新鮮水果都可以吃。",
+    "sections": [
+      {
+        "heading": "痛風不能吃什麼？",
+        "blocks": [
+          {
+            "items": [
+              "內臟、濃肉湯、肉汁、雞精",
+              "酒類，尤其啤酒",
+              "含糖飲料、果汁"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "痛風要少吃、適量吃的",
+        "blocks": [
+          {
+            "items": [
+              "少吃：海鮮、紅肉、魚類（海參、海蜇皮除外）",
+              "適量：豆腐、豆漿等豆製品；雞、豬、牛、羊等肉類不要大量吃"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "痛風可以吃什麼？",
+        "text": "米飯麵食、地瓜馬鈴薯、蛋、牛奶和乳製品、大多數蔬菜、新鮮水果。咖啡、茶可以喝。"
+      },
+      {
+        "heading": "痛風發作期吃什麼？",
+        "text": "選低普林食物，例如蛋、奶、米飯、蔬菜。不要趁發作節食減重，快速減重會讓尿酸更高。"
+      },
+      {
+        "heading": "只靠飲食可以控制痛風嗎？",
+        "text": "飲食只能幫忙。已經有痛風的人，藥還是要照醫師處方吃。"
+      }
+    ],
+    "altText": "痛風飲食少吃什麼可以吃什麼衛教圖卡：要避免內臟、濃肉湯、肉汁、雞精，酒類尤其啤酒，含糖飲料和果汁；要少吃海鮮、紅肉、魚類海參海蜇皮除外；適量吃豆腐豆漿等豆製品，雞豬牛羊等肉類不要大量吃；可以放心吃米飯麵食、地瓜馬鈴薯、蛋、牛奶和乳製品、大多數蔬菜、新鮮水果；咖啡茶可以喝；發作期選低普林食物例如蛋奶米飯蔬菜不要節食減重；飲食只能幫忙已經有痛風的人藥還是要照醫師處方吃",
+    "keywords": "痛風飲食禁忌表、痛風不能吃什麼、痛風可以吃什麼、痛風吃什麼最好、尿酸高不能吃什麼、尿酸高吃什麼好、痛風飲食、急性痛風飲食、痛風發作吃什麼、痛風患者適合吃什麼早餐、痛風可以喝茶嗎",
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "references": [
+      {
+        "title": "台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "臺大醫院營養室：低普林飲食衛教單張",
+        "url": "https://www.ntuh.gov.tw/ckfinder_file/DD/files/%E9%A3%B2%E9%A3%9F%E8%A1%9B%E6%95%99%E5%96%AE%E5%BC%B5_%E4%BD%8E%E6%99%AE%E6%9E%97%E9%A3%B2%E9%A3%9F.pdf"
+      },
+      {
+        "title": "2020 ACR Guideline for the Management of Gout",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "痛風可以吃什麼魚、肉、豆、水果？豆漿適量、香蕉柿子都可以",
+        "url": "../cards/gout_diet_fish_meat_soy_fruit.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "痛風早餐吃什麼？",
+        "answer": "蛋、牛奶、吐司或饅頭、地瓜、蔬菜都可以；少喝含糖飲料和果汁。"
+      },
+      {
+        "question": "痛風可以喝茶、喝咖啡嗎？",
+        "answer": "可以，但不要加太多糖。"
+      },
+      {
+        "question": "痛風可以吃的食物有哪些？",
+        "answer": "見上方「痛風可以吃什麼」；魚、肉、豆、水果怎麼選，見「痛風飲食②」。"
+      }
+    ]
+  },
+  {
+    "cardId": "gout_uric_acid",
+    "image": "img/gout_diet_fish_meat_soy_fruit.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_diet_fish_meat_soy_fruit.html",
+    "title": "痛風可以吃什麼魚、肉、豆、水果？豆漿適量、香蕉柿子都可以",
+    "seoTitle": "痛風可以吃什麼魚、什麼肉？可以喝豆漿嗎、可以吃香蕉、柿子嗎、健身高蛋白｜藥局衛教助手",
+    "metaDescription": "痛風吃魚：海參、海蜇皮普林低；沙丁魚、秋刀魚、小魚乾、牡蠣、蛤蜊、蝦普林高要少吃。內臟、肉汁、濃肉湯要避免，肉類不要大量吃。研究發現豆類不增加痛風風險，發作期少吃黃豆豆漿。香蕉、柿子都可以吃。",
+    "summary": "痛風不用完全不吃魚和肉：內臟、濃肉湯要避免，高普林海鮮少吃，肉類不要大量吃。豆類研究顯示不增加痛風風險，平常可以適量吃。新鮮水果沒有禁忌，要少喝的是果汁。",
+    "sections": [
+      {
+        "heading": "痛風可以吃什麼魚？",
+        "blocks": [
+          {
+            "items": [
+              "普林低：海參、海蜇皮",
+              "普林高，要少吃：沙丁魚、秋刀魚、小魚乾、牡蠣、蛤蜊、蝦"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "痛風可以吃什麼肉？",
+        "blocks": [
+          {
+            "items": [
+              "普林最高，要避免：內臟、肉汁、濃肉湯",
+              "雞、鴨、豬、牛、羊肉：不要大量吃"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "痛風可以喝豆漿、吃豆腐嗎？",
+        "text": "可以，平常適量吃沒問題。研究發現吃豆類不會增加痛風風險；發作期少吃黃豆和豆漿。"
+      },
+      {
+        "heading": "痛風可以吃香蕉、柿子嗎？哪些水果不能吃？",
+        "text": "新鮮水果沒有禁忌，香蕉、柿子都可以。要少喝的是果汁和含糖飲料。"
+      },
+      {
+        "heading": "痛風不能吃的蔬菜？",
+        "text": "大多數蔬菜都可以吃；曬乾的香菇、紫菜不要大量吃。"
+      },
+      {
+        "heading": "健身吃高蛋白會痛風嗎？要注意什麼？",
+        "text": "別大量吃肉、喝雞精，運動時多喝水，避免脫水。蛋、牛奶、豆製品可以分擔蛋白質來源；乳清、高蛋白產品怎麼選，見「[高蛋白營養品怎麼選？](../cards/high_protein_supplement.html)」。"
+      },
+      {
+        "heading": "為什麼脫水會誘發痛風？",
+        "text": "流汗多、喝水少時，身體會減少尿量，尿酸排出跟著變少；血液變濃，尿酸濃度上升。尿酸超過血液能溶解的量，就容易在關節形成結晶，引發痛風。所以重訓、跑步、天熱流汗多的時候，記得補水。"
+      }
+    ],
+    "altText": "痛風飲食魚肉豆水果能吃嗎衛教圖卡：魚和海鮮海參海蜇皮普林低，沙丁魚秋刀魚小魚乾牡蠣蛤蜊蝦普林高要少吃；肉內臟肉汁濃肉湯普林最高要避免，雞鴨豬牛羊肉不要大量吃；豆類研究發現吃豆類不會增加痛風風險平常適量吃沒問題發作期少吃黃豆和豆漿；水果新鮮水果沒有禁忌香蕉柿子都可以果汁和含糖飲料要少喝；蔬菜大多數都可以吃曬乾的香菇紫菜不要大量吃；健身吃高蛋白別大量吃肉喝雞精運動時多喝水避免脫水",
+    "keywords": "痛風可以吃什麼魚、痛風不能吃什麼魚、痛風可以吃什麼肉、痛風可以喝豆漿嗎、痛風可以吃香蕉嗎、痛風 柿子、痛風不能吃的水果、尿酸過高不能吃什麼水果、痛風不能吃的蔬菜、痛風 高蛋白",
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "references": [
+      {
+        "title": "國民健康署：喝豆漿會痛風？營養師破解萬年迷思",
+        "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=1425&pid=8448"
+      },
+      {
+        "title": "臺大醫院營養室：低普林飲食衛教單張",
+        "url": "https://www.ntuh.gov.tw/ckfinder_file/DD/files/%E9%A3%B2%E9%A3%9F%E8%A1%9B%E6%95%99%E5%96%AE%E5%BC%B5_%E4%BD%8E%E6%99%AE%E6%9E%97%E9%A3%B2%E9%A3%9F.pdf"
+      },
+      {
+        "title": "台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "臺大醫院健康電子報 220 期：認識痛風性關節炎",
+        "url": "https://epaper.ntuh.gov.tw/health/202603/PDF/認識痛風性關節炎-冬天吃補讓你補得安心-不補出毛病.pdf"
+      },
+      {
+        "title": "照護線上／元氣網：痛風不是吃止痛藥就好",
+        "url": "https://health.udn.com/health/story/5975/5711537"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "痛風飲食禁忌表：內臟、酒、含糖飲料要避免，蛋、奶、蔬果可以吃",
+        "url": "../cards/gout_diet_food_choices.html"
+      },
+      {
+        "title": "高蛋白營養補充品怎麼看？蛋白質、熱量與適用族群",
+        "url": "../cards/high_protein_supplement.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "痛風可以吃雞肉嗎？",
+        "answer": "可以，但不要大量吃；有些醫院的清單把雞胸肉也列在高普林。"
+      },
+      {
+        "question": "痛風可以吃蝦嗎？",
+        "answer": "蝦普林偏高，要少吃，發作期先不要吃。"
+      },
+      {
+        "question": "菇類普林高，不能吃嗎？",
+        "answer": "新鮮菇類適量可以；曬乾的香菇不要大量吃。"
+      }
+    ]
+  },
+  {
+    "cardId": "gout_uric_acid",
+    "image": "img/gout_lifestyle_uric_acid.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_lifestyle_uric_acid.html",
+    "title": "尿酸怎麼降？每天喝水 2000 c.c.、避開酒和含糖飲料，保健品沒有推薦",
+    "seoTitle": "如何降低尿酸？尿酸過高怎麼改善、要多喝水嗎、可以快速降嗎、保健品和魚油有用嗎｜藥局衛教助手",
+    "metaDescription": "降尿酸的生活方法：每天喝水 2000 c.c. 以上（限水的人照醫師指示）、避免酒和含糖飲料、慢慢減重每月不超過 1 公斤、適度規律運動。治療指引沒有推薦用保健品降尿酸，也不建議額外補充維生素 C。已經痛風，生活調整不能取代藥。",
+    "summary": "降尿酸的生活方法是多喝水、避開酒和含糖飲料、慢慢減重、規律運動。治療指引沒有推薦用保健品降尿酸。已經痛風的人，生活調整是幫忙，不能取代降尿酸藥。",
+    "sections": [
+      {
+        "heading": "尿酸過高要多喝水嗎？喝多少？",
+        "text": "要。每天 2000 c.c. 以上，幫助尿酸從尿液排出。心臟、腎臟病要限水的人，照醫師指示。"
+      },
+      {
+        "heading": "尿酸高可以喝酒、含糖飲料嗎？",
+        "blocks": [
+          {
+            "items": [
+              "酒：避免，尤其啤酒。",
+              "含糖飲料、果汁：避免，果糖會讓尿酸升高。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "可以快速降尿酸嗎？減重要多快？",
+        "text": "不要求快。體重慢慢減，每個月不超過 1 公斤，不要斷食；減太快反而讓尿酸升高、誘發發作。"
+      },
+      {
+        "heading": "運動有幫助嗎？",
+        "text": "適度、規律運動有幫助；劇烈運動流汗多，記得補水。"
+      },
+      {
+        "heading": "降尿酸保健品有用嗎？",
+        "text": "治療指引沒有推薦用保健品降尿酸，也不建議額外補充維生素 C。已經痛風的人，保健品不能取代藥。"
+      },
+      {
+        "heading": "已經有痛風，生活調整就夠了嗎？",
+        "text": "不夠。生活調整不能取代降尿酸藥，藥照醫師處方吃，見「[降尿酸藥要吃一輩子嗎？](../cards/gout_urate_lowering_long_term.html)」。"
+      }
+    ],
+    "altText": "尿酸怎麼降衛教圖卡：多喝水每天 2000 c.c. 以上心臟腎臟病要限水的人照醫師指示；酒避免尤其啤酒；含糖飲料果汁避免；體重慢慢減每個月不超過 1 公斤不要斷食；運動適度規律；保健品治療指引沒有推薦用保健品降尿酸不建議額外補充維生素 C；已經有痛風生活調整不能取代降尿酸藥",
+    "keywords": "如何降低尿酸、尿酸怎麼降下來、尿酸過高怎麼改善、尿酸高怎麼辦、如何快速降低尿酸、尿酸過高要多喝水嗎、尿酸高可以吃魚油嗎、降尿酸保健品",
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "references": [
+      {
+        "title": "台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "臺大醫院營養室：低普林飲食衛教單張（每日 2000 毫升以上）",
+        "url": "https://www.ntuh.gov.tw/ckfinder_file/DD/files/%E9%A3%B2%E9%A3%9F%E8%A1%9B%E6%95%99%E5%96%AE%E5%BC%B5_%E4%BD%8E%E6%99%AE%E6%9E%97%E9%A3%B2%E9%A3%9F.pdf"
+      },
+      {
+        "title": "2020 ACR Guideline for the Management of Gout",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+      },
+      {
+        "title": "食藥署藥品仿單查詢平台：欣律錠 100 毫克（衛署藥製字第040106號：大量維生素 C 與腎結石）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/衛署藥製字第040106號"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "降尿酸藥要吃一輩子嗎？通常要長期吃，剛開始吃反而容易發作",
+        "url": "../cards/gout_urate_lowering_long_term.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "吃維生素 C 可以降尿酸嗎？",
+        "answer": "不建議額外補充。國際指引（ACR 2020）不建議為了降尿酸補充維生素 C；欣律（allopurinol）仿單也提醒，大量吃維生素 C 可能增加腎結石的機會。"
+      },
+      {
+        "question": "尿酸高可以吃魚油嗎？",
+        "answer": "目前治療指引沒有推薦用魚油降尿酸。有其他原因要吃，先問醫師或藥師。"
+      },
+      {
+        "question": "痛風可以喝茶嗎？",
+        "answer": "可以，選無糖或少糖。"
+      }
+    ]
   }
 ]

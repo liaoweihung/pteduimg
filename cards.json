@@ -6474,5 +6474,37 @@
       "infectious_disease",
       "colorectal_surgery"
     ]
+  },
+  "gout_uric_acid": {
+    "title": "痛風與尿酸",
+    "category": "public_education",
+    "topics": [
+      "chronic_conditions"
+    ],
+    "order": 127,
+    "hidden": false,
+    "icon": "🦶",
+    "tags": [
+      "痛風",
+      "尿酸",
+      "高尿酸血症",
+      "降尿酸藥"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/gout_causes_uric_acid_crystals.webp",
+      "img/gout_symptoms_and_diagnosis.webp",
+      "img/gout_uric_acid_levels.webp",
+      "img/gout_flare_first_aid.webp",
+      "img/colchicine_use_and_safety.webp",
+      "img/urate_lowering_medicines_safety.webp",
+      "img/gout_urate_lowering_long_term.webp",
+      "img/gout_diet_food_choices.webp",
+      "img/gout_diet_fish_meat_soy_fruit.webp",
+      "img/gout_lifestyle_uric_acid.webp"
+    ],
+    "departments": [
+      "metabolism"
+    ]
   }
 }

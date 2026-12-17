@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：456
-- 失敗頁數：88
+- 成功加入文字頁數：457
+- 失敗頁數：97
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -549,3 +549,13 @@
 | diarrhea_drugs | 正露丸怎麼吃？喇叭牌用法、年齡限制與常見爭議一次看 | https://liaoweihung.github.io/pteduimg/cards/seirogan_pills.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | constipation_medicines | 氧化鎂怎麼吃？飯前還飯後、能長期吃嗎與藥物間隔 | https://liaoweihung.github.io/pteduimg/cards/magnesium_oxide_constipation.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | supplement_drug_qa | 鳳梨酵素是消炎消腫還是助消化？藥品和保健品差在這 | https://liaoweihung.github.io/pteduimg/cards/bromelain_enzyme.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_uric_acid | 痛風是怎麼來的？尿酸太高結晶卡在關節，喝酒、脫水、斷食都會誘發 | https://liaoweihung.github.io/pteduimg/cards/gout_causes_uric_acid_crystals.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gout_uric_acid | 怎麼知道是痛風？半夜突然關節紅腫劇痛，大腳趾最常見 | https://liaoweihung.github.io/pteduimg/cards/gout_symptoms_and_diagnosis.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_uric_acid | 尿酸多少算高？超過 7.0 mg/dL 是高尿酸，痛風要降到 6.0 以下 | https://liaoweihung.github.io/pteduimg/cards/gout_uric_acid_levels.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gout_uric_acid | 痛風發作怎麼辦？儘早就醫、冰敷多喝水，已在吃的降尿酸藥不要停 | https://liaoweihung.github.io/pteduimg/cards/gout_flare_first_aid.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gout_uric_acid | 秋水仙素怎麼吃？發作時第一天最多 1.5 mg，預防時每天最多 1 mg | https://liaoweihung.github.io/pteduimg/cards/colchicine_use_and_safety.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gout_uric_acid | 降尿酸藥有哪些？allopurinol、febuxostat、benzbromarone 副作用與會不會傷肝腎 | https://liaoweihung.github.io/pteduimg/cards/urate_lowering_medicines_safety.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gout_uric_acid | 降尿酸藥要吃一輩子嗎？通常要長期吃，剛開始吃反而容易發作 | https://liaoweihung.github.io/pteduimg/cards/gout_urate_lowering_long_term.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gout_uric_acid | 痛風飲食禁忌表：內臟、酒、含糖飲料要避免，蛋、奶、蔬果可以吃 | https://liaoweihung.github.io/pteduimg/cards/gout_diet_food_choices.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gout_uric_acid | 痛風可以吃什麼魚、肉、豆、水果？豆漿適量、香蕉柿子都可以 | https://liaoweihung.github.io/pteduimg/cards/gout_diet_fish_meat_soy_fruit.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gout_uric_acid | 尿酸怎麼降？每天喝水 2000 c.c.、避開酒和含糖飲料，保健品沒有推薦 | https://liaoweihung.github.io/pteduimg/cards/gout_lifestyle_uric_acid.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
