@@ -589,6 +589,13 @@ def check_topic_navigation(cards, manual, failures):
           "\n".join(errors), failures)
 
 
+def page_content_keywords(record: dict | None) -> str:
+    """Per-page search keywords from a data/card_content.json record, mirroring build.py's card_content_keywords."""
+    value = (record or {}).get('keywords')
+    items = value if isinstance(value, list) else re.split(r'[、,，]', value or '')
+    return '、'.join(word for word in (re.sub(r'\s+', ' ', str(item or '')).strip() for item in items) if word)
+
+
 def check_wound_regrouping(cards: dict, manual: dict, failures: list[str]) -> None:
     """Protect the pre-reorganization identities, not just key uniqueness."""
     legacy = ['slipped_fall_wound', 'wound_oint', 'scar_remove', 'scar_remove_detail',
@@ -622,7 +629,9 @@ def check_wound_regrouping(cards: dict, manual: dict, failures: list[str]) -> No
             if len(matching) != 1 or matching[0].get('image') != image:
                 errors.append(image + ': duplicate or mismatched text record')
             page_seo = seo.get(f'cards/{Path(image).stem}.html', {})
-            if page_seo.get('keywords') != '、'.join(card['tags']):
+            page_keywords = page_content_keywords(matching[0] if matching else None)
+            expected_keywords = page_keywords or '、'.join(card['tags'])
+            if page_seo.get('keywords') != expected_keywords:
                 errors.append(image + ': stale series search tags')
             if page_seo.get('og_image') != 'https://liaoweihung.github.io/pteduimg/' + image:
                 errors.append(image + ': stale share image')
