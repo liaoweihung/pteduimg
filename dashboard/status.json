@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T14:02:23+08:00",
-  "baseline": "94c593af93f5737ec292af80273e0490c5899f9d",
-  "scope": "網站來源快照；版本 94c593af",
+  "generatedAt": "2026-12-17T18:39:19+08:00",
+  "baseline": "d5837cd1aae56bbe9e3094bb5f115eb1a0889dde",
+  "scope": "網站來源快照；版本 d5837cd1",
   "counts": {
-    "cards": 658,
-    "series": 124,
-    "allSeries": 128,
+    "cards": 662,
+    "series": 125,
+    "allSeries": 129,
     "hidden": 4,
     "retired": 14,
     "areas": 20,
@@ -27,7 +27,7 @@
     "insect_repellent": 3,
     "medication_basics": 10,
     "smoking_cessation": 3,
-    "chronic_conditions": 7,
+    "chronic_conditions": 8,
     "intimate_health": 4,
     "elimination_care": 10,
     "sleep": 3,
@@ -1684,6 +1684,18 @@
       "departments": [
         "metabolism"
       ]
+    },
+    {
+      "id": "gout_drugs",
+      "title": "痛風用藥",
+      "count": 4,
+      "hidden": false,
+      "areas": [
+        "chronic_conditions"
+      ],
+      "departments": [
+        "metabolism"
+      ]
     }
   ],
   "issues": [
@@ -2842,6 +2854,40 @@
         "text_status",
         "reference_status",
         "date_status"
+      ]
+    },
+    {
+      "title": "Allopurinol 怎麼吃？降尿酸機轉、HLA-B*5801 基因與皮膚過敏警訊",
+      "path": "cards/gout_drug_allopurinol.html",
+      "series": "gout_drugs",
+      "issues": [
+        "text_status",
+        "reference_status"
+      ]
+    },
+    {
+      "title": "Benzbromarone（優力康）怎麼用？肝功能監測、多喝水防結石與五大禁忌",
+      "path": "cards/gout_drug_benzbromarone.html",
+      "series": "gout_drugs",
+      "issues": [
+        "reference_status"
+      ]
+    },
+    {
+      "title": "Colchicine（秋水仙素）怎麼用？發作與預防劑量、副作用與交互作用",
+      "path": "cards/gout_drug_colchicine.html",
+      "series": "gout_drugs",
+      "issues": [
+        "text_status",
+        "reference_status"
+      ]
+    },
+    {
+      "title": "Febuxostat（福避痛）怎麼用？劑量、心血管與肝功能警語、禁用藥物",
+      "path": "cards/gout_drug_febuxostat.html",
+      "series": "gout_drugs",
+      "issues": [
+        "reference_status"
       ]
     },
     {
@@ -4429,30 +4475,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 456,
+      "machine_pass": 458,
       "missing": 104,
-      "partial": 98
+      "partial": 100
     },
     "reference_status": {
       "machine_pass": 450,
       "missing": 171,
-      "partial": 37
+      "partial": 41
     },
     "date_status": {
-      "machine_pass": 408,
+      "machine_pass": 412,
       "missing": 169,
       "partial": 81
     },
     "footer_status": {
-      "machine_pass": 658
+      "machine_pass": 662
     },
     "jsonld_status": {
-      "machine_pass": 658
+      "machine_pass": 662
     }
   },
   "sync": {
-    "pages": 662,
-    "fields": 670,
+    "pages": 666,
+    "fields": 674,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -6476,6 +6522,30 @@
       },
       {
         "page": "gout_diet_food_choices",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_drug_allopurinol",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_drug_benzbromarone",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_drug_colchicine",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_drug_febuxostat",
         "fields": [
           "rules_sha256"
         ]
