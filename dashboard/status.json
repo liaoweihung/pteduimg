@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T02:05:13+08:00",
-  "baseline": "cfe9805b7c8e64c90bf5e1754ee901155f0810f3",
-  "scope": "網站來源快照；版本 cfe9805b",
+  "generatedAt": "2026-12-17T11:32:24+08:00",
+  "baseline": "8f1cb22f86e2508a8ecbaaaf57e19aec60c1cec6",
+  "scope": "網站來源快照；版本 8f1cb22f",
   "counts": {
     "cards": 648,
     "series": 123,
@@ -3531,14 +3531,6 @@
       ]
     },
     {
-      "title": "家人得蟯蟲，全家都要吃藥嗎？孕婦、哺乳媽媽和幼兒怎麼辦？",
-      "path": "cards/pinworm_family_treatment.html",
-      "series": "pinworm_anal_itch",
-      "issues": [
-        "text_status"
-      ]
-    },
-    {
       "title": "縫合／術後傷口，回家怎麼照顧？",
       "path": "cards/postoperative_wound.html",
       "series": "postoperative_wound",
@@ -4326,9 +4318,9 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 454,
+      "machine_pass": 455,
       "missing": 104,
-      "partial": 90
+      "partial": 89
     },
     "reference_status": {
       "machine_pass": 450,
