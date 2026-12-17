@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T18:39:19+08:00",
-  "baseline": "d5837cd1aae56bbe9e3094bb5f115eb1a0889dde",
-  "scope": "網站來源快照；版本 d5837cd1",
+  "generatedAt": "2026-12-17T22:51:59+08:00",
+  "baseline": "aac1dac6fb0e50844d097c909b36841c68a6e2f8",
+  "scope": "網站來源快照；版本 aac1dac6",
   "counts": {
     "cards": 662,
     "series": 125,
@@ -1914,24 +1914,6 @@
       "title": "輕度發炎型青春痘日常照護怎麼做",
       "path": "cards/acne_dailycare.html",
       "series": "acne",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "痘痘破了怎麼辦？還能擦藥、貼痘痘貼嗎？",
-      "path": "cards/acne_patch_broken_skin.html",
-      "series": "acne_patch_use",
-      "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "痘痘貼怎麼用？要貼多久、多久換一次",
-      "path": "cards/acne_patch_how_to_use.html",
-      "series": "acne_patch_use",
       "issues": [
         "reference_status",
         "date_status"
@@ -4480,14 +4462,14 @@
       "partial": 100
     },
     "reference_status": {
-      "machine_pass": 450,
-      "missing": 171,
+      "machine_pass": 452,
+      "missing": 169,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 412,
-      "missing": 169,
-      "partial": 81
+      "machine_pass": 414,
+      "missing": 168,
+      "partial": 80
     },
     "footer_status": {
       "machine_pass": 662
@@ -4498,7 +4480,7 @@
   },
   "sync": {
     "pages": 666,
-    "fields": 674,
+    "fields": 704,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -5047,12 +5029,14 @@
       {
         "page": "adult_cold_brands_01",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_02",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -5065,30 +5049,35 @@
       {
         "page": "adult_cold_brands_04",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_05",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_06",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_07",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_08",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6763,12 +6752,14 @@
       {
         "page": "ibuprofen_sol",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "idofen_suspension",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7123,6 +7114,7 @@
       {
         "page": "macsafe_suspension",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7279,6 +7271,7 @@
       {
         "page": "notice_ped_fever_reducer",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7507,84 +7500,98 @@
       {
         "page": "ped_asthma_meptin_liquid",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_butamirate",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cetirizine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cough_mixture",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cypromin",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_exdila_liquid",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_guaphen_syrup",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_koko_sou_syrup",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_levocetirizine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_loratadine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_mintapp_syrup",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_muco",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_musco_solution",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_nocough_syrup",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7597,24 +7604,28 @@
       {
         "page": "ped_cold_secorine",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_soltan",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_sortuss",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_triprolidine_pse",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8093,6 +8104,7 @@
       {
         "page": "spiz_01",
         "fields": [
+          "source_sha256",
           "rules_sha256"
         ]
       },
