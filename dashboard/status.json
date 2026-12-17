@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T13:27:09+08:00",
-  "baseline": "2f19e034020abdcf6732e446db091670038e32a7",
-  "scope": "網站來源快照；版本 2f19e034",
+  "generatedAt": "2026-12-17T14:02:23+08:00",
+  "baseline": "94c593af93f5737ec292af80273e0490c5899f9d",
+  "scope": "網站來源快照；版本 94c593af",
   "counts": {
-    "cards": 648,
-    "series": 123,
-    "allSeries": 127,
+    "cards": 658,
+    "series": 124,
+    "allSeries": 128,
     "hidden": 4,
     "retired": 14,
     "areas": 20,
@@ -27,7 +27,7 @@
     "insect_repellent": 3,
     "medication_basics": 10,
     "smoking_cessation": 3,
-    "chronic_conditions": 6,
+    "chronic_conditions": 7,
     "intimate_health": 4,
     "elimination_care": 10,
     "sleep": 3,
@@ -1672,6 +1672,18 @@
         "infectious_disease",
         "colorectal_surgery"
       ]
+    },
+    {
+      "id": "gout_uric_acid",
+      "title": "痛風與尿酸",
+      "count": 10,
+      "hidden": false,
+      "areas": [
+        "chronic_conditions"
+      ],
+      "departments": [
+        "metabolism"
+      ]
     }
   ],
   "issues": [
@@ -2267,6 +2279,16 @@
       ]
     },
     {
+      "title": "秋水仙素怎麼吃？發作時第一天最多 1.5 mg，預防時每天最多 1 mg",
+      "path": "cards/colchicine_use_and_safety.html",
+      "series": "gout_uric_acid",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "保可淨、耐福力散等清腸劑怎麼喝？",
       "path": "cards/colonoscopy_bowel_prep_meds.html",
       "series": "colonoscopy_prep",
@@ -2789,6 +2811,85 @@
       "series": "nausea_adult",
       "issues": [
         "text_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "痛風是怎麼來的？尿酸太高結晶卡在關節，喝酒、脫水、斷食都會誘發",
+      "path": "cards/gout_causes_uric_acid_crystals.html",
+      "series": "gout_uric_acid",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "痛風可以吃什麼魚、肉、豆、水果？豆漿適量、香蕉柿子都可以",
+      "path": "cards/gout_diet_fish_meat_soy_fruit.html",
+      "series": "gout_uric_acid",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "痛風飲食禁忌表：內臟、酒、含糖飲料要避免，蛋、奶、蔬果可以吃",
+      "path": "cards/gout_diet_food_choices.html",
+      "series": "gout_uric_acid",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "痛風發作怎麼辦？儘早就醫、冰敷多喝水，已在吃的降尿酸藥不要停",
+      "path": "cards/gout_flare_first_aid.html",
+      "series": "gout_uric_acid",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "尿酸怎麼降？每天喝水 2000 c.c.、避開酒和含糖飲料，保健品沒有推薦",
+      "path": "cards/gout_lifestyle_uric_acid.html",
+      "series": "gout_uric_acid",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "怎麼知道是痛風？半夜突然關節紅腫劇痛，大腳趾最常見",
+      "path": "cards/gout_symptoms_and_diagnosis.html",
+      "series": "gout_uric_acid",
+      "issues": [
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "降尿酸藥要吃一輩子嗎？通常要長期吃，剛開始吃反而容易發作",
+      "path": "cards/gout_urate_lowering_long_term.html",
+      "series": "gout_uric_acid",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
+      "title": "尿酸多少算高？超過 7.0 mg/dL 是高尿酸，痛風要降到 6.0 以下",
+      "path": "cards/gout_uric_acid_levels.html",
+      "series": "gout_uric_acid",
+      "issues": [
+        "text_status",
+        "reference_status",
         "date_status"
       ]
     },
@@ -4105,6 +4206,16 @@
       ]
     },
     {
+      "title": "降尿酸藥有哪些？allopurinol、febuxostat、benzbromarone 副作用與會不會傷肝腎",
+      "path": "cards/urate_lowering_medicines_safety.html",
+      "series": "gout_uric_acid",
+      "issues": [
+        "text_status",
+        "reference_status",
+        "date_status"
+      ]
+    },
+    {
       "title": "步驟一：洗淨雙手並準備塞劑",
       "path": "cards/vag_1.html",
       "series": "vaginal",
@@ -4318,30 +4429,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 455,
+      "machine_pass": 456,
       "missing": 104,
-      "partial": 89
+      "partial": 98
     },
     "reference_status": {
       "machine_pass": 450,
       "missing": 171,
-      "partial": 27
+      "partial": 37
     },
     "date_status": {
       "machine_pass": 408,
       "missing": 169,
-      "partial": 71
+      "partial": 81
     },
     "footer_status": {
-      "machine_pass": 648
+      "machine_pass": 658
     },
     "jsonld_status": {
-      "machine_pass": 648
+      "machine_pass": 658
     }
   },
   "sync": {
-    "pages": 652,
-    "fields": 660,
+    "pages": 662,
+    "fields": 670,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -5560,6 +5671,12 @@
         ]
       },
       {
+        "page": "colchicine_use_and_safety",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "colonoscopy_bowel_prep_meds",
         "fields": [
           "rules_sha256"
@@ -6341,6 +6458,54 @@
       },
       {
         "page": "golden_cross_stomach_powder",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_causes_uric_acid_crystals",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_diet_fish_meat_soy_fruit",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_diet_food_choices",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_flare_first_aid",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_lifestyle_uric_acid",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_symptoms_and_diagnosis",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_urate_lowering_long_term",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "gout_uric_acid_levels",
         "fields": [
           "rules_sha256"
         ]
@@ -8097,6 +8262,12 @@
       },
       {
         "page": "treatment_of_Hpylore",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "urate_lowering_medicines_safety",
         "fields": [
           "rules_sha256"
         ]
