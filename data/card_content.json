@@ -42226,5 +42226,233 @@
         "answer": "可以，選無糖或少糖。"
       }
     ]
+  },
+  {
+    "cardId": "gout_drugs",
+    "image": "img/gout_drug_colchicine.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_drug_colchicine.html",
+    "title": "Colchicine（秋水仙素）怎麼用？發作與預防劑量、副作用與交互作用",
+    "summary": "Colchicine（秋水仙素）是治療與預防痛風發作的處方消炎藥，沒有降尿酸效果，也不是一般止痛藥。急性發作第 1 天先吃 1 mg、1 小時後再吃 0.5 mg（上限 1.5 mg）；預防發作則每天 0.5 mg 1～2 次。出現腹瀉或嘔吐應先停藥並諮詢醫療人員。",
+    "sections": [
+      {
+        "heading": "秋水仙素能降尿酸嗎？它是一般的止痛藥嗎？",
+        "text": "都不是。Colchicine 沒有降低血中尿酸的功能，也不是一般非類固醇消炎止痛藥（NSAID），而是針對痛風發炎反應的處方藥，主要用於緩解急性痛風發作，以及在開始降尿酸治療前 3 到 6 個月預防發作。"
+      },
+      {
+        "heading": "發作時與預防時怎麼吃？",
+        "text": "急性發作：依食藥署核准仿單，最初服用 1 mg，1 小時後再服用 0.5 mg（或 0.5 mg 一天 3 次，第 1 天最大劑量 1.5 mg）；第 2 天起每天 0.5 mg 1～2 次直到緩解，重複療程須間隔至少 3 天。預防發作（一般成人及大於 16 歲青少年）：每天 0.5 mg 1～2 次，每日最大建議劑量 1 mg。（註：現行仿單警語段仍留有「每 3～4 小時 0.5 mg、一日 3～4 mg」的舊式高劑量文字，與同一仿單用法用量段不一致，請依低劑量方案服用；《台灣痛風與高尿酸血症 2016 診治指引》（非仿單）另記載部分臨床醫師依經驗，在有發作預感時採用前 3 小時每小時 0.5 mg、共 3～6 粒的用法，均以醫師處方為準。）"
+      },
+      {
+        "heading": "沒有發作，為什麼醫師還開秋水仙素？",
+        "text": "剛開始吃降尿酸藥的前 3 到 6 個月，血中尿酸下降會促使關節內結晶溶解移動，反而容易誘發痛風。醫師開立低劑量秋水仙素是用來「預防發作」，並非開錯藥。"
+      },
+      {
+        "heading": "肝腎功能不全、年長者與特殊族群注意",
+        "text": "輕中度肝腎功能不全者無須調劑量但須密切監控；嚴重腎功能不全（Clcr <30 mL/min）預防起始劑量降至每日 0.25 mg（透析者每週兩次 0.25 mg），治療發作每 2 週至多重複一次療程。嚴重肝功能不全者預防應考量調低劑量。兒童及青少年不建議使用；孕婦或可能懷孕婦女以不投與為原則。"
+      },
+      {
+        "heading": "副作用與交互作用：拉肚子先停藥、避開葡萄柚汁",
+        "text": "出現腹瀉、噁心、嘔吐、腹痛等腸胃反應應先停藥或減量並聯絡醫師或藥師，過量可能引起嚴重急性中毒。長期服用應定期抽血、驗尿與檢查肝功能，若出現肌肉無力或手腳麻木請告知醫師。用藥前 14 天內曾用強效／中效 CYP3A4 抑制劑（如葡萄柚汁、clarithromycin、itraconazole、diltiazem、verapamil）或 P-gp 抑制劑（如 cyclosporine、amiodarone）須依仿單調整劑量。藥局無法直接購買，須經醫師處方。"
+      }
+    ],
+    "altText": "痛風用藥衛教圖卡第 1 張：Colchicine（秋水仙素）怎麼用？",
+    "keywords": "秋水仙素、colchicine、健喬秋水仙鹼片、內衛藥製字第006271號、秋水仙素交互作用、秋水仙素葡萄柚汁、秋水仙素懷孕、秋水仙素洗腎、秋水仙素老年人劑量、秋水仙素兒童",
+    "related_links": [
+      {
+        "title": "秋水仙素怎麼吃？（一般用法、副作用、長期使用）",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/colchicine_use_and_safety.html"
+      },
+      {
+        "title": "痛風發作怎麼辦？",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/gout_flare_first_aid.html"
+      }
+    ],
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "AI 依食藥署官方仿單與痛風診治指引整理",
+    "references": [
+      {
+        "title": "食藥署仿單：\"健喬\"秋水仙鹼片0.5毫克（內衛藥製字第006271號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E5%85%A7%E8%A1%9B%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC006271%E8%99%9F"
+      },
+      {
+        "title": "中華民國風濕病醫學會：台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "ACR 2020 Guideline for the Management of Gout",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "gout_drugs",
+    "image": "img/gout_drug_allopurinol.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_drug_allopurinol.html",
+    "title": "Allopurinol 怎麼吃？降尿酸機轉、HLA-B*5801 基因與皮膚過敏警訊",
+    "summary": "Allopurinol 是減少尿酸製造的長期處方藥，沒有急性止痛效果，發作期間原本在吃也不要自行停藥。台灣人帶有 HLA-B*5801 基因比例較高，用藥前可先與醫師討論檢測；服藥前幾個月若出現皮疹、發燒、嘴破或眼睛紅，必須立刻停藥就醫。",
+    "sections": [
+      {
+        "heading": "Allopurinol 的作用與發作時能不能止痛？",
+        "text": "Allopurinol（異嘌呤醇）透過抑制黃嘌呤氧化酶減少尿酸生成，適用於痛風、痛風性關節炎與尿酸結石。它沒有抗發炎或止痛效力，不能用於急性止痛；剛開始吃的前幾個月反而可能因結晶溶解而暫時增加發作，醫師常併用秋水仙素或 NSAID 預防 3～6 個月。若服藥期間發作，allopurinol 不要自行停藥，另外用消炎藥處理發作。"
+      },
+      {
+        "heading": "怎麼吃與腎功能不全劑量調整",
+        "text": "一般成人從每天 100 mg 起，每週依血中尿酸逐步調整（每次約增 100 mg），輕度痛風維持劑量約 200～300 mg/天，中重度痛風石約 400～600 mg/天，每日最大劑量 800 mg（單次不超過 300 mg）。如有需要可飯後服用並多喝水。未洗腎之腎功能不全者須依肌酸酐清除率（Clcr）減量：Clcr 10–20 mL/min 每日 200 mg；Clcr 3–10 mL/min 每日不超過 100 mg；Clcr <3 mL/min 間隔超過 24 小時。"
+      },
+      {
+        "heading": "HLA-B*5801 基因檢測與嚴重皮膚過敏警訊",
+        "text": "台灣族群帶有 HLA-B*5801 基因的比例較高，與史蒂文生氏強生症候群（SJS）、毒性表皮溶解症（TEN）及藥物過敏症候群（DRESS）明顯相關，初次用藥前可與醫師討論檢測。但基因陰性仍可能過敏，且風險集中在開始用藥後最初幾個月；只要出現皮疹、蕁麻疹、發燒、顫慄、喉嚨痛、嘴唇或口腔潰瘍、眼睛紅腫，應立即停藥就醫，嚴重反應後不得再使用。"
+      },
+      {
+        "heading": "重要藥物交互作用與定期追蹤",
+        "text": "併用 azathioprine 或 mercaptopurine 會顯著增加嚴重骨髓抑制毒性（若必須併用須大幅減量並嚴密監測）；併用 warfarin 類抗凝血劑會增強藥效須監測 PT/INR；併用 thiazide 利尿劑（尤其腎功能不全者）可能增加過敏風險；併用 amoxicillin/ampicillin 可能增加皮疹；大量維生素 C 則可能增加黃嘌呤腎結石風險。建議定期追蹤血球、肝腎功能與尿酸。"
+      }
+    ],
+    "altText": "痛風用藥衛教圖卡第 2 張：Allopurinol 怎麼吃？",
+    "keywords": "allopurinol、欣律錠、SYNORID、衛署藥製字第040106號、allopurinol 過敏、HLA-B*5801、史蒂文生氏強生症候群、allopurinol 交互作用、allopurinol 懷孕、allopurinol 洗腎",
+    "related_links": [
+      {
+        "title": "降尿酸藥有哪些？（三類比較、會不會傷肝腎）",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/urate_lowering_medicines_safety.html"
+      },
+      {
+        "title": "降尿酸藥要吃一輩子嗎？",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/gout_urate_lowering_long_term.html"
+      }
+    ],
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "AI 依食藥署官方仿單與痛風診治指引整理",
+    "references": [
+      {
+        "title": "食藥署仿單：欣律錠100毫克（衛署藥製字第040106號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC040106%E8%99%9F"
+      },
+      {
+        "title": "中華民國風濕病醫學會：台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "ACR 2020 Guideline for the Management of Gout",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "gout_drugs",
+    "image": "img/gout_drug_febuxostat.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_drug_febuxostat.html",
+    "title": "Febuxostat（福避痛）怎麼用？劑量、心血管與肝功能警語、禁用藥物",
+    "summary": "Febuxostat 是每天一次、減少尿酸製造的處方藥，輕中度腎功能不全無須調劑量，但不建議用於無症狀高尿酸血症。用藥前應先驗肝功能，有心血管疾病史者須由醫師評估風險，且絕對禁止與 azathioprine 或 mercaptopurine 併用。",
+    "sections": [
+      {
+        "heading": "適應症與怎麼吃（含腎功能調整）",
+        "text": "Febuxostat 用於治療慢性痛風病人的高尿酸血症（仿單明載不建議用於無症狀高尿酸血症）。建議起始劑量為每天一次 40 mg，2 週後若血清尿酸未低於 6 mg/dL 可調至 80 mg 每天一次，飯前飯後皆可。輕中度腎功能不全無須調劑量，嚴重腎功能不全（Clcr 15–29 mL/min）上限為每日 40 mg。"
+      },
+      {
+        "heading": "吃福避痛期間關節痛或發作，可以先停藥嗎？",
+        "text": "不建議自行停藥。治療初期因尿酸下降、促使沉積在組織的尿酸鹽移轉，可能誘發痛風發作，建議初期併用 NSAID 或 colchicine 預防（效益達 6 個月）。治療過程中若發作，不需停止 febuxostat，應同時處理發作並於回診時與醫師討論。"
+      },
+      {
+        "heading": "會傷肝或影響心臟嗎？",
+        "text": "治療前應檢驗肝功能（ALT、AST、總膽紅素）作為基準值；若服藥期間出現疲勞、食慾不振、右上腹不適、尿色深或黃疸，應立即檢驗肝功能，ALT 超過正常上限 3 倍應中止治療。此外，CARES 臨床試驗顯示具重大心血管疾病、腦血管疾病或糖尿病併血管病史者，使用 febuxostat 較 allopurinol 有較高心血管死亡風險，用藥前須評估風險效益；出現胸痛、喘、心悸或中風徵兆請立即就醫。上市後亦曾有罕見 SJS／DRESS／TEN 報告。"
+      },
+      {
+        "heading": "絕對禁用藥物與常見疑問",
+        "text": "正在使用 azathioprine 或 mercaptopurine 的病人「禁用」febuxostat（會大幅抑制代謝導致嚴重血液毒性）；併用 theophylline 亦須小心評估。醫療院所或藥局可能依供貨提供不同合法廠牌之同成分藥品；同成分、同劑量（如 40 mg 或 80 mg）的合法藥品用法相同，但實際仍以醫師處方與藥袋標示為準，有疑問請洽領藥藥師確認。"
+      }
+    ],
+    "altText": "痛風用藥衛教圖卡第 3 張：Febuxostat（福避痛）怎麼用？",
+    "keywords": "febuxostat、福避痛、Feburic、衛署藥輸字第025427號、福避痛心血管、福避痛肝功能、febuxostat 交互作用、febuxostat 禁忌、福避痛腎功能",
+    "related_links": [
+      {
+        "title": "降尿酸藥有哪些？（三類比較、肝功能監測）",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/urate_lowering_medicines_safety.html"
+      },
+      {
+        "title": "降尿酸藥要吃一輩子嗎？",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/gout_urate_lowering_long_term.html"
+      }
+    ],
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "AI 依食藥署官方仿單與痛風診治指引整理",
+    "references": [
+      {
+        "title": "食藥署仿單：福避痛膜衣錠80毫克（衛署藥輸字第025427號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC025427%E8%99%9F"
+      },
+      {
+        "title": "中華民國風濕病醫學會：台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "ACR 2020 Guideline for the Management of Gout",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "gout_drugs",
+    "image": "img/gout_drug_benzbromarone.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gout_drug_benzbromarone.html",
+    "title": "Benzbromarone（優力康）怎麼用？肝功能監測、多喝水防結石與五大禁忌",
+    "summary": "Benzbromarone 是促進腎臟排出尿酸的處方藥，急性痛風發作時不可開始使用。因開始用藥後 6 個月內曾有嚴重肝臟不良反應風險，用藥前與前半年須定期驗肝功能；用藥期間要多喝水防結石，已有尿酸性腎結石或懷孕／可能懷孕女性禁用。",
+    "sections": [
+      {
+        "heading": "適應症、用法用量與發作期原則",
+        "text": "Benzbromarone 透過抑制近端腎小管對尿酸鹽的再吸收，增加尿中尿酸排出，適用於痛風與高尿酸血症。以 100 mg 錠劑為例，一般成人一天 1～2 次、每次 1 錠，高齡或腎功能異常者酌予減量。急性痛風發作時不可開始使用本藥；投藥初期也可能因尿酸迅速變動誘發發作。"
+      },
+      {
+        "heading": "會傷肝嗎？用藥前與前 6 個月的肝功能監測",
+        "text": "猛爆性肝炎等嚴重肝臟不良反應主要發生在開始投藥的前 6 個月內。用藥前須先檢查肝功能，開始後最少在最初 6 個月內定期檢查肝功能，長期服用亦應定期追蹤。若出現食慾不振、全身倦怠、噁心嘔吐、腹痛、腹瀉、發燒、深色尿液或眼白變黃，應立即停藥並就醫。本身有慢性肝病或肝指數偏高者應先由醫師評估。"
+      },
+      {
+        "heading": "容易造成腎結石嗎？要怎麼預防？",
+        "text": "由於本品增加尿中尿酸排出，若飲水不足或尿液偏酸，可能形成尿酸性結石引起血尿或腎絞痛。服藥期間應多喝水以增加尿量，必要時醫師會評估併用尿液鹼化劑。"
+      },
+      {
+        "heading": "五大禁用族群與抗凝血劑交互作用",
+        "text": "下列情況禁用 benzbromarone：1. 對本藥過敏；2. 嚴重肝功能不良；3. 嚴重腎功能不良；4. 尿酸性腎臟結石；5. 懷孕及可能懷孕的婦女（動物試驗曾有催畸形作用）。此外，本品會加強 Coumarin 類抗凝血劑（如 warfarin）效果，併用時須監測凝血酶原時間。"
+      }
+    ],
+    "altText": "痛風用藥衛教圖卡第 4 張：Benzbromarone（優力康）怎麼用？",
+    "keywords": "benzbromarone、優力康、EURICON、衛署藥製字第042147號、benzbromarone 肝功能、benzbromarone 懷孕、benzbromarone 禁忌、benzbromarone warfarin",
+    "related_links": [
+      {
+        "title": "降尿酸藥有哪些？（三類比較、肝功能監測）",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/urate_lowering_medicines_safety.html"
+      },
+      {
+        "title": "降尿酸藥要吃一輩子嗎？",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/gout_urate_lowering_long_term.html"
+      }
+    ],
+    "updatedAt": "2026-12-17",
+    "sourceCheckedAt": "2026-12-17",
+    "revisionCredit": "AI 依食藥署官方仿單與痛風診治指引整理",
+    "references": [
+      {
+        "title": "食藥署仿單：優力康錠100毫克（衛署藥製字第042147號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC042147%E8%99%9F"
+      },
+      {
+        "title": "中華民國風濕病醫學會：台灣痛風與高尿酸血症 2016 診治指引",
+        "url": "http://www.rheumatology.org.tw/news/newsupload/N20161014151627_2016%E7%97%9B%E9%A2%A8%E6%8C%87%E5%BC%951014.pdf"
+      },
+      {
+        "title": "ACR 2020 Guideline for the Management of Gout",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
   }
 ]

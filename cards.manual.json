@@ -6373,6 +6373,34 @@
     ],
     "departments": [
       "metabolism"
-    ]
+    ],
+    "related_series": ["gout_drugs"]
+  },
+  "gout_drugs": {
+    "title": "痛風用藥",
+    "category": "public_education",
+    "topics": [
+      "chronic_conditions"
+    ],
+    "order": 128,
+    "hidden": false,
+    "icon": "😣",
+    "tags": [
+      "痛風",
+      "秋水仙素",
+      "降尿酸藥",
+      "痛風用藥"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/gout_drug_colchicine.webp",
+      "img/gout_drug_allopurinol.webp",
+      "img/gout_drug_febuxostat.webp",
+      "img/gout_drug_benzbromarone.webp"
+    ],
+    "departments": [
+      "metabolism"
+    ],
+    "related_series": ["gout_uric_acid"]
   }
 }

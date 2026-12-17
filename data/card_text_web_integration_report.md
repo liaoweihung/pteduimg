@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：457
+- 成功加入文字頁數：461
 - 失敗頁數：97
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -559,3 +559,7 @@
 | gout_uric_acid | 痛風飲食禁忌表：內臟、酒、含糖飲料要避免，蛋、奶、蔬果可以吃 | https://liaoweihung.github.io/pteduimg/cards/gout_diet_food_choices.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | gout_uric_acid | 痛風可以吃什麼魚、肉、豆、水果？豆漿適量、香蕉柿子都可以 | https://liaoweihung.github.io/pteduimg/cards/gout_diet_fish_meat_soy_fruit.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | gout_uric_acid | 尿酸怎麼降？每天喝水 2000 c.c.、避開酒和含糖飲料，保健品沒有推薦 | https://liaoweihung.github.io/pteduimg/cards/gout_lifestyle_uric_acid.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gout_drugs | Colchicine（秋水仙素）怎麼用？發作與預防劑量、副作用與交互作用 | https://liaoweihung.github.io/pteduimg/cards/gout_drug_colchicine.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_drugs | Allopurinol 怎麼吃？降尿酸機轉、HLA-B*5801 基因與皮膚過敏警訊 | https://liaoweihung.github.io/pteduimg/cards/gout_drug_allopurinol.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_drugs | Febuxostat（福避痛）怎麼用？劑量、心血管與肝功能警語、禁用藥物 | https://liaoweihung.github.io/pteduimg/cards/gout_drug_febuxostat.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_drugs | Benzbromarone（優力康）怎麼用？肝功能監測、多喝水防結石與五大禁忌 | https://liaoweihung.github.io/pteduimg/cards/gout_drug_benzbromarone.html | 是 | 是 | 是 | 是 | 是 | 無 |

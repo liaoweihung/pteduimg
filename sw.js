@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v35d7e4c3d60cc59ad8e5d7ce';
+const CACHE_NAME = 'pwa-cache-v11ab36d682c17a84ce4f8acb';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -395,6 +395,10 @@ const urlsToCache = [
   "./img/gout_causes_uric_acid_crystals.webp",
   "./img/gout_diet_fish_meat_soy_fruit.webp",
   "./img/gout_diet_food_choices.webp",
+  "./img/gout_drug_allopurinol.webp",
+  "./img/gout_drug_benzbromarone.webp",
+  "./img/gout_drug_colchicine.webp",
+  "./img/gout_drug_febuxostat.webp",
   "./img/gout_flare_first_aid.webp",
   "./img/gout_lifestyle_uric_acid.webp",
   "./img/gout_symptoms_and_diagnosis.webp",
@@ -1382,6 +1386,10 @@ const urlsToCache = [
   "./cards/gout_diet_food_choices.html",
   "./cards/gout_diet_fish_meat_soy_fruit.html",
   "./cards/gout_lifestyle_uric_acid.html",
+  "./cards/gout_drug_colchicine.html",
+  "./cards/gout_drug_allopurinol.html",
+  "./cards/gout_drug_febuxostat.html",
+  "./cards/gout_drug_benzbromarone.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -1756,6 +1764,10 @@ const imageVersions = {
   "./img/gout_causes_uric_acid_crystals.webp": "f46e9b9b917942ad8701ab170a548cd43c7a0cb9aa02d8a602504a4db57dca88",
   "./img/gout_diet_fish_meat_soy_fruit.webp": "de452c96e253152b4b2fd897f6212a22d4225f83cbc00dc1f821a67a28f4145c",
   "./img/gout_diet_food_choices.webp": "710e9e9d85b0caa9e5d33fef53714ee9b2e8678c50f8ce0cbd0ce58d604c3c37",
+  "./img/gout_drug_allopurinol.webp": "78188724329cb660e2f115a274f7c6be2d345324d37d7e24c7907c39a2a71ed7",
+  "./img/gout_drug_benzbromarone.webp": "6e8e20035ecbc1ff3e0c8e3bb06294833649db01cf0f682ec153ada1cdcf5910",
+  "./img/gout_drug_colchicine.webp": "40508b61c8382410cf2bbb6a18c8b894e5feac34831e2bb48e455627dafe8acc",
+  "./img/gout_drug_febuxostat.webp": "8d0f444c419cd0391ed26dc7657341c5c45be223733d4e73c190a058eae079e2",
   "./img/gout_flare_first_aid.webp": "7774c30ca8dac45e1e369ada9a7f58ac2ac9b321562180c6e68baa96d938fa3d",
   "./img/gout_lifestyle_uric_acid.webp": "8c782c54ceae1e0978ab14cba228c740df507f242cc164fde3cdcb10f2b1b4fb",
   "./img/gout_symptoms_and_diagnosis.webp": "1930863f0a4eed813c1dc52d8c252fa5d08a00d10fa9ac2ec46dc8669b659395",

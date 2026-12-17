@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-189",
+    "completed_at": "2026-12-17",
+    "request_type": "新增系列",
+    "series_id": "gout_drugs",
+    "series_title": "痛風用藥",
+    "card_count": 4,
+    "first_page_id": "gout_drug_colchicine",
+    "first_step_index": 0,
+    "first_image": "img/gout_drug_colchicine.webp"
+  },
+  {
     "request_id": "CR-2026-188",
     "completed_at": "2026-12-17",
     "request_type": "新增系列",

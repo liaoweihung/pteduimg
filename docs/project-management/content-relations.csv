@@ -752,3 +752,7 @@ REL-a5a6f92da2f056e1,series:gout_uric_acid,has_card,page:gout_urate_lowering_lon
 REL-d01802191fbba46d,series:gout_uric_acid,has_card,page:gout_diet_food_choices,source_observed,series_membership,cards.json,CR-2026-188
 REL-a87c758ea5492c46,series:gout_uric_acid,has_card,page:gout_diet_fish_meat_soy_fruit,source_observed,series_membership,cards.json,CR-2026-188
 REL-d953de350e9748e1,series:gout_uric_acid,has_card,page:gout_lifestyle_uric_acid,source_observed,series_membership,cards.json,CR-2026-188
+REL-39eba9a1847b9bfd,series:gout_drugs,has_card,page:gout_drug_colchicine,source_observed,series_membership,cards.json,CR-2026-189
+REL-4e3f5443ba028d8a,series:gout_drugs,has_card,page:gout_drug_allopurinol,source_observed,series_membership,cards.json,CR-2026-189
+REL-057686cb994fba03,series:gout_drugs,has_card,page:gout_drug_febuxostat,source_observed,series_membership,cards.json,CR-2026-189
+REL-078f14abf15b01d6,series:gout_drugs,has_card,page:gout_drug_benzbromarone,source_observed,series_membership,cards.json,CR-2026-189
