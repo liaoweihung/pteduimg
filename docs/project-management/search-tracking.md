@@ -2,6 +2,10 @@
 
 建立日期：2026-10-16。此為專案管理紀錄，與網站內容、醫療簽核及發布分開。入口：[總控台](project-dashboard.md)；可累積資料：[search-console-history.json](search-console-history.json)；本次來源：[歷史與觀測證據](evidence/search-console-history-2026-10-16.md)。
 
+## 下次手動提交優先順序
+
+- 2026-12-18 使用者指定：下次先處理 `cards/gastroenteritis_what_to_eat.html`，再處理 `cards/gastroenteritis_medicines.html`。兩頁曾於 2026-12-10 獲 GSC 受理；下次先檢查即時狀態，再依狀態與當日配額提交，逐頁記錄實際結果。
+
 ## 已補登資料
 
 - 2026-08-29 手動提交 5 頁；9/6 歷史群組回報全數收錄，精確首次收錄日未知。
