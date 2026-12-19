@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T00:33:08+08:00",
-  "baseline": "6765ef76c7953e810ed8d1fc5fe69f77752ab879",
-  "scope": "網站來源快照；版本 6765ef76",
+  "generatedAt": "2026-12-19T12:54:20+08:00",
+  "baseline": "95cda75f2080abb19f049457a089b9c8a971137b",
+  "scope": "網站來源快照；版本 95cda75f",
   "counts": {
     "cards": 662,
     "series": 125,
@@ -3501,8 +3501,7 @@
       "series": "stomach_medicine",
       "issues": [
         "text_status",
-        "reference_status",
-        "date_status"
+        "reference_status"
       ]
     },
     {
@@ -4467,9 +4466,9 @@
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 414,
+      "machine_pass": 415,
       "missing": 168,
-      "partial": 80
+      "partial": 79
     },
     "footer_status": {
       "machine_pass": 662
@@ -4480,7 +4479,7 @@
   },
   "sync": {
     "pages": 666,
-    "fields": 704,
+    "fields": 702,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -5029,14 +5028,12 @@
       {
         "page": "adult_cold_brands_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_02",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
