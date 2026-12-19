@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T00:09:27+08:00",
-  "baseline": "9861a49ee7792812f54ff70003cce6c9096e2862",
-  "scope": "網站來源快照；版本 9861a49e",
+  "generatedAt": "2026-12-20T00:57:33+08:00",
+  "baseline": "0df50470e996928a9f8cbf9cb49c6546986c4526",
+  "scope": "網站來源快照；版本 0df50470",
   "counts": {
-    "cards": 662,
+    "cards": 663,
     "series": 125,
     "allSeries": 129,
     "hidden": 4,
@@ -1512,7 +1512,7 @@
     {
       "id": "adult_cold_brands",
       "title": "成人感冒指示藥品牌介紹",
-      "count": 8,
+      "count": 9,
       "hidden": false,
       "areas": [
         "throat"
@@ -3096,6 +3096,14 @@
       ]
     },
     {
+      "title": "肌肉鬆弛劑會讓人想睡？舒肉筋、鬆得樂注意事項",
+      "path": "cards/insomnia_card13.html",
+      "series": "insomnia_medication",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "日本感冒藥吃了比較快好？差在 Dihydrocodeine 這個成分",
       "path": "cards/japan_cold_medicine_dihydrocodeine.html",
       "series": "japan_meds_myths",
@@ -4458,28 +4466,28 @@
     "text_status": {
       "machine_pass": 458,
       "missing": 104,
-      "partial": 100
+      "partial": 101
     },
     "reference_status": {
-      "machine_pass": 452,
+      "machine_pass": 453,
       "missing": 169,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 415,
+      "machine_pass": 416,
       "missing": 168,
       "partial": 79
     },
     "footer_status": {
-      "machine_pass": 662
+      "machine_pass": 663
     },
     "jsonld_status": {
-      "machine_pass": 662
+      "machine_pass": 663
     }
   },
   "sync": {
-    "pages": 666,
-    "fields": 702,
+    "pages": 667,
+    "fields": 698,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -5046,35 +5054,30 @@
       {
         "page": "adult_cold_brands_04",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_05",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_06",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_07",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "adult_cold_brands_08",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -6742,6 +6745,12 @@
       },
       {
         "page": "hydrocolloid_how_to_use",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "ibuprofen_painkiller_guide",
         "fields": [
           "rules_sha256"
         ]
