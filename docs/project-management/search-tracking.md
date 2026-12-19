@@ -4,6 +4,7 @@
 
 ## 下次手動提交優先順序
 
+- 2026-12-20 依新增日期接續手動提交：OK 繃 2 頁、腸胃道主題頁、出國帶藥 2 頁、腸胃品牌 6 頁，共 11 頁受理；`cards/dimethicone_simethicone_brands.html` 遇單日配額，未受理。下次從此頁開始，詳見 [提交紀錄](evidence/indexing-continuation-2026-12-20.md)。
 - 2026-12-19 依新增日期接續手動提交：12/12 成人噁心想吐系列 11 頁均受理；12/13 第一張 OK 繃頁 `cards/ok_bandage_how_to_apply.html` 遇單日配額，未受理。下次從此頁開始，詳見 [提交紀錄](evidence/indexing-continuation-2026-12-19.md)。
 - 2026-12-18 使用者指定：下次先處理 `cards/gastroenteritis_what_to_eat.html`，再處理 `cards/gastroenteritis_medicines.html`。2026-12-19 已依序檢查：兩頁均顯示已編入索引，因此未重送。詳見 [逐頁檢查紀錄](evidence/gastroenteritis-index-check-2026-12-19.md)。
 
