@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：461
-- 失敗頁數：97
+- 失敗頁數：98
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -327,7 +327,7 @@
 | insomnia_medication | 利瑞卡（Pregabalin）吃了會想睡？神經痛藥與睡眠 | https://liaoweihung.github.io/pteduimg/cards/insomnia_card10.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | insomnia_medication | 思樂康（Quetiapine）低劑量助眠？長期吃要注意什麼 | https://liaoweihung.github.io/pteduimg/cards/insomnia_card11.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | insomnia_medication | 美妥平（Mirtazapine）吃了很想睡、胃口變好？用藥重點 | https://liaoweihung.github.io/pteduimg/cards/insomnia_card12.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| insomnia_medication | 肌肉鬆弛劑會讓人想睡？舒肉筋、鬆得樂注意事項 | https://liaoweihung.github.io/pteduimg/cards/insomnia_card13.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| insomnia_medication | 肌肉鬆弛劑會讓人想睡？舒肉筋、鬆得樂注意事項 | https://liaoweihung.github.io/pteduimg/cards/insomnia_card13.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | insomnia_medication | 感冒糖漿、暈車藥可以當安眠藥嗎？佩你安也不適合 | https://liaoweihung.github.io/pteduimg/cards/insomnia_card14.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | oral_patch_use | 口內貼片怎麼貼？正確使用步驟與脫落處理 | https://liaoweihung.github.io/pteduimg/cards/oral_patch_use.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | oral_patch_use | 口內貼片種類、正反面與使用注意事項 | https://liaoweihung.github.io/pteduimg/cards/oral_patch_use_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -563,3 +563,4 @@
 | gout_drugs | Allopurinol 怎麼吃？降尿酸機轉、HLA-B*5801 基因與皮膚過敏警訊 | https://liaoweihung.github.io/pteduimg/cards/gout_drug_allopurinol.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | gout_drugs | Febuxostat（福避痛）怎麼用？劑量、心血管與肝功能警語、禁用藥物 | https://liaoweihung.github.io/pteduimg/cards/gout_drug_febuxostat.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | gout_drugs | Benzbromarone（優力康）怎麼用？肝功能監測、多喝水防結石與五大禁忌 | https://liaoweihung.github.io/pteduimg/cards/gout_drug_benzbromarone.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_cold_brands | 布洛芬（Ibuprofen）比較不傷胃怎麼吃？200 mg、400 mg 用法與傷腎提醒 | https://liaoweihung.github.io/pteduimg/cards/ibuprofen_painkiller_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |

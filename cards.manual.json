@@ -5751,6 +5751,7 @@
     "steps": [
       "img/adult_cold_brands_01.webp",
       "img/adult_cold_brands_02.webp",
+      "img/ibuprofen_painkiller_guide.webp",
       "img/adult_cold_brands_03.webp",
       "img/adult_cold_brands_04.webp",
       "img/adult_cold_brands_05.webp",
@@ -5763,6 +5764,17 @@
     ],
     "topics": [
       "throat"
+    ],
+    "favorite_keys": [
+      "adult_cold_brands-0",
+      "adult_cold_brands-1",
+      "adult_cold_brands-ibuprofen_painkiller_guide",
+      "adult_cold_brands-2",
+      "adult_cold_brands-3",
+      "adult_cold_brands-4",
+      "adult_cold_brands-5",
+      "adult_cold_brands-6",
+      "adult_cold_brands-7"
     ]
   },
   "supplement_drug_qa": {
@@ -6374,7 +6386,9 @@
     "departments": [
       "metabolism"
     ],
-    "related_series": ["gout_drugs"]
+    "related_series": [
+      "gout_drugs"
+    ]
   },
   "gout_drugs": {
     "title": "痛風用藥",
@@ -6401,6 +6415,8 @@
     "departments": [
       "metabolism"
     ],
-    "related_series": ["gout_uric_acid"]
+    "related_series": [
+      "gout_uric_acid"
+    ]
   }
 }

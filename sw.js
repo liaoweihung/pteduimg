@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-vd9780925381e702b2e6c33f7';
+const CACHE_NAME = 'pwa-cache-vf045f7b589996f512c5a50ae';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -434,6 +434,7 @@ const urlsToCache = [
   "./img/hydrocolloid_apply_steps.webp",
   "./img/hydrocolloid_change_steps.webp",
   "./img/hydrocolloid_how_to_use.webp",
+  "./img/ibuprofen_painkiller_guide.webp",
   "./img/ibuprofen_sol.webp",
   "./img/idofen_suspension.webp",
   "./img/insect_bites_01.webp",
@@ -1283,6 +1284,7 @@ const urlsToCache = [
   "./cards/adult_cold_06.html",
   "./cards/adult_cold_brands_01.html",
   "./cards/adult_cold_brands_02.html",
+  "./cards/ibuprofen_painkiller_guide.html",
   "./cards/adult_cold_brands_03.html",
   "./cards/adult_cold_brands_04.html",
   "./cards/adult_cold_brands_05.html",
@@ -1803,6 +1805,7 @@ const imageVersions = {
   "./img/hydrocolloid_apply_steps.webp": "b39dceac8412911b5ff9b831db55f7924ee4ce6d6c7346ce63bc8a63aaeddeb4",
   "./img/hydrocolloid_change_steps.webp": "60b61c2f5b70238c84724080345d7d67f22d177bb6a0bae8ed10ce3fb3cdd64e",
   "./img/hydrocolloid_how_to_use.webp": "0465921e3b884208a668bca65fb9b3d218b0e7546776e12a1acd25880cf4377e",
+  "./img/ibuprofen_painkiller_guide.webp": "aaa3dba92730477faa150958d4dad9d257265764c9fcc64507a8733f05b53d64",
   "./img/ibuprofen_sol.webp": "4564910e8b07045e55dcdfd476ed50acc2244b8d13a96dcf92c7a50f7837a1d1",
   "./img/idofen_suspension.webp": "b1d5827c193ca763bba7f2228705b7d80559cf468f726618af0cef66e28d8845",
   "./img/insect_bites_01.webp": "cbc2b4d3a8fec1afb035e09d12108babbf25e7654dbede6096bd610cdc3a8040",
