@@ -45,4 +45,4 @@
 - `git status --short`：變更範圍僅 13 張卡片頁 + `all-cards.html`、`data/card_content.json`、`docs/project-management/change-requests.csv`、`docs/project-management/page-inventory.csv`、`seo.json`、`sitemap.xml`、`sitemap-main.xml`、`sw.js`，與本次任務一致；其餘未追蹤檔案為既有無關項目。
 - 頁面確認：`cards/brown_mixture.html` `<title>` 已換新 seoTitle（「喝了胸悶正常嗎」取代「一次喝多少」），新增 FAQ 內容（「喝甘草止咳水覺得胸悶…」「甘草止咳水含鴉片成分…」等）已出現在渲染後 HTML；`cards/cough_what_to_eat.html` 新增「為什麼老一輩都說咳嗽不能吃橘子？」已出現，既有「吃甜的會生痰嗎？」維持原答案未改。
 - 基準比對（`outputs/mgmt-after-CR-2026-193.json`）：`new=0`、`worsened=0`、`persistent=115`（皆為既有、與本次變更無關的系統性問題）。
-- 本次**未** commit、push 或部署，依規定留待藥師／使用者明確指示後再進行（參 `docs/sop/06-publish.md`）。
+- 2026-12-19 使用者明確指示「Commit並push」，依 `docs/sop/06-publish.md` 作業卡 6：`git pull --ff-only`（已是最新）→ 把本 CR 的 `validation_result` 從「建置與檢查進行中」改為上述實際通過結果 → 只 `git add` 任務清單內 22 個檔案（確認 `git diff --cached --stat` 與清單一致）→ commit `6765ef7`「整合「成人咳嗽」13 頁補強 FAQ 與 4 頁 SEO/AEO CR-2026-193」→ `git push` 成功（main: f5e925c3→6765ef76）。GitHub Pages 部署需幾分鐘，上線後請藥師用手機檢查。
