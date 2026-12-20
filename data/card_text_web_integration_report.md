@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：461
-- 失敗頁數：98
+- 失敗頁數：101
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -564,3 +564,6 @@
 | gout_drugs | Febuxostat（福避痛）怎麼用？劑量、心血管與肝功能警語、禁用藥物 | https://liaoweihung.github.io/pteduimg/cards/gout_drug_febuxostat.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | gout_drugs | Benzbromarone（優力康）怎麼用？肝功能監測、多喝水防結石與五大禁忌 | https://liaoweihung.github.io/pteduimg/cards/gout_drug_benzbromarone.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_cold_brands | 布洛芬（Ibuprofen）比較不傷胃怎麼吃？200 mg、400 mg 用法與傷腎提醒 | https://liaoweihung.github.io/pteduimg/cards/ibuprofen_painkiller_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| rx_nsaid_meds | 克他服寧、待可服寧是什麼藥？Diclofenac potassium用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/cataflam_diclofenac_oral.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| rx_nsaid_meds | 希樂葆（Celecoxib）比較不傷胃，但不是零風險：用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/celebrex_celecoxib.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| rx_nsaid_meds | 萬克適、伊托、息樂炎是同一種藥嗎？Etoricoxib 用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/arcoxia_etoricoxib_generics.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-vf045f7b589996f512c5a50ae';
+const CACHE_NAME = 'pwa-cache-vcf3706ef192739f686d1496d';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -192,6 +192,7 @@ const urlsToCache = [
   "./img/antiemetics_pharmacy_vs_prescription.webp",
   "./img/antiphen.webp",
   "./img/anxiety_autonomic_nausea_normal_endoscopy.webp",
+  "./img/arcoxia_etoricoxib_generics.webp",
   "./img/artficial_vs_paraffin.webp",
   "./img/artificial_tears_1.webp",
   "./img/artificial_tears_2.webp",
@@ -250,6 +251,8 @@ const urlsToCache = [
   "./img/bzd_z_sleep_aids.webp",
   "./img/cabagin_kowa.webp",
   "./img/calcium_carbonate_antacid.webp",
+  "./img/cataflam_diclofenac_oral.webp",
+  "./img/celebrex_celecoxib.webp",
   "./img/chang_kuo_chou_stomach_powder.webp",
   "./img/chang_kuo_chou_vs_golden_cross.webp",
   "./img/child_medicine_feeding_01.webp",
@@ -1392,6 +1395,9 @@ const urlsToCache = [
   "./cards/gout_drug_allopurinol.html",
   "./cards/gout_drug_febuxostat.html",
   "./cards/gout_drug_benzbromarone.html",
+  "./cards/cataflam_diclofenac_oral.html",
+  "./cards/celebrex_celecoxib.html",
+  "./cards/arcoxia_etoricoxib_generics.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -1563,6 +1569,7 @@ const imageVersions = {
   "./img/antiemetics_pharmacy_vs_prescription.webp": "781b71d1ac349ce392d8c8c477a95a37d9cefec4de932c7444e12d3844161ef8",
   "./img/antiphen.webp": "fb67a98cde67172e48456ee8ee727b564340e72ee32e5b96b6917c6abb478b25",
   "./img/anxiety_autonomic_nausea_normal_endoscopy.webp": "364c5b45664a0a5ace6ca2f3538e0a9081a217501e86c2eee175176b28c7add9",
+  "./img/arcoxia_etoricoxib_generics.webp": "8c7f84bd8e67365d72796140b1b2d8467cb4cb084cb9cd81f29ca1e1417b2eda",
   "./img/artficial_vs_paraffin.webp": "0578b94355845bdc45448a3d1ea42b26e2f07ae95f94cf4098dcd8bc1bcd7f88",
   "./img/artificial_tears_1.webp": "c0a286454d33d20865bf0effaf3d18903d25ca5ae2762df99530c4ab44a781fa",
   "./img/artificial_tears_2.webp": "3d2ff028a4e0f155a5ca927aa61b5dade128bff082a4a697551dd953fcae60cb",
@@ -1621,6 +1628,8 @@ const imageVersions = {
   "./img/bzd_z_sleep_aids.webp": "032840b2c34fc6086d4297902b080cf7de140e347445a9f56c00b55a3b9f952b",
   "./img/cabagin_kowa.webp": "6ac164eebe6eb84d0a1112e4036bd5309d61560d90428408faad3dc61d71a634",
   "./img/calcium_carbonate_antacid.webp": "e42aa6e19cc2d689427ce9993184697b312a70ec72d3d5ac307bae0f7ef852d7",
+  "./img/cataflam_diclofenac_oral.webp": "7a438c7e9e153fcd8631cecb98398a5840fb37b38223a1f24ba0a214c4ed64f8",
+  "./img/celebrex_celecoxib.webp": "ca629d005795f50b57f0c374dfd39cb38700a3884554f1ecc0f4764d6b259ca9",
   "./img/chang_kuo_chou_stomach_powder.webp": "f3acc0d15fe40273d50da99314189ed237571015626552bc7c2b4e365983ec38",
   "./img/chang_kuo_chou_vs_golden_cross.webp": "c618b9bf49ba5a453b21cabe5006ee1c46136f47ed2c2637e905d8b8fc0c0a42",
   "./img/child_medicine_feeding_01.webp": "6a7be5284b54a92d9b5402f43caf765b57fdad1a6e4abfc6f8a82004b6c4cc3c",

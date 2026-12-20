@@ -6418,5 +6418,34 @@
     "related_series": [
       "gout_uric_acid"
     ]
+  },
+  "rx_nsaid_meds": {
+    "title": "處方消炎止痛藥",
+    "category": "pharmacist_product",
+    "topics": [
+      "chronic_conditions"
+    ],
+    "order": 129,
+    "hidden": false,
+    "icon": "💊",
+    "tags": [
+      "處方止痛藥",
+      "消炎止痛藥",
+      "NSAID",
+      "COX-2 抑制劑",
+      "關節炎止痛",
+      "痛風止痛"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/cataflam_diclofenac_oral.webp",
+      "img/celebrex_celecoxib.webp",
+      "img/arcoxia_etoricoxib_generics.webp"
+    ],
+    "departments": [
+      "orthopedics",
+      "family_medicine",
+      "metabolism"
+    ]
   }
 }
