@@ -44,6 +44,53 @@
     const normalize = value => String(value || '').normalize('NFKC').toLowerCase();
     let selected = '';
     let index;
+    let catalog;
+    let resultCount = 0;
+    let timer;
+    let composing = false;
+    let pending = false;
+
+    // Only send exact terms from published metadata, never arbitrary user input.
+    function catalogTerm() {
+        if (!catalog) {
+            catalog = new Map();
+            const add = term => {
+                const label = term.trim();
+                if (/^[\p{L}][\p{L}\p{N} -]{1,39}$/u.test(label)) {
+                    catalog.set(normalize(label), label);
+                }
+            };
+            for (const series of index) {
+                add(series.title);
+                series.tags.forEach(add);
+                for (const card of series.cards) card.keywords.split(/[、,]/).forEach(add);
+            }
+        }
+        return catalog.get(normalize(input.value.trim())) || 'other';
+    }
+
+    function track(event, extra = {}) {
+        if (!shouldTrackAnalytics() || !index?.length || !input.value.trim() || composing) return;
+        gtag('event', event, {
+            search_term: catalogTerm(),
+            search_source: PAGE_TYPE,
+            result_count: resultCount,
+            ...extra
+        });
+    }
+
+    function recordSearch() {
+        clearTimeout(timer);
+        if (!pending || composing || !index?.length || !Object.keys(seoData).length) return;
+        pending = false;
+        track('search');
+        if (!resultCount) track('search_no_results');
+    }
+
+    function scheduleSearch() {
+        clearTimeout(timer);
+        if (pending && !composing) timer = setTimeout(recordSearch, 1000);
+    }
 
     function buildIndex() {
         return Object.values(educationData)
@@ -53,7 +100,7 @@
                 category: item.category,
                 title: item.title,
                 name: normalize(item.title),
-                tags: normalize(item.tags?.join(' ')),
+                tags: (item.tags || []).map(normalize),
                 cards: item.steps.map((step, i) => {
                     const path = getCardPagePath(step);
                     const seo = seoData[path] || {};
@@ -80,7 +127,7 @@
                     card.heading.includes(term) ? 8 : card.keywords.includes(term) ? 4 :
                     card.summary.includes(term) ? 2 : 0);
                 const fallback = series.name.includes(term) ||
-                    (!scores.some(Boolean) && series.tags.includes(term));
+                    (!scores.some(Boolean) && series.tags.some(tag => tag.includes(term)));
                 candidates.forEach((hit, i) => {
                     if (!scores[i] && !fallback) hit.score = -Infinity;
                     else hit.score += scores[i] || 1;
@@ -106,6 +153,7 @@
         filters.replaceChildren();
         if (!query) return;
         const { grouped, count } = search(query);
+        resultCount = count;
         if (!count) {
             status.textContent = Object.keys(educationData).length ? '找不到符合的圖卡，請換個關鍵字。' : '正在載入圖卡…';
             return;
@@ -126,7 +174,12 @@
             button.type = 'button';
             button.dataset.key = key;
             button.textContent = label + ' ' + (matches?.length ?? count);
-            button.onclick = () => showGroup(key);
+            button.onclick = () => {
+                if (key === selected) return;
+                showGroup(key);
+                recordSearch();
+                track('search_filter', { search_category: key || 'all', filtered_count: matches?.length ?? count });
+            };
             filters.append(button);
             if (!key) continue;
             const section = document.createElement('section');
@@ -134,9 +187,18 @@
             const heading = document.createElement('h2');
             heading.textContent = label + '（' + matches.length + '）';
             section.append(heading);
-            for (const { card, series } of matches) {
+            for (const [position, { card, series }] of matches.entries()) {
                 const link = document.createElement('a');
                 link.href = card.path;
+                link.addEventListener('click', () => {
+                    recordSearch();
+                    track('search_result_click', {
+                        search_category: key,
+                        card_path: card.path,
+                        category_rank: position + 1,
+                        result_rank: selected ? position + 1 : [...list.querySelectorAll('a')].indexOf(link) + 1
+                    });
+                });
                 link.textContent = card.title;
                 if (card.title !== series.title) {
                     const caption = document.createElement('small');
@@ -152,20 +214,25 @@
 
     function update() {
         selected = '';
-        const url = new URL(location.href);
         const query = input.value.trim();
-        if (query) url.searchParams.set('q', query);
-        else url.searchParams.delete('q');
-        history.replaceState(history.state, '', url);
+        history.replaceState({ ...history.state, cardQuery: query }, '');
+        pending = !!query;
         render();
+        scheduleSearch();
     }
-    input.value = new URLSearchParams(location.search).get('q') || '';
+    input.value = history.state?.cardQuery || '';
+    pending = !!urlParams.get('q')?.trim();
+    input.addEventListener('compositionstart', () => { composing = true; clearTimeout(timer); });
+    input.addEventListener('compositionend', () => { composing = false; update(); });
     input.addEventListener('input', update);
+    input.addEventListener('keydown', event => {
+        if (event.key === 'Enter' && !event.isComposing) recordSearch();
+    });
     root.querySelector('button').onclick = () => {
         input.value = '';
         update();
         input.focus();
     };
-    window.siteSearch = { refresh() { index = null; render(); } };
+    window.siteSearch = { refresh() { index = catalog = null; render(); scheduleSearch(); } };
     render();
 })();

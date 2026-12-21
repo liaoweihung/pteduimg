@@ -25,6 +25,12 @@
 <script>
   const GA_MEASUREMENT_ID = 'G-T5R33JYTC0';
   const urlParams = new URLSearchParams(window.location.search);
+  // Keep old search links usable without exposing q to the initial GA4 page view.
+  if (urlParams.has('q')) {
+      const cleanUrl = new URL(location.href);
+      cleanUrl.searchParams.delete('q');
+      history.replaceState({ ...history.state, cardQuery: urlParams.get('q') }, '', cleanUrl);
+  }
   const host = window.location.hostname;
   const isPrivateNetworkHost = ['localhost', '127.0.0.1', '::1'].includes(host)
       || /^192\.168\./.test(host)
@@ -65,7 +71,9 @@
       gaScript.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
       document.head.appendChild(gaScript);
       gtag('js', new Date());
-      gtag('config', GA_MEASUREMENT_ID);
+      const referrer = document.referrer ? new URL(document.referrer) : null;
+      if (referrer?.searchParams.has('q')) referrer.searchParams.delete('q');
+      gtag('config', GA_MEASUREMENT_ID, referrer ? { page_referrer: referrer.href } : {});
   }
 </script>
 <script>
@@ -1420,7 +1428,7 @@ function updateContent() {
         setupPageHeader();
         readReturnStateOnLoad();
         applyPublicFiltersFromUrl();
-        if (pendingScrollRestore === null && activePublicTopic !== 'all' && !new URLSearchParams(location.search).get('q')) {
+        if (pendingScrollRestore === null && activePublicTopic !== 'all' && !history.state?.cardQuery) {
             pendingSectionFocus = activePublicTopic;
         }
         document.getElementById('topic-filter-list').addEventListener('click', function(event) {
