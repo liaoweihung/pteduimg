@@ -463,7 +463,7 @@
 | gastroenteritis | 腸胃炎會傳染嗎？要請假幾天？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_contagious.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | gastroenteritis | 得了諾羅病毒怎麼辦？傳染多久、漂白水怎麼消毒？ | https://liaoweihung.github.io/pteduimg/cards/norovirus_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | gastroenteritis | 腸胃炎要看醫生嗎？什麼時候要掛急診？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_see_doctor.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_drugs | 愛克痰（小鳥粉）：化痰藥，讓濃痰變稀、比較好咳出來 | https://liaoweihung.github.io/pteduimg/cards/actein_acetylcysteine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_drugs | 愛克痰（小鳥粉）：化痰藥怎麼吃、顆粒／發泡錠差別與睡前／感冒藥注意 | https://liaoweihung.github.io/pteduimg/cards/actein_acetylcysteine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_drugs | 龍角散：含在嘴裡、不用配水，舒緩咳嗽、痰卡喉嚨 | https://liaoweihung.github.io/pteduimg/cards/ryukakusan_cough.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_drugs | 川貝枇杷膏：有藥證的是中藥成藥，看包裝上的「衛署成製」字號 | https://liaoweihung.github.io/pteduimg/cards/chuanbei_pipa_gao.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_drugs | 鼻福錠：不是止咳藥，是改善鼻水鼻塞——鼻涕倒流引起的咳嗽會跟著改善 | https://liaoweihung.github.io/pteduimg/cards/peace_tablets_adult.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
@@ -471,7 +471,7 @@
 | cough_drugs | 舒立效咳消配方：止乾咳的口含錠，有痰的咳嗽不適合 | https://liaoweihung.github.io/pteduimg/cards/strepsils_dry_cough.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_symptoms | 咳嗽有痰、黃痰怎麼辦？黃痰不一定要吃抗生素 | https://liaoweihung.github.io/pteduimg/cards/cough_phlegm_yellow_sputum.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_symptoms | 喉嚨癢一直乾咳怎麼辦？先潤喉，咳到睡不著再用止咳藥 | https://liaoweihung.github.io/pteduimg/cards/cough_dry_itchy_throat.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_symptoms | 止咳還是化痰？有痰先化痰，兩種可以一起吃但不要重複 | https://liaoweihung.github.io/pteduimg/cards/cough_suppressant_or_expectorant.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| cough_symptoms | 止咳藥 vs 化痰藥怎麼選？有痰先化痰，兩種可以一起吃但不要重複 | https://liaoweihung.github.io/pteduimg/cards/cough_suppressant_or_expectorant.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_symptoms | 一直咳好不了？感冒後咳 2～3 週很常見，超過 3 週要看醫生 | https://liaoweihung.github.io/pteduimg/cards/cough_persistent_see_doctor.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_symptoms | 晚上躺下就咳？常見是鼻涕倒流，先把上半身墊高 | https://liaoweihung.github.io/pteduimg/cards/cough_at_night.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | cough_symptoms | 咳嗽吃什麼？橘子、水梨可以吃，蜂蜜水、牛奶也可以喝 | https://liaoweihung.github.io/pteduimg/cards/cough_what_to_eat.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
@@ -479,8 +479,8 @@
 | stomach_medicine | 胃藥怎麼選？先看成分，不看名氣 | https://liaoweihung.github.io/pteduimg/cards/stomach_medicine_popular_brands.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | stomach_medicine | 胃散可以常常吃嗎？含小蘇打的胃藥注意 4 件事 | https://liaoweihung.github.io/pteduimg/cards/stomach_medicine_baking_soda_caution.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | stomach_medicine | 克潰精（高麗菜精）是藥，不是保健食品 | https://liaoweihung.github.io/pteduimg/cards/cabagin_kowa.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| probiotic_powder | 若元錠（Wakamoto）是益生菌嗎？其實是「消化酵素＋乳酸菌＋酵母」的胃腸藥 | https://liaoweihung.github.io/pteduimg/cards/wakamoto_strong.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| probiotic_powder | 若元益生菌錠（Wakamoto）：比菲德氏菌＋乳酸菌，和若元錠不一樣 | https://liaoweihung.github.io/pteduimg/cards/wakamoto_probiotic.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| probiotic_powder | 若元錠（強效若元錠／Wakamoto）：消化酵素＋乳酸菌胃腸藥，功效、一天吃幾顆與副作用 | https://liaoweihung.github.io/pteduimg/cards/wakamoto_strong.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| probiotic_powder | 若元益生菌錠（白色包裝）：比菲德氏菌＋乳酸菌，與強效若元錠差別一次看 | https://liaoweihung.github.io/pteduimg/cards/wakamoto_probiotic.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | stomach_pain_reflux | 胃食道逆流有哪些症狀？不只火燒心，喉嚨卡卡、久咳也可能是 | https://liaoweihung.github.io/pteduimg/cards/gerd_symptoms.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | stomach_pain_reflux | 胃食道逆流怎麼辦？會自己好嗎？先調整這 5 件事 | https://liaoweihung.github.io/pteduimg/cards/gerd_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | stomach_pain_reflux | 胃食道逆流吃什麼藥？偶爾發作藥局買，常常發作看醫生 | https://liaoweihung.github.io/pteduimg/cards/gerd_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
