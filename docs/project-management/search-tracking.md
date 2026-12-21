@@ -6,9 +6,50 @@ GSC 手動送件紀錄按月彙整。同月續送時，在當月檔案末尾追�
 
 ## 下次手動提交優先順序
 
-- 2026-12-20 依新增日期接續手動提交：OK 繃 2 頁、腸胃道主題頁、出國帶藥 2 頁、腸胃品牌 6 頁，共 11 頁受理；`cards/dimethicone_simethicone_brands.html` 遇單日配額，未受理。下次從此頁開始，詳見 [提交紀錄](evidence/indexing-continuation-2026-12.md#day-2026-12-20)。
-- 2026-12-19 依新增日期接續手動提交：12/12 成人噁心想吐系列 11 頁均受理；12/13 第一張 OK 繃頁 `cards/ok_bandage_how_to_apply.html` 遇單日配額，未受理。下次從此頁開始，詳見 [提交紀錄](evidence/indexing-continuation-2026-12.md#day-2026-12-19)。
-- 2026-12-18 使用者指定：下次先處理 `cards/gastroenteritis_what_to_eat.html`，再處理 `cards/gastroenteritis_medicines.html`。2026-12-19 已依序檢查：兩頁均顯示已編入索引，因此未重送。詳見 [逐頁檢查紀錄](evidence/gastroenteritis-index-check-2026-12-19.md)。
+2026-12-21 使用者指定以下三批依序處理。每頁先檢查 GSC 當下索引及既有送件狀態；已收錄或已有受理紀錄的頁面記下檢查結果並跳過。遇單日配額時從該頁於下次接續。前次待續的 `gout_flare_first_aid.html` 排在第三批第 10 頁。近 30 天 GA4 瀏覽數及主題說明為使用者提供的排序依據，並非本次重新查驗的數據。
+
+### 第一批：兒科藥水（11 頁）
+
+1. `cards/ped_cold_levocetirizine.html`
+2. `cards/idofen_suspension.html`
+3. `cards/ped_cold_sortuss.html`
+4. `cards/ped_cold_triprolidine_pse.html`
+5. `cards/ped_cold_nocough_syrup.html`
+6. `cards/ped_cold_soltan.html`
+7. `cards/ped_cold_muco.html`
+8. `cards/ped_cold_musco_solution.html`
+9. `cards/spiz_01.html`
+10. `cards/ped_cold_loratadine.html`
+11. `cards/ped_cold_butamirate.html`
+
+### 第二批：克流感、兒童抗生素泡法及藥品比較（11 頁）
+
+1. `cards/flu_oseltamivir_01.html`
+2. `cards/flu_oseltamivir_02.html`
+3. `cards/flu_oseltamivir_03.html`
+4. `cards/ped_abx_01.html`
+5. `cards/ped_abx_02.html`
+6. `cards/ped_abx_03.html`
+7. `cards/eve_vs_taiwan_ibuprofen.html`
+8. `cards/alinamin_taiwan_vs_japan.html`
+9. `cards/japan_cold_medicine_dihydrocodeine.html`
+10. `cards/ohta_isan.html`
+11. `cards/forlax_macrogol.html`
+
+### 第三批：處方止痛藥與痛風用藥（10 頁）
+
+1. `cards/cataflam_diclofenac_oral.html`
+2. `cards/celebrex_celecoxib.html`
+3. `cards/arcoxia_etoricoxib_generics.html`
+4. `cards/ibuprofen_painkiller_guide.html`
+5. `cards/colchicine_use_and_safety.html`
+6. `cards/gout_drug_colchicine.html`
+7. `cards/gout_drug_febuxostat.html`
+8. `cards/gout_drug_benzbromarone.html`
+9. `cards/gout_drug_allopurinol.html`
+10. `cards/gout_flare_first_aid.html`
+
+其中 `ohta_isan.html` 曾於 2026-12-13 觀察到已收錄，`gout_flare_first_aid.html` 於 2026-12-21 因單日配額未受理。後續以當下 GSC 檢查結果為準。先前續送及已檢查的腸胃炎頁面，詳見 [12 月送件紀錄](evidence/indexing-continuation-2026-12.md)及[腸胃炎逐頁檢查紀錄](evidence/gastroenteritis-index-check-2026-12-19.md)。
 
 ## 已補登資料
 
