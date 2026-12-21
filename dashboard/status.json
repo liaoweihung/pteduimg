@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T11:04:19+08:00",
-  "baseline": "a532c10363f3fdfbc4f7b2c420a7639f31c1e73e",
-  "scope": "網站來源快照；版本 a532c103",
+  "generatedAt": "2026-12-21T10:36:48+08:00",
+  "baseline": "30b0cdbba645a35ac1cdc7181afb35dca8f2ce9a",
+  "scope": "網站來源快照；版本 30b0cdbb",
   "counts": {
     "cards": 666,
     "series": 126,
@@ -1953,7 +1953,7 @@
       ]
     },
     {
-      "title": "愛克痰（小鳥粉）：化痰藥，讓濃痰變稀、比較好咳出來",
+      "title": "愛克痰（小鳥粉）：化痰藥怎麼吃、顆粒／發泡錠差別與睡前／感冒藥注意",
       "path": "cards/actein_acetylcysteine.html",
       "series": "cough_drugs",
       "issues": [
@@ -2528,7 +2528,7 @@
       ]
     },
     {
-      "title": "止咳還是化痰？有痰先化痰，兩種可以一起吃但不要重複",
+      "title": "止咳藥 vs 化痰藥怎麼選？有痰先化痰，兩種可以一起吃但不要重複",
       "path": "cards/cough_suppressant_or_expectorant.html",
       "series": "cough_symptoms",
       "issues": [
@@ -4406,7 +4406,7 @@
       ]
     },
     {
-      "title": "若元益生菌錠（Wakamoto）：比菲德氏菌＋乳酸菌，和若元錠不一樣",
+      "title": "若元益生菌錠（白色包裝）：比菲德氏菌＋乳酸菌，與強效若元錠差別一次看",
       "path": "cards/wakamoto_probiotic.html",
       "series": "probiotic_powder",
       "issues": [
@@ -4415,7 +4415,7 @@
       ]
     },
     {
-      "title": "若元錠（Wakamoto）是益生菌嗎？其實是「消化酵素＋乳酸菌＋酵母」的胃腸藥",
+      "title": "若元錠（強效若元錠／Wakamoto）：消化酵素＋乳酸菌胃腸藥，功效、一天吃幾顆與副作用",
       "path": "cards/wakamoto_strong.html",
       "series": "probiotic_powder",
       "issues": [
