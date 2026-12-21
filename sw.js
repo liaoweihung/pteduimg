@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v44bfdd53cbdff15179fd3afd';
+const CACHE_NAME = 'pwa-cache-vbe445e1b172bbfb3cb8e44de';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -711,6 +711,7 @@ const urlsToCache = [
   "./img/vag_oint_4.png",
   "./img/vag_oint_5.png",
   "./img/vag_oint_6.png",
+  "./img/voltaren_sr_diclofenac_sodium.webp",
   "./img/vomiting_which_doctor_red_flags.webp",
   "./img/wakamoto_probiotic.webp",
   "./img/wakamoto_strong.webp",
@@ -1398,6 +1399,7 @@ const urlsToCache = [
   "./cards/cataflam_diclofenac_oral.html",
   "./cards/celebrex_celecoxib.html",
   "./cards/arcoxia_etoricoxib_generics.html",
+  "./cards/voltaren_sr_diclofenac_sodium.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -2088,6 +2090,7 @@ const imageVersions = {
   "./img/vag_oint_4.png": "c70b39b3dd629edc7dcee2304d2e976951650f6a3e4e42fccb872ed71e90f73a",
   "./img/vag_oint_5.png": "db2b930585111ca1267085e76f970198985806c2fac3510c431a6443d4435c2f",
   "./img/vag_oint_6.png": "7fd0b7acfabf36d766a19c320746917b93654bb97a24104048d4ff5407ec61d3",
+  "./img/voltaren_sr_diclofenac_sodium.webp": "106bbe462eeb938b8cd5aadc68d6dabeb1925b43eb267ff7078df9bd56e75281",
   "./img/vomiting_which_doctor_red_flags.webp": "67b0087886b9683a5f6359d48c1fc307fb31c0c4a523cacb2f3bc125d4ffc49e",
   "./img/wakamoto_probiotic.webp": "5a74ca1ac626f68bbec6877f7dd7584744872072834746c532f87f9b283d0933",
   "./img/wakamoto_strong.webp": "785241f192154b3fbca30adc7f2652860aa451354daeb032d2ddba8177514b72",

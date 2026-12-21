@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：461
-- 失敗頁數：101
+- 失敗頁數：102
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -567,3 +567,4 @@
 | rx_nsaid_meds | 克他服寧、待可服寧是什麼藥？Diclofenac potassium用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/cataflam_diclofenac_oral.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | rx_nsaid_meds | 希樂葆（Celecoxib）比較不傷胃，但不是零風險：用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/celebrex_celecoxib.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | rx_nsaid_meds | 萬克適、伊托、息樂炎是同一種藥嗎？Etoricoxib 用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/arcoxia_etoricoxib_generics.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| rx_nsaid_meds | 服他寧 75 毫克長效錠（Voltaren SR）一天吃幾顆？用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/voltaren_sr_diclofenac_sodium.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

@@ -6572,7 +6572,14 @@
     "steps": [
       "img/cataflam_diclofenac_oral.webp",
       "img/celebrex_celecoxib.webp",
-      "img/arcoxia_etoricoxib_generics.webp"
+      "img/arcoxia_etoricoxib_generics.webp",
+      "img/voltaren_sr_diclofenac_sodium.webp"
+    ],
+    "favorite_keys": [
+      "rx_nsaid_meds-0",
+      "rx_nsaid_meds-1",
+      "rx_nsaid_meds-2",
+      "rx_nsaid_meds-voltaren_sr_diclofenac_sodium"
     ],
     "departments": [
       "orthopedics",
