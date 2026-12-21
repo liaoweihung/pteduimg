@@ -1,0 +1,260 @@
+# 2026-12 GSC 手動送件紀錄
+
+<a id="day-2026-12-07"></a>
+
+## Search Console 逐網址要求建立索引：2026-12-06 至 12-07
+
+資源：`https://liaoweihung.github.io/`。使用「網址檢查」逐頁按一次「要求建立索引」，以下結果取自當下 Search Console 對話框。成功表示網址加入優先檢索佇列，不表示 Google 已重新檢索或編入索引。精確提交時間未記錄。
+
+| 日期（台灣） | 頁面 | 提交前網址審查 | 結果 |
+|---|---|---|---|
+| 12/6 | 息咳寧 `cards/ped_cold_secorine.html` | 已編入索引 | 已要求建立索引 |
+| 12/6 | 鼻福 `cards/ped_cold_peace_syrup.html` | 已編入索引 | 首次超過單日配額；同日稍後再次操作，已要求建立索引 |
+| 12/6 | 破傷風 `cards/wound_tetanus.html` | 已編入索引 | 超過單日配額，未受理 |
+| 12/7 | 破傷風 `cards/wound_tetanus.html` | 已編入索引 | 已要求建立索引 |
+| 12/7 | 安佳熱 `cards/antiphen.html` | 已編入索引 | 已要求建立索引 |
+| 12/7 | 依普芬 `cards/ibuprofen_sol.html` | 已編入索引 | 首次網址檢查出現暫時錯誤；重試網址檢查後已要求建立索引，未重複按要求按鈕 |
+| 12/7 | 咳酚 `cards/ped_cold_guaphen_syrup.html` | 已編入索引 | 已要求建立索引 |
+| 12/7 | 滅喘淨液 `cards/ped_asthma_meptin_liquid.html` | 未編入索引：Google 無法辨識的網址 | 已要求建立索引 |
+| 12/7 | 敏達糖漿 `cards/ped_cold_mintapp_syrup.html` | 未編入索引：Google 無法辨識的網址 | 已要求建立索引 |
+
+滅喘淨液與敏達糖漿是 [12/6 搜尋機會報告](search-opportunities-2026-12-06.md) 中有站內瀏覽、已通過即時擷取且尚未手動提交的兩頁。希普利敏屬自然收錄觀察組，本次未提交。上述頁面均未在本次檢查提交後是否已被 Google 檢索。
+
+
+<a id="day-2026-12-10"></a>
+
+## 2026-12-10 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。依使用者確認的順序，使用「網址檢查」逐網址要求建立索引。下表「受理」均以「已要求建立索引，已將網址加入優先檢索佇列」視窗為證據，不代表 Google 已完成檢索或收錄。提交前 12 頁均顯示「網址不在 Google 服務中：Google 無法辨識的網址」。精確提交時間未記錄。
+
+| 次序 | 頁面路徑（共同前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/chuanbei_pipa_gao.html` | 受理。最初操作未留下可確認結果，重新開啟網址檢查後取得受理視窗；未將先前操作另記為成功。 |
+| 2 | `cards/peace_tablets_adult.html` | 受理 |
+| 3 | `cards/gastroenteritis_what_to_eat.html` | 受理 |
+| 4 | `cards/gastroenteritis_vomiting_cant_drink.html` | 受理 |
+| 5 | `cards/gastroenteritis_how_long.html` | 受理 |
+| 6 | `cards/gastroenteritis_medicines.html` | 受理 |
+| 7 | `cards/gastroenteritis_contagious.html` | 受理 |
+| 8 | `cards/norovirus_what_to_do.html` | 受理 |
+| 9 | `cards/gastroenteritis_see_doctor.html` | 受理 |
+| 10 | `cards/bloating_what_to_do.html` | 受理 |
+| 11 | `cards/bloating_medicines.html` | 受理 |
+| 12 | `cards/bloating_food.html` | 超過單日配額，未受理 |
+
+下一個續接網址是 `cards/bloating_food.html`，其後依序是 `cards/bloating_from_medicines.html`、`cards/ohta_isan.html`、痔瘡系列 6 頁、日本藥品系列 5 頁。這 14 頁尚未在本次操作成功提交。12/9 被拒絕的川貝枇杷膏已於本次受理，鼻福錠也已受理。
+
+
+<a id="day-2026-12-11"></a>
+
+## 2026-12-11 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。依使用者確認的順序，在「網址檢查」操作。精確時間未記錄。
+
+| 次序 | 網址 | 提交前狀態 | 本次結果 |
+|---:|---|---|---|
+| 1 | `https://liaoweihung.github.io/pteduimg/cards/bloating_food.html` | 網址不在 Google 服務中；Google 無法辨識的網址 | 已按「要求建立索引」，線上測試完成後未可靠擷取結果視窗；受理與否未確認，不計成功。 |
+| 2 | `https://liaoweihung.github.io/pteduimg/cards/bloating_from_medicines.html` | 網址不在 Google 服務中；Google 無法辨識的網址 | Search Console 顯示「超過配額」及「提交的網址數量已超過單日配額」，未受理。 |
+
+見到配額訊息後停止，未再操作其他網址。下次先重新確認 `bloating_food.html` 是否已有受理紀錄；若無可確認證據，重新要求。其後依序為 `bloating_from_medicines.html`、`ohta_isan.html`、痔瘡系列 6 頁、日本藥品系列 5 頁。索引要求受理不代表 Google 已完成收錄。
+
+
+<a id="day-2026-12-12"></a>
+
+## 2026-12-12 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。依先前順序續作；使用者於日本藥系列第一頁完成後指示跳過該系列，改至下一系列。精確操作時間未記錄。每筆提交前除已收錄頁外，均顯示「網址不在 Google 服務中：Google 無法辨識的網址」。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/bloating_food.html` | 網址檢查顯示「網址在 Google 服務中／網頁已編入索引」，未重送。12/11 提交結果仍未確認；此次觀測不能證明何時或因何收錄。 |
+| 2 | `cards/bloating_from_medicines.html` | 受理，顯示「已將網址加入優先檢索佇列」。 |
+| 3 | `cards/ohta_isan.html` | 連續兩次顯示「糟糕！發生錯誤／提交索引建立要求時發生問題，請稍後再試」，未受理。 |
+| 4 | `cards/hemorrhoids_bleeding.html` | 受理 |
+| 5 | `cards/hemorrhoids_cancer_worry.html` | 受理 |
+| 6 | `cards/hemorrhoids_medicines.html` | 受理 |
+| 7 | `cards/hemorrhoids_ointment_how_to.html` | 受理 |
+| 8 | `cards/hemorrhoids_suppository_how_to.html` | 受理 |
+| 9 | `cards/hemorrhoids_what_to_do.html` | 受理 |
+| 10 | `cards/japan_meds_more_effective.html` | 受理；使用者訊息送達前已完成。 |
+| 11 | `cards/stomach_medicine_popular_brands.html` | 受理 |
+| 12 | `cards/stomach_medicine_baking_soda_caution.html` | 超過單日配額，未受理；停止操作。 |
+
+今日共 9 頁收到受理確認。日本藥系列其餘 4 頁依使用者指示跳過。下次先考慮重試 `ohta_isan.html`，再續 `stomach_medicine_baking_soda_caution.html`、`cabagin_kowa.html`；之後是益生菌系列新增 2 頁與胃痛／胃食道逆流系列。受理只代表加入優先檢索佇列，不代表已收錄。
+
+
+<a id="day-2026-12-13"></a>
+
+## 2026-12-13 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。依先前確認的順序，使用「網址檢查」逐頁操作。精確時間未記錄。除已收錄的 `ohta_isan` 外，各頁提交前均顯示「網址不在 Google 服務中：Google 無法辨識的網址」。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/ohta_isan.html` | 網址在 Google 服務中，網頁已編入索引；未重送。12/12 兩次要求均回報錯誤，不能據此判定何時或因何收錄。 |
+| 2 | `cards/stomach_medicine_baking_soda_caution.html` | 首次操作回報提交錯誤；重試後顯示「已將網址加入優先檢索佇列」，受理。 |
+| 3 | `cards/cabagin_kowa.html` | 受理 |
+| 4 | `cards/wakamoto_strong.html` | 受理 |
+| 5 | `cards/wakamoto_probiotic.html` | 受理 |
+| 6 | `cards/gerd_symptoms.html` | 受理 |
+| 7 | `cards/gerd_what_to_do.html` | 受理 |
+| 8 | `cards/gerd_medicines.html` | 受理 |
+| 9 | `cards/gerd_food.html` | 受理 |
+| 10 | `cards/stomach_pain_what_to_do.html` | 受理 |
+| 11 | `cards/stomach_pain_food.html` | 受理 |
+| 12 | `cards/stomach_endoscopy_when.html` | 受理 |
+| 13 | `cards/ppi_long_term_stop.html` | 超過單日配額，未受理；停止操作。 |
+
+今日共 11 頁收到受理確認。下次從 `ppi_long_term_stop.html` 接續，之後是 `ppi_brands_difference.html`、`painkiller_need_stomach_medicine.html`、`pregnancy_minor_reflux.html`、`h_pylori_test_before.html`、`h_pylori_treatment_how_to_take.html`。日本藥系列其餘 4 頁依使用者指示跳過。索引要求受理只代表加入優先檢索佇列，不代表已收錄。
+
+
+<a id="day-2026-12-15"></a>
+
+## 2026-12-15 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。使用者指定兒科藥水希普利敏優先，其後續前次待提交頁，再依已發布的大腸鏡系列卡片順序操作。所有操作網址提交前均顯示「網址不在 Google 服務中：Google 無法辨識的網址」。精確操作時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/ped_cold_cypromin.html`（希普利敏） | 受理 |
+| 2 | `cards/ppi_long_term_stop.html` | 受理 |
+| 3 | `cards/ppi_brands_difference.html` | 前兩次提交回報「發生問題，請稍後再試」；處理其他頁後重新檢查並重試，收到受理確認。 |
+| 4 | `cards/painkiller_need_stomach_medicine.html` | 受理 |
+| 5 | `cards/pregnancy_minor_reflux.html` | 受理 |
+| 6 | `cards/h_pylori_test_before.html` | 受理 |
+| 7 | `cards/h_pylori_treatment_how_to_take.html` | 受理 |
+| 8 | `cards/colonoscopy_prep_timeline.html` | 受理 |
+| 9 | `cards/colonoscopy_low_residue_diet.html` | 受理 |
+| 10 | `cards/colonoscopy_food_traffic_light.html` | 受理 |
+| 11 | `cards/colonoscopy_bowel_prep_meds.html` | 受理 |
+| 12 | `cards/colonoscopy_prep_troubleshoot.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止。 |
+
+上表「受理」均以 Search Console「已要求建立索引，已將網址加入優先檢索佇列」對話框為準，共 11 頁；受理不等於完成收錄。下次從 `colonoscopy_prep_troubleshoot.html` 接續，再依系列順序為 `colonoscopy_sedation_guide.html`、`colonoscopy_stop_meds.html`、`colonoscopy_period_hemorrhoids.html`、`colonoscopy_fobt_positive.html`、`colonoscopy_post_polypectomy.html`。日本藥系列其餘 4 頁依使用者先前指示跳過。工作樹中的旅遊藥品改動未納入本次操作。
+
+
+<a id="day-2026-12-16"></a>
+
+## 2026-12-16 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。從前次配額中斷的大腸鏡頁接續，完成該系列剩餘頁面，再依蟯蟲系列順序操作。下列每個網址在提交前，Search Console 均顯示「網址不在 Google 服務中：Google 無法辨識的網址」。精確操作時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/colonoscopy_prep_troubleshoot.html` | 受理 |
+| 2 | `cards/colonoscopy_sedation_guide.html` | 受理 |
+| 3 | `cards/colonoscopy_stop_meds.html` | 受理 |
+| 4 | `cards/colonoscopy_period_hemorrhoids.html` | 受理 |
+| 5 | `cards/colonoscopy_fobt_positive.html` | 受理 |
+| 6 | `cards/colonoscopy_post_polypectomy.html` | 受理 |
+| 7 | `cards/pinworm_at_night.html` | 受理 |
+| 8 | `cards/white_thread_in_stool.html` | 受理 |
+| 9 | `cards/pinworm_reinfection.html` | 受理 |
+| 10 | `cards/anal_itch_after_washing.html` | 受理 |
+| 11 | `cards/pinworm_tape_morning.html` | 受理 |
+| 12 | `cards/mebendazole_two_weeks.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止。 |
+
+上表「受理」均以 Search Console「已要求建立索引，已將網址加入優先檢索佇列」對話框為準，共 11 頁；受理不等於完成收錄。下次從 `mebendazole_two_weeks.html` 接續，後續順序：`pinworm_family_treatment.html`、`pinworm_home_cleaning.html`、`pinworm_school.html`、`anal_itch_mycomb_vaseline.html`、`period_pad_irritation.html`、`anal_itch_when_to_seek_care.html`。日本藥系列其餘頁面依使用者先前指示跳過。
+
+
+<a id="day-2026-12-17"></a>
+
+## 2026-12-17 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。從前次配額中斷的蟯蟲用藥頁接續。兩個網址在提交前，Search Console 均顯示「網址不在 Google 服務中：Google 無法辨識的網址」。精確操作時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/mebendazole_two_weeks.html` | 受理；顯示「已要求建立索引，已將網址加入優先檢索佇列」 |
+| 2 | `cards/pinworm_family_treatment.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止。 |
+
+受理不等於完成收錄。下次從 `pinworm_family_treatment.html` 接續，後續順序：`pinworm_home_cleaning.html`、`pinworm_school.html`、`anal_itch_mycomb_vaseline.html`、`period_pad_irritation.html`、`anal_itch_when_to_seek_care.html`。日本藥系列其餘頁面依使用者先前指示跳過。
+
+
+<a id="day-2026-12-17-later"></a>
+
+## 2026-12-17 Search Console 索引要求續作（稍後）
+
+資源：`https://liaoweihung.github.io/`。同日稍早 `pinworm_family_treatment.html` 曾因單日配額未受理；本次重新提交後受理。以下每個網址提交前均顯示「網址不在 Google 服務中：Google 無法辨識的網址」。精確操作時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/pinworm_family_treatment.html` | 受理 |
+| 2 | `cards/pinworm_home_cleaning.html` | 受理 |
+| 3 | `cards/pinworm_school.html` | 受理 |
+| 4 | `cards/anal_itch_mycomb_vaseline.html` | 受理 |
+| 5 | `cards/period_pad_irritation.html` | 受理 |
+| 6 | `cards/anal_itch_when_to_seek_care.html` | 受理 |
+
+「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準。受理不等於完成收錄。本次完成前次紀錄列出的待提交清單；日本藥系列其餘頁面依使用者先前指示跳過。
+
+
+<a id="day-2026-12-19"></a>
+
+## 2026-12-19 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。依新增日期，先處理 2026-12-12 成人噁心想吐系列，再接 2026-12-13 OK 繃頁面。下列網址在提交前均未編入索引；除前兩頁外，未保存具體未收錄原因。逐頁精確操作時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/nausea_causes_what_to_do.html` | 受理 |
+| 2 | `cards/dry_heaving_morning_nausea.html` | 受理 |
+| 3 | `cards/vomiting_which_doctor_red_flags.html` | 受理 |
+| 4 | `cards/dizziness_headache_nausea.html` | 受理 |
+| 5 | `cards/nausea_otc_gi_meds_comparison.html` | 受理 |
+| 6 | `cards/antiemetics_pharmacy_vs_prescription.html` | 受理 |
+| 7 | `cards/nausea_what_to_eat_drink.html` | 受理 |
+| 8 | `cards/stomach_pain_bloating_gerd_nausea.html` | 受理 |
+| 9 | `cards/anxiety_autonomic_nausea_normal_endoscopy.html` | 受理 |
+| 10 | `cards/medication_induced_nausea_stop_or_not.html` | 受理 |
+| 11 | `cards/glp1_mounjaro_wegovy_nausea.html` | 受理 |
+| 12 | `cards/ok_bandage_how_to_apply.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
+
+「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 11 頁；受理不等於完成收錄。下次從 `ok_bandage_how_to_apply.html` 接續，再依新增時間處理 `ok_bandage_joint_waterproof.html`、`topics/gastrointestinal.html` 及 2026-12-15 後新增的頁面。每頁先查當下索引狀態；已收錄的可跳過。
+
+
+<a id="day-2026-12-20"></a>
+
+## 2026-12-20 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。依新增日期，從前次配額中斷的 OK 繃頁接續，接著處理腸胃道主題頁、兩張出國帶藥頁與 2026-12-15 新增的腸胃品牌圖卡。下列網址提交前均未編入索引；前五頁顯示「Google 無法辨識的網址」，後續頁面的具體未收錄原因未保存。逐頁精確操作時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/ok_bandage_how_to_apply.html` | 受理 |
+| 2 | `cards/ok_bandage_joint_waterproof.html` | 受理 |
+| 3 | `topics/gastrointestinal.html` | 受理 |
+| 4 | `cards/korea_controlled_medicine_permit.html` | 受理 |
+| 5 | `cards/travel_insulin_cold_storage.html` | 受理 |
+| 6 | `cards/alginos_chewable.html` | 受理 |
+| 7 | `cards/antibiophilus_capsules.html` | 受理 |
+| 8 | `cards/bromelain_enzyme.html` | 受理 |
+| 9 | `cards/calcium_carbonate_antacid.html` | 受理 |
+| 10 | `cards/chang_kuo_chou_stomach_powder.html` | 受理 |
+| 11 | `cards/chang_kuo_chou_vs_golden_cross.html` | 受理 |
+| 12 | `cards/dimethicone_simethicone_brands.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
+
+「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 11 頁；受理不等於完成收錄。下次從 `dimethicone_simethicone_brands.html` 接續，後續依 2026-12-15 腸胃品牌圖卡及 2026-12-17 痛風頁面順序處理。每頁先查當下索引狀態；已收錄的可跳過。
+
+
+<a id="day-2026-12-21"></a>
+
+## 2026-12-21 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。從前次配額中斷的腸胃品牌圖卡接續，完成 2026-12-15 新增頁，再依 2026-12-17「痛風與尿酸」系列順序送件。以下網址在檢查時均顯示「網址不在 Google 服務中／Google 無法辨識的網址」。逐頁精確操作時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/dimethicone_simethicone_brands.html` | 受理 |
+| 2 | `cards/golden_cross_stomach_powder.html` | 受理 |
+| 3 | `cards/kascoal_tablets.html` | 受理 |
+| 4 | `cards/magnesium_oxide_constipation.html` | 受理 |
+| 5 | `cards/ningshih_tablets.html` | 受理 |
+| 6 | `cards/seirogan_pills.html` | 受理 |
+| 7 | `cards/shin_biofermin_s.html` | 受理 |
+| 8 | `cards/wakamoto_vs_biofermin.html` | 受理 |
+| 9 | `cards/gout_causes_uric_acid_crystals.html` | 受理 |
+| 10 | `cards/gout_symptoms_and_diagnosis.html` | 受理 |
+| 11 | `cards/gout_uric_acid_levels.html` | 受理 |
+| 12 | `cards/gout_flare_first_aid.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
+
+「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 11 頁；受理不等於完成收錄。下次從 `gout_flare_first_aid.html` 接續，再依「痛風與尿酸」系列順序處理 `colchicine_use_and_safety.html`、`urate_lowering_medicines_safety.html`、`gout_urate_lowering_long_term.html`、`gout_diet_food_choices.html`、`gout_diet_fish_meat_soy_fruit.html`、`gout_lifestyle_uric_acid.html`，接著依「痛風用藥」系列順序處理 `gout_drug_colchicine.html`、`gout_drug_allopurinol.html`、`gout_drug_febuxostat.html`、`gout_drug_benzbromarone.html`。每頁先查當下索引狀態；已收錄的可跳過。
