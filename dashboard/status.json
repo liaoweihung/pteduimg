@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T10:47:52+08:00",
-  "baseline": "72a59d8bc46105c83b8c73fca15687ccbc93108c",
-  "scope": "網站來源快照；版本 72a59d8b",
+  "generatedAt": "2026-12-21T11:15:05+08:00",
+  "baseline": "4c53ec8e536aace00c70b365793511ba5a0a7c23",
+  "scope": "網站來源快照；版本 4c53ec8e",
   "counts": {
-    "cards": 666,
+    "cards": 667,
     "series": 126,
     "allSeries": 130,
     "hidden": 4,
@@ -1700,7 +1700,7 @@
     {
       "id": "rx_nsaid_meds",
       "title": "處方消炎止痛藥",
-      "count": 3,
+      "count": 4,
       "hidden": false,
       "areas": [
         "chronic_conditions"
@@ -4397,6 +4397,14 @@
       ]
     },
     {
+      "title": "服他寧 75 毫克長效錠（Voltaren SR）一天吃幾顆？用法與注意事項",
+      "path": "cards/voltaren_sr_diclofenac_sodium.html",
+      "series": "rx_nsaid_meds",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準",
       "path": "cards/vomiting_which_doctor_red_flags.html",
       "series": "nausea_adult",
@@ -4512,28 +4520,28 @@
     "text_status": {
       "machine_pass": 457,
       "missing": 104,
-      "partial": 105
+      "partial": 106
     },
     "reference_status": {
-      "machine_pass": 456,
+      "machine_pass": 457,
       "missing": 169,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 419,
+      "machine_pass": 420,
       "missing": 168,
       "partial": 79
     },
     "footer_status": {
-      "machine_pass": 666
+      "machine_pass": 667
     },
     "jsonld_status": {
-      "machine_pass": 666
+      "machine_pass": 667
     }
   },
   "sync": {
-    "pages": 670,
-    "fields": 701,
+    "pages": 671,
+    "fields": 702,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -8480,6 +8488,12 @@
       },
       {
         "page": "vag_oint_6",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "voltaren_sr_diclofenac_sodium",
         "fields": [
           "rules_sha256"
         ]
