@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：461
-- 失敗頁數：102
+- 失敗頁數：109
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -568,3 +568,10 @@
 | rx_nsaid_meds | 希樂葆（Celecoxib）比較不傷胃，但不是零風險：用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/celebrex_celecoxib.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | rx_nsaid_meds | 萬克適、伊托、息樂炎是同一種藥嗎？Etoricoxib 用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/arcoxia_etoricoxib_generics.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | rx_nsaid_meds | 服他寧 75 毫克長效錠（Voltaren SR）一天吃幾顆？用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/voltaren_sr_diclofenac_sodium.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| voren_diclofenac | 非炎鉀糖衣錠 25／50 毫克（Voren-K）飯前還是飯後吃？用法、上限與注意事項 | https://liaoweihung.github.io/pteduimg/cards/voren_k_tablets_25_50mg.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| voren_diclofenac | 非炎腸溶錠 25／50 毫克與腸溶微粒膠囊 50 毫克：可以剝半磨粉嗎？用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/voren_enteric_tablets_capsules.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| voren_diclofenac | 非炎徐放膜衣錠 100 毫克（Voren SR）一天吃幾顆？可以剝半嗎？用法與注意事項 | https://liaoweihung.github.io/pteduimg/cards/voren_sr_100mg_tablet.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| voren_diclofenac | 非炎酸痛水性貼布（Voren Patch）一天可以貼幾片？用法、禁忌與口服併用提醒 | https://liaoweihung.github.io/pteduimg/cards/voren_patch_60mg.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| voren_diclofenac | 非炎凝膠（Voren-G Gel）一天擦幾次、擦多少？用法、洗手提醒與注意事項 | https://liaoweihung.github.io/pteduimg/cards/voren_gel_10mg_g.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| voren_diclofenac | 非炎栓劑 12.5／50 毫克怎麼用？兒童與成人劑量、保存與重複用藥提醒 | https://liaoweihung.github.io/pteduimg/cards/voren_suppositories_12_5_50mg.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| voren_diclofenac | 非炎注射液（止痛針）是什麼？院所施打限制、打針後為何不可再吃止痛藥 | https://liaoweihung.github.io/pteduimg/cards/voren_injection_25mg_ml.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

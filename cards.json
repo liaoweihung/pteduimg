@@ -6585,6 +6585,56 @@
       "orthopedics",
       "family_medicine",
       "metabolism"
+    ],
+    "related_series": [
+      "voren_diclofenac"
+    ]
+  },
+  "voren_diclofenac": {
+    "title": "非炎（Diclofenac）全系列用藥",
+    "category": "pharmacist_product",
+    "topics": [
+      "chronic_conditions",
+      "sports_injury",
+      "medication_basics"
+    ],
+    "departments": [
+      "orthopedics",
+      "family_medicine",
+      "pediatrics",
+      "pharmacy_general"
+    ],
+    "order": 130,
+    "hidden": false,
+    "icon": "💊",
+    "tags": [
+      "非炎",
+      "Voren",
+      "Diclofenac",
+      "待克菲那",
+      "消炎止痛藥",
+      "NSAID",
+      "非炎鉀",
+      "非炎腸溶錠",
+      "非炎徐放錠",
+      "非炎貼布",
+      "非炎凝膠",
+      "非炎栓劑",
+      "非炎注射液",
+      "永信藥品"
+    ],
+    "related_series": [
+      "rx_nsaid_meds"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/voren_k_tablets_25_50mg.webp",
+      "img/voren_enteric_tablets_capsules.webp",
+      "img/voren_sr_100mg_tablet.webp",
+      "img/voren_patch_60mg.webp",
+      "img/voren_gel_10mg_g.webp",
+      "img/voren_suppositories_12_5_50mg.webp",
+      "img/voren_injection_25mg_ml.webp"
     ]
   }
 }

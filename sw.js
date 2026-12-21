@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-vbe445e1b172bbfb3cb8e44de';
+const CACHE_NAME = 'pwa-cache-v7848abc41ef72b772ed0b20e';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -713,6 +713,13 @@ const urlsToCache = [
   "./img/vag_oint_6.png",
   "./img/voltaren_sr_diclofenac_sodium.webp",
   "./img/vomiting_which_doctor_red_flags.webp",
+  "./img/voren_enteric_tablets_capsules.webp",
+  "./img/voren_gel_10mg_g.webp",
+  "./img/voren_injection_25mg_ml.webp",
+  "./img/voren_k_tablets_25_50mg.webp",
+  "./img/voren_patch_60mg.webp",
+  "./img/voren_sr_100mg_tablet.webp",
+  "./img/voren_suppositories_12_5_50mg.webp",
   "./img/wakamoto_probiotic.webp",
   "./img/wakamoto_strong.webp",
   "./img/wakamoto_vs_biofermin.webp",
@@ -1400,6 +1407,13 @@ const urlsToCache = [
   "./cards/celebrex_celecoxib.html",
   "./cards/arcoxia_etoricoxib_generics.html",
   "./cards/voltaren_sr_diclofenac_sodium.html",
+  "./cards/voren_k_tablets_25_50mg.html",
+  "./cards/voren_enteric_tablets_capsules.html",
+  "./cards/voren_sr_100mg_tablet.html",
+  "./cards/voren_patch_60mg.html",
+  "./cards/voren_gel_10mg_g.html",
+  "./cards/voren_suppositories_12_5_50mg.html",
+  "./cards/voren_injection_25mg_ml.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -2092,6 +2106,13 @@ const imageVersions = {
   "./img/vag_oint_6.png": "7fd0b7acfabf36d766a19c320746917b93654bb97a24104048d4ff5407ec61d3",
   "./img/voltaren_sr_diclofenac_sodium.webp": "106bbe462eeb938b8cd5aadc68d6dabeb1925b43eb267ff7078df9bd56e75281",
   "./img/vomiting_which_doctor_red_flags.webp": "67b0087886b9683a5f6359d48c1fc307fb31c0c4a523cacb2f3bc125d4ffc49e",
+  "./img/voren_enteric_tablets_capsules.webp": "eeb8056d7bb1fe524802356d16e411b47ac34997999aba336d6ef0c4ec8ea111",
+  "./img/voren_gel_10mg_g.webp": "3af1bdbbf317ec323068fd0cdadd566ca577b0e87a3ad639f0ecc785965b860b",
+  "./img/voren_injection_25mg_ml.webp": "9b3de50d9aa88f89848703690970fdd2609317944309bb1ab014d4d68bfc9cd2",
+  "./img/voren_k_tablets_25_50mg.webp": "6fc66248d4847c532667035b0f3b302fe3fd687f552662769872459b192c8297",
+  "./img/voren_patch_60mg.webp": "ae904ffaf004f8bfd7d2bfa92e32b42112cdbc710ea66012e5009f46aca3f66e",
+  "./img/voren_sr_100mg_tablet.webp": "d3cc24c758aabeae86ebe9b482072ab011ae6498e5fdec152a21329f274a2399",
+  "./img/voren_suppositories_12_5_50mg.webp": "3c412f65fa04489e0e0a39f88e45fecc3c4d76568c999518655fd2cf1e2a5716",
   "./img/wakamoto_probiotic.webp": "5a74ca1ac626f68bbec6877f7dd7584744872072834746c532f87f9b283d0933",
   "./img/wakamoto_strong.webp": "785241f192154b3fbca30adc7f2652860aa451354daeb032d2ddba8177514b72",
   "./img/wakamoto_vs_biofermin.webp": "8904640f531962c4c8fce51df05964ec50b112da28a27c799e9694f470562387",
