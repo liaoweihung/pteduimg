@@ -269,6 +269,7 @@
 </nav>
 <div class="page-note" id="page-note"></div>
 
+<div id="site-search"></div>
 <div id="fav-section" style="display:none;">
     <div class="section-title">⭐ 常用圖卡</div>
     <div class="menu-grid" id="fav-grid"></div>
@@ -992,6 +993,7 @@
     }
 
     function renderHome() {
+        window.siteSearch?.refresh();
         const sectionRoot = document.getElementById('category-sections');
         const favGrid = document.getElementById('fav-grid');
         sectionRoot.innerHTML = '';
@@ -1479,5 +1481,6 @@ function updateContent() {
     <span class="light-text">有新圖卡，按這裡更新</span>
 </div>
 </div>
+<script src="./js/search.js"></script>
 </body>
 </html>

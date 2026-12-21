@@ -131,34 +131,6 @@
     box-shadow: 0 10px 25px rgba(0,0,0,0.3); /* 加深陰影 */
 }
 
-.card-search-wrap {
-    max-width: 720px;
-    margin: 16px auto 6px;
-    padding: 0 16px;
-}
-
-.sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
-}
-
-.card-search-input {
-    width: 100%;
-    min-height: 44px;
-    border: 1px solid #b8cbd1;
-    border-radius: 10px;
-    padding: 10px 14px;
-    color: #263238;
-    font-size: 1rem;
-}
-
 .search-empty {
     padding: 20px;
     color: #607d8b;
@@ -285,9 +257,6 @@ body.public-page .topic-filter-btn {
 
 /* 字級：次要文字至少約 15px，方便長輩閱讀 */
 body.public-page .brand-header .brand-edition { font-size: 14px; }
-body.public-page .search-hint { font-size: .95rem; }
-body.public-page #result-count,
-body.public-page #clear-filters { font-size: .95rem; }
 body.public-page .series-link small { font-size: .9rem; }
 body.public-page .series-directory summary { font-size: .95rem; }
 body.public-page .matching-links small { font-size: .9rem; }
@@ -296,7 +265,6 @@ body.public-page .site-footer { font-size: .95rem; }
 
 /* === 民眾頁 2026-12 版面：仿藥師版格子，主題收合 === */
 body.public-page main { max-width: 900px; margin: 0 auto; padding: 0 16px 24px; }
-body.public-page .card-search-wrap { max-width: none; margin: 0; padding: 0; }
 .block-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin: 22px 0 10px; color: #203b48; font-size: 1.05rem; font-weight: 800; }
 .block-title small { color: #607d8b; font-size: .9rem; font-weight: 500; }
 body.public-page .topic-filter-section { max-width: none; margin: 0; padding: 0; }
@@ -331,10 +299,7 @@ details.topic-section[open] .topic-section-chev { transform: rotate(90deg); }
 #public-content { max-width: 900px; }
 #fav-section { margin: 0; border: 0; background: none; }
 #fav-section .menu-grid { padding: 10px 2px 14px; gap: 14px; }
-body.public-page .card-search-wrap h1.block-title { margin: 22px 0 10px; font-size: 1.05rem; line-height: 1.4; }
-body.public-page .card-search-input { min-height: 48px; border: 1px solid #b8cbd1; border-radius: 12px; }
 #category-sections { display: block; margin-top: 14px; }
-body.public-page .results-toolbar { margin: 16px 0 0; }
 </style>
 
     <link rel="stylesheet" href="./css/brand-header.css">
@@ -357,21 +322,13 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
     <h2 class="block-title" id="fav-title">⭐ 我的最愛 <small id="fav-count"></small></h2>
     <div class="menu-grid" id="fav-grid"></div>
 </section>
-<div class="card-search-wrap">
-    <h1 class="block-title">搜尋圖卡</h1>
-    <label for="card-search" class="sr-only">搜尋所有民眾圖卡</label>
-    <input id="card-search" class="card-search-input" type="search" placeholder="輸入關鍵字，例如：傷口、睡眠、出國" autocomplete="off" enterkeyhint="search" aria-controls="category-sections">
-</div>
+<div id="site-search"></div>
 <section class="topic-filter-section" id="topic-filter-section" aria-labelledby="topic-filter-title">
     <h2 class="block-title" id="topic-filter-title">依主題瀏覽 <small>點主題直接展開</small></h2>
     <div class="topic-filter-scroll">
         <div class="topic-filter-list" id="topic-filter-list" role="group" aria-label="圖卡主題"></div>
     </div>
 </section>
-<div class="results-toolbar" id="results-toolbar" hidden>
-    <p id="result-count" role="status" aria-live="polite"></p>
-    <button type="button" id="clear-filters" onclick="clearPublicFilters()" hidden>清除搜尋</button>
-</div>
 <div id="home-loading" class="home-loading" role="status" aria-live="polite">正在載入圖卡...</div>
 <div id="category-sections"></div>
 <section id="site-guide-section" class="home-block" aria-labelledby="site-guide-title">
@@ -443,7 +400,6 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
 
     const EDUCATION_DATA_CACHE_KEY = 'pteduimg:cardsData:v1';
     const SEO_DATA_CACHE_KEY = 'pteduimg:seoData:v1';
-    let cardSearchTerm = '';
     let activePublicTopic = 'all';
     let openTopicSections = new Set();
 
@@ -942,17 +898,6 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
         return shouldShowStepTitles(item) ? getStepTitle(item, index) : `步驟 ${index + 1}`;
     }
 
-    function matchesCardSearch(item) {
-        if (!cardSearchTerm) return true;
-        const searchableText = [
-            item.title || '',
-            ...(Array.isArray(item.tags) ? item.tags : []),
-            ...(Array.isArray(item.texts) ? item.texts : []),
-            ...(item.steps || []).map((_, index) => getStepTitle(item, index))
-        ].join(' ').toLocaleLowerCase();
-        return cardSearchTerm.split(/\s+/).every(term => searchableText.includes(term));
-    }
-
     function matchesPublicTopic(item) {
         return activePublicTopic === 'all'
             || (Array.isArray(item.topics) && item.topics.includes(activePublicTopic));
@@ -977,13 +922,6 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
             params.set('topic', activePublicTopic);
         } else {
             params.delete('topic');
-        }
-        const searchInput = document.getElementById('card-search');
-        const query = searchInput ? searchInput.value.trim() : (cardSearchTerm || '');
-        if (query) {
-            params.set('q', query);
-        } else {
-            params.delete('q');
         }
         const qs = params.toString();
         const newUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
@@ -1087,35 +1025,10 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
             activePublicTopic = topicId;
             openTopicSections.add(topicId);
         }
-        const q = params.get('q');
-        if (q) {
-            const trimmed = q.trim();
-            cardSearchTerm = trimmed.toLocaleLowerCase();
-            const searchInput = document.getElementById('card-search');
-            if (searchInput) {
-                searchInput.value = trimmed;
-            }
-        }
     }
 
     function getActivePublicTopicTitle() {
         return publicTopicMeta.find(topic => topic.id === activePublicTopic)?.title || '全部圖卡';
-    }
-
-    function updateCardSearch(value) {
-        cardSearchTerm = (value || '').trim().toLocaleLowerCase();
-        syncUrlParams();
-        renderHome();
-    }
-
-    function clearPublicFilters() {
-        activePublicTopic = 'all';
-        const searchInput = document.getElementById('card-search');
-        if (searchInput) searchInput.value = '';
-        cardSearchTerm = '';
-        syncUrlParams();
-        renderHome();
-        if (searchInput) searchInput.focus();
     }
 
     function escapeCardText(value) {
@@ -1124,20 +1037,15 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
 
     function getSeriesTileHtml(key, item) {
         const steps = item.steps || [];
-        let stepIndex = 0;
-        if (cardSearchTerm) {
-            const terms = cardSearchTerm.split(/\s+/);
-            const match = steps.findIndex((_, index) => terms.every(term => getStepTitle(item, index).toLocaleLowerCase().includes(term)));
-            if (match >= 0) stepIndex = match;
-        }
         const icon = item.thumbnail
             ? `<img class="icon" src="${item.thumbnail}" width="48" height="64" alt="" loading="lazy">`
             : `<span class="icon" aria-hidden="true">${item.icon || '📌'}</span>`;
-        const note = stepIndex > 0 ? `符合：${escapeCardText(getStepTitle(item, stepIndex))}` : `${steps.length} 張圖卡`;
-        return `<a class="menu-item series-tile" href="${getCardPagePath(steps[stepIndex])}">${icon}<strong>${escapeCardText(item.title)}</strong><small>${note}</small></a>`;
+        const note = `${steps.length} 張圖卡`;
+        return `<a class="menu-item series-tile" href="${getCardPagePath(steps[0])}">${icon}<strong>${escapeCardText(item.title)}</strong><small>${note}</small></a>`;
     }
 
     function renderHome() {
+        window.siteSearch?.refresh();
         const sectionRoot = document.getElementById('category-sections');
         const favGrid = document.getElementById('fav-grid');
         favGrid.innerHTML = '';
@@ -1145,50 +1053,34 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
 
         const visibleSeries = Object.keys(educationData)
             .map(key => ({ key, item: educationData[key] }))
-            .filter(({ item }) => !item.hidden && isVisibleOnPage(item) && matchesCardSearch(item));
+            .filter(({ item }) => !item.hidden && isVisibleOnPage(item));
         const sortByOrder = list => getDefaultSortedItems(list);
 
         const guideSeries = sortByOrder(visibleSeries.filter(({ item }) => item.category === 'site_guide'));
         const topicSeries = visibleSeries.filter(({ item }) => item.category !== 'site_guide');
 
-        const sections = [];
-        if (!cardSearchTerm) {
-            sections.push(renderRecentSection());
-            sections.push(renderHubSection());
-        }
+        const sections = [renderRecentSection(), renderHubSection()];
         getOrderedTopics().forEach(topic => {
             const list = sortByOrder(topicSeries.filter(({ item }) => Array.isArray(item.topics) && item.topics.includes(topic.id)));
             if (!list.length) return;
-            const hubs = cardSearchTerm ? [] : topicHubs.filter(hub => (hub.topics || []).includes(topic.id));
+            const hubs = topicHubs.filter(hub => (hub.topics || []).includes(topic.id));
             const hubTiles = hubs.map(hub => `<a class="menu-item series-tile" href="${hub.href}">
             <span class="icon" aria-hidden="true">${hub.icon}</span><strong>${escapeCardText(hub.title)}</strong><small>主題頁</small></a>`).join('');
             const peek = list.slice(0, 3).map(({ item }) => item.title.replace(/[？?：:（(].*$/, '')).join('、');
             sections.push(renderTopicSection(topic.id, topic.icon, topic.title,
                 `${list.length} 個系列 · ${escapeCardText(peek)}${list.length > 3 ? '…' : ''}`,
-                `<div class="menu-grid">${hubTiles}${list.map(({ key, item }) => getSeriesTileHtml(key, item)).join('')}</div>`,
-                !!cardSearchTerm));
+                `<div class="menu-grid">${hubTiles}${list.map(({ key, item }) => getSeriesTileHtml(key, item)).join('')}</div>`));
         });
         const untagged = sortByOrder(topicSeries.filter(({ item }) => !Array.isArray(item.topics) || !item.topics.length));
         if (untagged.length) {
             sections.push(renderTopicSection('other', '📦', '其他', `${untagged.length} 個系列`,
-                `<div class="menu-grid">${untagged.map(({ key, item }) => getSeriesTileHtml(key, item)).join('')}</div>`, !!cardSearchTerm));
-        }
-        if (cardSearchTerm && guideSeries.length) {
-            sections.push(renderTopicSection('site_guide', '🧭', '網站使用說明', `${guideSeries.length} 個系列`,
-                `<div class="menu-grid">${guideSeries.map(({ key, item }) => getSeriesTileHtml(key, item)).join('')}</div>`, true));
+                `<div class="menu-grid">${untagged.map(({ key, item }) => getSeriesTileHtml(key, item)).join('')}</div>`));
         }
         sectionRoot.innerHTML = sections.join('') || '<div class="search-empty">找不到符合的圖卡，請換個關鍵字試試。</div>';
 
         const guideSection = document.getElementById('site-guide-section');
-        guideSection.hidden = !!cardSearchTerm || !guideSeries.length;
+        guideSection.hidden = !guideSeries.length;
         document.getElementById('site-guide-grid').innerHTML = guideSeries.map(({ key, item }) => getSeriesTileHtml(key, item)).join('');
-
-        const matchedCount = visibleSeries.length;
-        document.getElementById('topic-filter-section').hidden = !!cardSearchTerm;
-        document.getElementById('result-count').textContent = cardSearchTerm ? `找到 ${matchedCount} 個系列（同一系列可能出現在多個主題）` : '';
-        document.getElementById('result-count').hidden = !cardSearchTerm;
-        document.getElementById('clear-filters').hidden = !cardSearchTerm;
-        document.getElementById('results-toolbar').hidden = !cardSearchTerm;
 
         let visibleFavCount = 0;
         const topicHubFavorites = {
@@ -1228,7 +1120,7 @@ body.public-page .results-toolbar { margin: 16px 0 0; }
                     </div>`;
             }
         });
-        document.getElementById('fav-section').hidden = visibleFavCount === 0 || !!cardSearchTerm;
+        document.getElementById('fav-section').hidden = visibleFavCount === 0;
         document.getElementById('fav-count').textContent = `${visibleFavCount} 項 · 長按可拖曳排序`;
         initFavoriteSorting();
         if (pendingScrollRestore !== null) {
@@ -1528,12 +1420,9 @@ function updateContent() {
         setupPageHeader();
         readReturnStateOnLoad();
         applyPublicFiltersFromUrl();
-        if (pendingScrollRestore === null && activePublicTopic !== 'all' && !cardSearchTerm) {
+        if (pendingScrollRestore === null && activePublicTopic !== 'all' && !new URLSearchParams(location.search).get('q')) {
             pendingSectionFocus = activePublicTopic;
         }
-        document.getElementById('card-search').addEventListener('input', function(event) {
-            updateCardSearch(event.target.value);
-        });
         document.getElementById('topic-filter-list').addEventListener('click', function(event) {
             const button = event.target.closest('.topic-filter-btn');
             if (button) selectPublicTopic(button.dataset.topic);
@@ -1541,7 +1430,7 @@ function updateContent() {
         const sectionRoot = document.getElementById('category-sections');
         sectionRoot.addEventListener('toggle', function(event) {
             const section = event.target.closest && event.target.closest('details.topic-section');
-            if (!section || cardSearchTerm) return;
+            if (!section) return;
             if (section.open) openTopicSections.add(section.dataset.topic);
             else openTopicSections.delete(section.dataset.topic);
         }, true);
@@ -1671,5 +1560,6 @@ function updateContent() {
     <span class="pulse-dot"></span>
     <span class="light-text">有新圖卡，按這裡更新</span>
 </div>
+<script src="./js/search.js"></script>
 </body>
 </html>
