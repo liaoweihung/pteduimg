@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T12:58:02+08:00",
-  "baseline": "f0525cc9e2be9a3ac6d8e79844f3c7e959dbf712",
-  "scope": "網站來源快照；版本 f0525cc9",
+  "generatedAt": "2026-12-22T00:08:44+08:00",
+  "baseline": "a371383215f5e145911484eaf6bc5786071edd94",
+  "scope": "網站來源快照；版本 a3713832",
   "counts": {
-    "cards": 667,
-    "series": 126,
-    "allSeries": 130,
+    "cards": 674,
+    "series": 127,
+    "allSeries": 131,
     "hidden": 4,
     "retired": 14,
     "areas": 20,
@@ -14,7 +14,7 @@
   },
   "areas": {
     "elderly_care": 5,
-    "sports_injury": 6,
+    "sports_injury": 7,
     "skin_wound": 21,
     "acne": 7,
     "throat": 13,
@@ -25,9 +25,9 @@
     "gastrointestinal": 16,
     "oral_health": 6,
     "insect_repellent": 3,
-    "medication_basics": 10,
+    "medication_basics": 11,
     "smoking_cessation": 3,
-    "chronic_conditions": 9,
+    "chronic_conditions": 10,
     "intimate_health": 4,
     "elimination_care": 10,
     "sleep": 3,
@@ -1709,6 +1709,23 @@
         "orthopedics",
         "family_medicine",
         "metabolism"
+      ]
+    },
+    {
+      "id": "voren_diclofenac",
+      "title": "非炎（Diclofenac）全系列用藥",
+      "count": 7,
+      "hidden": false,
+      "areas": [
+        "chronic_conditions",
+        "sports_injury",
+        "medication_basics"
+      ],
+      "departments": [
+        "orthopedics",
+        "family_medicine",
+        "pediatrics",
+        "pharmacy_general"
       ]
     }
   ],
@@ -4414,6 +4431,62 @@
       ]
     },
     {
+      "title": "非炎腸溶錠 25／50 毫克與腸溶微粒膠囊 50 毫克：可以剝半磨粉嗎？用法與注意事項",
+      "path": "cards/voren_enteric_tablets_capsules.html",
+      "series": "voren_diclofenac",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "非炎凝膠（Voren-G Gel）一天擦幾次、擦多少？用法、洗手提醒與注意事項",
+      "path": "cards/voren_gel_10mg_g.html",
+      "series": "voren_diclofenac",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "非炎注射液（止痛針）是什麼？院所施打限制、打針後為何不可再吃止痛藥",
+      "path": "cards/voren_injection_25mg_ml.html",
+      "series": "voren_diclofenac",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "非炎鉀糖衣錠 25／50 毫克（Voren-K）飯前還是飯後吃？用法、上限與注意事項",
+      "path": "cards/voren_k_tablets_25_50mg.html",
+      "series": "voren_diclofenac",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "非炎酸痛水性貼布（Voren Patch）一天可以貼幾片？用法、禁忌與口服併用提醒",
+      "path": "cards/voren_patch_60mg.html",
+      "series": "voren_diclofenac",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "非炎徐放膜衣錠 100 毫克（Voren SR）一天吃幾顆？可以剝半嗎？用法與注意事項",
+      "path": "cards/voren_sr_100mg_tablet.html",
+      "series": "voren_diclofenac",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "非炎栓劑 12.5／50 毫克怎麼用？兒童與成人劑量、保存與重複用藥提醒",
+      "path": "cards/voren_suppositories_12_5_50mg.html",
+      "series": "voren_diclofenac",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "若元益生菌錠（白色包裝）：比菲德氏菌＋乳酸菌，與強效若元錠差別一次看",
       "path": "cards/wakamoto_probiotic.html",
       "series": "probiotic_powder",
@@ -4520,28 +4593,28 @@
     "text_status": {
       "machine_pass": 457,
       "missing": 104,
-      "partial": 106
+      "partial": 113
     },
     "reference_status": {
-      "machine_pass": 457,
+      "machine_pass": 464,
       "missing": 169,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 420,
+      "machine_pass": 427,
       "missing": 168,
       "partial": 79
     },
     "footer_status": {
-      "machine_pass": 667
+      "machine_pass": 674
     },
     "jsonld_status": {
-      "machine_pass": 667
+      "machine_pass": 674
     }
   },
   "sync": {
-    "pages": 671,
-    "fields": 702,
+    "pages": 678,
+    "fields": 709,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -8500,6 +8573,48 @@
       },
       {
         "page": "vomiting_which_doctor_red_flags",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "voren_enteric_tablets_capsules",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "voren_gel_10mg_g",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "voren_injection_25mg_ml",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "voren_k_tablets_25_50mg",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "voren_patch_60mg",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "voren_sr_100mg_tablet",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "voren_suppositories_12_5_50mg",
         "fields": [
           "rules_sha256"
         ]
