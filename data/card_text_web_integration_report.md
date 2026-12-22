@@ -415,7 +415,7 @@
 | ped_myopia_atropine | 開封後還能用多久？ | https://liaoweihung.github.io/pteduimg/cards/ped_myopia_atropine_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | ped_myopia_atropine | 點完怕光、看不清楚，要就醫嗎？ | https://liaoweihung.github.io/pteduimg/cards/ped_myopia_atropine_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | probiotic_powder | 妙利散 BM 怎麼吃？成人與兒童用量、停藥時機與注意事項 | https://liaoweihung.github.io/pteduimg/cards/miyarisan_bm_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| probiotic_powder | 表飛鳴－樂散 Biofermin-R（處方藥）怎麼吃？飯後用法、療程與併用提醒 | https://liaoweihung.github.io/pteduimg/cards/biofermin_r_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| probiotic_powder | 表飛鳴樂散怎麼吃？飯後用法、一般人可以吃嗎、藥局買得到嗎（Biofermin-R） | https://liaoweihung.github.io/pteduimg/cards/biofermin_r_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | probiotic_powder | 整腸粉包怎麼吃？配水、水溫、拌食與併用提醒 | https://liaoweihung.github.io/pteduimg/cards/intestinal_powder_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_cold | 感冒吃普拿疼有用嗎？普拿疼、伏冒、斯斯怎麼看成分 | https://liaoweihung.github.io/pteduimg/cards/adult_cold_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_cold | 吃感冒藥可以吃柚子、喝咖啡或喝酒嗎？伏冒熱飲能空腹喝嗎？ | https://liaoweihung.github.io/pteduimg/cards/adult_cold_02.html | 是 | 是 | 是 | 是 | 是 | 無 |

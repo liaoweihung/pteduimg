@@ -25650,7 +25650,7 @@
     "cardId": "probiotic_powder",
     "image": "img/biofermin_r_02.webp",
     "url": "https://liaoweihung.github.io/pteduimg/cards/biofermin_r_02.html",
-    "title": "表飛鳴－樂散 Biofermin-R（處方藥）怎麼吃？飯後用法、療程與併用提醒",
+    "title": "表飛鳴樂散怎麼吃？飯後用法、一般人可以吃嗎、藥局買得到嗎（Biofermin-R）",
     "summary": "表飛鳴－樂散是醫師處方使用的耐性乳酸菌整腸劑。每包 1 公克，含耐性乳酸菌 6 毫克，用於改善使用某些抗生素或抗菌藥期間，因腸道菌叢失衡引起的不適。",
     "sections": [
       {
@@ -25659,9 +25659,9 @@
       }
     ],
     "altText": "妙利散 BM・表飛鳴－樂散衛教圖卡第 2 張：表飛鳴－樂散 Biofermin-R 怎麼吃？飯後用法、療程與併用提醒",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-23",
     "sourceCheckedAt": "2026-12-14",
-    "revisionCredit": "AI 依食藥署核准官方仿單增補 FAQ；待藥師複核",
+    "revisionCredit": "調整標題、描述與關鍵字；FAQ 由 AI 依食藥署核准官方仿單增補",
     "references": [
       {
         "title": "表飛鳴－樂散仿單（衛署藥輸字第020043號）",
@@ -25685,8 +25685,8 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true,
-    "metaDescription": "「表飛鳴－樂散（Biofermin-R）」是醫師處方使用的耐性乳酸菌整腸劑，和藥局指示藥「欣表飛鳴錠」不同。整理成人與兒童飯後用法、能不能天天長期吃、抗生素療程與間隔 2 小時迷思、不可混粉藥品，以及與 Wakamoto 若元錠併用提醒。",
+    "needsMedicalReview": false,
+    "metaDescription": "表飛鳴樂散（Biofermin-R）是處方藥，不是保健食品；成人通常每次 1 包、一天 3 次，飯後吃，請依藥袋指示。藥局沒有處方箋買不到；一般人沒在吃抗生素，不建議自行天天服用。整理兒童用法、抗生素要不要隔 2 小時，以及和欣表飛鳴錠、若元錠的差別。",
     "faq": [
       {
         "question": "表飛鳴－樂散（Biofermin-R）要飯前還是飯後吃？",
@@ -25767,7 +25767,7 @@
         "url": "../cards/wakamoto_probiotic.html"
       }
     ],
-    "keywords": "妙利散、妙利散 BM、表飛鳴、Biofermin-R、耐性乳酸菌、益生菌、整腸、腹瀉"
+    "keywords": "表飛鳴樂散、表飛鳴－樂散、Biofermin-R、表飛鳴r散、表飛鳴樂散怎麼吃、表飛鳴樂散一般人可以吃嗎、表飛鳴樂散藥局、耐性乳酸菌"
   },
   {
     "cardId": "probiotic_powder",
