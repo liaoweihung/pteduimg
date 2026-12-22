@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T23:44:11+08:00",
-  "baseline": "fdaf3a6976ea01b278ba1acc1d89b71c8c6b58ca",
-  "scope": "網站來源快照；版本 fdaf3a69",
+  "generatedAt": "2026-12-22T23:50:08+08:00",
+  "baseline": "fb2708292b9ce0a421d61613c725c070daee6f09",
+  "scope": "網站來源快照；版本 fb270829",
   "counts": {
-    "cards": 693,
-    "series": 131,
-    "allSeries": 135,
+    "cards": 700,
+    "series": 132,
+    "allSeries": 136,
     "hidden": 4,
     "retired": 14,
     "areas": 20,
@@ -15,10 +15,10 @@
   "areas": {
     "elderly_care": 6,
     "sports_injury": 8,
-    "skin_wound": 21,
+    "skin_wound": 22,
     "acne": 7,
     "throat": 14,
-    "infant_care": 27,
+    "infant_care": 28,
     "infectious_diseases": 8,
     "eyes": 6,
     "wound_care": 12,
@@ -1780,6 +1780,17 @@
         "family_medicine",
         "infectious_disease"
       ]
+    },
+    {
+      "id": "pediatric_skin_itch",
+      "title": "小孩皮膚癢，可以擦什麼藥膏？",
+      "count": 7,
+      "hidden": false,
+      "areas": [
+        "skin_wound",
+        "infant_care"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -2910,6 +2921,14 @@
       ]
     },
     {
+      "title": "甘德松親水性軟膏 Gentasone Cream｜小兒科開給孩子，怎麼擦？",
+      "path": "cards/gentasone_cream.html",
+      "series": "pediatric_skin_itch",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "胃食道逆流吃什麼？咖啡、牛奶不一定要全戒，先找出讓你發作的",
       "path": "cards/gerd_food.html",
       "series": "stomach_pain_reflux",
@@ -3452,6 +3471,14 @@
         "text_status",
         "reference_status",
         "date_status"
+      ]
+    },
+    {
+      "title": "杏輝美康乳膏 My Comb Cream｜寶寶能擦臉嗎？原味和清涼型怎麼認？",
+      "path": "cards/mycomb_cream.html",
+      "series": "pediatric_skin_itch",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -4698,30 +4725,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 468,
+      "machine_pass": 473,
       "missing": 99,
-      "partial": 126
+      "partial": 128
     },
     "reference_status": {
-      "machine_pass": 488,
+      "machine_pass": 495,
       "missing": 164,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 451,
+      "machine_pass": 458,
       "missing": 163,
       "partial": 79
     },
     "footer_status": {
-      "machine_pass": 693
+      "machine_pass": 700
     },
     "jsonld_status": {
-      "machine_pass": 693
+      "machine_pass": 700
     }
   },
   "sync": {
-    "pages": 697,
-    "fields": 728,
+    "pages": 704,
+    "fields": 735,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -5970,6 +5997,18 @@
         ]
       },
       {
+        "page": "child_skin_itch",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "child_topical_steroid",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "chomolyn_cromolyn_eye_drops",
         "fields": [
           "rules_sha256"
@@ -6726,6 +6765,12 @@
         ]
       },
       {
+        "page": "gentasone_cream",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "gerd_food",
         "fields": [
           "rules_sha256"
@@ -7003,6 +7048,12 @@
       },
       {
         "page": "hk_foot",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "household_itch_remedies",
         "fields": [
           "rules_sha256"
         ]
@@ -7443,6 +7494,12 @@
         ]
       },
       {
+        "page": "mosquito_bite_itch_medicines",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "motion_sickness_meds_1",
         "fields": [
           "rules_sha256"
@@ -7462,6 +7519,12 @@
       },
       {
         "page": "mpff_use",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "mycomb_cream",
         "fields": [
           "rules_sha256"
         ]
@@ -8662,6 +8725,12 @@
       },
       {
         "page": "tooth_extraction_weeks_1_2",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "topical_cream_comparison",
         "fields": [
           "rules_sha256"
         ]
