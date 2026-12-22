@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T15:49:43+08:00",
-  "baseline": "8c3c82920d070b734350e701eb459b4e7a34b264",
-  "scope": "網站來源快照；版本 8c3c8292",
+  "generatedAt": "2026-12-22T17:02:10+08:00",
+  "baseline": "e955108f307307800b76566d6373342e77ab9731",
+  "scope": "網站來源快照；版本 e955108f",
   "counts": {
-    "cards": 682,
-    "series": 129,
-    "allSeries": 133,
+    "cards": 686,
+    "series": 130,
+    "allSeries": 134,
     "hidden": 4,
     "retired": 14,
     "areas": 20,
@@ -14,7 +14,7 @@
   },
   "areas": {
     "elderly_care": 6,
-    "sports_injury": 7,
+    "sports_injury": 8,
     "skin_wound": 21,
     "acne": 7,
     "throat": 14,
@@ -1754,6 +1754,16 @@
         "cardiology",
         "family_medicine"
       ]
+    },
+    {
+      "id": "salonpas_series",
+      "title": "撒隆巴斯全系列（貼布與噴劑）",
+      "count": 4,
+      "hidden": false,
+      "areas": [
+        "sports_injury"
+      ],
+      "departments": []
     }
   ],
   "issues": [
@@ -4576,30 +4586,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 469,
+      "machine_pass": 473,
       "missing": 99,
       "partial": 114
     },
     "reference_status": {
-      "machine_pass": 477,
+      "machine_pass": 481,
       "missing": 164,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 440,
+      "machine_pass": 444,
       "missing": 163,
       "partial": 79
     },
     "footer_status": {
-      "machine_pass": 682
+      "machine_pass": 686
     },
     "jsonld_status": {
-      "machine_pass": 682
+      "machine_pass": 686
     }
   },
   "sync": {
-    "pages": 686,
-    "fields": 717,
+    "pages": 690,
+    "fields": 721,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -8091,6 +8101,30 @@
       },
       {
         "page": "ryukakusan_cough",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "salonpas_classic_patch",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "salonpas_jet_spray",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "salonpas_pain_relief_patch",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "salonsip_gel_patch",
         "fields": [
           "rules_sha256"
         ]
