@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T23:26:16+08:00",
-  "baseline": "c2bbabe3d377d9664244af454cc56573b3c8e9db",
-  "scope": "網站來源快照；版本 c2bbabe3",
+  "generatedAt": "2026-12-22T23:44:11+08:00",
+  "baseline": "fdaf3a6976ea01b278ba1acc1d89b71c8c6b58ca",
+  "scope": "網站來源快照；版本 fdaf3a69",
   "counts": {
-    "cards": 686,
-    "series": 130,
-    "allSeries": 134,
+    "cards": 693,
+    "series": 131,
+    "allSeries": 135,
     "hidden": 4,
     "retired": 14,
     "areas": 20,
@@ -19,7 +19,7 @@
     "acne": 7,
     "throat": 14,
     "infant_care": 27,
-    "infectious_diseases": 7,
+    "infectious_diseases": 8,
     "eyes": 6,
     "wound_care": 12,
     "gastrointestinal": 16,
@@ -28,7 +28,7 @@
     "medication_basics": 11,
     "smoking_cessation": 3,
     "chronic_conditions": 11,
-    "intimate_health": 4,
+    "intimate_health": 5,
     "elimination_care": 10,
     "sleep": 3,
     "travel_medication": 4,
@@ -1764,6 +1764,22 @@
         "sports_injury"
       ],
       "departments": []
+    },
+    {
+      "id": "urethritis",
+      "title": "尿道炎：原因、檢查、治療與預防復發",
+      "count": 7,
+      "hidden": false,
+      "areas": [
+        "intimate_health",
+        "infectious_diseases"
+      ],
+      "departments": [
+        "urology",
+        "obstetrics_gynecology",
+        "family_medicine",
+        "infectious_disease"
+      ]
     }
   ],
   "issues": [
@@ -4381,6 +4397,22 @@
       ]
     },
     {
+      "title": "如何避免尿道炎復發？",
+      "path": "cards/urethritis_prevent_recurrence.html",
+      "series": "urethritis",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "尿尿刺痛又有分泌物，要驗什麼？",
+      "path": "cards/urethritis_tests.html",
+      "series": "urethritis",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "步驟一：洗淨雙手並準備塞劑",
       "path": "cards/vag_1.html",
       "series": "vaginal",
@@ -4666,30 +4698,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 463,
+      "machine_pass": 468,
       "missing": 99,
-      "partial": 124
+      "partial": 126
     },
     "reference_status": {
-      "machine_pass": 481,
+      "machine_pass": 488,
       "missing": 164,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 444,
+      "machine_pass": 451,
       "missing": 163,
       "partial": 79
     },
     "footer_status": {
-      "machine_pass": 686
+      "machine_pass": 693
     },
     "jsonld_status": {
-      "machine_pass": 686
+      "machine_pass": 693
     }
   },
   "sync": {
-    "pages": 690,
-    "fields": 721,
+    "pages": 697,
+    "fields": 728,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -8648,6 +8680,48 @@
       },
       {
         "page": "urate_lowering_medicines_safety",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "urethritis_finish_and_follow_up",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "urethritis_partner",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "urethritis_prevent_recurrence",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "urethritis_tests",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "urethritis_treatment",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "urethritis_vs_uti",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "urethritis_what_and_causes",
         "fields": [
           "rules_sha256"
         ]
