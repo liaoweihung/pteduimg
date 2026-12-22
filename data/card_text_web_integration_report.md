@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：477
-- 失敗頁數：110
+- 成功加入文字頁數：467
+- 失敗頁數：120
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -535,20 +535,20 @@
 | pinworm_anal_itch | 屁股癢是大腸癌嗎？肛門出血、腫塊該看哪一科？ | https://liaoweihung.github.io/pteduimg/cards/anal_itch_when_to_seek_care.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | travel_medication | 胰島素、針頭和保冷袋怎麼帶？ | https://liaoweihung.github.io/pteduimg/cards/travel_insulin_cold_storage.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | travel_medication | 去韓國帶管制藥，什麼時候要申請？ | https://liaoweihung.github.io/pteduimg/cards/korea_controlled_medicine_permit.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| stomach_medicine | 張國周強胃散可以天天吃嗎？吃久胃壁會變薄嗎？ | https://liaoweihung.github.io/pteduimg/cards/chang_kuo_chou_stomach_powder.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| stomach_medicine | 金十字胃腸藥可以每天吃嗎？不會讓胃壁變薄，但別連吃超過 14 天 | https://liaoweihung.github.io/pteduimg/cards/golden_cross_stomach_powder.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_medicine | 張國周強胃散可以天天吃嗎？吃久胃壁會變薄嗎？ | https://liaoweihung.github.io/pteduimg/cards/chang_kuo_chou_stomach_powder.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_medicine | 金十字胃腸藥可以每天吃嗎？不會讓胃壁變薄，但別連吃超過 14 天 | https://liaoweihung.github.io/pteduimg/cards/golden_cross_stomach_powder.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | stomach_medicine | 張國周強胃散 vs 金十字胃腸藥差在哪？怎麼選比較溫和？ | https://liaoweihung.github.io/pteduimg/cards/chang_kuo_chou_vs_golden_cross.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | stomach_medicine | 艾胃逆服怎麼吃？飯後嚼碎吃，每次 2 錠、一天 3 次 | https://liaoweihung.github.io/pteduimg/cards/alginos_chewable.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| stomach_medicine | 碳酸鈣怎麼吃？制酸胃藥與補鈣兩種用途一次看懂 | https://liaoweihung.github.io/pteduimg/cards/calcium_carbonate_antacid.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| stomach_medicine | 寧適錠怎麼吃？飯後、飯間或睡前嚼碎吞服 | https://liaoweihung.github.io/pteduimg/cards/ningshih_tablets.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_medicine | 碳酸鈣怎麼吃？制酸胃藥與補鈣兩種用途一次看懂 | https://liaoweihung.github.io/pteduimg/cards/calcium_carbonate_antacid.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_medicine | 寧適錠怎麼吃？飯後、飯間或睡前嚼碎吞服 | https://liaoweihung.github.io/pteduimg/cards/ningshih_tablets.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | adult_bloating | 加斯克兒錠怎麼吃？飯前還是飯後、一次幾顆、是胃藥嗎 | https://liaoweihung.github.io/pteduimg/cards/kascoal_tablets.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| adult_bloating | 消脹氣藥加斯克兒、加斯朗、氣通、胃爾康是同一種藥嗎？ | https://liaoweihung.github.io/pteduimg/cards/dimethicone_simethicone_brands.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| probiotic_powder | 阿德比膠囊怎麼吃？小孩與成人用量、嬰兒先就醫與注意事項 | https://liaoweihung.github.io/pteduimg/cards/antibiophilus_capsules.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| probiotic_powder | 欣表飛鳴錠可以天天吃嗎？怎麼吃、吃多久與「表飛鳴－樂散」差別 | https://liaoweihung.github.io/pteduimg/cards/shin_biofermin_s.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| probiotic_powder | 若元錠、欣表飛鳴、表飛鳴－樂散怎麼選？能天天吃或一起吃嗎？ | https://liaoweihung.github.io/pteduimg/cards/wakamoto_vs_biofermin.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_bloating | 消脹氣藥加斯克兒、加斯朗、氣通、胃爾康是同一種藥嗎？ | https://liaoweihung.github.io/pteduimg/cards/dimethicone_simethicone_brands.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| probiotic_powder | 阿德比膠囊怎麼吃？小孩與成人用量、嬰兒先就醫與注意事項 | https://liaoweihung.github.io/pteduimg/cards/antibiophilus_capsules.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| probiotic_powder | 欣表飛鳴錠可以天天吃嗎？怎麼吃、吃多久與「表飛鳴－樂散」差別 | https://liaoweihung.github.io/pteduimg/cards/shin_biofermin_s.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| probiotic_powder | 若元錠、欣表飛鳴、表飛鳴－樂散怎麼選？能天天吃或一起吃嗎？ | https://liaoweihung.github.io/pteduimg/cards/wakamoto_vs_biofermin.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | diarrhea_drugs | 正露丸怎麼吃？喇叭牌用法、年齡限制與常見爭議一次看 | https://liaoweihung.github.io/pteduimg/cards/seirogan_pills.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| constipation_medicines | 氧化鎂怎麼吃？飯前還飯後、能長期吃嗎與藥物間隔 | https://liaoweihung.github.io/pteduimg/cards/magnesium_oxide_constipation.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| supplement_drug_qa | 鳳梨酵素是消炎消腫還是助消化？藥品和保健品差在這 | https://liaoweihung.github.io/pteduimg/cards/bromelain_enzyme.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| constipation_medicines | 氧化鎂怎麼吃？飯前還飯後、能長期吃嗎與藥物間隔 | https://liaoweihung.github.io/pteduimg/cards/magnesium_oxide_constipation.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| supplement_drug_qa | 鳳梨酵素是消炎消腫還是助消化？藥品和保健品差在這 | https://liaoweihung.github.io/pteduimg/cards/bromelain_enzyme.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | gout_uric_acid | 痛風是怎麼來的？尿酸太高結晶卡在關節，喝酒、脫水、斷食都會誘發 | https://liaoweihung.github.io/pteduimg/cards/gout_causes_uric_acid_crystals.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | gout_uric_acid | 怎麼知道是痛風？半夜突然關節紅腫劇痛，大腳趾最常見 | https://liaoweihung.github.io/pteduimg/cards/gout_symptoms_and_diagnosis.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | gout_uric_acid | 尿酸多少算高？超過 7.0 mg/dL 是高尿酸，痛風要降到 6.0 以下 | https://liaoweihung.github.io/pteduimg/cards/gout_uric_acid_levels.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
