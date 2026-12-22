@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-vf6c204bf1d06fb9d5d115c02';
+const CACHE_NAME = 'pwa-cache-v2c2ea0c2c2949ac88baa083e';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -636,6 +636,10 @@ const urlsToCache = [
   "./img/rosacea_skin_care.webp",
   "./img/rosacea_vs_acne_clues.webp",
   "./img/ryukakusan_cough.webp",
+  "./img/salonpas_classic_patch.webp",
+  "./img/salonpas_jet_spray.webp",
+  "./img/salonpas_pain_relief_patch.webp",
+  "./img/salonsip_gel_patch.webp",
   "./img/scar_remove.webp",
   "./img/scar_remove_detail.webp",
   "./img/seirogan_pills.webp",
@@ -1430,6 +1434,10 @@ const urlsToCache = [
   "./cards/child_night_cough.html",
   "./cards/child_cough_medicine_combination.html",
   "./cards/low_dose_aspirin_bokey_espin.html",
+  "./cards/salonpas_classic_patch.html",
+  "./cards/salonpas_pain_relief_patch.html",
+  "./cards/salonpas_jet_spray.html",
+  "./cards/salonsip_gel_patch.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -2045,6 +2053,10 @@ const imageVersions = {
   "./img/rosacea_skin_care.webp": "740768f62df085d050d417f296cd77e01ba124e44ddcdb5b37c884933a1e7ad3",
   "./img/rosacea_vs_acne_clues.webp": "e5304bfcac3e570625df2695da83919eb763ba9380db3ea4bab57bf1a82c39e2",
   "./img/ryukakusan_cough.webp": "8e02cc47316525b73e2752f8ab0e50a62782c725f8896ad6a684372be98ac801",
+  "./img/salonpas_classic_patch.webp": "0f3667b246f6b2a3f6efe2fe0aa764c662680e1b37453a312b59f7a8478e32b2",
+  "./img/salonpas_jet_spray.webp": "0b5537267a0e25dee0389b0df61da411f150c421dc2f9a75b5955a3f85a13f6f",
+  "./img/salonpas_pain_relief_patch.webp": "98f3e569fc9f2118eb7e3eee15a0d1dd63dd8c9bb7cff8f956308c4f8d9672cd",
+  "./img/salonsip_gel_patch.webp": "38e447f73d88a7ab0b793166afd66a9bee715f5eae8e5d83ca3359156b31c78f",
   "./img/scar_remove.webp": "49c889717a550b52336d8b8052477842d11d418e8ad2eb96e043d66d7e531553",
   "./img/scar_remove_detail.webp": "205dbc566db51f256b95485b298ecabbbc5f7e93d1f621b1df2ff7d3cda27b56",
   "./img/seirogan_pills.webp": "8db62d3f3a98de428ac4499ee9ec10d48757df1e1bc59bba11ccae12ee14c5e3",

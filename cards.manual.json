@@ -6523,7 +6523,8 @@
       "永信藥品"
     ],
     "related_series": [
-      "rx_nsaid_meds"
+      "rx_nsaid_meds",
+      "salonpas_series"
     ],
     "showFooter": true,
     "steps": [
@@ -6603,6 +6604,35 @@
     "showFooter": true,
     "steps": [
       "img/low_dose_aspirin_bokey_espin.webp"
+    ]
+  },
+  "salonpas_series": {
+    "title": "撒隆巴斯全系列（貼布與噴劑）",
+    "category": "public_education",
+    "topics": [
+      "sports_injury"
+    ],
+    "order": 131,
+    "hidden": false,
+    "icon": "🩹",
+    "tags": [
+      "撒隆巴斯",
+      "撒隆適布",
+      "Salonpas",
+      "Salonsip",
+      "痠痛貼布",
+      "酸痛噴劑",
+      "水楊酸貼布"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "voren_diclofenac"
+    ],
+    "steps": [
+      "img/salonpas_classic_patch.webp",
+      "img/salonpas_pain_relief_patch.webp",
+      "img/salonpas_jet_spray.webp",
+      "img/salonsip_gel_patch.webp"
     ]
   }
 }

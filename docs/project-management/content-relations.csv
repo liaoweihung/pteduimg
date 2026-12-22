@@ -1,4 +1,4 @@
-﻿relation_id,source_id,relation_type,target_id,status,origin,evidence,note
+relation_id,source_id,relation_type,target_id,status,origin,evidence,note
 REL-ae1223f674df8887,series:hand_eczema,has_card,page:hand_eczema_symptoms,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
 REL-af1ca5ca8245f13d,series:hand_eczema,has_card,page:hand_eczema_moisturizers,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
 REL-54f328b4b9315b40,series:hand_eczema,has_card,page:hand_eczema_handwashing_gloves,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
@@ -776,3 +776,7 @@ REL-4eafcb13c2bb6e77,series:pediatric_cough,has_card,page:infant_phlegm_chest_pe
 REL-4e50e8eec5924c46,series:nasal,has_card,page:nasal_spray_children,source_observed,series_membership,cards.json,CR-2026-205
 REL-7eae239541eb9cab,series:nasal,has_card,page:nasal_spray_types,source_observed,series_membership,cards.json,CR-2026-205
 REL-71f408b895b5214e,series:low_dose_aspirin,has_card,page:low_dose_aspirin_bokey_espin,source_observed,series_membership,cards.json,CR-2026-207
+REL-f03bd30142b8546a,series:salonpas_series,has_card,page:salonpas_classic_patch,source_observed,series_membership,cards.json,CR-2026-208
+REL-8597fadf07c6117b,series:salonpas_series,has_card,page:salonpas_pain_relief_patch,source_observed,series_membership,cards.json,CR-2026-208
+REL-815d892f08131462,series:salonpas_series,has_card,page:salonpas_jet_spray,source_observed,series_membership,cards.json,CR-2026-208
+REL-a87d759a573b262a,series:salonpas_series,has_card,page:salonsip_gel_patch,source_observed,series_membership,cards.json,CR-2026-208

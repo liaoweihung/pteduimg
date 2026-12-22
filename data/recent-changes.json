@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-208",
+    "completed_at": "2026-12-22",
+    "request_type": "新增系列",
+    "series_id": "salonpas_series",
+    "series_title": "撒隆巴斯全系列（貼布與噴劑）",
+    "card_count": 4,
+    "first_page_id": "salonpas_classic_patch",
+    "first_step_index": 0,
+    "first_image": "img/salonpas_classic_patch.webp"
+  },
+  {
     "request_id": "CR-2026-205",
     "completed_at": "2026-12-22",
     "request_type": "系列追加圖卡",

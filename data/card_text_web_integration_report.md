@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：473
+- 成功加入文字頁數：477
 - 失敗頁數：110
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -588,3 +588,7 @@
 | nasal | 鼻噴劑噴完可以馬上擤鼻涕嗎？開封後能放多久？ | https://liaoweihung.github.io/pteduimg/cards/nasal_5.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | nasal | 兒童鼻噴劑幾歲能用？長期使用會影響長高嗎？ | https://liaoweihung.github.io/pteduimg/cards/nasal_spray_children.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | low_dose_aspirin | 伯基、安心平（低劑量阿斯匹靈）怎麼吃？飯前吃、忘記吃、拔牙要停嗎 | https://liaoweihung.github.io/pteduimg/cards/low_dose_aspirin_bokey_espin.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| salonpas_series | 撒隆巴斯經典貼布怎麼貼？最久貼幾小時、蠶豆症與針眼偏方一次看 | https://liaoweihung.github.io/pteduimg/cards/salonpas_classic_patch.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| salonpas_series | 撒隆巴斯舒適貼用法與上限：一天最多幾片、不含樟腦蠶豆症能貼嗎？ | https://liaoweihung.github.io/pteduimg/cards/salonpas_pain_relief_patch.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| salonpas_series | 撒隆巴斯酸痛噴劑怎麼噴？距離秒數、孕婦能否使用與高壓瓶安全須知 | https://liaoweihung.github.io/pteduimg/cards/salonpas_jet_spray.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| salonpas_series | 撒隆適布肌兒帕奇貼片怎麼用？水性貼片與油性撒隆巴斯差別、易掉與禁忌整理 | https://liaoweihung.github.io/pteduimg/cards/salonsip_gel_patch.html | 是 | 是 | 是 | 是 | 是 | 無 |
