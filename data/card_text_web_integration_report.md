@@ -489,7 +489,7 @@
 | stomach_pain_reflux | 胃痛吃什麼？香蕉可以，牛奶不能顧胃 | https://liaoweihung.github.io/pteduimg/cards/stomach_pain_food.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | stomach_pain_reflux | 胃痛、胃食道逆流要照胃鏡嗎？看什麼科？ | https://liaoweihung.github.io/pteduimg/cards/stomach_endoscopy_when.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | stomach_medicine | 胃藥（PPI）可以長期吃嗎？停藥會反彈嗎？ | https://liaoweihung.github.io/pteduimg/cards/ppi_long_term_stop.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_medicine | 耐適恩、得喜胃通、福星定差在哪？什麼時候吃 | https://liaoweihung.github.io/pteduimg/cards/ppi_brands_difference.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_medicine | 得喜胃通 vs 耐適恩比較：差在哪、什麼時候吃？含福星定 | https://liaoweihung.github.io/pteduimg/cards/ppi_brands_difference.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | stomach_medicine | 吃止痛藥、類固醇一定要配胃藥嗎？多數人短期吃不用，這些人要 | https://liaoweihung.github.io/pteduimg/cards/painkiller_need_stomach_medicine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | pregnancy_minor_ailments | 懷孕胃酸逆流、胃痛可以吃什麼？先選這 2 類胃藥 | https://liaoweihung.github.io/pteduimg/cards/pregnancy_minor_reflux.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | Hpylori_exam | 幽門桿菌檢查前要停胃藥嗎？吹氣、驗糞便前停 2 週 | https://liaoweihung.github.io/pteduimg/cards/h_pylori_test_before.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
