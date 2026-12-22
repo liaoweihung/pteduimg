@@ -280,3 +280,16 @@
 | 11 | `cards/ped_cold_butamirate.html` | 受理 |
 
 本批 11 頁受理。下次從第二批的 `cards/flu_oseltamivir_01.html` 開始，依 [優先清單](../search-tracking.md#下次手動提交優先順序) 續送。受理不等於完成收錄。
+
+<a id="day-2026-12-22-later"></a>
+
+## 2026-12-22 Search Console 索引要求續作（稍後）
+
+資源：`https://liaoweihung.github.io/`。依[優先清單](../search-tracking.md#下次手動提交優先順序)接續第二批。以下兩頁檢查時均顯示「網址不在 Google 服務中／Google 無法辨識的網址」。精確操作時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/flu_oseltamivir_01.html` | 受理；顯示「已要求建立索引，已將網址加入優先檢索佇列」 |
+| 2 | `cards/flu_oseltamivir_02.html` | 僅檢查狀態，未要求建立索引；依使用者指示暫停 |
+
+本次受理 1 頁，連同同日稍早 11 頁，當日共受理 12 頁；停止原因不是配額，未出現超過配額訊息。下次從 `cards/flu_oseltamivir_02.html` 接續。受理不等於完成收錄。
