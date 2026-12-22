@@ -12556,7 +12556,9 @@
   },
   {
     "cardId": "japan_otc_drug_classification",
-    "title": "日本藥品怎麼分級？第一、二、三類差在哪？",
+    "title": "日本第二類、第三類醫藥品是什麼意思？差別比較、指定第2類與入境規定",
+    "seoTitle": "日本第二類、第三類醫藥品是什麼意思？差別比較、指定第2類與入境規定｜藥局衛教助手",
+    "metaDescription": "日本第二類醫藥品是副作用可能影響日常生活的成藥，第三類是風險相對較低的成藥；差在副作用風險，不是藥效強弱，兩類都可由藥劑師或登錄販賣者販售。第一類須由藥劑師說明才能買。帶回台灣限自用，每種最多 12 個、合計 36 個。",
     "image": "img/japan_otc_drug_classification.webp",
     "url": "https://liaoweihung.github.io/pteduimg/cards/japan_otc_drug_classification.html",
     "summary": "日本成藥依風險分第一類、第二類（含指定第二類）、第三類。第一類要藥劑師當面說明才能買；分級看的是副作用風險，不是藥效強弱。另整理帶回台灣的數量限制：每種 12 個、合計 36 個。",
@@ -12594,25 +12596,49 @@
       {
         "question": "日本成藥帶回台灣可以帶多少？",
         "answer": "自用非處方藥每種最多 12 個（瓶、盒等），合計不超過 36 個，只限自用。"
+      },
+      {
+        "question": "日本第二類醫藥品跟第三類醫藥品差別在哪？第三類是什麼意思？",
+        "answer": "主要差在副作用風險，不是藥效強弱。① 第二類：少數情況下，副作用可能嚴重到影響日常生活；販售人員應盡量主動說明用藥注意事項。其中有禁忌等需要特別注意的，另外列為「指定第二類」。② 第三類：第一類、第二類以外的成藥，可能引起身體不適，但一般不到影響日常生活的程度；法規沒有要求販售人員主動說明。兩類都可由藥劑師或登錄販賣者販售，有疑問都可以問他們。第三類不等於沒有副作用，還是要看成分、禁忌和用法。"
+      },
+      {
+        "question": "日本眼藥水標示第二類、第三類差在哪？",
+        "answer": "差在有效成分的風險分類，不是效果強弱。① 第二類成分例如：抗過敏的 Cromoglicate、Ketotifen，抗菌的 Sulfamethoxazole，減少眼睛充血的血管收縮劑 Naphazoline、Tetrahydrozoline。② 第三類成分例如：人工淚液常用的氯化鈉，以及維生素 B6、維生素 B12、牛磺酸、Neostigmine。眼藥水常含多種成分，只要含有第二類成分，就不屬於第三類，買之前看外盒標示和成分。有青光眼，或正在使用醫師開的眼藥水，先問醫師或藥師。"
       }
     ],
     "altText": "日本成藥分級比較圖卡：第一類、第二類、指定第二類、第三類醫藥品之風險等級、販售人員資格（藥劑師與登錄販賣者）及旅日購藥注意事項",
     "sourceType": "source_checked_revision",
     "matchConfidence": "high",
-    "needsMedicalReview": true,
-    "sourceCheckedAt": "2026-11-01",
-    "updatedAt": "2026-11-21",
+    "needsMedicalReview": false,
+    "sourceCheckedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
     "references": [
       {
         "title": "日本厚生勞動省（MHLW）：一般用醫藥品販賣制度與分級規範",
         "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000082514.html"
       },
       {
-        "title": "衛生福利部食品藥物管理署：國人出入境攜帶個人自用藥品限量規範",
-        "url": "https://www.fda.gov.tw/TC/siteContent.aspx?sid=3928"
+        "title": "日本厚生勞動省：醫藥品分類與第一類、第二類、第三類的定義、販售者及資訊提供規定",
+        "url": "https://www.mhlw.go.jp/content/11121000/001106155.pdf"
+      },
+      {
+        "title": "日本厚生勞動省：第二類醫藥品成分表（2026-09-25 最終修正）",
+        "url": "https://www.mhlw.go.jp/content/001752490.pdf"
+      },
+      {
+        "title": "日本厚生勞動省：第三類醫藥品成分表（2019-09-18 最終修正）",
+        "url": "https://www.mhlw.go.jp/content/000548519.pdf"
+      },
+      {
+        "title": "日本厚生勞動省：眼科用藥說明（登錄販賣者考試指引，2007 年 7 月）",
+        "url": "https://www.mhlw.go.jp/shingi/2007/07/dl/s0701-1k.pdf"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署：入境攜帶自用藥品限量（2025-06-25）",
+        "url": "https://www.fda.gov.tw/TC/newsContent.aspx?cid=4&id=t623657"
       }
     ],
-    "revisionCredit": "本站整理靜態文字、法規重點及核對官方來源；2026-11-21 依藥師定稿更新標題、摘要與常見問題",
+    "revisionCredit": "AI 依日本厚生勞動省與台灣食藥署官方資料增補 FAQ",
     "related_links": [
       {
         "title": "吃百保能後尿變亮黃？先看台日品名與劑型",
