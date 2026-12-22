@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T17:02:10+08:00",
-  "baseline": "e955108f307307800b76566d6373342e77ab9731",
-  "scope": "網站來源快照；版本 e955108f",
+  "generatedAt": "2026-12-22T17:21:30+08:00",
+  "baseline": "f6d4b4d31383cff6b604fdf8e4ca186b8abc7de7",
+  "scope": "網站來源快照；版本 f6d4b4d3",
   "counts": {
     "cards": 686,
     "series": 130,
@@ -2119,6 +2119,14 @@
       ]
     },
     {
+      "title": "阿德比膠囊怎麼吃？小孩與成人用量、嬰兒先就醫與注意事項",
+      "path": "cards/antibiophilus_capsules.html",
+      "series": "probiotic_powder",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "吃抗生素可以吃益生菌嗎？要等藥吃完嗎？",
       "path": "cards/antibiotic_probiotic_timing.html",
       "series": "supplement_drug_qa",
@@ -2207,6 +2215,14 @@
     {
       "title": "吃降血壓藥，纖維粉要隔多久？",
       "path": "cards/bp_meds_fiber_timing.html",
+      "series": "supplement_drug_qa",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "鳳梨酵素是消炎消腫還是助消化？藥品和保健品差在這",
+      "path": "cards/bromelain_enzyme.html",
       "series": "supplement_drug_qa",
       "issues": [
         "text_status"
@@ -2340,6 +2356,14 @@
       ]
     },
     {
+      "title": "碳酸鈣怎麼吃？制酸胃藥與補鈣兩種用途一次看懂",
+      "path": "cards/calcium_carbonate_antacid.html",
+      "series": "stomach_medicine",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "克他服寧、待可服寧是什麼藥？Diclofenac potassium用法與注意事項",
       "path": "cards/cataflam_diclofenac_oral.html",
       "series": "rx_nsaid_meds",
@@ -2351,6 +2375,14 @@
       "title": "希樂葆（Celecoxib）比較不傷胃，但不是零風險：用法與注意事項",
       "path": "cards/celebrex_celecoxib.html",
       "series": "rx_nsaid_meds",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "張國周強胃散可以天天吃嗎？吃久胃壁會變薄嗎？",
+      "path": "cards/chang_kuo_chou_stomach_powder.html",
+      "series": "stomach_medicine",
       "issues": [
         "text_status"
       ]
@@ -2615,6 +2647,14 @@
       "series": "diabetic_foot",
       "issues": [
         "date_status"
+      ]
+    },
+    {
+      "title": "消脹氣藥加斯克兒、加斯朗、氣通、胃爾康是同一種藥嗎？",
+      "path": "cards/dimethicone_simethicone_brands.html",
+      "series": "adult_bloating",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -2898,6 +2938,14 @@
       "issues": [
         "text_status",
         "date_status"
+      ]
+    },
+    {
+      "title": "金十字胃腸藥可以每天吃嗎？不會讓胃壁變薄，但別連吃超過 14 天",
+      "path": "cards/golden_cross_stomach_powder.html",
+      "series": "stomach_medicine",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -3347,6 +3395,14 @@
       ]
     },
     {
+      "title": "氧化鎂怎麼吃？飯前還飯後、能長期吃嗎與藥物間隔",
+      "path": "cards/magnesium_oxide_constipation.html",
+      "series": "constipation_medicines",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "蟯蟲藥（Mebendazole）怎麼吃？為什麼隔兩週再吃？",
       "path": "cards/mebendazole_two_weeks.html",
       "series": "pinworm_anal_itch",
@@ -3408,6 +3464,14 @@
       "issues": [
         "text_status",
         "date_status"
+      ]
+    },
+    {
+      "title": "寧適錠怎麼吃？飯後、飯間或睡前嚼碎吞服",
+      "path": "cards/ningshih_tablets.html",
+      "series": "stomach_medicine",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -4039,6 +4103,14 @@
       ]
     },
     {
+      "title": "欣表飛鳴錠可以天天吃嗎？怎麼吃、吃多久與「表飛鳴－樂散」差別",
+      "path": "cards/shin_biofermin_s.html",
+      "series": "probiotic_powder",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "網站使用說明",
       "path": "cards/site_instruction_01.html",
       "series": "site_instruction",
@@ -4499,6 +4571,14 @@
       ]
     },
     {
+      "title": "若元錠、欣表飛鳴、表飛鳴－樂散怎麼選？能天天吃或一起吃嗎？",
+      "path": "cards/wakamoto_vs_biofermin.html",
+      "series": "probiotic_powder",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "傷口清潔與消毒，怎麼分？",
       "path": "cards/wound_4_soln.html",
       "series": "fall_wound",
@@ -4586,9 +4666,9 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 473,
+      "machine_pass": 463,
       "missing": 99,
-      "partial": 114
+      "partial": 124
     },
     "reference_status": {
       "machine_pass": 481,
