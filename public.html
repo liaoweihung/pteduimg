@@ -285,10 +285,11 @@ body.public-page .menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); 
 .series-tile strong { display: block; font-size: 1.02rem; line-height: 1.35; }
 .series-tile small { display: block; margin-top: 4px; color: #607d8b; font-size: .9rem; }
 .fav-empty { color: #9f4a57; }
-details.topic-section { background: #fff; border: 1px solid #e3ebee; border-radius: 14px; margin: 10px 0; scroll-margin-top: 12px; }
+details.topic-section { background: #fff; border: 1px solid #e3ebee; border-radius: 14px; margin: 10px 0; scroll-margin-top: 12px; transition: border-color .18s, background-color .18s, box-shadow .18s; }
+details.topic-section[open] { background: #f2f8fb; border: 2px solid #537e8b; box-shadow: 0 6px 18px rgba(36, 91, 115, 0.10); }
 details.topic-section > summary { list-style: none; display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 14px 16px; cursor: pointer; }
 details.topic-section > summary::-webkit-details-marker { display: none; }
-details.topic-section[open] > summary { border-bottom: 1px solid #e3ebee; }
+details.topic-section[open] > summary { background: #e6f2f7; border-bottom: 1px solid #cde0e8; border-radius: 12px 12px 0 0; }
 details.topic-section > .menu-grid { padding: 12px; }
 .topic-section-icon { flex: none; width: 36px; font-size: 1.6rem; text-align: center; }
 .topic-section-text { flex: 1; min-width: 0; }
@@ -307,10 +308,36 @@ details.topic-section[open] .topic-section-chev { transform: rotate(90deg); }
 #public-content { max-width: 900px; }
 #fav-section { margin: 0; border: 0; background: none; }
 #fav-section .menu-grid { padding: 10px 2px 14px; gap: 14px; }
+#fav-section.is-collapsed #fav-grid { display: none; }
+.fav-section-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 18px 0 8px;
+}
+.fav-section-bar .block-title { margin: 0; }
+.fav-section-actions { display: flex; align-items: center; gap: 6px; }
+.fav-collapse-btn,
+.fav-manage-pill {
+    min-height: 32px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #334155;
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
 #category-sections { display: block; margin-top: 14px; }
 </style>
 
     <link rel="stylesheet" href="./css/brand-header.css">
+    <script src="./js/favorites-core.js"></script>
 </head>
 <body class="public-page">
 
@@ -322,12 +349,18 @@ details.topic-section[open] .topic-section-chev { transform: rotate(90deg); }
 <nav class="top-nav">
     <a href="./index.html" id="nav-pharmacist">藥師衛教</a>
     <a href="./public.html" id="nav-public">民眾疾病衛教</a>
+    <a href="./favorites.html" id="nav-favorites">⭐ 常用</a>
 </nav>
 <div class="page-note" id="page-note"></div>
 
 <main id="public-content">
 <section id="fav-section" class="home-block" aria-labelledby="fav-title" hidden>
-    <h2 class="block-title" id="fav-title">⭐ 我的最愛 <small id="fav-count"></small></h2>
+    <div class="fav-section-bar">
+        <h2 class="block-title" id="fav-title">⭐ 我的最愛 <small id="fav-count"></small></h2>
+        <div class="fav-section-actions">
+            <button type="button" class="fav-collapse-btn" id="fav-collapse-btn" onclick="toggleHomeFavSection()" aria-expanded="true">收起 ▴</button>
+        </div>
+    </div>
     <div class="menu-grid" id="fav-grid"></div>
 </section>
 <div id="site-search"></div>
@@ -632,6 +665,7 @@ details.topic-section[open] .topic-section-chev { transform: rotate(90deg); }
     }
 
     let favoriteImages = JSON.parse(localStorage.getItem('favImages')) || [];
+    let favoritePagesByKey = window.PteduFavorites?.getCachedFavoritePages().byKey || {};
 
     // Preserve saved image identities when a series is regrouped.
     function getCardFavoriteKey(type, idx) {
@@ -1097,7 +1131,10 @@ details.topic-section[open] .topic-section-chev { transform: rotate(90deg); }
             'topic:gastrointestinal': { title: '腸胃道問題總整理', icon: '🩺', label: '主題頁', href: './topics/gastrointestinal.html' }
         };
         favoriteImages.forEach(favKey => {
-            const hub = topicHubFavorites[favKey];
+            const page = favoritePagesByKey[favKey];
+            const hub = page
+                ? { title: page.title, icon: page.icon, label: page.subtitle || '常用頁面', href: page.href }
+                : topicHubFavorites[favKey];
             if (hub) {
                 visibleFavCount++;
                 favGrid.innerHTML += `
@@ -1129,7 +1166,8 @@ details.topic-section[open] .topic-section-chev { transform: rotate(90deg); }
             }
         });
         document.getElementById('fav-section').hidden = visibleFavCount === 0;
-        document.getElementById('fav-count').textContent = `${visibleFavCount} 項 · 長按可拖曳排序`;
+        document.getElementById('fav-count').textContent = `${visibleFavCount} 項`;
+        applyHomeFavCollapseState();
         initFavoriteSorting();
         if (pendingScrollRestore !== null) {
             tryRestoreScroll();
@@ -1138,6 +1176,23 @@ details.topic-section[open] .topic-section-chev { transform: rotate(90deg); }
             pendingSectionFocus = null;
             requestAnimationFrame(() => openAndScrollToSection(target, false));
         }
+    }
+
+    function applyHomeFavCollapseState() {
+        const collapsed = localStorage.getItem('homeFavCollapsed:public') === '1';
+        const sec = document.getElementById('fav-section');
+        const btn = document.getElementById('fav-collapse-btn');
+        if (sec) sec.classList.toggle('is-collapsed', collapsed);
+        if (btn) {
+            btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+            btn.textContent = collapsed ? '展開 ▾' : '收起 ▴';
+        }
+    }
+
+    function toggleHomeFavSection() {
+        const next = localStorage.getItem('homeFavCollapsed:public') !== '1';
+        try { localStorage.setItem('homeFavCollapsed:public', next ? '1' : '0'); } catch (err) {}
+        applyHomeFavCollapseState();
     }
 
     function openViewer(type, startIndex = 0) {
@@ -1463,7 +1518,12 @@ function updateContent() {
         } else {
             showHomeLoading();
         }
-        Promise.all([loadEducationData(), loadSeoData(), loadRecentChanges()]).then(() => {
+        Promise.all([
+            loadEducationData(),
+            loadSeoData(),
+            loadRecentChanges(),
+            window.PteduFavorites ? window.PteduFavorites.loadFavoritePages('./').then(data => { favoritePagesByKey = data.byKey || {}; }) : Promise.resolve()
+        ]).then(() => {
             hideHomeLoading();
             renderHome();
         });

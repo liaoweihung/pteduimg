@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-mono-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-mono-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/brand/apple-touch-icon.png">
+    <link rel="canonical" href="https://liaoweihung.github.io/pteduimg/favorites.html">
+    <title>⭐ 常用｜藥局衛教助手</title>
+    <meta name="robots" content="noindex">
+    <meta name="description" content="自由整理常用的衛教圖卡、主題頁、醫藥計算器與藥品查詢頁，支援拖曳排序與群組收合，資料只存在您的手機或電腦中。">
+    <script>
+      const GA_MEASUREMENT_ID = 'G-T5R33JYTC0';
+      const urlParams = new URLSearchParams(window.location.search);
+      const host = window.location.hostname;
+      const isPrivateNetworkHost = ['localhost', '127.0.0.1', '::1'].includes(host)
+          || /^192\.168\./.test(host)
+          || /^10\./.test(host)
+          || /^172\.(1[6-9]|2\d|3[0-1])\./.test(host);
+      const isLocalPreview = isPrivateNetworkHost || window.location.protocol === 'file:';
+
+      if (urlParams.get('dev') === '1') {
+          localStorage.setItem('isDeveloper', 'true');
+          alert('已開啟開發者隱形模式！未來的瀏覽將不會被 GA4 記錄。');
+      }
+      if (urlParams.get('dev') === '0') {
+          localStorage.removeItem('isDeveloper');
+          alert('已關閉開發者隱形模式。');
+      }
+
+      window.isAnalyticsDisabled = isLocalPreview || localStorage.getItem('isDeveloper') === 'true';
+      window[`ga-disable-${GA_MEASUREMENT_ID}`] = window.isAnalyticsDisabled;
+
+      function shouldTrackAnalytics() {
+          return !window.isAnalyticsDisabled && typeof gtag === 'function';
+      }
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      if (!window.isAnalyticsDisabled) {
+          const gaScript = document.createElement('script');
+          gaScript.async = true;
+          gaScript.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`;
+          document.head.appendChild(gaScript);
+          gtag('js', new Date());
+          gtag('config', GA_MEASUREMENT_ID);
+      }
+    </script>
+    <link rel="stylesheet" href="./css/base.css?v=7">
+    <link rel="stylesheet" href="./css/brand-header.css">
+    <link rel="stylesheet" href="./css/favorites.css?v=2">
+    <script src="./js/favorites-core.js"></script>
+</head>
+<body class="favorites-page">
+
+<header class="brand-header">
+    <img src="./assets/brand/logo-mono-black.png" alt="藥局衛教助手 Logo" class="header-logo" width="182" height="96">
+    <div class="brand-copy"><span class="brand-name">藥局衛教助手</span><small class="brand-edition">⭐ 常用</small></div>
+</header>
+
+<nav class="top-nav" aria-label="主要導覽">
+    <a href="./index.html" id="nav-pharmacist">藥師衛教</a>
+    <a href="./public.html" id="nav-public">民眾疾病衛教</a>
+    <a href="./favorites.html" id="nav-favorites" class="active" aria-current="page">⭐ 常用</a>
+</nav>
+
+<main class="fav-shell">
+    <!-- 1. 搜尋列 -->
+    <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input id="search-input" class="search-input" type="search" placeholder="搜尋" aria-label="搜尋">
+        <button id="search-clear" class="search-clear" type="button" hidden aria-label="清除搜尋">✕</button>
+    </div>
+
+    <div id="search-results" class="search-results" hidden></div>
+
+    <div id="main-content">
+        <!-- 2. 常用工作區 -->
+        <div class="fav-head-row">
+            <h1 class="fav-head-title">⭐ 常用 <small id="fav-meta"></small></h1>
+            <div class="fav-head-controls">
+                <button type="button" id="undo-btn" class="undo-btn" disabled title="復原上一步">↩ 復原</button>
+                <div class="density-pills" role="group" aria-label="顯示大小">
+                    <button type="button" class="density-pill" data-density="card">大</button>
+                    <button type="button" class="density-pill" data-density="grid">中</button>
+                    <button type="button" class="density-pill" data-density="compact">列</button>
+                </div>
+                <button type="button" id="edit-toggle" class="edit-toggle-btn" title="編輯整理" aria-label="編輯整理">⚙️</button>
+            </div>
+        </div>
+
+        <div id="groups-root"></div>
+
+        <!-- 3. 使用說明（預設展開，隨內容變多自然往下移） -->
+        <section class="guide-box" id="guide-box" aria-labelledby="guide-title">
+            <div class="guide-header" id="guide-header">
+                <h2 class="guide-title" id="guide-title">📖 使用說明</h2>
+                <span id="guide-hint" style="font-size:0.8rem;color:#64748b;"></span>
+            </div>
+            <div id="guide-body">
+                <ol class="guide-list">
+                    <li><strong>加入常用的頁面</strong>：瀏覽圖卡、計算器或藥品查詢頁時，點右上角 <strong>☆</strong> 就會自動收到本頁面的「基礎群組」；在上方「<strong>搜尋</strong>」輸入關鍵字也可直接點 <strong>☆</strong> 加入。</li>
+                    <li><strong>自由排序與跨群組拖曳</strong>：按住卡片或是右上角 <strong>☰</strong>，即可自由調換位置。</li>
+                    <li><strong>建立或編輯</strong>：按 <strong>⚙️</strong> 或「<strong>＋ 新群組</strong>」即可建立自己的群組，改名，排序等功能。</li>
+                    <li><strong>調整顯示與復原</strong>：點「<strong>大／中／列</strong>」可切換卡片大小；按「<strong>↩ 復原</strong>」可恢復前一個動作（最多保留 15 步）。</li>
+                    <li><strong>資料保存方式</strong>：所有常用紀錄與群組設定都只會存在這支手機或這台電腦中，不會上傳到網路；若更換手機、電腦或清除瀏覽資料，需要重新再記錄一次。</li>
+                </ol>
+                <div class="guide-cta" id="guide-cta">
+                    <button type="button" class="guide-pill-btn" id="guide-focus-search">🔍 立即搜尋加入第一項</button>
+                </div>
+            </div>
+        </section>
+    </div>
+</main>
+
+<!-- 底部編輯工具列 -->
+<div id="edit-dock" class="edit-dock" hidden>
+    <div class="dock-group">
+        <button type="button" class="dock-btn" id="dock-add-group">＋ 新群組</button>
+        <button type="button" class="dock-btn" id="dock-undo" disabled>↩ 復原</button>
+        <button type="button" class="dock-btn" id="dock-collapse-all">全部收合</button>
+    </div>
+    <button type="button" class="dock-btn done" id="dock-done">✓ 完成</button>
+</div>
+
+<!-- 建立／編輯群組 Modal -->
+<div class="modal-backdrop" id="group-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="group-modal-title">
+        <div class="modal-head">
+            <h2 id="group-modal-title">📁 建立新群組</h2>
+            <button type="button" class="mini-btn" id="group-modal-close" aria-label="關閉">✕</button>
+        </div>
+        <div class="modal-body">
+            <div>
+                <label for="new-group-name" style="display:block;font-weight:700;font-size:0.88rem;margin-bottom:6px;">群組名稱</label>
+                <input id="new-group-name" class="modal-input" type="text" maxlength="32" placeholder="例：兒科櫃檯常用、慢箋工具、媽媽衛教">
+            </div>
+            <div class="modal-order-row" id="group-modal-order-row" hidden>
+                <span>群組上下順序</span>
+                <div class="modal-order-btns">
+                    <button type="button" class="mini-btn" id="group-modal-move-up" style="padding:4px 10px;">↑ 上移</button>
+                    <button type="button" class="mini-btn" id="group-modal-move-down" style="padding:4px 10px;">↓ 下移</button>
+                </div>
+            </div>
+            <div>
+                <button type="button" class="edit-toggle-btn" id="group-modal-toggle-picker" style="width:100%;min-height:40px;border-radius:10px;background:#f8fafc;">＋ 新增本群組的圖卡</button>
+            </div>
+            <div id="group-picker-panel" hidden style="display:flex;flex-direction:column;gap:8px;">
+                <input id="group-picker-search" class="modal-input" type="search" placeholder="搜尋" aria-label="搜尋要加入本群組的項目" style="min-height:38px;font-size:0.92rem;">
+                <div class="check-list" id="group-pick-list"></div>
+            </div>
+        </div>
+        <div class="modal-foot">
+            <button type="button" class="mini-btn danger" id="group-modal-delete" hidden style="padding:6px 12px;min-height:34px;">刪除群組</button>
+            <div style="display:flex;gap:8px;margin-left:auto;">
+                <button type="button" class="edit-toggle-btn" id="group-modal-cancel">取消</button>
+                <button type="button" class="edit-toggle-btn active" id="group-modal-save">儲存</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="fav-toast" class="fav-toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+    'use strict';
+
+    const Fav = window.PteduFavorites;
+    const CARD_DATA_CACHE_KEY = 'pteduimg:cardsData:v1';
+    const SEO_DATA_CACHE_KEY = 'pteduimg:seoData:v1';
+    try {
+        localStorage.removeItem('cardsDataCacheV1');
+        localStorage.removeItem('seoDataCacheV1');
+    } catch (err) {}
+
+    let educationData = {};
+    let seoData = {};
+    let favoritePages = [];
+    let pagesByKey = {};
+    let workspace = Fav.loadWorkspace();
+    let undoStack = Fav.loadUndoStack();
+    let editMode = false;
+    let searchQuery = '';
+    let guideExpanded = true;
+    let editingGroupId = null;
+    let toastTimer = null;
+
+    function clone(obj) {
+        return JSON.parse(JSON.stringify(obj));
+    }
+
+    function escapeHtml(text) {
+        return String(text || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+    }
+
+    function showToast(msg) {
+        const el = document.getElementById('fav-toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 1900);
+    }
+
+    function pushUndo(label) {
+        undoStack.push({
+            label,
+            favorites: Fav.getFavorites(),
+            workspace: clone(workspace)
+        });
+        undoStack = Fav.saveUndoStack(undoStack);
+    }
+
+    function performUndo() {
+        if (!undoStack.length) return;
+        const last = undoStack[undoStack.length - 1];
+        const fRes = Fav.saveFavorites(last.favorites);
+        const wRes = Fav.saveWorkspace(last.workspace);
+        if (!fRes.ok || !wRes.ok) {
+            workspace = Fav.loadWorkspace();
+            showToast('儲存空間不足，未能復原');
+            return;
+        }
+        undoStack.pop();
+        workspace = wRes.workspace;
+        undoStack = Fav.saveUndoStack(undoStack);
+        render();
+        showToast(`已復原：${last.label}（剩餘 ${undoStack.length} 步）`);
+    }
+
+    function persistWorkspace() {
+        const res = Fav.saveWorkspace(workspace);
+        workspace = res.workspace;
+        if (!res.ok) {
+            showToast('儲存空間不足，未能儲存');
+            return false;
+        }
+        return true;
+    }
+
+    function getSyncedState() {
+        return Fav.syncWorkspaceWithFavorites(workspace, Fav.getFavorites());
+    }
+
+    async function loadCardsData() {
+        try {
+            const cached = JSON.parse(localStorage.getItem(CARD_DATA_CACHE_KEY) || 'null');
+            if (cached && typeof cached === 'object') educationData = cached;
+        } catch (err) {}
+        try {
+            const res = await fetch('./cards.json');
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            educationData = await res.json();
+            try {
+                localStorage.setItem(CARD_DATA_CACHE_KEY, JSON.stringify(educationData));
+            } catch (err) {}
+        } catch (err) {
+            console.warn('無法載入 cards.json，改用快取：', err);
+        }
+    }
+
+    async function loadSeoData() {
+        try {
+            const cached = JSON.parse(localStorage.getItem(SEO_DATA_CACHE_KEY) || 'null');
+            if (cached && typeof cached === 'object') seoData = cached;
+        } catch (err) {}
+        try {
+            const res = await fetch('./seo.json');
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            seoData = await res.json();
+            try {
+                localStorage.setItem(SEO_DATA_CACHE_KEY, JSON.stringify(seoData));
+            } catch (err) {}
+        } catch (err) {
+            console.warn('無法載入 seo.json，改用快取：', err);
+        }
+    }
+
+    function getCardPageDisplayTitle(card, idx) {
+        const stepPath = card?.steps?.[idx];
+        const href = Fav.getCardPagePath(stepPath);
+        const seoKey = href.replace(/^\.\//, '');
+        const seo = seoData[seoKey];
+        if (seo) {
+            const raw = (seo.h1 || seo.page_title || '').trim();
+            const cleaned = raw.replace(/\s*[｜|]\s*藥局衛教助手\s*$/, '').trim();
+            if (cleaned) return cleaned;
+        }
+        return Fav.getCardStepLabel(card, idx);
+    }
+
+    function resolveItem(key) {
+        const page = pagesByKey[key];
+        if (page) {
+            return {
+                key,
+                itemType: page.type || 'calc',
+                typeLabel: page.subtitle || (page.type === 'explorer' ? '藥品查詢' : page.type === 'topic' ? '主題頁' : '醫藥計算器'),
+                title: page.title,
+                subtitle: page.subtitle || '',
+                icon: page.icon || '⭐',
+                thumbnail: '',
+                href: page.href
+            };
+        }
+        const { type, idx } = Fav.resolveCardFavoriteKey(key, educationData);
+        const card = type ? educationData[type] : null;
+        if (card && !card.hidden && card.steps && card.steps[idx]) {
+            return {
+                key,
+                itemType: 'card',
+                typeLabel: '衛教圖卡',
+                title: card.title,
+                subtitle: getCardPageDisplayTitle(card, idx),
+                icon: card.icon || '📌',
+                thumbnail: card.thumbnail || '',
+                href: Fav.getCardPagePath(card.steps[idx])
+            };
+        }
+        return null;
+    }
+
+    function buildSearchCatalog() {
+        const items = [];
+        favoritePages.forEach(p => {
+            items.push({
+                key: p.key,
+                title: p.title,
+                subtitle: p.subtitle || p.description || '',
+                searchText: `${p.title} ${p.subtitle || ''} ${p.description || ''}`.toLowerCase(),
+                icon: p.icon || '⭐',
+                thumbnail: '',
+                href: p.href
+            });
+        });
+        Object.entries(educationData)
+            .filter(([, card]) => card && !card.hidden && Array.isArray(card.steps) && card.steps.length > 0)
+            .sort((a, b) => (a[1].order || 999) - (b[1].order || 999) || a[1].title.localeCompare(b[1].title, 'zh-Hant'))
+            .forEach(([type, card]) => {
+                const tags = Array.isArray(card.tags) ? card.tags.join(' ') : '';
+                card.steps.forEach((stepPath, idx) => {
+                    const key = Fav.getCardFavoriteKey(type, idx, educationData);
+                    const href = Fav.getCardPagePath(stepPath);
+                    const seoKey = href.replace(/^\.\//, '');
+                    const seo = seoData[seoKey] || {};
+                    const pageTitle = getCardPageDisplayTitle(card, idx);
+                    items.push({
+                        key,
+                        title: card.title,
+                        subtitle: pageTitle,
+                        searchText: `${card.title} ${pageTitle} ${seo.keywords || ''} ${tags} ${type}`.toLowerCase(),
+                        icon: card.icon || '📌',
+                        thumbnail: card.thumbnail || '',
+                        href
+                    });
+                });
+            });
+        return items;
+    }
+
+    function toggleFavoriteWithUndo(key, title) {
+        const wasFav = Fav.isFavorite(key);
+        const prevFavs = Fav.getFavorites();
+        const prevWs = clone(workspace);
+        const res = Fav.toggleFavorite(key);
+        if (!res.ok) {
+            workspace = Fav.loadWorkspace();
+            showToast('儲存空間不足，未能儲存');
+            return { ok: false, added: false };
+        }
+        undoStack.push({
+            label: wasFav ? `移除「${title || key}」` : `加入「${title || key}」`,
+            favorites: prevFavs,
+            workspace: prevWs
+        });
+        undoStack = Fav.saveUndoStack(undoStack);
+        workspace = Fav.loadWorkspace();
+        return { ok: true, added: res.added };
+    }
+
+    function renderSearch() {
+        const q = searchQuery.trim().toLowerCase();
+        const resEl = document.getElementById('search-results');
+        const mainEl = document.getElementById('main-content');
+        document.getElementById('search-clear').hidden = !q;
+
+        if (!q) {
+            resEl.hidden = true;
+            mainEl.hidden = false;
+            return;
+        }
+        resEl.hidden = false;
+        mainEl.hidden = true;
+
+        const favSet = new Set(Fav.getFavorites());
+        const catalog = buildSearchCatalog();
+        const matched = catalog.filter(item => item.searchText.includes(q));
+        const inFav = matched.filter(i => favSet.has(i.key)).slice(0, 30);
+        const notInFav = matched.filter(i => !favSet.has(i.key)).slice(0, 40);
+
+        const renderRow = (item, isFav) => {
+            const visual = item.thumbnail
+                ? `<img class="search-row-thumb" src="${escapeHtml(item.thumbnail)}" alt="" loading="lazy">`
+                : `<span class="search-row-icon" aria-hidden="true">${escapeHtml(item.icon)}</span>`;
+            return `
+                <div class="search-row">
+                    <a class="search-row-main" href="${escapeHtml(item.href)}">
+                        ${visual}
+                        <div class="search-row-info">
+                            <div class="search-row-title">${escapeHtml(item.title)}</div>
+                            <div class="search-row-sub">${escapeHtml(item.subtitle)}</div>
+                        </div>
+                    </a>
+                    <button type="button" class="star-add-btn ${isFav ? 'on' : ''}" data-toggle-key="${escapeHtml(item.key)}" data-toggle-title="${escapeHtml(item.title)}">
+                        ${isFav ? '★ 已收藏' : '☆ 加入'}
+                    </button>
+                </div>`;
+        };
+
+        resEl.innerHTML = `
+            <div class="search-tier">
+                <div class="search-tier-title"><span>⭐ 已在常用</span><span>${inFav.length} 項</span></div>
+                ${inFav.length ? inFav.map(i => renderRow(i, true)).join('') : '<div style="color:#94a3b8;font-size:0.88rem;padding:4px 0;">常用中沒有符合項目</div>'}
+            </div>
+            <div class="search-tier">
+                <div class="search-tier-title"><span>＋ 站內其他可加入的項目</span><span>${notInFav.length} 項</span></div>
+                ${notInFav.length ? notInFav.map(i => renderRow(i, false)).join('') : '<div style="color:#94a3b8;font-size:0.88rem;padding:4px 0;">沒有其他符合項目</div>'}
+            </div>`;
+    }
+
+    function renderCard(item, groupId, idx, total, allGroups) {
+        const visual = item.thumbnail
+            ? `<img class="item-thumb" src="${escapeHtml(item.thumbnail)}" alt="" loading="lazy" draggable="false">`
+            : `<span class="item-icon" aria-hidden="true">${escapeHtml(item.icon)}</span>`;
+
+        const options = [
+            `<option value="" ${groupId === '' ? 'selected' : ''}>基礎群組</option>`,
+            ...allGroups.map(g => `<option value="${escapeHtml(g.id)}" ${groupId === g.id ? 'selected' : ''}>${escapeHtml(g.name)}</option>`)
+        ].join('');
+
+        const editBar = editMode ? `
+            <div class="item-edit-bar">
+                <select class="mini-select" data-move-item="${escapeHtml(item.key)}" data-from-group="${escapeHtml(groupId)}" aria-label="移動群組">${options}</select>
+                <button type="button" class="mini-btn" data-shift-item="${escapeHtml(item.key)}" data-group="${escapeHtml(groupId)}" data-dir="-1" ${idx === 0 ? 'disabled' : ''}>↑</button>
+                <button type="button" class="mini-btn" data-shift-item="${escapeHtml(item.key)}" data-group="${escapeHtml(groupId)}" data-dir="1" ${idx === total - 1 ? 'disabled' : ''}>↓</button>
+                <button type="button" class="mini-btn danger" data-remove-item="${escapeHtml(item.key)}" title="移除">✕</button>
+            </div>` : '';
+
+        return `
+            <div class="fav-card sortable-fav type-${escapeHtml(item.itemType)}" data-fav-key="${escapeHtml(item.key)}" data-group-id="${escapeHtml(groupId)}">
+                <span class="drag-grip" title="拖曳調整位置">☰</span>
+                <a class="item-open-link" href="${escapeHtml(item.href)}" draggable="false">
+                    ${visual}
+                    <div class="item-meta">
+                        <div class="item-title">${escapeHtml(item.title)}</div>
+                        <div class="item-sub">${escapeHtml(item.subtitle || item.typeLabel)}</div>
+                    </div>
+                </a>
+                ${editBar}
+            </div>`;
+    }
+
+    function renderSection(id, name, collapsed, keys, resolvedMap, allGroups, groupIdx) {
+        const items = keys.map(k => resolvedMap.get(k)).filter(Boolean);
+        const isCustom = id !== '__ungrouped__';
+
+        let headerRightHtml = '';
+        if (isCustom) {
+            headerRightHtml = editMode
+                ? `<div class="group-edit-btns">
+                     <button type="button" class="mini-btn" data-shift-group="${escapeHtml(id)}" data-dir="-1" ${groupIdx === 0 ? 'disabled' : ''}>↑</button>
+                     <button type="button" class="mini-btn" data-shift-group="${escapeHtml(id)}" data-dir="1" ${groupIdx === allGroups.length - 1 ? 'disabled' : ''}>↓</button>
+                     <button type="button" class="mini-btn" data-edit-group="${escapeHtml(id)}" title="編輯群組" aria-label="編輯群組">⚙️</button>
+                     <button type="button" class="mini-btn danger" data-del-group="${escapeHtml(id)}">刪</button>
+                   </div>`
+                : `<button type="button" class="group-manage-btn" data-edit-group="${escapeHtml(id)}" title="編輯此群組" aria-label="編輯此群組">⚙️</button>`;
+        } else {
+            headerRightHtml = `<button type="button" class="group-manage-btn" data-pack-ungrouped="1" title="將基礎群組項目建立成新群組">＋ 建群組</button>`;
+        }
+
+        const emptyMsg = isCustom
+            ? '此群組目前無項目（可直接拖曳卡片進來）'
+            : '目前尚無項目（從搜尋加入，或拖曳卡片至此）';
+
+        return `
+            <section class="group-card ${collapsed ? 'collapsed' : ''}" data-section-id="${isCustom ? escapeHtml(id) : ''}">
+                <div class="group-summary">
+                    <button type="button" class="group-toggle-btn" data-toggle-group="${escapeHtml(id)}" aria-expanded="${collapsed ? 'false' : 'true'}">
+                        <span class="group-chev" aria-hidden="true">▸</span>
+                        <span class="group-name">${escapeHtml(name)}</span>
+                        <span class="group-count">${items.length} 項</span>
+                    </button>
+                    ${headerRightHtml}
+                </div>
+                <div class="group-body">
+                    ${items.length
+                        ? `<div class="fav-grid density-${escapeHtml(workspace.density)}">${items.map((it, i) => renderCard(it, isCustom ? id : '', i, items.length, allGroups)).join('')}</div>`
+                        : `<div class="group-empty">${emptyMsg}</div>`}
+                </div>
+            </section>`;
+    }
+
+    function renderGuideBox(totalCount) {
+        const box = document.getElementById('guide-box');
+        const body = document.getElementById('guide-body');
+        const hint = document.getElementById('guide-hint');
+        const cta = document.getElementById('guide-cta');
+
+        box.classList.toggle('is-compact', !guideExpanded);
+        body.hidden = !guideExpanded;
+        cta.hidden = totalCount >= 3;
+        hint.textContent = guideExpanded ? '點此收合 ▴' : '點此展開說明 ▾';
+    }
+
+    function render() {
+        const synced = getSyncedState();
+        const favKeys = Fav.getFavorites();
+        const resolvedMap = new Map();
+        favKeys.forEach(k => {
+            const item = resolveItem(k);
+            if (item) resolvedMap.set(k, item);
+        });
+
+        const totalCount = resolvedMap.size;
+        document.getElementById('fav-meta').textContent = totalCount ? `${totalCount} 項` : '尚未加入項目';
+
+        // Undo buttons
+        const undoBtn = document.getElementById('undo-btn');
+        const dockUndo = document.getElementById('dock-undo');
+        const uCount = undoStack.length;
+        undoBtn.disabled = uCount === 0;
+        dockUndo.disabled = uCount === 0;
+        const lastLabel = uCount ? undoStack[uCount - 1].label : '';
+        undoBtn.textContent = uCount ? `↩ 復原 (${uCount})` : '↩ 復原';
+        undoBtn.title = uCount ? `復原：${lastLabel}` : '目前沒有可復原的動作';
+        dockUndo.textContent = uCount ? `↩ 復原 (${uCount})` : '↩ 復原';
+
+        document.querySelectorAll('.density-pill').forEach(b => b.classList.toggle('active', b.dataset.density === workspace.density));
+        const editBtn = document.getElementById('edit-toggle');
+        editBtn.classList.toggle('active', editMode);
+        editBtn.textContent = editMode ? '✓ 完成' : '⚙️';
+        document.getElementById('edit-dock').hidden = !editMode;
+
+        const allCollapsed = synced.groups.length > 0
+            && synced.groups.every(g => g.collapsed)
+            && workspace.ungroupedCollapsed;
+        document.getElementById('dock-collapse-all').textContent = allCollapsed ? '全部展開' : '全部收合';
+
+        renderSearch();
+
+        const blocks = synced.groups.map((g, idx) =>
+            renderSection(g.id, g.name, g.collapsed, g.items, resolvedMap, synced.groups, idx)
+        );
+        // 基礎群組常駐在使用說明框上方
+        blocks.push(renderSection('__ungrouped__', '基礎群組', workspace.ungroupedCollapsed, synced.ungrouped, resolvedMap, synced.groups, -1));
+        document.getElementById('groups-root').innerHTML = blocks.join('');
+
+        renderGuideBox(totalCount);
+        initDragSorting();
+        initGroupDragSorting();
+    }
+
+    // =========================================================================
+    // Free Drag-and-Drop Reorder + Cross-Group Drag (Preview-on-Move, Commit-on-Drop)
+    // Fixes R02 (multi-group pass-through), R03 (mobile touchmove), R04 (last slot)
+    // =========================================================================
+    let dragTimer = null;
+    let dragActive = false;
+    let dragStarted = false;
+    let draggedKey = null;
+    let initialDragGroupId = '';
+    let dragGhost = null;
+    let dragStartX = 0, dragStartY = 0;
+    let preDragFavs = null;
+    let preDragWorkspace = null;
+    let pendingCardDrop = null; // { type: 'card'|'section', groupId, targetKey?, placeAfter? }
+
+    function attachElementTouchGuard(el, isActiveFn) {
+        el.addEventListener('touchstart', () => {
+            const onTouchMove = te => {
+                if (isActiveFn()) te.preventDefault();
+            };
+            const cleanup = () => {
+                el.removeEventListener('touchmove', onTouchMove);
+                el.removeEventListener('touchend', cleanup);
+                el.removeEventListener('touchcancel', cleanup);
+            };
+            el.addEventListener('touchmove', onTouchMove, { passive: false });
+            el.addEventListener('touchend', cleanup, { once: true });
+            el.addEventListener('touchcancel', cleanup, { once: true });
+        }, { passive: true });
+    }
+
+    function initDragSorting() {
+        document.querySelectorAll('.sortable-fav').forEach(card => {
+            attachElementTouchGuard(card, () => dragActive);
+            const grip = card.querySelector('.drag-grip');
+            if (grip) {
+                grip.addEventListener('pointerdown', e => startPointerTracking(e, card, true));
+            }
+            card.addEventListener('pointerdown', e => {
+                if (e.target.closest('.drag-grip, .item-edit-bar, select, .mini-btn')) return;
+                startPointerTracking(e, card, false);
+            });
+            const link = card.querySelector('.item-open-link');
+            if (link) {
+                link.addEventListener('dragstart', e => e.preventDefault());
+                link.addEventListener('click', e => {
+                    if (dragStarted) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                    }
+                });
+            }
+        });
+    }
+
+    function startPointerTracking(e, card, immediate) {
+        if (e.pointerType === 'mouse' && e.button !== 0) return;
+        clearTimeout(dragTimer);
+        dragStarted = false;
+        dragStartX = e.clientX;
+        dragStartY = e.clientY;
+        pendingCardDrop = null;
+
+        const begin = () => {
+            dragActive = true;
+            dragStarted = true;
+            draggedKey = card.dataset.favKey;
+            initialDragGroupId = card.dataset.groupId || '';
+            preDragFavs = Fav.getFavorites();
+            preDragWorkspace = clone(workspace);
+            document.body.classList.add('fav-dragging');
+            dragGhost = card.cloneNode(true);
+            dragGhost.classList.remove('drag-source');
+            dragGhost.classList.add('fav-drag-ghost');
+            dragGhost.style.left = `${e.clientX}px`;
+            dragGhost.style.top = `${e.clientY}px`;
+            document.body.appendChild(dragGhost);
+            card.classList.add('drag-source');
+        };
+
+        if (immediate) {
+            e.preventDefault();
+            begin();
+        } else {
+            dragTimer = setTimeout(begin, 360);
+        }
+
+        document.addEventListener('pointermove', onDragMove, { passive: false });
+        document.addEventListener('pointerup', onDragEnd, { once: true });
+        document.addEventListener('pointercancel', onDragEnd, { once: true });
+    }
+
+    function clearDropHighlights() {
+        document.querySelectorAll('.drop-target-group').forEach(el => el.classList.remove('drop-target-group'));
+        document.querySelectorAll('.drop-target-before').forEach(el => el.classList.remove('drop-target-before'));
+        document.querySelectorAll('.drop-target-after').forEach(el => el.classList.remove('drop-target-after'));
+    }
+
+    function onDragMove(e) {
+        if (!dragActive) {
+            if (Math.abs(e.clientX - dragStartX) > 10 || Math.abs(e.clientY - dragStartY) > 10) {
+                clearTimeout(dragTimer);
+                document.removeEventListener('pointermove', onDragMove);
+            }
+            return;
+        }
+        e.preventDefault();
+        if (dragGhost) {
+            dragGhost.style.left = `${e.clientX}px`;
+            dragGhost.style.top = `${e.clientY}px`;
+        }
+
+        const hit = document.elementFromPoint(e.clientX, e.clientY);
+        const overCard = hit?.closest('.sortable-fav');
+        const overSection = hit?.closest('.group-card[data-section-id]');
+
+        clearDropHighlights();
+        pendingCardDrop = null;
+
+        if (overCard && overCard.dataset.favKey) {
+            const targetKey = overCard.dataset.favKey;
+            const targetGroupId = overCard.dataset.groupId || '';
+            if (targetKey === draggedKey && targetGroupId === initialDragGroupId) return;
+
+            let placeAfter = false;
+            if (targetGroupId === initialDragGroupId) {
+                const list = targetGroupId
+                    ? (workspace.groups.find(g => g.id === targetGroupId)?.items || [])
+                    : getSyncedState().ungrouped;
+                const fromIdx = list.indexOf(draggedKey);
+                const toIdx = list.indexOf(targetKey);
+                placeAfter = fromIdx >= 0 && toIdx >= 0 && fromIdx < toIdx;
+            } else {
+                const rect = overCard.getBoundingClientRect();
+                placeAfter = workspace.density === 'compact'
+                    ? (e.clientY > rect.top + rect.height / 2)
+                    : (e.clientX > rect.left + rect.width / 2);
+            }
+
+            overCard.classList.add(placeAfter ? 'drop-target-after' : 'drop-target-before');
+            pendingCardDrop = { type: 'card', groupId: targetGroupId, targetKey, placeAfter };
+            return;
+        }
+
+        if (overSection) {
+            const targetSectionId = overSection.dataset.sectionId || '';
+            if (targetSectionId !== initialDragGroupId) {
+                overSection.classList.add('drop-target-group');
+                pendingCardDrop = { type: 'section', groupId: targetSectionId };
+            }
+        }
+    }
+
+    function commitCardDrop(drop) {
+        const nextWs = clone(preDragWorkspace);
+        const nextFavs = [...preDragFavs];
+        const targetGroupId = drop.groupId || '';
+
+        // Remove draggedKey ONLY from its original source group (preserves copies in other groups!)
+        if (initialDragGroupId) {
+            const srcGroup = nextWs.groups.find(g => g.id === initialDragGroupId);
+            if (srcGroup) srcGroup.items = srcGroup.items.filter(k => k !== draggedKey);
+        }
+
+        if (targetGroupId) {
+            const targetGroup = nextWs.groups.find(g => g.id === targetGroupId);
+            if (!targetGroup) return { changed: false };
+            targetGroup.collapsed = false;
+            // Remove existing copy inside targetGroup before inserting at desired position
+            targetGroup.items = targetGroup.items.filter(k => k !== draggedKey);
+            if (drop.type === 'card' && drop.targetKey) {
+                const idx = targetGroup.items.indexOf(drop.targetKey);
+                if (idx >= 0) {
+                    targetGroup.items.splice(drop.placeAfter ? idx + 1 : idx, 0, draggedKey);
+                } else {
+                    targetGroup.items.push(draggedKey);
+                }
+            } else {
+                targetGroup.items.push(draggedKey);
+            }
+        } else if (drop.type === 'card' && drop.targetKey) {
+            const fromIdx = nextFavs.indexOf(draggedKey);
+            if (fromIdx >= 0) nextFavs.splice(fromIdx, 1);
+            const toIdx = nextFavs.indexOf(drop.targetKey);
+            if (toIdx >= 0) {
+                nextFavs.splice(drop.placeAfter ? toIdx + 1 : toIdx, 0, draggedKey);
+            } else {
+                nextFavs.push(draggedKey);
+            }
+        }
+
+        const wsChanged = JSON.stringify(nextWs) !== JSON.stringify(preDragWorkspace);
+        const favsChanged = JSON.stringify(nextFavs) !== JSON.stringify(preDragFavs);
+        if (!wsChanged && !favsChanged) return { changed: false };
+
+        if (favsChanged) {
+            const fRes = Fav.saveFavorites(nextFavs);
+            if (!fRes.ok) return { changed: false, failed: true };
+        }
+        const wRes = Fav.saveWorkspace(nextWs);
+        if (!wRes.ok) {
+            if (favsChanged) Fav.saveFavorites(preDragFavs);
+            return { changed: false, failed: true };
+        }
+        workspace = wRes.workspace;
+        return { changed: true, targetGroupId };
+    }
+
+    function onDragEnd() {
+        clearTimeout(dragTimer);
+        document.removeEventListener('pointermove', onDragMove);
+        clearDropHighlights();
+        if (dragGhost) { dragGhost.remove(); dragGhost = null; }
+
+        if (dragActive && pendingCardDrop && preDragWorkspace) {
+            const result = commitCardDrop(pendingCardDrop);
+            if (result.failed) {
+                showToast('儲存空間不足，未能儲存');
+            } else if (result.changed) {
+                const item = resolveItem(draggedKey);
+                const title = item?.title || '卡片';
+                let label = `調整「${title}」位置`;
+                if (result.targetGroupId !== initialDragGroupId) {
+                    const destName = result.targetGroupId
+                        ? (workspace.groups.find(g => g.id === result.targetGroupId)?.name || '群組')
+                        : '基礎群組';
+                    label = `將「${title}」移至「${destName}」`;
+                }
+                undoStack.push({ label, favorites: preDragFavs, workspace: preDragWorkspace });
+                undoStack = Fav.saveUndoStack(undoStack);
+                render();
+                showToast(label);
+            }
+        }
+
+        dragActive = false;
+        draggedKey = null;
+        pendingCardDrop = null;
+        preDragFavs = null;
+        preDragWorkspace = null;
+        document.body.classList.remove('fav-dragging');
+        document.querySelectorAll('.drag-source').forEach(el => el.classList.remove('drag-source'));
+        setTimeout(() => { dragStarted = false; }, 120);
+    }
+
+    // =========================================================================
+    // Direct Group Header Drag-to-Reorder (Preview-on-Move, Commit-on-Drop)
+    // =========================================================================
+    let grpDragTimer = null;
+    let grpDragActive = false;
+    let grpDragStarted = false;
+    let draggedSectionId = null;
+    let grpDragGhost = null;
+    let grpDragStartX = 0, grpDragStartY = 0;
+    let preGrpDragWorkspace = null;
+    let pendingTargetSectionId = null;
+
+    function initGroupDragSorting() {
+        document.querySelectorAll('.group-card[data-section-id]').forEach(section => {
+            const sid = section.dataset.sectionId;
+            if (!sid) return;
+            const toggleBtn = section.querySelector('.group-toggle-btn');
+            if (!toggleBtn) return;
+            attachElementTouchGuard(toggleBtn, () => grpDragActive);
+            toggleBtn.addEventListener('pointerdown', e => {
+                if (e.pointerType === 'mouse' && e.button !== 0) return;
+                clearTimeout(grpDragTimer);
+                grpDragStarted = false;
+                grpDragStartX = e.clientX;
+                grpDragStartY = e.clientY;
+                pendingTargetSectionId = null;
+
+                grpDragTimer = setTimeout(() => {
+                    grpDragActive = true;
+                    grpDragStarted = true;
+                    draggedSectionId = sid;
+                    preGrpDragWorkspace = clone(workspace);
+                    document.body.classList.add('fav-dragging');
+                    const grp = workspace.groups.find(g => g.id === sid);
+                    grpDragGhost = document.createElement('div');
+                    grpDragGhost.className = 'group-drag-ghost';
+                    grpDragGhost.textContent = `☰ ${grp ? grp.name : '群組'}`;
+                    grpDragGhost.style.left = `${e.clientX}px`;
+                    grpDragGhost.style.top = `${e.clientY}px`;
+                    document.body.appendChild(grpDragGhost);
+                    section.classList.add('group-drag-source');
+                }, 320);
+
+                document.addEventListener('pointermove', onGrpDragMove, { passive: false });
+                document.addEventListener('pointerup', onGrpDragEnd, { once: true });
+                document.addEventListener('pointercancel', onGrpDragEnd, { once: true });
+            });
+        });
+    }
+
+    function onGrpDragMove(e) {
+        if (!grpDragActive) {
+            if (Math.abs(e.clientX - grpDragStartX) > 10 || Math.abs(e.clientY - grpDragStartY) > 10) {
+                clearTimeout(grpDragTimer);
+                document.removeEventListener('pointermove', onGrpDragMove);
+            }
+            return;
+        }
+        e.preventDefault();
+        if (grpDragGhost) {
+            grpDragGhost.style.left = `${e.clientX}px`;
+            grpDragGhost.style.top = `${e.clientY}px`;
+        }
+        clearDropHighlights();
+        pendingTargetSectionId = null;
+        const overSection = document.elementFromPoint(e.clientX, e.clientY)?.closest('.group-card[data-section-id]');
+        const targetId = overSection?.dataset.sectionId;
+        if (targetId && targetId !== draggedSectionId) {
+            overSection.classList.add('drop-target-group');
+            pendingTargetSectionId = targetId;
+        }
+    }
+
+    function onGrpDragEnd() {
+        clearTimeout(grpDragTimer);
+        document.removeEventListener('pointermove', onGrpDragMove);
+        clearDropHighlights();
+        if (grpDragGhost) { grpDragGhost.remove(); grpDragGhost = null; }
+        if (grpDragActive && pendingTargetSectionId && preGrpDragWorkspace) {
+            const fromIdx = workspace.groups.findIndex(g => g.id === draggedSectionId);
+            const toIdx = workspace.groups.findIndex(g => g.id === pendingTargetSectionId);
+            if (fromIdx >= 0 && toIdx >= 0 && fromIdx !== toIdx) {
+                const [moved] = workspace.groups.splice(fromIdx, 1);
+                workspace.groups.splice(toIdx, 0, moved);
+                if (persistWorkspace()) {
+                    const label = `調整群組「${moved.name}」順序`;
+                    undoStack.push({ label, favorites: Fav.getFavorites(), workspace: preGrpDragWorkspace });
+                    undoStack = Fav.saveUndoStack(undoStack);
+                    render();
+                    showToast(label);
+                }
+            }
+        }
+        grpDragActive = false;
+        draggedSectionId = null;
+        pendingTargetSectionId = null;
+        preGrpDragWorkspace = null;
+        document.body.classList.remove('fav-dragging');
+        document.querySelectorAll('.group-drag-source').forEach(el => el.classList.remove('group-drag-source'));
+        setTimeout(() => { grpDragStarted = false; }, 120);
+    }
+
+    function syncGroupModalOrderButtons() {
+        const row = document.getElementById('group-modal-order-row');
+        if (!editingGroupId || workspace.groups.length < 2) {
+            row.hidden = true;
+            return;
+        }
+        const idx = workspace.groups.findIndex(g => g.id === editingGroupId);
+        row.hidden = idx < 0;
+        document.getElementById('group-modal-move-up').disabled = idx <= 0;
+        document.getElementById('group-modal-move-down').disabled = idx < 0 || idx >= workspace.groups.length - 1;
+    }
+
+    // Create / Edit Group Modal (with collapsible searchable picker)
+    let groupModalChecked = new Set();
+    let groupPickerOpen = false;
+    let groupPickerQuery = '';
+
+    function getGroupOwnerName(key, excludeGroupId) {
+        const names = [];
+        for (const g of workspace.groups) {
+            if (g.id !== excludeGroupId && g.items.includes(key)) names.push(g.name);
+        }
+        return names.join('、');
+    }
+
+    function renderGroupPickList() {
+        const panel = document.getElementById('group-picker-panel');
+        const toggleBtn = document.getElementById('group-modal-toggle-picker');
+        panel.hidden = !groupPickerOpen;
+        panel.style.display = groupPickerOpen ? 'flex' : 'none';
+        toggleBtn.textContent = groupPickerOpen
+            ? `▴ 收起圖卡清單（已選 ${groupModalChecked.size} 項）`
+            : `＋ 新增本群組的圖卡${groupModalChecked.size ? `（已選 ${groupModalChecked.size} 項）` : ''}`;
+        if (!groupPickerOpen) return;
+
+        const pickList = document.getElementById('group-pick-list');
+        const q = groupPickerQuery.trim().toLowerCase();
+        const favKeys = Fav.getFavorites();
+        const favSet = new Set(favKeys);
+
+        // Smart order for favorites: 1) already checked, 2) 基礎群組, 3) other groups
+        const favItems = favKeys.map(k => {
+            const it = resolveItem(k);
+            if (!it) return null;
+            const owner = getGroupOwnerName(k, editingGroupId);
+            const checked = groupModalChecked.has(k);
+            const priority = checked ? 0 : (owner ? 2 : 1);
+            const primary = (it.itemType === 'card' && it.subtitle) ? it.subtitle : it.title;
+            const seriesName = (it.itemType === 'card' && it.subtitle && it.subtitle !== it.title) ? it.title : (it.itemType !== 'card' ? it.subtitle : '');
+            const tag = owner ? `亦在「${owner}」` : (checked ? '' : '基礎群組');
+            const sub = [seriesName, tag].filter(Boolean).join(' · ');
+            return {
+                key: k,
+                icon: it.icon,
+                primary,
+                sub,
+                priority,
+                searchText: `${primary} ${it.title} ${it.subtitle || ''} ${owner}`.toLowerCase()
+            };
+        }).filter(Boolean).sort((a, b) => a.priority - b.priority);
+
+        let rows = q ? favItems.filter(x => x.searchText.includes(q)) : favItems;
+
+        // When searching, also allow picking directly from the full site catalog!
+        let extraRows = [];
+        if (q) {
+            extraRows = buildSearchCatalog()
+                .filter(item => !favSet.has(item.key) && item.searchText.includes(q))
+                .slice(0, 30)
+                .map(item => {
+                    const isCard = !pagesByKey[item.key];
+                    const primary = isCard && item.subtitle ? item.subtitle : item.title;
+                    const seriesName = isCard && item.subtitle && item.subtitle !== item.title ? item.title : (!isCard ? item.subtitle : '');
+                    return {
+                        key: item.key,
+                        icon: item.icon,
+                        primary,
+                        sub: [seriesName, '全站項目（勾選即加入）'].filter(Boolean).join(' · ')
+                    };
+                });
+        }
+
+        const renderItemRow = item => {
+            const checked = groupModalChecked.has(item.key) ? 'checked' : '';
+            return `<label class="check-row"><input type="checkbox" value="${escapeHtml(item.key)}" ${checked}><span style="display:flex;flex-direction:column;min-width:0;line-height:1.35;"><strong>${escapeHtml(item.icon)} ${escapeHtml(item.primary)}</strong>${item.sub ? `<small style="color:#607d8b;font-size:0.78rem;">${escapeHtml(item.sub)}</small>` : ''}</span></label>`;
+        };
+
+        const htmlParts = [];
+        if (rows.length) {
+            htmlParts.push(rows.map(renderItemRow).join(''));
+        }
+        if (extraRows.length) {
+            htmlParts.push('<div style="font-size:0.8rem;font-weight:700;color:#607d8b;margin-top:6px;">站內其他項目</div>');
+            htmlParts.push(extraRows.map(renderItemRow).join(''));
+        }
+        pickList.innerHTML = htmlParts.join('') ||
+            `<div style="color:#94a3b8;font-size:0.86rem;padding:8px 4px;">${q ? '找不到符合的項目，請換個關鍵字試試。' : '目前尚無常用項目，可直接在上方搜尋全站圖卡或計算器加入！'}</div>`;
+    }
+
+    function openGroupModal(groupId, precheckKeys) {
+        editingGroupId = groupId || null;
+        const existing = editingGroupId ? workspace.groups.find(g => g.id === editingGroupId) : null;
+        document.getElementById('group-modal-title').textContent = existing ? `✏️ 編輯群組「${existing.name}」` : '📁 建立新群組';
+        document.getElementById('group-modal-save').textContent = existing ? '儲存變更' : '建立群組';
+        document.getElementById('group-modal-delete').hidden = !existing;
+        document.getElementById('new-group-name').value = existing ? existing.name : '';
+        syncGroupModalOrderButtons();
+
+        groupModalChecked = new Set(existing ? existing.items : (precheckKeys || []));
+        groupPickerOpen = false;
+        groupPickerQuery = '';
+        document.getElementById('group-picker-search').value = '';
+        renderGroupPickList();
+
+        document.getElementById('group-modal').hidden = false;
+        document.getElementById('new-group-name').focus();
+    }
+
+    function closeGroupModal() {
+        editingGroupId = null;
+        groupPickerOpen = false;
+        document.getElementById('group-modal').hidden = true;
+    }
+
+    function saveGroupModal() {
+        const name = document.getElementById('new-group-name').value.trim();
+        if (!name) { alert('請輸入群組名稱'); return; }
+        const picked = Array.from(groupModalChecked);
+        const pickedSet = new Set(picked);
+
+        // Ensure any newly searched site items are also saved into favImages
+        const currentFavs = Fav.getFavorites();
+        const missingFromFavs = picked.filter(k => !currentFavs.includes(k));
+        const prevWs = clone(workspace);
+
+        if (editingGroupId) {
+            const grp = workspace.groups.find(g => g.id === editingGroupId);
+            if (!grp) return;
+            const prevName = grp.name;
+            if (missingFromFavs.length) {
+                const fRes = Fav.saveFavorites([...currentFavs, ...missingFromFavs]);
+                if (!fRes.ok) { showToast('儲存空間不足，未能儲存'); return; }
+            }
+            const kept = grp.items.filter(k => pickedSet.has(k));
+            const added = picked.filter(k => !kept.includes(k));
+            grp.name = name;
+            grp.items = [...kept, ...added];
+            if (!persistWorkspace()) {
+                if (missingFromFavs.length) Fav.saveFavorites(currentFavs);
+                return;
+            }
+            undoStack.push({ label: `編輯群組「${prevName}」`, favorites: currentFavs, workspace: prevWs });
+            undoStack = Fav.saveUndoStack(undoStack);
+            closeGroupModal();
+            render();
+            showToast(`已更新群組「${name}」（${grp.items.length} 項）`);
+            return;
+        }
+
+        if (missingFromFavs.length) {
+            const fRes = Fav.saveFavorites([...currentFavs, ...missingFromFavs]);
+            if (!fRes.ok) { showToast('儲存空間不足，未能儲存'); return; }
+        }
+        workspace.groups.push({ id: Fav.createGroupId(), name, collapsed: false, items: picked });
+        if (!persistWorkspace()) {
+            if (missingFromFavs.length) Fav.saveFavorites(currentFavs);
+            return;
+        }
+        undoStack.push({ label: `新增群組「${name}」`, favorites: currentFavs, workspace: prevWs });
+        undoStack = Fav.saveUndoStack(undoStack);
+        closeGroupModal();
+        render();
+        showToast(`已建立群組「${name}」${picked.length ? `（含 ${picked.length} 項）` : ''}`);
+    }
+
+    function rememberReturnToFavorites() {
+        try {
+            sessionStorage.setItem('pteduimgReturnState', JSON.stringify({
+                hub: 'favorites',
+                hubTitle: '⭐ 常用',
+                url: new URL('./favorites.html', window.location.href).pathname
+            }));
+        } catch (err) {}
+    }
+
+    function bindEvents() {
+        document.getElementById('undo-btn').addEventListener('click', performUndo);
+        document.getElementById('dock-undo').addEventListener('click', performUndo);
+
+        document.getElementById('guide-header').addEventListener('click', () => {
+            guideExpanded = !guideExpanded;
+            renderGuideBox(Fav.getFavorites().length);
+        });
+        document.getElementById('guide-focus-search').addEventListener('click', () => {
+            const inp = document.getElementById('search-input');
+            inp.focus();
+            inp.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+
+        document.getElementById('search-input').addEventListener('input', e => {
+            searchQuery = e.target.value;
+            renderSearch();
+        });
+        document.getElementById('search-clear').addEventListener('click', () => {
+            searchQuery = '';
+            document.getElementById('search-input').value = '';
+            renderSearch();
+        });
+        document.getElementById('search-results').addEventListener('click', e => {
+            if (e.target.closest('.search-row-main')) {
+                rememberReturnToFavorites();
+                return;
+            }
+            const toggleBtn = e.target.closest('[data-toggle-key]');
+            if (!toggleBtn) return;
+            const res = toggleFavoriteWithUndo(toggleBtn.dataset.toggleKey, toggleBtn.dataset.toggleTitle);
+            if (!res.ok) return;
+            render();
+            showToast(res.added ? '已加入⭐ 常用' : '已從⭐ 常用移除');
+        });
+
+        document.querySelectorAll('.density-pill').forEach(btn => {
+            btn.addEventListener('click', () => {
+                workspace.density = btn.dataset.density;
+                persistWorkspace();
+                render();
+            });
+        });
+
+        document.getElementById('edit-toggle').addEventListener('click', () => { editMode = !editMode; render(); });
+        document.getElementById('dock-done').addEventListener('click', () => { editMode = false; render(); });
+        document.getElementById('dock-add-group').addEventListener('click', () => openGroupModal(null));
+        document.getElementById('group-modal-close').addEventListener('click', closeGroupModal);
+        document.getElementById('group-modal-cancel').addEventListener('click', closeGroupModal);
+        document.getElementById('group-modal-toggle-picker').addEventListener('click', () => {
+            groupPickerOpen = !groupPickerOpen;
+            renderGroupPickList();
+            if (groupPickerOpen) document.getElementById('group-picker-search').focus();
+        });
+        document.getElementById('group-picker-search').addEventListener('input', e => {
+            groupPickerQuery = e.target.value;
+            renderGroupPickList();
+        });
+        document.getElementById('group-pick-list').addEventListener('change', e => {
+            const cb = e.target.closest('input[type="checkbox"]');
+            if (!cb) return;
+            if (cb.checked) groupModalChecked.add(cb.value);
+            else groupModalChecked.delete(cb.value);
+            const toggleBtn = document.getElementById('group-modal-toggle-picker');
+            toggleBtn.textContent = `▴ 收起圖卡清單（已選 ${groupModalChecked.size} 項）`;
+        });
+        document.getElementById('group-modal-save').addEventListener('click', saveGroupModal);
+        document.getElementById('group-modal-move-up').addEventListener('click', () => {
+            if (!editingGroupId) return;
+            const i = workspace.groups.findIndex(g => g.id === editingGroupId);
+            if (i <= 0) return;
+            pushUndo(`調整群組「${workspace.groups[i].name}」順序`);
+            const [m] = workspace.groups.splice(i, 1);
+            workspace.groups.splice(i - 1, 0, m);
+            persistWorkspace();
+            render();
+            syncGroupModalOrderButtons();
+            showToast(`已上移群組「${m.name}」`);
+        });
+        document.getElementById('group-modal-move-down').addEventListener('click', () => {
+            if (!editingGroupId) return;
+            const i = workspace.groups.findIndex(g => g.id === editingGroupId);
+            if (i < 0 || i >= workspace.groups.length - 1) return;
+            pushUndo(`調整群組「${workspace.groups[i].name}」順序`);
+            const [m] = workspace.groups.splice(i, 1);
+            workspace.groups.splice(i + 1, 0, m);
+            persistWorkspace();
+            render();
+            syncGroupModalOrderButtons();
+            showToast(`已下移群組「${m.name}」`);
+        });
+        document.getElementById('group-modal-delete').addEventListener('click', () => {
+            if (!editingGroupId) return;
+            const g = workspace.groups.find(x => x.id === editingGroupId);
+            if (!g) return;
+            pushUndo(`刪除群組「${g.name}」`);
+            workspace.groups = workspace.groups.filter(x => x.id !== g.id);
+            persistWorkspace();
+            closeGroupModal();
+            render();
+            showToast(`已刪除群組「${g.name}」（項目已移回基礎群組）`);
+        });
+        document.getElementById('group-modal').addEventListener('click', e => {
+            if (e.target === e.currentTarget) closeGroupModal();
+        });
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && !document.getElementById('group-modal').hidden) {
+                closeGroupModal();
+            }
+        });
+
+        document.getElementById('dock-collapse-all').addEventListener('click', () => {
+            const allCollapsed = workspace.groups.length > 0
+                && workspace.groups.every(g => g.collapsed)
+                && workspace.ungroupedCollapsed;
+            workspace.groups.forEach(g => { g.collapsed = !allCollapsed; });
+            workspace.ungroupedCollapsed = !allCollapsed;
+            persistWorkspace();
+            render();
+        });
+
+        const groupsRoot = document.getElementById('groups-root');
+        groupsRoot.addEventListener('click', e => {
+            if (dragStarted || grpDragStarted) return;
+            if (e.target.closest('.item-open-link')) {
+                rememberReturnToFavorites();
+                return;
+            }
+
+            const toggleGrp = e.target.closest('[data-toggle-group]');
+            if (toggleGrp) {
+                const id = toggleGrp.dataset.toggleGroup;
+                if (id === '__ungrouped__') workspace.ungroupedCollapsed = !workspace.ungroupedCollapsed;
+                else {
+                    const g = workspace.groups.find(x => x.id === id);
+                    if (g) g.collapsed = !g.collapsed;
+                }
+                persistWorkspace(); render(); return;
+            }
+
+            const editGrp = e.target.closest('[data-edit-group]');
+            if (editGrp) { openGroupModal(editGrp.dataset.editGroup); return; }
+
+            const packBtn = e.target.closest('[data-pack-ungrouped]');
+            if (packBtn) { openGroupModal(null, getSyncedState().ungrouped); return; }
+
+            const delGrp = e.target.closest('[data-del-group]');
+            if (delGrp) {
+                const g = workspace.groups.find(x => x.id === delGrp.dataset.delGroup);
+                if (!g) return;
+                pushUndo(`刪除群組「${g.name}」`);
+                workspace.groups = workspace.groups.filter(x => x.id !== g.id);
+                persistWorkspace(); render(); showToast(`已刪除群組「${g.name}」（可按復原）`); return;
+            }
+
+            const shiftGrp = e.target.closest('[data-shift-group]');
+            if (shiftGrp) {
+                const i = workspace.groups.findIndex(x => x.id === shiftGrp.dataset.shiftGroup);
+                const t = i + Number(shiftGrp.dataset.dir);
+                if (i >= 0 && t >= 0 && t < workspace.groups.length) {
+                    pushUndo(`調整群組「${workspace.groups[i].name}」順序`);
+                    const [m] = workspace.groups.splice(i, 1);
+                    workspace.groups.splice(t, 0, m);
+                    persistWorkspace(); render();
+                }
+                return;
+            }
+
+            const remItem = e.target.closest('[data-remove-item]');
+            if (remItem) {
+                const key = remItem.dataset.removeItem;
+                const item = resolveItem(key);
+                const res = toggleFavoriteWithUndo(key, item?.title);
+                if (!res.ok) return;
+                render(); showToast('已從⭐ 常用移除（可按復原）'); return;
+            }
+
+            const shiftItem = e.target.closest('[data-shift-item]');
+            if (shiftItem) {
+                const key = shiftItem.dataset.shiftItem;
+                const gid = shiftItem.dataset.group;
+                const dir = Number(shiftItem.dataset.dir);
+                const item = resolveItem(key);
+                if (gid) {
+                    const grp = workspace.groups.find(g => g.id === gid);
+                    if (!grp) return;
+                    const i = grp.items.indexOf(key);
+                    const t = i + dir;
+                    if (i >= 0 && t >= 0 && t < grp.items.length) {
+                        pushUndo(`調整「${item?.title || '項目'}」順序`);
+                        [grp.items[i], grp.items[t]] = [grp.items[t], grp.items[i]];
+                        persistWorkspace(); render();
+                    }
+                } else {
+                    const synced = getSyncedState();
+                    const uIdx = synced.ungrouped.indexOf(key);
+                    const uTarget = uIdx + dir;
+                    if (uIdx < 0 || uTarget < 0 || uTarget >= synced.ungrouped.length) return;
+                    const favs = Fav.getFavorites();
+                    const a = favs.indexOf(key);
+                    const b = favs.indexOf(synced.ungrouped[uTarget]);
+                    if (a < 0 || b < 0) return;
+                    pushUndo(`調整「${item?.title || '項目'}」順序`);
+                    [favs[a], favs[b]] = [favs[b], favs[a]];
+                    Fav.saveFavorites(favs); render();
+                }
+            }
+        });
+
+        groupsRoot.addEventListener('change', e => {
+            const sel = e.target.closest('[data-move-item]');
+            if (!sel) return;
+            const key = sel.dataset.moveItem;
+            const targetGid = sel.value;
+            const item = resolveItem(key);
+            pushUndo(`移動「${item?.title || '項目'}」至群組`);
+            const fromGid = sel.dataset.fromGroup || '';
+            if (fromGid) {
+                const src = workspace.groups.find(g => g.id === fromGid);
+                if (src) src.items = src.items.filter(k => k !== key);
+            }
+            if (targetGid) {
+                const g = workspace.groups.find(x => x.id === targetGid);
+                if (g) {
+                    if (!g.items.includes(key)) g.items.push(key);
+                    g.collapsed = false;
+                }
+            }
+            persistWorkspace(); render(); showToast('已移動群組（可按復原）');
+        });
+
+        window.addEventListener('storage', e => {
+            if (e.key === Fav.FAV_STORAGE_KEY || e.key === Fav.WORKSPACE_STORAGE_KEY) {
+                workspace = Fav.loadWorkspace();
+                render();
+            }
+        });
+    }
+
+    async function init() {
+        bindEvents();
+        const [pagesData] = await Promise.all([
+            Fav.loadFavoritePages('./'),
+            loadCardsData(),
+            loadSeoData()
+        ]);
+        favoritePages = pagesData.pages;
+        pagesByKey = pagesData.byKey;
+        render();
+
+        if ('serviceWorker' in navigator) {
+            if (isLocalPreview) {
+                navigator.serviceWorker.getRegistrations()
+                    .then(regs => Promise.all(regs.map(r => r.unregister())))
+                    .catch(() => {});
+                if (window.caches && typeof caches.keys === 'function') {
+                    caches.keys().then(keys => Promise.all(keys.map(k => caches.delete(k)))).catch(() => {});
+                }
+            } else {
+                navigator.serviceWorker.register('./sw.js').catch(() => {});
+            }
+        }
+    }
+
+    init();
+})();
+</script>
+</body>
+</html>

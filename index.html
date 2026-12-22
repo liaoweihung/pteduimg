@@ -260,9 +260,48 @@
     font-weight: 700;
     text-decoration: none;
 }
+
+.fav-section-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 15px 20px 5px;
+    flex-wrap: wrap;
+}
+
+.fav-section-bar .section-title {
+    padding: 0;
+}
+
+.fav-section-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.fav-collapse-btn,
+.fav-manage-pill {
+    min-height: 30px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #334155;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#fav-section.is-collapsed #fav-grid {
+    display: none;
+}
 </style>
 
     <link rel="stylesheet" href="./css/brand-header.css">
+    <script src="./js/favorites-core.js"></script>
 </head>
 <body class="pharmacist-page">
 
@@ -274,12 +313,18 @@
 <nav class="top-nav">
     <a href="./index.html" id="nav-pharmacist">藥師衛教</a>
     <a href="./public.html" id="nav-public">民眾疾病衛教</a>
+    <a href="./favorites.html" id="nav-favorites">⭐ 常用</a>
 </nav>
 <div class="page-note" id="page-note"></div>
 
 <div id="site-search"></div>
 <div id="fav-section" style="display:none;">
-    <div class="section-title">⭐ 常用圖卡</div>
+    <div class="fav-section-bar">
+        <div class="section-title">⭐ 常用圖卡 <span id="fav-count-inline" style="font-weight:500;"></span></div>
+        <div class="fav-section-actions">
+            <button type="button" class="fav-collapse-btn" id="fav-collapse-btn" onclick="toggleHomeFavSection()" aria-expanded="true">收起 ▴</button>
+        </div>
+    </div>
     <div class="menu-grid" id="fav-grid"></div>
 </div>
 
@@ -531,6 +576,7 @@
     }
 
     let favoriteImages = JSON.parse(localStorage.getItem('favImages')) || [];
+    let favoritePagesByKey = window.PteduFavorites?.getCachedFavoritePages().byKey || {};
     let mainCardOrder = JSON.parse(localStorage.getItem(MAIN_ORDER_STORAGE_KEY)) || {};
 
     // Preserve saved image identities when a series is regrouped.
@@ -785,6 +831,10 @@
         }
 
         const el = event.currentTarget;
+        if (el.dataset.href) {
+            window.location.href = el.dataset.href;
+            return;
+        }
         navigateToCardPage(el.dataset.type, parseInt(el.dataset.idx));
     }
 
@@ -1061,6 +1111,20 @@
 
         let visibleFavCount = 0;
         favoriteImages.forEach(favKey => {
+            const page = favoritePagesByKey[favKey];
+            if (page) {
+                visibleFavCount++;
+                favGrid.innerHTML += `
+                    <div class="menu-item fav-item sortable-fav"
+                         data-fav-key="${favKey}"
+                         data-href="${page.href}">
+                        <span class="drag-grip">☰</span>
+                        <span class="icon">${page.icon}</span>
+                        <div style="font-weight:bold; font-size:1.1rem;">${page.title}</div>
+                        <div class="fav-label">${page.subtitle || '常用頁面'}</div>
+                    </div>`;
+                return;
+            }
             const { type, idx } = resolveCardFavoriteKey(favKey);
             if (educationData[type] && educationData[type].hidden) return;
             if(educationData[type] && educationData[type].steps[idx] && isVisibleOnPage(educationData[type])) {
@@ -1078,11 +1142,32 @@
                     </div>`;
             }
         });
-        document.getElementById('fav-section').style.display = visibleFavCount > 0 ? 'block' : 'none';
+        const favSectionEl = document.getElementById('fav-section');
+        favSectionEl.style.display = visibleFavCount > 0 ? 'block' : 'none';
+        const favCountInline = document.getElementById('fav-count-inline');
+        if (favCountInline) favCountInline.textContent = `(${visibleFavCount} 項)`;
+        applyHomeFavCollapseState();
         renderDepartmentFilters();
         initMainSorting();
         initFavoriteSorting();
         focusRelatedNavigation();
+    }
+
+    function applyHomeFavCollapseState() {
+        const collapsed = localStorage.getItem('homeFavCollapsed:pharmacist') === '1';
+        const sec = document.getElementById('fav-section');
+        const btn = document.getElementById('fav-collapse-btn');
+        if (sec) sec.classList.toggle('is-collapsed', collapsed);
+        if (btn) {
+            btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+            btn.textContent = collapsed ? '展開 ▾' : '收起 ▴';
+        }
+    }
+
+    function toggleHomeFavSection() {
+        const next = localStorage.getItem('homeFavCollapsed:pharmacist') !== '1';
+        try { localStorage.setItem('homeFavCollapsed:pharmacist', next ? '1' : '0'); } catch (err) {}
+        applyHomeFavCollapseState();
     }
 
     function openViewer(type, startIndex = 0) {
@@ -1379,7 +1464,11 @@ function updateContent() {
         } else {
             showHomeLoading();
         }
-        Promise.all([loadEducationData(), loadSeoData()]).then(() => {
+        Promise.all([
+            loadEducationData(),
+            loadSeoData(),
+            window.PteduFavorites ? window.PteduFavorites.loadFavoritePages('./').then(data => { favoritePagesByKey = data.byKey || {}; }) : Promise.resolve()
+        ]).then(() => {
             hideHomeLoading();
             renderHome();
         });

@@ -1,13 +1,18 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-vc763ed6112f3d5c311fad46d';
+const CACHE_NAME = 'pwa-cache-vfd50a37e1d799cc3c4f6acbf';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
   "./",
   "./index.html",
   "./public.html",
+  "./favorites.html",
   "./all-cards.html",
   "./calc.html",
+  "./css/favorites.css?v=2",
+  "./js/favorites-core.js",
+  "./js/favorite-button.js",
+  "./data/favorite-pages.json",
   "./spray_medicine_explorer.html",
   "./suppository_medicine_explorer.html",
   "./oral_liquid_medicine_explorer.html",
@@ -1462,12 +1467,17 @@ const coreUrlsToCache = [
   "./",
   "./index.html",
   "./public.html",
+  "./favorites.html",
   "./all-cards.html",
   "./404.html",
   "./cards.json",
   "./seo.json",
+  "./js/favorites-core.js",
+  "./data/favorite-pages.json",
   "./qrious.min.js",
   "./css/base.css?v=7",
+  "./css/brand-header.css",
+  "./css/favorites.css?v=2",
   "./css/pharmacist.css?v=2",
   "./css/public.css?v=3",
   "./icon.png"

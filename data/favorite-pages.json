@@ -1,0 +1,205 @@
+{
+  "schemaVersion": "pteduimg-favorite-pages/1.0",
+  "pages": [
+    {
+      "key": "calc:health-check-calculator",
+      "type": "calc",
+      "title": "健檢數值解讀助手",
+      "subtitle": "醫藥計算器",
+      "description": "輸入常見檢驗值，快速整理正常、偏高或偏低可能代表的風險與可討論的營養品、OTC 方向。",
+      "icon": "🧾",
+      "href": "./health-check-calculator.html",
+      "matchPaths": ["health-check-calculator.html"]
+    },
+    {
+      "key": "calc:cancer-marker-calculator",
+      "type": "calc",
+      "title": "癌症相關檢驗值解讀助手",
+      "subtitle": "醫藥計算器",
+      "description": "輸入常見腫瘤標記與報告參考上限，整理偏高、趨勢變化、可能原因與五癌篩檢提醒。",
+      "icon": "🎗️",
+      "href": "./cancer-marker-calculator.html",
+      "matchPaths": ["cancer-marker-calculator.html"]
+    },
+    {
+      "key": "calc:growth-calculator",
+      "type": "calc",
+      "title": "兒童身高體重百分位計算器",
+      "subtitle": "醫藥計算器",
+      "description": "對照台灣兒童生長曲線與衛福部兒童 BMI 建議值，也能用爸媽身高預測成年身高。",
+      "icon": "😊",
+      "href": "./growth-calculator.html",
+      "matchPaths": ["growth-calculator.html"]
+    },
+    {
+      "key": "calc:menstrual-calculator",
+      "type": "calc",
+      "title": "經期・排卵・預產期計算器",
+      "subtitle": "醫藥計算器",
+      "description": "以最後一次月經與週期推算下次月經、排卵／易受孕期、孕週與預產期。",
+      "icon": "🌷",
+      "href": "./menstrual-calculator.html",
+      "matchPaths": ["menstrual-calculator.html"]
+    },
+    {
+      "key": "calc:ped-dose-calculator",
+      "type": "calc",
+      "title": "兒科藥水劑量查詢",
+      "subtitle": "醫藥計算器",
+      "description": "用藥名、成分或症狀找藥，輸入年齡或體重對照仿單用量。",
+      "icon": "🧴",
+      "href": "./ped-dose-calculator.html",
+      "matchPaths": ["ped-dose-calculator.html"]
+    },
+    {
+      "key": "calc:pregnancy-weight-calculator",
+      "type": "calc",
+      "title": "孕期體重增加計算器",
+      "subtitle": "醫藥計算器",
+      "description": "輸入孕前身高、體重與目前體重，依國健署孕媽咪衛教手冊對照孕期建議增重量。",
+      "icon": "🤰",
+      "href": "./pregnancy-weight-calculator.html",
+      "matchPaths": ["pregnancy-weight-calculator.html"]
+    },
+    {
+      "key": "calc:10-yr-cv-risk",
+      "type": "calc",
+      "title": "10 年心血管風險評估",
+      "subtitle": "醫藥計算器",
+      "description": "輸入年齡、膽固醇、血壓與風險因子，估算未來 10 年心血管疾病風險。",
+      "icon": "❤️",
+      "href": "./10-yr-cv-risk.html",
+      "matchPaths": ["10-yr-cv-risk.html"]
+    },
+    {
+      "key": "explorer:topical",
+      "type": "explorer",
+      "title": "外用藥查詢",
+      "subtitle": "藥品查詢",
+      "description": "依適應症、有效成分或產品資料快速查詢台灣外用藥。",
+      "icon": "🧴",
+      "href": "./ingredient-explorer.html",
+      "matchPaths": ["ingredient-explorer.html"]
+    },
+    {
+      "key": "explorer:eye",
+      "type": "explorer",
+      "title": "眼用藥查詢",
+      "subtitle": "藥品查詢",
+      "description": "依適應症、有效成分或產品資料快速查詢眼藥水與眼用製劑。",
+      "icon": "👁️",
+      "href": "./eye_drop_explorer.html",
+      "matchPaths": ["eye_drop_explorer.html"]
+    },
+    {
+      "key": "explorer:patch",
+      "type": "explorer",
+      "title": "外用貼布查詢",
+      "subtitle": "藥品查詢",
+      "description": "依適應症、有效成分或產品資料快速查詢台灣外用貼布。",
+      "icon": "🩹",
+      "href": "./web/taiwan_medicinal_patch_database_v2.html",
+      "matchPaths": ["web/taiwan_medicinal_patch_database_v2.html", "taiwan_medicinal_patch_database_v2.html"]
+    },
+    {
+      "key": "explorer:spray",
+      "type": "explorer",
+      "title": "鼻腔／口咽噴劑查詢",
+      "subtitle": "藥品查詢",
+      "description": "依適應症、有效成分或產品資料快速查詢鼻噴劑與口咽噴劑。",
+      "icon": "💨",
+      "href": "./spray_medicine_explorer.html",
+      "matchPaths": ["spray_medicine_explorer.html"]
+    },
+    {
+      "key": "explorer:suppository",
+      "type": "explorer",
+      "title": "肛門／陰道塞劑查詢",
+      "subtitle": "藥品查詢",
+      "description": "依適應症、有效成分或產品資料快速查詢肛門與陰道塞劑。",
+      "icon": "◒",
+      "href": "./suppository_medicine_explorer.html",
+      "matchPaths": ["suppository_medicine_explorer.html"]
+    },
+    {
+      "key": "explorer:oral",
+      "type": "explorer",
+      "title": "口服液劑查詢",
+      "subtitle": "藥品查詢",
+      "description": "依適應症、有效成分或產品資料快速查詢口服藥水與配製資訊。",
+      "icon": "🥄",
+      "href": "./oral_liquid_medicine_explorer.html",
+      "matchPaths": ["oral_liquid_medicine_explorer.html"]
+    },
+    {
+      "key": "explorer:inhaler",
+      "type": "explorer",
+      "title": "台灣吸入劑查詢",
+      "subtitle": "藥品查詢",
+      "description": "查詢台灣氣喘與 COPD 吸入劑成分、裝置類型與資料。",
+      "icon": "🫁",
+      "href": "./inhaler_medicine_explorer.html",
+      "matchPaths": ["inhaler_medicine_explorer.html"]
+    },
+    {
+      "key": "explorer:tcm-external",
+      "type": "explorer",
+      "title": "中藥外用貼布查詢",
+      "subtitle": "藥品查詢",
+      "description": "查詢中藥外用貼布與處方外用藥資料。",
+      "icon": "🩹",
+      "href": "./tcm_external_patch_explorer.html",
+      "matchPaths": ["tcm_external_patch_explorer.html"]
+    },
+    {
+      "key": "tool:rx-refillable-date",
+      "type": "calc",
+      "title": "慢箋領藥日期計算",
+      "subtitle": "藥局工具",
+      "description": "計算慢性病連續處方箋第 2、3 次可領藥日期區間。",
+      "icon": "📅",
+      "href": "./rx-refillable-date.html",
+      "matchPaths": ["rx-refillable-date.html"]
+    },
+    {
+      "key": "topic:mom",
+      "type": "topic",
+      "title": "媽媽專屬",
+      "subtitle": "主題頁",
+      "description": "哺乳、懷孕用藥與媽媽常見問題總整理。",
+      "icon": "🤱",
+      "href": "./topics/mom.html",
+      "matchPaths": ["topics/mom.html"]
+    },
+    {
+      "key": "topic:pediatric-medicine",
+      "type": "topic",
+      "title": "兒科用藥總整理",
+      "subtitle": "主題頁",
+      "description": "小孩感冒、退燒、腸胃藥水與餵藥問題總整理。",
+      "icon": "🧸",
+      "href": "./topics/pediatric-medicine.html",
+      "matchPaths": ["topics/pediatric-medicine.html"]
+    },
+    {
+      "key": "topic:gastrointestinal",
+      "type": "topic",
+      "title": "腸胃道問題總整理",
+      "subtitle": "主題頁",
+      "description": "胃痛、逆流、脹氣、想吐、腹瀉、便祕與痔瘡總整理。",
+      "icon": "🩺",
+      "href": "./topics/gastrointestinal.html",
+      "matchPaths": ["topics/gastrointestinal.html"]
+    },
+    {
+      "key": "topic:acne",
+      "type": "topic",
+      "title": "青春痘完整主題",
+      "subtitle": "主題頁",
+      "description": "青春痘用藥、外用藥膏、保養與常見疑問總整理。",
+      "icon": "✨",
+      "href": "./topics/acne.html",
+      "matchPaths": ["topics/acne.html"]
+    }
+  ]
+}
