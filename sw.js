@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-vcc49cbb444708965ebfaf604';
+const CACHE_NAME = 'pwa-cache-vc763ed6112f3d5c311fad46d';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -2140,7 +2140,7 @@ const imageVersions = {
   "./img/vag_oint_4.png": "c70b39b3dd629edc7dcee2304d2e976951650f6a3e4e42fccb872ed71e90f73a",
   "./img/vag_oint_5.png": "db2b930585111ca1267085e76f970198985806c2fac3510c431a6443d4435c2f",
   "./img/vag_oint_6.png": "7fd0b7acfabf36d766a19c320746917b93654bb97a24104048d4ff5407ec61d3",
-  "./img/voltaren_sr_diclofenac_sodium.webp": "106bbe462eeb938b8cd5aadc68d6dabeb1925b43eb267ff7078df9bd56e75281",
+  "./img/voltaren_sr_diclofenac_sodium.webp": "8a06942d5d1c508b5847a771d1ea941fd8244f06a15610295bf56277bd96f9b0",
   "./img/vomiting_which_doctor_red_flags.webp": "67b0087886b9683a5f6359d48c1fc307fb31c0c4a523cacb2f3bc125d4ffc49e",
   "./img/voren_enteric_tablets_capsules.webp": "eeb8056d7bb1fe524802356d16e411b47ac34997999aba336d6ef0c4ec8ea111",
   "./img/voren_gel_10mg_g.webp": "3af1bdbbf317ec323068fd0cdadd566ca577b0e87a3ad639f0ecc785965b860b",
