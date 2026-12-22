@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v8c2cfa5d795e99a2b3cb7e1d';
+const CACHE_NAME = 'pwa-cache-v9e61fbb1410499af2b0eb0f7';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -718,6 +718,13 @@ const urlsToCache = [
   "./img/travel_insulin_cold_storage.webp",
   "./img/treatment_of_Hpylore.webp",
   "./img/urate_lowering_medicines_safety.webp",
+  "./img/urethritis_finish_and_follow_up.webp",
+  "./img/urethritis_partner.webp",
+  "./img/urethritis_prevent_recurrence.webp",
+  "./img/urethritis_tests.webp",
+  "./img/urethritis_treatment.webp",
+  "./img/urethritis_vs_uti.webp",
+  "./img/urethritis_what_and_causes.webp",
   "./img/vag_1.png",
   "./img/vag_2.png",
   "./img/vag_3.png",
@@ -1443,6 +1450,13 @@ const urlsToCache = [
   "./cards/salonpas_pain_relief_patch.html",
   "./cards/salonpas_jet_spray.html",
   "./cards/salonsip_gel_patch.html",
+  "./cards/urethritis_what_and_causes.html",
+  "./cards/urethritis_vs_uti.html",
+  "./cards/urethritis_tests.html",
+  "./cards/urethritis_treatment.html",
+  "./cards/urethritis_finish_and_follow_up.html",
+  "./cards/urethritis_partner.html",
+  "./cards/urethritis_prevent_recurrence.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -2140,6 +2154,13 @@ const imageVersions = {
   "./img/travel_insulin_cold_storage.webp": "00f627d5017fad3e82ff8a5cbd7a932bdee18d2ba0bd9969616d4d5318d2abc7",
   "./img/treatment_of_Hpylore.webp": "a371aef03a879a46b19bef191c06bd1021355b0dea40fb52ba2bdf09e6dd43db",
   "./img/urate_lowering_medicines_safety.webp": "d4486c54c107f12bb86468c0ca946ae037bc0b37f427313f579b1a662748f24d",
+  "./img/urethritis_finish_and_follow_up.webp": "c48135d3fa6e6586feb294b2e079cc5de18583710355c639824cefce4c3e22e0",
+  "./img/urethritis_partner.webp": "26896087404aad22641330ab28dd692b7943a5f10ff4e5b1c517c71156232710",
+  "./img/urethritis_prevent_recurrence.webp": "dd6a8ac0cac1919b73034872d9028f6e6dac1e3a88de19f20087c08eb65463ba",
+  "./img/urethritis_tests.webp": "7214279d4c91c955b234fd114a10cbdbc96c74cbdab989ee0c429b1ac82a6893",
+  "./img/urethritis_treatment.webp": "aa562fa24b4a70a66d4fdbc317e7f1d8485d787d98d2596cfd41b37029861e96",
+  "./img/urethritis_vs_uti.webp": "34fa48854ebeee11cfd3de9a8a94cb375b4f329b7dd54ebef62596070a0e164b",
+  "./img/urethritis_what_and_causes.webp": "acf94551f43e9ca73d33ba6da52d49cd2367c270aa259964203013f62206bc9d",
   "./img/vag_1.png": "ef0de2936c7593e561e6aea8464ba052b0b5259e4827a6e4f35277552d2f3a1c",
   "./img/vag_2.png": "7ec4c661916e0d7ca1d4484f4ab804246999996c13c736f7f0d08c2e02c83e5d",
   "./img/vag_3.png": "166515cf1410d01620ac10cd150e2348c7f0ea1c24e232c4de0d22fddd5077f6",

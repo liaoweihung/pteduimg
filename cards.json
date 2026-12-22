@@ -3752,6 +3752,9 @@
     ]
   },
   "condom_use": {
+    "related_series": [
+      "urethritis"
+    ],
     "title": "保險套如何使用",
     "category": "pharmacist_general",
     "departments": [
@@ -6758,6 +6761,45 @@
       "img/salonpas_pain_relief_patch.webp",
       "img/salonpas_jet_spray.webp",
       "img/salonsip_gel_patch.webp"
+    ]
+  },
+  "urethritis": {
+    "title": "尿道炎：原因、檢查、治療與預防復發",
+    "category": "public_education",
+    "topics": [
+      "intimate_health",
+      "infectious_diseases"
+    ],
+    "departments": [
+      "urology",
+      "obstetrics_gynecology",
+      "family_medicine",
+      "infectious_disease"
+    ],
+    "order": 132,
+    "hidden": false,
+    "icon": "🚻",
+    "tags": [
+      "尿道炎",
+      "泌尿道感染",
+      "膀胱炎",
+      "淋病",
+      "披衣菌",
+      "尿道分泌物",
+      "尿尿刺痛"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "condom_use"
+    ],
+    "steps": [
+      "img/urethritis_what_and_causes.webp",
+      "img/urethritis_vs_uti.webp",
+      "img/urethritis_tests.webp",
+      "img/urethritis_treatment.webp",
+      "img/urethritis_finish_and_follow_up.webp",
+      "img/urethritis_partner.webp",
+      "img/urethritis_prevent_recurrence.webp"
     ]
   }
 }

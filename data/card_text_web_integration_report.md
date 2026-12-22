@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：467
-- 失敗頁數：120
+- 成功加入文字頁數：472
+- 失敗頁數：122
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -592,3 +592,10 @@
 | salonpas_series | 撒隆巴斯舒適貼用法與上限：一天最多幾片、不含樟腦蠶豆症能貼嗎？ | https://liaoweihung.github.io/pteduimg/cards/salonpas_pain_relief_patch.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | salonpas_series | 撒隆巴斯酸痛噴劑怎麼噴？距離秒數、孕婦能否使用與高壓瓶安全須知 | https://liaoweihung.github.io/pteduimg/cards/salonpas_jet_spray.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | salonpas_series | 撒隆適布肌兒帕奇貼片怎麼用？水性貼片與油性撒隆巴斯差別、易掉與禁忌整理 | https://liaoweihung.github.io/pteduimg/cards/salonsip_gel_patch.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| urethritis | 尿道炎是什麼？為什麼會得？ | https://liaoweihung.github.io/pteduimg/cards/urethritis_what_and_causes.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| urethritis | 泌尿道感染就是尿道炎嗎？ | https://liaoweihung.github.io/pteduimg/cards/urethritis_vs_uti.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| urethritis | 尿尿刺痛又有分泌物，要驗什麼？ | https://liaoweihung.github.io/pteduimg/cards/urethritis_tests.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| urethritis | 尿道炎怎麼治療？ | https://liaoweihung.github.io/pteduimg/cards/urethritis_treatment.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| urethritis | 症狀好了能停藥嗎？吃完還不舒服呢？ | https://liaoweihung.github.io/pteduimg/cards/urethritis_finish_and_follow_up.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| urethritis | 只有一個伴侶，也會得尿道炎嗎？ | https://liaoweihung.github.io/pteduimg/cards/urethritis_partner.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| urethritis | 如何避免尿道炎復發？ | https://liaoweihung.github.io/pteduimg/cards/urethritis_prevent_recurrence.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

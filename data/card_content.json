@@ -46406,5 +46406,474 @@
     ],
     "matchConfidence": "high",
     "needsMedicalReview": true
+  },
+  {
+    "cardId": "urethritis",
+    "image": "img/urethritis_what_and_causes.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/urethritis_what_and_causes.html",
+    "title": "尿道炎是什麼？為什麼會得？",
+    "summary": "尿道炎是尿道發炎，可能刺痛、搔癢或有分泌物，也可能沒有症狀。原因不只一種，需要檢查才能確認。",
+    "sections": [
+      {
+        "heading": "常見症狀",
+        "text": "常見症狀包括尿尿刺痛、尿道搔癢，以及尿道有分泌物。淋菌性尿道炎的分泌物常呈白、黃或綠色膿狀。非淋菌性尿道炎的症狀通常較不明顯，有些人完全沒有感覺。"
+      },
+      {
+        "heading": "感染造成的尿道炎",
+        "text": "由淋病雙球菌引起的稱為淋菌性尿道炎，其餘病原引起的統稱非淋菌性尿道炎。非淋菌性以披衣菌最常見，其他可能的病原包括生殖器黴漿菌（Mycoplasma genitalium）、陰道滴蟲和部分病毒。這些感染多與陰道交、肛交或口交有關。"
+      },
+      {
+        "heading": "不一定都是感染",
+        "text": "尿道炎也可能來自非感染原因。即使做了完整檢查，仍有約一半的男性非淋菌性尿道炎找不到病原，所以不必只憑「尿道炎」三個字就認定是哪一種病。"
+      }
+    ],
+    "altText": "尿道炎：原因、檢查、治療與預防復發衛教圖卡第 1 張：尿道炎是什麼？為什麼會得？",
+    "keywords": "尿道炎原因、尿道炎症狀、非淋菌性尿道炎是什麼、尿道炎是性病嗎",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Claude Code 撰寫與查核（v2），Codex 覆核 v1",
+    "references": [
+      {
+        "title": "美國 CDC 尿道炎治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm"
+      },
+      {
+        "title": "疾病管制署《淋病防治工作手冊》2025 年 10 月修訂，2026 年 1 月 1 日起實施",
+        "url": "https://www.cdc.gov.tw/Uploads/7d055174-f8b8-45c7-8c43-730e616d318a.pdf"
+      },
+      {
+        "title": "台灣泌尿科醫學會《性傳染病防治篇》未標日期",
+        "url": "https://www.cdc.gov.tw/Uploads/341e2a5e-eec0-4664-bdc1-18580f75f8d6.pdf"
+      },
+      {
+        "title": "歐洲泌尿科醫學會 泌尿感染指引",
+        "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "urethritis",
+    "image": "img/urethritis_vs_uti.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/urethritis_vs_uti.html",
+    "title": "泌尿道感染就是尿道炎嗎？",
+    "summary": "不完全一樣。泌尿道感染是統稱，臨床上常指膀胱炎或腎盂腎炎。尿道炎只指尿道發炎，常見原因和檢查方式都不同。",
+    "sections": [
+      {
+        "heading": "為什麼容易搞混",
+        "text": "兩者都可能造成尿尿刺痛。有些衛教資料依部位分類，把感染造成的尿道炎列在下泌尿道感染，所以名稱會有重疊。"
+      },
+      {
+        "heading": "原因與症狀的差別",
+        "text": "膀胱炎多由大腸桿菌等細菌引起，常見頻尿、尿急和解尿灼熱。尿道炎常由淋病、披衣菌等性接觸傳染造成，可能有尿道搔癢或分泌物。不過症狀會重疊，女性淋病的症狀也可能被誤認為膀胱或陰道感染，不能只靠感覺判斷。"
+      },
+      {
+        "heading": "尿液培養正常，為什麼還會痛？",
+        "text": "一般尿液培養驗不出披衣菌和生殖器黴漿菌。如果培養正常卻仍刺痛，可以請醫師評估是否需要核酸檢測，並主動說明分泌物和近期性接觸的情形。"
+      },
+      {
+        "heading": "要立刻就醫的情況",
+        "text": "尿路不適合併寒顫、發燒、頭暈或想吐，可能是腎臟受到感染，必須立刻就醫。"
+      }
+    ],
+    "altText": "尿道炎：原因、檢查、治療與預防復發衛教圖卡第 2 張：泌尿道感染就是尿道炎嗎？",
+    "keywords": "泌尿道感染尿道炎差別、尿道炎膀胱炎差別、驗尿正常還是刺痛、尿液培養正常",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Claude Code 撰寫與查核（v2），Codex 覆核 v1",
+    "references": [
+      {
+        "title": "臺北醫學大學附設醫院 泌尿道感染衛教單",
+        "url": "https://www.tmuh.org.tw/UploadFile/HE/M058.pdf"
+      },
+      {
+        "title": "MSD 手冊 泌尿道感染簡介",
+        "url": "https://www.msdmanuals.com/professional/infectious-diseases/urinary-tract-infections/introduction-to-urinary-tract-infections"
+      },
+      {
+        "title": "MSD 手冊 細菌性泌尿道感染",
+        "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/urinary-tract-infections-utis/bacterial-urinary-tract-infections-utis"
+      },
+      {
+        "title": "歐洲泌尿科醫學會 泌尿感染指引",
+        "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      },
+      {
+        "title": "美國 CDC 淋病民眾頁 2025-01-31",
+        "url": "https://www.cdc.gov/gonorrhea/about/index.html"
+      },
+      {
+        "title": "台灣泌尿科醫學會《泌尿道感染保健手冊》第九版",
+        "url": "https://wd.vghtpe.gov.tw/gu/files/%E6%B3%8C%E5%B0%BF%E9%81%93%E6%84%9F%E6%9F%93%E4%BF%9D%E5%81%A5%E6%89%8B%E5%86%8A.pdf"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "urethritis",
+    "image": "img/urethritis_tests.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/urethritis_tests.html",
+    "title": "尿尿刺痛又有分泌物，要驗什麼？",
+    "summary": "可看泌尿科、婦產科、家醫科或感染科。醫師會依症狀和性接觸史安排檢查，常用核酸檢測找淋病雙球菌和披衣菌。",
+    "sections": [
+      {
+        "heading": "看哪一科",
+        "text": "依台灣健保就醫資料，性傳染病患者主要在泌尿科、家醫科、婦產科、皮膚科、感染科和內科就診。也可在疾管署網站查詢性健康友善門診。"
+      },
+      {
+        "heading": "檢查有哪些",
+        "blocks": [
+          {
+            "items": [
+              "核酸檢測：尋找淋病雙球菌和披衣菌，男性多驗初段尿，女性常用陰道拭子。",
+              "顯微鏡檢查：觀察分泌物中有沒有發炎或疑似淋病雙球菌。",
+              "細菌培養：確認菌種，也可測試哪些抗生素有效。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "驗尿前要憋尿嗎？",
+        "text": "初段尿檢查和一般驗尿的留尿方式不同。歐洲指引建議男性採檢時，最好距離上次排尿超過 1 小時。各院所做法可能不同，就診前請先詢問。"
+      },
+      {
+        "heading": "通報與隱私",
+        "text": "淋病是第三類法定傳染病，醫療院所診斷後須在 1 週內通報，並應保護個人隱私。如果不知道該不該檢查，全國有 14 家醫院提供性傳染病匿名諮詢，可到疾管署網站查詢。"
+      }
+    ],
+    "altText": "尿道炎：原因、檢查、治療與預防復發衛教圖卡第 3 張：尿尿刺痛又有分泌物，要驗什麼？",
+    "keywords": "尿道炎看哪科、尿道分泌物檢查、披衣菌檢查、淋病檢查、淋病會通報嗎、驗尿要憋尿嗎",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Claude Code 撰寫與查核（v2），Codex 覆核 v1",
+    "references": [
+      {
+        "title": "疾病管制署 114 年度性健康友善門診計畫需求說明書",
+        "url": "https://www.cdc.gov.tw/Uploads/52b16028-316c-4270-9058-65fdeade8733.pdf"
+      },
+      {
+        "title": "長庚醫院 泌尿道感染衛教",
+        "url": "https://webapp.cgmh.org.tw/article/document/art_atch/00341-20200725-105010.pdf"
+      },
+      {
+        "title": "疾病管制署《淋病防治工作手冊》2025 年 10 月修訂，2026 年 1 月 1 日起實施",
+        "url": "https://www.cdc.gov.tw/Uploads/7d055174-f8b8-45c7-8c43-730e616d318a.pdf"
+      },
+      {
+        "title": "台灣泌尿科醫學會《性傳染病防治篇》未標日期",
+        "url": "https://www.cdc.gov.tw/Uploads/341e2a5e-eec0-4664-bdc1-18580f75f8d6.pdf"
+      },
+      {
+        "title": "疾病管制署新聞稿 2025-12-30",
+        "url": "https://www.cdc.gov.tw/Bulletin/Detail/dY-gQcW6czX9RR5I2ey1og?typeId=9"
+      },
+      {
+        "title": "美國 CDC 尿道炎治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm"
+      },
+      {
+        "title": "美國 CDC 披衣菌治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"
+      },
+      {
+        "title": "IUSTI 披衣菌指引 2025",
+        "url": "https://iusti.org/wp-content/uploads/2026/03/white-et-al-2025-2025-european-guideline-on-the-management-of-chlamydia-trachomatis-infections.pdf"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "urethritis",
+    "image": "img/urethritis_treatment.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/urethritis_treatment.html",
+    "title": "尿道炎怎麼治療？",
+    "summary": "尿道炎要先找原因再治療，細菌感染由醫師依病原選抗生素。淋病以 ceftriaxone 針劑為主，披衣菌和非淋菌性尿道炎常用 doxycycline 口服藥。",
+    "sections": [
+      {
+        "heading": "淋病",
+        "text": "疾管署建議以 ceftriaxone 針劑為首選。淋病常合併披衣菌感染，無法排除時會加上口服抗生素。因為抗藥性比例高，不建議用盤尼西林類或奎諾酮類作為淋病的經驗性治療。"
+      },
+      {
+        "heading": "披衣菌與非淋菌性尿道炎",
+        "text": "美國指引對非懷孕成人以 doxycycline 為首選，azithromycin 為替代選擇。懷孕時由醫師另選藥物。如果是生殖器黴漿菌，可能有抗藥性，由醫師評估用藥。"
+      },
+      {
+        "heading": "為什麼不能吃別人的藥",
+        "text": "不同病原需要不同的藥。例如日舒錠（azithromycin）的台灣仿單提醒，不能靠建議劑量治療淋病或梅毒，還可能掩蓋或延遲症狀。用錯藥可能讓感染拖更久。"
+      },
+      {
+        "heading": "用藥前要告訴醫師或藥師",
+        "text": "有些 doxycycline 腸溶膠囊不宜和牛奶或制酸劑一起服用，領藥時請問藥師。對光敏感的人，用藥期間應避免日光直射。",
+        "blocks": [
+          {
+            "items": [
+              "對頭孢菌素、盤尼西林、四環素或巨環類抗生素過敏",
+              "懷孕、可能懷孕或正在哺乳。美國指引將 doxycycline 列為懷孕中後期禁用",
+              "正在使用制酸劑或其他藥物"
+            ]
+          }
+        ],
+        "textAfterBlocks": true
+      }
+    ],
+    "altText": "尿道炎：原因、檢查、治療與預防復發衛教圖卡第 4 張：尿道炎怎麼治療？",
+    "keywords": "尿道炎治療、淋病打針、披衣菌抗生素、doxycycline 牛奶、尿道炎買藥",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Claude Code 撰寫與查核（v2），Codex 覆核 v1",
+    "references": [
+      {
+        "title": "疾病管制署《淋病防治工作手冊》2025 年 10 月修訂，2026 年 1 月 1 日起實施",
+        "url": "https://www.cdc.gov.tw/Uploads/7d055174-f8b8-45c7-8c43-730e616d318a.pdf"
+      },
+      {
+        "title": "台灣泌尿科醫學會《性傳染病防治篇》未標日期",
+        "url": "https://www.cdc.gov.tw/Uploads/341e2a5e-eec0-4664-bdc1-18580f75f8d6.pdf"
+      },
+      {
+        "title": "美國 CDC 尿道炎治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm"
+      },
+      {
+        "title": "美國 CDC 淋病治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"
+      },
+      {
+        "title": "美國 CDC 披衣菌治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"
+      },
+      {
+        "title": "BASHH 黴漿菌指引 2025",
+        "url": "https://www.bashh.org/_userfiles/pages/files/bashh_mgen_2025.pdf"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：西特亞”山德士”乾粉注射劑（衛署藥輸字第024790號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024790%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：\"永信\" 多喜黴素腸溶膠囊１００公絲（去氧羥四環素）（衛署藥製字第035692號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC035692%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：日舒錠250毫克（衛署藥輸字第023257號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC023257%E8%99%9F"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "urethritis",
+    "image": "img/urethritis_finish_and_follow_up.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/urethritis_finish_and_follow_up.html",
+    "title": "症狀好了能停藥嗎？吃完還不舒服呢？",
+    "summary": "症狀改善也要吃完醫師開的藥。治療後仍不舒服或又復發，請回診檢查，不要自行加藥。",
+    "sections": [
+      {
+        "heading": "症狀好了，為什麼還要吃完",
+        "text": "症狀減輕不代表感染已經治好。請依醫師指示完成治療，也不要把藥分給別人。"
+      },
+      {
+        "heading": "出現過敏或副作用怎麼辦",
+        "text": "出現呼吸困難，或嘴唇、舌頭、喉嚨腫脹時，不要再用藥，立即撥打 119。其他副作用請聯絡醫師或藥師，不要自行停藥。"
+      },
+      {
+        "heading": "吃完還不舒服，可能是什麼",
+        "text": "可能是治療期間漏藥、再次接觸未治療的伴侶、其他病原，或抗藥性。也有些人的不適和感染無關。因此需要重新檢查，不是直接再吃一輪抗生素。"
+      },
+      {
+        "heading": "淋病治療後要特別留意",
+        "text": "治療後如果症狀持續超過幾天，請回診。美國指引指出，接受建議治療後 3 至 5 天症狀仍未消失，而且期間沒有再發生性接觸，就要考慮治療失敗。症狀變嚴重時不用等，請直接回診。"
+      },
+      {
+        "heading": "為什麼不能太早複驗",
+        "text": "披衣菌治療完成後 4 週內做核酸檢測，可能因殘留的死菌而出現偽陽性。複驗時間依病原、感染部位和是否懷孕而不同，請依醫師安排。"
+      },
+      {
+        "heading": "需要急診或盡快就醫的警訊",
+        "text": "突然劇烈的睪丸痛，請立即掛急診。睪丸腫痛、下腹痛或發燒，請盡快就醫。懷孕時感染也可能影響胎兒或新生兒，請務必告知醫師。"
+      }
+    ],
+    "altText": "尿道炎：原因、檢查、治療與預防復發衛教圖卡第 5 張：症狀好了能停藥嗎？吃完還不舒服呢？",
+    "keywords": "尿道炎症狀好了可以停藥嗎、抗生素吃完還是刺痛、淋病治療後還有分泌物、披衣菌複驗多久",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Claude Code 撰寫與查核（v2），Codex 覆核 v1",
+    "references": [
+      {
+        "title": "美國 CDC 淋病民眾頁 2025-01-31",
+        "url": "https://www.cdc.gov/gonorrhea/about/index.html"
+      },
+      {
+        "title": "美國 CDC 披衣菌民眾頁 2025-01-31",
+        "url": "https://www.cdc.gov/chlamydia/about/index.html"
+      },
+      {
+        "title": "美國 CDC 尿道炎治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm"
+      },
+      {
+        "title": "美國 CDC 淋病治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"
+      },
+      {
+        "title": "美國 CDC 披衣菌治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"
+      },
+      {
+        "title": "疾病管制署《淋病防治工作手冊》2025 年 10 月修訂，2026 年 1 月 1 日起實施",
+        "url": "https://www.cdc.gov.tw/Uploads/7d055174-f8b8-45c7-8c43-730e616d318a.pdf"
+      },
+      {
+        "title": "美國 CDC 骨盆腔炎民眾頁 2023-12-13",
+        "url": "https://www.cdc.gov/pid/about/index.html"
+      },
+      {
+        "title": "英國 NHS 抗生素副作用 2022-11-11",
+        "url": "https://www.nhs.uk/medicines/antibiotics/side-effects/"
+      },
+      {
+        "title": "英國 NHS 睪丸痛 2025-06-26",
+        "url": "https://www.nhs.uk/symptoms/testicle-pain/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "urethritis",
+    "image": "img/urethritis_partner.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/urethritis_partner.html",
+    "title": "只有一個伴侶，也會得尿道炎嗎？",
+    "summary": "有可能。有些感染長時間沒有症狀，伴侶沒有不舒服也可能需要檢查。雙方一起處理，才能減少互相傳染。",
+    "sections": [
+      {
+        "heading": "為什麼現在才發現",
+        "text": "無症狀的淋病帶菌者，傳染力可達數月。披衣菌也常沒有症狀，在未治療且無症狀的女性中，部分感染會持續超過一年。所以發現感染時，不一定代表最近才被傳染。另外，也有些尿道炎找不到病原，或不是感染造成。"
+      },
+      {
+        "heading": "哪些伴侶需要就醫",
+        "text": "確診淋病、披衣菌或非淋菌性尿道炎時，症狀出現或確診前 60 天內的性伴侶應就醫評估，沒有症狀也一樣。淋病或披衣菌患者的最後一次性接觸如果超過 60 天，請告知最近一位伴侶。其他病原由醫師評估。"
+      },
+      {
+        "heading": "為什麼要一起治療",
+        "text": "只有一方接受治療時，可能在性接觸後再次感染，這種來回傳染常被稱為「乒乓感染」。請伴侶自己就醫，不要直接分藥給對方。"
+      },
+      {
+        "heading": "何時可以恢復性行為",
+        "text": "建議雙方都完成治療、症狀消失後，再等 7 天。如果是生殖器黴漿菌感染，英國指引建議從開始治療算起至少等 14 天，而且症狀要消失，請依醫師指示。"
+      },
+      {
+        "heading": "怎麼開口",
+        "text": "可以這樣說：「我檢查出感染，醫師說沒有症狀也可能需要檢查，我們一起去看醫生。」"
+      }
+    ],
+    "altText": "尿道炎：原因、檢查、治療與預防復發衛教圖卡第 6 張：只有一個伴侶，也會得尿道炎嗎？",
+    "keywords": "單一伴侶為什麼得淋病、固定伴侶披衣菌、伴侶沒症狀要治療嗎、尿道炎多久可以性行為、尿道炎會傳染嗎",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Claude Code 撰寫與查核（v2），Codex 覆核 v1",
+    "references": [
+      {
+        "title": "疾病管制署《淋病防治工作手冊》2025 年 10 月修訂，2026 年 1 月 1 日起實施",
+        "url": "https://www.cdc.gov.tw/Uploads/7d055174-f8b8-45c7-8c43-730e616d318a.pdf"
+      },
+      {
+        "title": "美國 CDC 尿道炎治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm"
+      },
+      {
+        "title": "美國 CDC 淋病治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"
+      },
+      {
+        "title": "美國 CDC 披衣菌治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"
+      },
+      {
+        "title": "IUSTI 披衣菌指引 2025",
+        "url": "https://iusti.org/wp-content/uploads/2026/03/white-et-al-2025-2025-european-guideline-on-the-management-of-chlamydia-trachomatis-infections.pdf"
+      },
+      {
+        "title": "BASHH 淋病指引 2025",
+        "url": "https://www.bashh.org/_userfiles/pages/files/fiferetal2025britishassociationofsexualhealthandhivuknationalguidelineforthemanagementofinfection_1.pdf"
+      },
+      {
+        "title": "BASHH 黴漿菌指引 2025",
+        "url": "https://www.bashh.org/_userfiles/pages/files/bashh_mgen_2025.pdf"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "urethritis",
+    "image": "img/urethritis_prevent_recurrence.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/urethritis_prevent_recurrence.html",
+    "title": "如何避免尿道炎復發？",
+    "summary": "淋病和披衣菌治療後又驗出，多半是重新感染。完成治療、伴侶一起處理，並正確使用保險套，可以減少再感染。",
+    "sections": [
+      {
+        "heading": "復發和再感染有什麼不同",
+        "text": "復發常指原本的感染沒有完全治好，再感染則是治好後又被傳染。淋病和披衣菌治療後又驗出，較常見的原因是伴侶沒有治療，或接觸新的感染伴侶。得過淋病的人，治好後仍可能再次感染。"
+      },
+      {
+        "heading": "減少再感染的做法",
+        "blocks": [
+          {
+            "items": [
+              "完成醫師安排的治療。",
+              "請伴侶就醫評估。雙方完成治療、症狀消失後，再等 7 天才恢復性行為。",
+              "陰道交、肛交和口交都全程正確使用保險套。",
+              "不共用未清潔或消毒的情趣用品。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "為什麼約 3 個月後要再驗",
+        "text": "美國指引建議，淋病或披衣菌治療後約 3 個月再次檢查，即使認為伴侶已經治療也一樣。這次檢查是為了找出再感染，和治療後確認藥物是否有效的複驗不同。披衣菌治療後太早檢查，可能出現偽陽性，不能只憑這個結果認定又被伴侶傳染。"
+      },
+      {
+        "heading": "反覆發作怎麼辦",
+        "text": "請回診重新檢查，不要直接沿用上次的藥。持續或反覆的非淋菌性尿道炎，可能需要檢查生殖器黴漿菌或陰道滴蟲。"
+      }
+    ],
+    "altText": "尿道炎：原因、檢查、治療與預防復發衛教圖卡第 7 張：如何避免尿道炎復發？",
+    "keywords": "尿道炎一直復發、尿道炎預防、淋病會復發嗎、披衣菌再感染、披衣菌多久要再驗",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Claude Code 撰寫與查核（v2），Codex 覆核 v1",
+    "references": [
+      {
+        "title": "美國 CDC 淋病治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm"
+      },
+      {
+        "title": "美國 CDC 披衣菌治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm"
+      },
+      {
+        "title": "美國 CDC 尿道炎治療指引 2021",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm"
+      },
+      {
+        "title": "IUSTI 披衣菌指引 2025",
+        "url": "https://iusti.org/wp-content/uploads/2026/03/white-et-al-2025-2025-european-guideline-on-the-management-of-chlamydia-trachomatis-infections.pdf"
+      },
+      {
+        "title": "疾病管制署《淋病防治工作手冊》2025 年 10 月修訂，2026 年 1 月 1 日起實施",
+        "url": "https://www.cdc.gov.tw/Uploads/7d055174-f8b8-45c7-8c43-730e616d318a.pdf"
+      },
+      {
+        "title": "台灣泌尿科醫學會《性傳染病防治篇》未標日期",
+        "url": "https://www.cdc.gov.tw/Uploads/341e2a5e-eec0-4664-bdc1-18580f75f8d6.pdf"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
   }
 ]
