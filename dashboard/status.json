@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T00:08:44+08:00",
-  "baseline": "a371383215f5e145911484eaf6bc5786071edd94",
-  "scope": "網站來源快照；版本 a3713832",
+  "generatedAt": "2026-12-22T15:32:51+08:00",
+  "baseline": "a3d749d0ca6ed9f9d50d505f9d94ac36bd657997",
+  "scope": "網站來源快照；版本 a3d749d0",
   "counts": {
-    "cards": 674,
-    "series": 127,
-    "allSeries": 131,
+    "cards": 681,
+    "series": 128,
+    "allSeries": 132,
     "hidden": 4,
     "retired": 14,
     "areas": 20,
@@ -17,8 +17,8 @@
     "sports_injury": 7,
     "skin_wound": 21,
     "acne": 7,
-    "throat": 13,
-    "infant_care": 26,
+    "throat": 14,
+    "infant_care": 27,
     "infectious_diseases": 7,
     "eyes": 6,
     "wound_care": 12,
@@ -577,8 +577,8 @@
     },
     {
       "id": "nasal",
-      "title": "鼻噴劑",
-      "count": 5,
+      "title": "鼻噴劑使用與選擇",
+      "count": 7,
       "hidden": false,
       "areas": [
         "throat"
@@ -1726,6 +1726,19 @@
         "family_medicine",
         "pediatrics",
         "pharmacy_general"
+      ]
+    },
+    {
+      "id": "pediatric_cough",
+      "title": "兒童咳嗽與居家照護",
+      "count": 5,
+      "hidden": false,
+      "areas": [
+        "infant_care",
+        "throat"
+      ],
+      "departments": [
+        "pediatrics"
       ]
     }
   ],
@@ -3338,56 +3351,6 @@
       ]
     },
     {
-      "title": "步驟一：溫和清鼻腔",
-      "path": "cards/nasal_1.html",
-      "series": "nasal",
-      "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "步驟二：搖勻藥瓶並朝空噴壓",
-      "path": "cards/nasal_2.html",
-      "series": "nasal",
-      "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "步驟三：擺正姿勢，避免後仰",
-      "path": "cards/nasal_3.html",
-      "series": "nasal",
-      "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "步驟四：交叉手噴藥，噴頭朝外側",
-      "path": "cards/nasal_4.html",
-      "series": "nasal",
-      "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "步驟五：配合呼吸，蓋回瓶蓋",
-      "path": "cards/nasal_5.html",
-      "series": "nasal",
-      "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
       "title": "突然噁心想吐怎麼辦？先查近期新吃藥與 4 大常見原因",
       "path": "cards/nausea_causes_what_to_do.html",
       "series": "nausea_adult",
@@ -4591,30 +4554,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 457,
-      "missing": 104,
+      "machine_pass": 469,
+      "missing": 99,
       "partial": 113
     },
     "reference_status": {
-      "machine_pass": 464,
-      "missing": 169,
+      "machine_pass": 476,
+      "missing": 164,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 427,
-      "missing": 168,
+      "machine_pass": 439,
+      "missing": 163,
       "partial": 79
     },
     "footer_status": {
-      "machine_pass": 674
+      "machine_pass": 681
     },
     "jsonld_status": {
-      "machine_pass": 674
+      "machine_pass": 681
     }
   },
   "sync": {
-    "pages": 678,
-    "fields": 709,
+    "pages": 685,
+    "fields": 716,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -5803,6 +5766,24 @@
         ]
       },
       {
+        "page": "child_cough_medicine_combination",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "child_cough_persistent",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "child_cough_urgent_care",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "child_medicine_feeding_01",
         "fields": [
           "rules_sha256"
@@ -5834,6 +5815,12 @@
       },
       {
         "page": "child_medicine_feeding_06",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "child_night_cough",
         "fields": [
           "rules_sha256"
         ]
@@ -6915,6 +6902,12 @@
         ]
       },
       {
+        "page": "infant_phlegm_chest_percussion",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "insect_bites_01",
         "fields": [
           "rules_sha256"
@@ -7385,6 +7378,18 @@
       },
       {
         "page": "nasal_rinse_6",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "nasal_spray_children",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "nasal_spray_types",
         "fields": [
           "rules_sha256"
         ]
