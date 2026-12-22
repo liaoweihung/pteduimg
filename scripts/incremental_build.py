@@ -468,7 +468,7 @@ def run_incremental(build, requested):
             work = Path(directory) / "work"
             stage.mkdir()
             work.mkdir()
-            stage_inputs = set(GLOBALS + ("data/card_content.json", "index.html", "public.html", CHANGE_REQUESTS))
+            stage_inputs = set(GLOBALS + ("data/card_content.json", "index.html", "public.html", "favorites.html", CHANGE_REQUESTS))
             for name in stage_inputs:
                 source = root / name
                 if source.is_file():
