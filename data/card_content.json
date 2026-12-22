@@ -46875,5 +46875,450 @@
     ],
     "matchConfidence": "high",
     "needsMedicalReview": false
+  },
+  {
+    "cardId": "pediatric_skin_itch",
+    "image": "img/child_skin_itch.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/child_skin_itch.html",
+    "title": "小孩一直抓，該擦乳液、止癢藥膏，還是先看醫師？",
+    "summary": "多數乾癢先擦保濕霜，蚊子包先冷敷。第一次起疹或看不出原因，先看醫師，不要拿上次剩的藥膏試。喘不過氣或嘴唇突然腫，立即打 119。",
+    "sections": [
+      {
+        "heading": "先看孩子，再看疹子",
+        "text": "嘴唇、舌頭或喉嚨突然腫起來、呼吸困難或突然癱軟叫不醒，立即打 119。皮膚迅速惡化、流膿、結黃痂，尤其合併發燒或精神差，當天就醫。"
+      },
+      {
+        "heading": "今晚能先做什麼？",
+        "text": "單純乾癢可先在完整皮膚擦保濕霜。明確是叮咬的小腫包，用清水和肥皂洗淨，再用乾淨涼毛巾冷敷。已確診濕疹且這次與平常相同，照醫師原先交代的部位和療程處理。"
+      },
+      {
+        "heading": "看不出原因時",
+        "text": "第一次起疹、反覆癢到睡不好或照原計畫仍惡化，安排看診。別用含抗生素的複方來試探有沒有感染。疹子可能到診間就退了，發作時先拍下局部與分布範圍，記下開始時間、是否反覆、擦過什麼。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "手腳突然冒疹很癢，可以先擦涼涼的藥膏嗎？",
+        "answer": "先不要。涼感藥膏常含薄荷腦或樟腦，有些 2 歲以下不能用，也不能擦破皮處。突然冒疹還要先看有沒有發燒、水泡、嘴破或精神變差。可以先冷敷，再帶孩子就醫確認原因。"
+      }
+    ],
+    "altText": "小孩皮膚癢，可以擦什麼藥膏？衛教圖卡第 1 張：小孩一直抓，該擦乳液、止癢藥膏，還是先看醫師？",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Codex 撰寫 v1、修訂 v4，Claude Code 獨立覆核及修訂 v2、v3",
+    "references": [
+      {
+        "title": "NICE NG190．濕疹續發感染的辨識與處置",
+        "url": "https://www.nice.org.uk/guidance/ng190/chapter/Recommendations"
+      },
+      {
+        "title": "NHS．昆蟲叮咬",
+        "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/"
+      },
+      {
+        "title": "NHS．嚴重過敏反應",
+        "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+      },
+      {
+        "title": "NICE CG57．未滿 12 歲兒童異位性濕疹",
+        "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations"
+      },
+      {
+        "title": "NHS．兒童發燒",
+        "url": "https://www.nhs.uk/symptoms/fever-in-children/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "異位性皮膚炎什麼時候要就醫？水泡、黃痂、擦藥沒改善",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/atopic_dermatitis_06.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "keywords": "小孩一直抓、寶寶乾癢、晚上癢、突然起紅疹、皮膚流膿"
+  },
+  {
+    "cardId": "pediatric_skin_itch",
+    "image": "img/topical_cream_comparison.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/topical_cream_comparison.html",
+    "title": "美康、甘德松、健特膚、頓安膚有什麼不同？從藥袋辨認四種外用藥",
+    "summary": "四條都含類固醇。美康另有兩種抗生素和抗黴菌藥，甘德松、健特膚另有一種抗生素，頓安膚沒有抗生素。四條不能自行互換。",
+    "sections": [
+      {
+        "heading": "每公克含什麼？",
+        "text": "表內的「效價」是抗生素活性的標示方式，不代表類固醇強弱。",
+        "table": {
+          "headers": [
+            "品名與類別",
+            "類固醇",
+            "其他有效成分",
+            "用在孩子身上先確認"
+          ],
+          "rows": [
+            [
+              "美康乳膏・處方",
+              "Triamcinolone acetonide 1 mg",
+              "Neomycin（硫酸鹽，效價 2.5 mg）、Gramicidin 0.25 mg、Nystatin 100,000 units",
+              "兩歲以下須問醫師或藥師，清涼型另含薄荷腦"
+            ],
+            [
+              "甘德松親水性軟膏・處方",
+              "Betamethasone 0.5 mg（以 dipropionate 形式）",
+              "Gentamicin（硫酸鹽，效價 1 mg）",
+              "未列最低年齡，依個別處方，薄荷版另含薄荷腦"
+            ],
+            [
+              "健特膚乳膏・指示",
+              "Betamethasone dipropionate 0.64 mg",
+              "Gentamycin（as sulfate）1 mg",
+              "3 歲以下先洽醫師診治，兒童或用於臉部先諮詢醫藥人員，不可連用超過 7 天，不要當預防使用"
+            ],
+            [
+              "頓安膚乳膏・處方",
+              "Mometasone furoate 1 mg",
+              "無",
+              "未列最低年齡，依個別處方。仿單每日一次薄擦。嬰幼兒較容易受全身副作用影響，不可當眼藥"
+            ]
+          ]
+        },
+        "textAfterBlocks": true
+      },
+      {
+        "heading": "0.64 比 0.5 強嗎？",
+        "text": "不是。甘德松和健特膚用不同方式標示同一種類固醇，換算後含量幾乎一樣。基劑、年齡提醒和用法不同，仍不能互換。"
+      },
+      {
+        "heading": "四條哪一條比較強？",
+        "text": "這四款沒有查到直接比較的試驗，各國分級表也不完全相同。以紐西蘭皮膚科網站 DermNet 的分級來看，美康的類固醇屬中效，甘德松、健特膚、頓安膚的類固醇屬強效。美國家庭醫學期刊的表，則把相近濃度的乳膏都列在中效範圍。強效不等於不能給孩子用，要看年齡、部位和擦幾天，由醫師決定。四款都別自行擦眼周。"
+      },
+      {
+        "heading": "名字像，不一定同一條",
+        "text": "得美康和美康只差一個字，成分不同。妥膚定和美康的四種有效成分、含量相同，兩條都拿到時別疊著擦，先問藥師。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "健特膚可以留著，每次異位性皮膚炎發作都擦嗎？",
+        "answer": "不要當常備藥，也不要當萬用藥。健特膚含類固醇和抗生素，仿單寫明不可連續使用超過 7 天，也不要拿來預防。3 歲以下要先看醫師，眼周、黏膜和破皮處不能擦。濕疹發作不一定有細菌感染，反覆擦抗生素可能增加抗藥性。請醫師另外訂出復發時該擦哪一條、擦幾天。"
+      }
+    ],
+    "altText": "小孩皮膚癢，可以擦什麼藥膏？衛教圖卡第 2 張：美康、甘德松、健特膚、頓安膚有什麼不同？從藥袋辨認四種外用藥",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Codex 撰寫 v1、修訂 v4，Claude Code 獨立覆核及修訂 v2、v3",
+    "references": [
+      {
+        "title": "NICE NG190．濕疹續發感染的辨識與處置",
+        "url": "https://www.nice.org.uk/guidance/ng190/chapter/Recommendations"
+      },
+      {
+        "title": "AAFP．Topical Corticosteroids: Choice and Application 表 2",
+        "url": "https://www.aafp.org/afp/2021/0315/p337"
+      },
+      {
+        "title": "DermNet．Topical steroid",
+        "url": "https://dermnetnz.org/topics/topical-steroid"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "兩種藥膏可以一起擦嗎？混擦、分區與使用順序",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/over_one_oint_01.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "keywords": "美康甘德松差別、健特膚、頓安膚、Metsone、類固醇複方、外用抗生素"
+  },
+  {
+    "cardId": "pediatric_skin_itch",
+    "image": "img/child_topical_steroid.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/child_topical_steroid.html",
+    "title": "小孩擦類固醇藥膏安全嗎？強弱怎麼分、擦多久算久？",
+    "summary": "類固醇強弱要看成分、濃度和劑型，不能只看百分比。醫師開的藥照指定部位和天數擦，能控制發炎，也能減少副作用。",
+    "sections": [
+      {
+        "heading": "為什麼 1% 可能比 0.1% 弱？",
+        "text": "依美國家庭醫學期刊分級表，hydrocortisone 1% 乳膏屬低效，triamcinolone acetonide 0.1% 乳膏屬中效。這是特定成分與劑型的例子，不能直接替台灣複方商品排強弱。"
+      },
+      {
+        "heading": "同一個孩子，不同部位怎麼辦？",
+        "text": "兒童濕疹照護通常在嬰兒或臉、腋下、鼠蹊部選作用較弱的低效類固醇。尿布覆蓋也會增加吸收。請醫師在藥袋分別寫清楚各部位的用量和頻次。"
+      },
+      {
+        "heading": "多久算長期？",
+        "text": "沒有一個天數適用所有藥膏，先看藥袋。一般搔癢的症狀除非醫師有指示，不應超過兩個禮拜。突然有變化，可以提前回診。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "小兒科開的藥膏含類固醇，真的能擦嗎？",
+        "answer": "可以照處方擦。類固醇能控制發炎，短期用對強度和部位，明顯副作用並不常見。要避免的是拿去擦別的部位、別的孩子，或自己一直延長。"
+      },
+      {
+        "question": "停藥幾天後比原來更紅、灼痛，還蔓延到原本沒擦的地方，怎麼辦？",
+        "answer": "帶藥回診，說明擦過的範圍、用了多久與停藥日期。醫師需要區分原病復發和局部類固醇戒斷反應，別自行加強。"
+      }
+    ],
+    "altText": "小孩皮膚癢，可以擦什麼藥膏？衛教圖卡第 3 張：小孩擦類固醇藥膏安全嗎？強弱怎麼分、擦多久算久？",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Codex 撰寫 v1、修訂 v4，Claude Code 獨立覆核及修訂 v2、v3",
+    "references": [
+      {
+        "title": "美國兒科學會．兒童異位性皮膚炎的外用類固醇",
+        "url": "https://www.aap.org/en/patient-care/atopic-dermatitis/treatment-of-atopic-dermatitis/corticosteroids-for-atopic-dermatitis"
+      },
+      {
+        "title": "AAFP．Topical Corticosteroids: Choice and Application 表 2",
+        "url": "https://www.aafp.org/afp/2021/0315/p337"
+      },
+      {
+        "title": "NICE CG57．未滿 12 歲兒童異位性濕疹",
+        "url": "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations"
+      },
+      {
+        "title": "DermNet．Topical steroid",
+        "url": "https://dermnetnz.org/topics/topical-steroid"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "類固醇藥膏擦多少？指尖單位（FTU）怎麼量",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/atopic_dermatitis_04.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "keywords": "小兒類固醇強弱、強效、中效、低效、皮膚變薄、長期擦、停藥反彈"
+  },
+  {
+    "cardId": "pediatric_skin_itch",
+    "image": "img/household_itch_remedies.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/household_itch_remedies.html",
+    "title": "小護士、虎標萬金油、德國百靈油和眼藥膏，孩子被叮能擦嗎？",
+    "summary": "虎標萬金油 2 歲以下不能擦，曼秀雷敦軟膏兩歲以下先諮詢，德國百靈油 18 歲以下不建議外用。眼藥膏不要拿來擦蚊子包。",
+    "sections": [
+      {
+        "heading": "只說曼秀雷敦，還不知道是哪一條",
+        "text": "曼秀雷敦軟膏每公克含薄荷腦 13.5 mg、樟腦 96 mg，另有水楊酸甲酯賦形劑。兩歲以下先諮詢醫師、藥師或藥劑生。曾對阿斯匹靈或水楊酸過敏或敏感者請勿用。不要擦眼睛、黏膜、潰爛或龜裂處。熱力鎮痛乳膏是另一款痠痛藥，不能照搬用途。"
+      },
+      {
+        "heading": "虎標紅白罐都要看年齡",
+        "text": "兩款每公克都有樟腦 110 mg，紅罐薄荷腦 100 mg，白罐 80 mg。仿單同時列「2 歲以下」勿用和「2 歲以上未滿 12 歲」先諮詢醫藥人員，對剛滿 2 歲的寫法有重疊，擦之前先帶盒問藥師。兩款都不可塗眼周、黏膜或傷口。"
+      },
+      {
+        "heading": "德國百靈油",
+        "text": "這款是 100% 薄荷油。仿單在先洽醫師診治欄列出 18 歲以下不建議外用。孩子被叮，別自行拿來塗。仿單也提醒避免接觸黏膜、開放性傷口或眼睛。"
+      },
+      {
+        "heading": "能擦眼睛，不代表擦皮膚就安全",
+        "text": "眼藥膏是治療眼睛的藥。有些是抗生素，例如健喬紅黴素眼藥膏。有些還含類固醇，例如倍能邁新眼藥膏。蚊子包多半不是細菌感染，也不該自行擦抗生素或類固醇眼藥膏。醫師以前交代過的用法，不要沿用到新的蚊子包。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "7 歲被蚊子叮，可以擦小護士嗎？",
+        "answer": "先看盒上全名。小護士圖案是曼秀雷敦的商標，但不同產品用途不同。如果是曼秀雷敦軟膏，仿單沒有禁止 7 歲兒童使用。使用前請藥師確認，尤其要注意是否對藥品成分、阿斯匹靈或水楊酸過敏。避免擦在破皮處，也不要長期、大面積使用。擦了不舒服，或 7 天沒改善，停用並就醫。"
+      },
+      {
+        "question": "孩子有蠶豆症，家裡的涼膏能擦嗎？",
+        "answer": "還沒確認前先不要擦，可以改用冷敷。帶完整外盒和仿單，連賦形劑一起給藥師看。涼膏常同時含樟腦、薄荷腦和水楊酸甲酯，各醫療單位的建議不完全相同。新竹臺大分院小兒部建議避開薄荷和水楊酸甲酯。衣櫃用的萘丸和藥用樟腦不同，蠶豆症孩子一定要避開。若出現茶色尿、眼白變黃或臉色蒼白，立即就醫。"
+      }
+    ],
+    "altText": "小孩皮膚癢，可以擦什麼藥膏？衛教圖卡第 4 張：小護士、虎標萬金油、德國百靈油和眼藥膏，孩子被叮能擦嗎？",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Codex 撰寫 v1、修訂 v4，Claude Code 獨立覆核及修訂 v2、v3",
+    "references": [
+      {
+        "title": "新竹臺大分院小兒部．蠶豆症衛教",
+        "url": "https://www.hch.gov.tw/?aid=61&iid=2&pid=55"
+      },
+      {
+        "title": "臺大醫院健康電子報．用藥 Q&A",
+        "url": "https://epaper.ntuh.gov.tw/health/202106/pdf/用藥Q&A.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "被蚊蟲叮咬怎麼辦？清洗、冷敷、避免抓破",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/insect_bites_01.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "keywords": "曼秀雷敦小護士、虎標萬金油紅白、德國百靈油、眼藥膏擦蚊子咬、蠶豆症"
+  },
+  {
+    "cardId": "pediatric_skin_itch",
+    "image": "img/mosquito_bite_itch_medicines.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/mosquito_bite_itch_medicines.html",
+    "title": "吉舒、曼秀雷敦止癢消炎乳膏（AD）、粉紅洗液，幾歲可以擦？",
+    "summary": "「人人」保膚洗液 2 歲以下不能用。吉舒乳膏 3 歲以下先看醫師。曼秀雷敦止癢消炎乳膏沒寫最低年齡，嬰兒先諮詢。",
+    "sections": [
+      {
+        "heading": "吉舒乳膏",
+        "text": "每公克含 hydrocortisone acetate 10 mg，屬外用類固醇，核准暫時緩解蚊蟲咬傷等症狀。3 歲以下或有深部感染先洽醫師診治。兒童或用在臉部先諮詢醫藥人員。確認適用後，每天 2～4 次薄擦覆蓋患部，不超過連續 7 天。避開眼周、黏膜、潰爛及龜裂處，不大面積擦，也別密封包紮。"
+      },
+      {
+        "heading": "曼秀雷敦止癢消炎乳膏（Mentholatum AD Cream）",
+        "text": "每公克含 crotamiton 50 mg、glycyrrhetinic acid 2 mg、diphenhydramine 10 mg、tocopherol acetate 5 mg。沒有類固醇，另有薄荷腦賦形劑。兒童須由家長監督，未列最低年齡。皮膚又濕又爛，先看醫師，正接受皮膚治療、有藥物過敏史或本人、家人有過敏體質，先諮詢。不可擦眼周、口腔、嘴唇或傷口。適用者一天數次取適量塗患部，出現不適或 5～6 天仍未改善，停用並諮詢。仿單提醒，連續使用超過三星期會增加接觸過敏的風險，不代表可以連擦三週。這條和保膚洗液都含 diphenhydramine，不要一起擦。孩子正在吃含這個成分的感冒藥或過敏藥，也先問藥師。"
+      },
+      {
+        "heading": "粉紅色看不出配方",
+        "text": "以「人人」保膚洗液為例，核准用途包括暫時緩解皮膚搔癢。每毫升除了爐甘石 80 mg，還有 diphenhydramine hydrochloride 10 mg，賦形劑含樟腦。2 歲以下請勿使用，3 歲以下先看醫師，兒童或要用在臉部先諮詢。仿單用途雖包含尿布疹，2 歲以下仍不能用。確認適用後用前搖勻，每天 3～4 次，不連用超過 7 天。避開眼周、黏膜及龜裂處，勿大面積塗抹或密封。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "叮在眼皮附近，腫起來可以先擦一點嗎？",
+        "answer": "不要把身體用的止癢藥擦到眼周。眼睛附近被叮請儘快就醫評估。若突然呼吸困難或舌頭腫，立即打 119。"
+      },
+      {
+        "question": "擦了兩天蚊蟲藥，紅腫反而變大變硬怎麼辦？",
+        "answer": "先停止擦藥，帶孩子看醫師。可能是細菌感染、對藥膏過敏，也可能根本不是蚊子咬。摸起來發熱、流膿、發燒，或寶寶未滿 1 歲，當天就醫。"
+      }
+    ],
+    "altText": "小孩皮膚癢，可以擦什麼藥膏？衛教圖卡第 5 張：吉舒、曼秀雷敦止癢消炎乳膏（AD）、粉紅洗液，幾歲可以擦？",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Codex 撰寫 v1、修訂 v4，Claude Code 獨立覆核及修訂 v2、v3",
+    "references": [
+      {
+        "title": "NHS．昆蟲叮咬",
+        "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/"
+      },
+      {
+        "title": "NHS．嚴重過敏反應",
+        "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+      },
+      {
+        "title": "DailyMed．外用 diphenhydramine 美國標示",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02f9e270-6047-83b6-e063-6394a90afc27"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "蚊蟲叮咬什麼時候要就醫？過敏警訊、感染、發燒",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/insect_bites_05.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "keywords": "寶寶蚊子咬、止癢乳膏、吉舒、曼秀雷敦 AD、爐甘石、抗組織胺、眼皮腫"
+  },
+  {
+    "cardId": "pediatric_skin_itch",
+    "image": "img/mycomb_cream.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/mycomb_cream.html",
+    "title": "杏輝美康乳膏 My Comb Cream｜寶寶能擦臉嗎？原味和清涼型怎麼認？",
+    "summary": "美康是處方藥，含類固醇、兩種抗生素和抗黴菌藥。兩歲以下先問醫師或藥師，不可擦眼周，有水痘或疱疹不要用。",
+    "sections": [
+      {
+        "heading": "認藥管",
+        "text": "衛署藥製字第021924號。每公克含 triamcinolone acetonide 1 mg、nystatin 100,000 units、neomycin（as sulfate）效價 2.5 mg、gramicidin 0.25 mg。效價是抗生素活性的標示方式，不代表類固醇強弱。原味與清涼型共用字號，只有清涼型的賦形劑列 Menthol。分裝盒只寫「美康」時，請調劑藥局查原包裝。"
+      },
+      {
+        "heading": "治療什麼？",
+        "text": "核准用途包括濕疹、過敏性和發炎性皮膚病，以及續發性細菌或黴菌感染（念珠菌感染）。對這條藥過敏，或皮膚有結核、疱疹、牛痘、水痘時不要用。感染菌不受這些抗菌成分控制，或鼓膜穿孔的濕疹性外耳炎，也不能用。美康含對付念珠菌的 nystatin，但不是每種黴菌都適用。懷疑黴菌感染時，先由醫師分辨是念珠菌還是癬。"
+      },
+      {
+        "heading": "怎麼擦？",
+        "text": "兩歲以下須先問醫師或藥師。依處方每天 2～3 次擦在指定患處，仿單未訂每次幾公克或固定療程。藥袋沒寫清楚，先問藥局。一次擦多少，可參考[指尖單位的估量方式](https://liaoweihung.github.io/pteduimg/cards/atopic_dermatitis_04.html)。避免長期、大量、大範圍使用，也不要包起來。包尿布的地方像密封包紮，更要照醫師交代的天數。這條含 neomycin，仿單提醒長期使用可能影響聽力和腎臟。"
+      },
+      {
+        "heading": "什麼情況要停？",
+        "text": "出現糜爛、結痂、紅腫、丘疹、水疱等感染跡象，或刺激、發疹持續，停用並立即就醫。擦藥期間疹子變成一圈圈、外圍冒出小紅點或越擦越大，也要停用並就醫，可能是黴菌或抗藥菌感染。長期使用可能讓皮膚變薄，停用後若明顯灼紅、刺痛或範圍變大，回診評估。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "為什麼有人說美康不能擦臉？",
+        "answer": "仿單明訂不可點眼或擦眼圈附近，也提醒眼、臉部位有眼壓升高或青光眼風險。其他臉部皮膚也較嬌嫩，先請醫師指明範圍和天數。"
+      },
+      {
+        "question": "為什麼紅屁股、鼻子破皮、私密處癢，診所都開美康？",
+        "answer": "美康同時含類固醇、抗生素和抗黴菌藥，醫師可能用在濕疹合併細菌或念珠菌感染。原因要看過才知道，所以上次剩的不要拿來擦別的地方。鼻孔裡、私密處和包尿布的地方，請醫師指明位置和天數。"
+      }
+    ],
+    "altText": "小孩皮膚癢，可以擦什麼藥膏？衛教圖卡第 6 張：杏輝美康乳膏 My Comb Cream｜寶寶能擦臉嗎？原味和清涼型怎麼認？",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Codex 撰寫 v1、修訂 v4，Claude Code 獨立覆核及修訂 v2、v3",
+    "references": [
+      {
+        "title": "美國兒科學會．兒童異位性皮膚炎的外用類固醇",
+        "url": "https://www.aap.org/en/patient-care/atopic-dermatitis/treatment-of-atopic-dermatitis/corticosteroids-for-atopic-dermatitis"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "尿布疹藥膏可以自己擦嗎？類固醇、抗黴菌藥膏注意事項",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/diaper_rash_04.html"
+      },
+      {
+        "title": "屁股癢擦什麼藥膏？凡士林、美康與肛門癢藥膏怎麼分",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/anal_itch_mycomb_vaseline.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "keywords": "杏輝美康乳膏、My Comb、原味、清涼型、美康擦臉、鼻子破皮、紅屁股"
+  },
+  {
+    "cardId": "pediatric_skin_itch",
+    "image": "img/gentasone_cream.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/gentasone_cream.html",
+    "title": "甘德松親水性軟膏 Gentasone Cream｜小兒科開給孩子，怎麼擦？",
+    "summary": "甘德松是含類固醇和抗生素的處方藥。台灣仿單沒列最低年齡，也沒禁止所有小孩使用，照醫師指定的部位和天數擦。",
+    "sections": [
+      {
+        "heading": "英文寫 Cream，中文怎麼找？",
+        "text": "認衛署藥製字第013647號，中文品名為甘德松親水性軟膏，仿單列軟膏劑。每公克含 betamethasone（as dipropionate，以 betamethasone 計）0.5 mg、gentamicin（as sulfate）效價 1 mg。效價是抗生素活性的標示方式，不代表類固醇強弱。仿單列原味、薄荷、蘆薈、玫瑰四種賦形劑配方。俗稱一般版請核對是否為原味，只有薄荷版列 Menthol。"
+      },
+      {
+        "heading": "為什麼開這條？",
+        "text": "治療過敏性和發炎性皮膚病，例如濕疹、皮膚搔癢症、皮膚炎。若是黴菌或酵母菌引起的反覆感染，這條無效，要讓醫師重新評估。"
+      },
+      {
+        "heading": "怎麼用？",
+        "text": "只擦指定皮膚，少量輕擦，次數照藥袋。仿單一般早晚各一次，輕微患處每天一次，由醫師決定。仿單沒有固定天數，也沒有每次幾公克的數字。一次擦多少，可參考[指尖單位的估量方式](https://liaoweihung.github.io/pteduimg/cards/atopic_dermatitis_04.html)。請確認停藥或回診日。"
+      },
+      {
+        "heading": "哪些情況要避開？",
+        "text": "不可點眼或擦眼周。結核病、梅毒或皮膚有單純疱疹、牛痘、水痘時禁用。出現過敏立即停藥就醫。長期使用可能有全身作用，停藥後若出現強烈灼紅刺痛，請回診。勿自行改擦臉部、皺摺或尿布區。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "網路說小孩不能用，為什麼醫師開給我家七歲孩子？",
+        "answer": "這份台灣仿單沒有列出最低年齡，也沒有寫所有小孩禁用。這也不代表每個年齡都已證實安全。醫師會依孩子的病灶與部位開藥。若網路說法讓你猶豫，帶藥袋向原診所核對用途，再照這次處方使用。"
+      },
+      {
+        "question": "媽媽和兩歲多的孩子都拿到甘德松，可以共用一條嗎？",
+        "answer": "各用各自的處方。即使同名，配方和要擦的位置可能不同。分裝時把姓名、部位和停藥日期寫在各自藥盒上。"
+      }
+    ],
+    "altText": "小孩皮膚癢，可以擦什麼藥膏？衛教圖卡第 7 張：甘德松親水性軟膏 Gentasone Cream｜小兒科開給孩子，怎麼擦？",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-22",
+    "revisionCredit": "Codex 撰寫 v1、修訂 v4，Claude Code 獨立覆核及修訂 v2、v3",
+    "references": [
+      {
+        "title": "美國兒科學會．兒童異位性皮膚炎的外用類固醇",
+        "url": "https://www.aap.org/en/patient-care/atopic-dermatitis/treatment-of-atopic-dermatitis/corticosteroids-for-atopic-dermatitis"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "臉部、眼皮與鼠蹊部可以擦藥膏嗎？用藥注意事項",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/thin_skin_part.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "keywords": "甘德松親水性軟膏、Gentasone、原味、薄荷版、小孩能擦嗎、一天幾次"
   }
 ]

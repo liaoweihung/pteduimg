@@ -6676,5 +6676,33 @@
       "img/urethritis_partner.webp",
       "img/urethritis_prevent_recurrence.webp"
     ]
+  },
+  "pediatric_skin_itch": {
+    "title": "小孩皮膚癢，可以擦什麼藥膏？",
+    "category": "public_education",
+    "topics": [
+      "skin_wound",
+      "infant_care"
+    ],
+    "order": 133,
+    "hidden": false,
+    "icon": "🩹",
+    "tags": [
+      "小孩皮膚癢",
+      "兒童止癢",
+      "寶寶皮膚癢",
+      "外用藥膏",
+      "類固醇藥膏"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/child_skin_itch.webp",
+      "img/topical_cream_comparison.webp",
+      "img/child_topical_steroid.webp",
+      "img/household_itch_remedies.webp",
+      "img/mosquito_bite_itch_medicines.webp",
+      "img/mycomb_cream.webp",
+      "img/gentasone_cream.webp"
+    ]
   }
 }

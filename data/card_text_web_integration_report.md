@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：472
+- 成功加入文字頁數：479
 - 失敗頁數：122
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -599,3 +599,10 @@
 | urethritis | 症狀好了能停藥嗎？吃完還不舒服呢？ | https://liaoweihung.github.io/pteduimg/cards/urethritis_finish_and_follow_up.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | urethritis | 只有一個伴侶，也會得尿道炎嗎？ | https://liaoweihung.github.io/pteduimg/cards/urethritis_partner.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | urethritis | 如何避免尿道炎復發？ | https://liaoweihung.github.io/pteduimg/cards/urethritis_prevent_recurrence.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pediatric_skin_itch | 小孩一直抓，該擦乳液、止癢藥膏，還是先看醫師？ | https://liaoweihung.github.io/pteduimg/cards/child_skin_itch.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_skin_itch | 美康、甘德松、健特膚、頓安膚有什麼不同？從藥袋辨認四種外用藥 | https://liaoweihung.github.io/pteduimg/cards/topical_cream_comparison.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_skin_itch | 小孩擦類固醇藥膏安全嗎？強弱怎麼分、擦多久算久？ | https://liaoweihung.github.io/pteduimg/cards/child_topical_steroid.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_skin_itch | 小護士、虎標萬金油、德國百靈油和眼藥膏，孩子被叮能擦嗎？ | https://liaoweihung.github.io/pteduimg/cards/household_itch_remedies.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_skin_itch | 吉舒、曼秀雷敦止癢消炎乳膏（AD）、粉紅洗液，幾歲可以擦？ | https://liaoweihung.github.io/pteduimg/cards/mosquito_bite_itch_medicines.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_skin_itch | 杏輝美康乳膏 My Comb Cream｜寶寶能擦臉嗎？原味和清涼型怎麼認？ | https://liaoweihung.github.io/pteduimg/cards/mycomb_cream.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_skin_itch | 甘德松親水性軟膏 Gentasone Cream｜小兒科開給孩子，怎麼擦？ | https://liaoweihung.github.io/pteduimg/cards/gentasone_cream.html | 是 | 是 | 是 | 是 | 是 | 無 |
