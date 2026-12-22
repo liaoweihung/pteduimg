@@ -258,3 +258,25 @@
 | 12 | `cards/gout_flare_first_aid.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
 
 「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 11 頁；受理不等於完成收錄。下次從 `gout_flare_first_aid.html` 接續，再依「痛風與尿酸」系列順序處理 `colchicine_use_and_safety.html`、`urate_lowering_medicines_safety.html`、`gout_urate_lowering_long_term.html`、`gout_diet_food_choices.html`、`gout_diet_fish_meat_soy_fruit.html`、`gout_lifestyle_uric_acid.html`，接著依「痛風用藥」系列順序處理 `gout_drug_colchicine.html`、`gout_drug_allopurinol.html`、`gout_drug_febuxostat.html`、`gout_drug_benzbromarone.html`。每頁先查當下索引狀態；已收錄的可跳過。
+
+<a id="day-2026-12-22"></a>
+
+## 2026-12-22 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。依使用者指定優先清單處理第一批兒科藥水。以下 11 個網址提交前均顯示「網址不在 Google 服務中／Google 無法辨識的網址」，送件後均顯示「已要求建立索引，已將網址加入優先檢索佇列」。逐頁精確操作時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
++| 1 | `cards/ped_cold_levocetirizine.html` | 受理 |
+| 2 | `cards/idofen_suspension.html` | 受理 |
+| 3 | `cards/ped_cold_sortuss.html` | 受理 |
+| 4 | `cards/ped_cold_triprolidine_pse.html` | 受理 |
+| 5 | `cards/ped_cold_nocough_syrup.html` | 受理 |
+| 6 | `cards/ped_cold_soltan.html` | 受理 |
+| 7 | `cards/ped_cold_muco.html` | 受理 |
+| 8 | `cards/ped_cold_musco_solution.html` | 受理 |
+| 9 | `cards/spiz_01.html` | 受理 |
+| 10 | `cards/ped_cold_loratadine.html` | 受理 |
+| 11 | `cards/ped_cold_butamirate.html` | 受理 |
+
+本批 11 頁受理。下次從第二批的 `cards/flu_oseltamivir_01.html` 開始，依 [優先清單](../search-tracking.md#下次手動提交優先順序) 續送。受理不等於完成收錄。
