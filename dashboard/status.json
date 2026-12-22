@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T15:32:51+08:00",
-  "baseline": "a3d749d0ca6ed9f9d50d505f9d94ac36bd657997",
-  "scope": "網站來源快照；版本 a3d749d0",
+  "generatedAt": "2026-12-22T15:49:43+08:00",
+  "baseline": "8c3c82920d070b734350e701eb459b4e7a34b264",
+  "scope": "網站來源快照；版本 8c3c8292",
   "counts": {
-    "cards": 681,
-    "series": 128,
-    "allSeries": 132,
+    "cards": 682,
+    "series": 129,
+    "allSeries": 133,
     "hidden": 4,
     "retired": 14,
     "areas": 20,
@@ -13,7 +13,7 @@
     "tools": 7
   },
   "areas": {
-    "elderly_care": 5,
+    "elderly_care": 6,
     "sports_injury": 7,
     "skin_wound": 21,
     "acne": 7,
@@ -27,7 +27,7 @@
     "insect_repellent": 3,
     "medication_basics": 11,
     "smoking_cessation": 3,
-    "chronic_conditions": 10,
+    "chronic_conditions": 11,
     "intimate_health": 4,
     "elimination_care": 10,
     "sleep": 3,
@@ -1740,6 +1740,20 @@
       "departments": [
         "pediatrics"
       ]
+    },
+    {
+      "id": "low_dose_aspirin",
+      "title": "低劑量阿斯匹靈",
+      "count": 1,
+      "hidden": false,
+      "areas": [
+        "chronic_conditions",
+        "elderly_care"
+      ],
+      "departments": [
+        "cardiology",
+        "family_medicine"
+      ]
     }
   ],
   "issues": [
@@ -3315,6 +3329,14 @@
       ]
     },
     {
+      "title": "伯基、安心平（低劑量阿斯匹靈）怎麼吃？飯前吃、忘記吃、拔牙要停嗎",
+      "path": "cards/low_dose_aspirin_bokey_espin.html",
+      "series": "low_dose_aspirin",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "蟯蟲藥（Mebendazole）怎麼吃？為什麼隔兩週再吃？",
       "path": "cards/mebendazole_two_weeks.html",
       "series": "pinworm_anal_itch",
@@ -4556,28 +4578,28 @@
     "text_status": {
       "machine_pass": 469,
       "missing": 99,
-      "partial": 113
+      "partial": 114
     },
     "reference_status": {
-      "machine_pass": 476,
+      "machine_pass": 477,
       "missing": 164,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 439,
+      "machine_pass": 440,
       "missing": 163,
       "partial": 79
     },
     "footer_status": {
-      "machine_pass": 681
+      "machine_pass": 682
     },
     "jsonld_status": {
-      "machine_pass": 681
+      "machine_pass": 682
     }
   },
   "sync": {
-    "pages": 685,
-    "fields": 716,
+    "pages": 686,
+    "fields": 717,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -7251,6 +7273,12 @@
       },
       {
         "page": "liquid_medicine_storage_02",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "low_dose_aspirin_bokey_espin",
         "fields": [
           "rules_sha256"
         ]
