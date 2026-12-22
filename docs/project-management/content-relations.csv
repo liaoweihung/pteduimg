@@ -768,3 +768,10 @@ REL-c11ddf0b64159675,series:voren_diclofenac,has_card,page:voren_patch_60mg,sour
 REL-e5c812e223d73318,series:voren_diclofenac,has_card,page:voren_gel_10mg_g,source_observed,series_membership,cards.json,CR-2026-203
 REL-3916facb744bcf62,series:voren_diclofenac,has_card,page:voren_suppositories_12_5_50mg,source_observed,series_membership,cards.json,CR-2026-203
 REL-40a595c44e12f3bf,series:voren_diclofenac,has_card,page:voren_injection_25mg_ml,source_observed,series_membership,cards.json,CR-2026-203
+REL-313c122e643bfeba,series:pediatric_cough,has_card,page:child_cough_medicine_combination,source_observed,series_membership,cards.json,CR-2026-204
+REL-3d4f7bc9bc426f68,series:pediatric_cough,has_card,page:child_cough_persistent,source_observed,series_membership,cards.json,CR-2026-204
+REL-1b4b3baba3945997,series:pediatric_cough,has_card,page:child_cough_urgent_care,source_observed,series_membership,cards.json,CR-2026-204
+REL-21d21719a0f7b853,series:pediatric_cough,has_card,page:child_night_cough,source_observed,series_membership,cards.json,CR-2026-204
+REL-4eafcb13c2bb6e77,series:pediatric_cough,has_card,page:infant_phlegm_chest_percussion,source_observed,series_membership,cards.json,CR-2026-204
+REL-4e50e8eec5924c46,series:nasal,has_card,page:nasal_spray_children,source_observed,series_membership,cards.json,CR-2026-205
+REL-7eae239541eb9cab,series:nasal,has_card,page:nasal_spray_types,source_observed,series_membership,cards.json,CR-2026-205

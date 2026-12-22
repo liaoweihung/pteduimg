@@ -1,5 +1,27 @@
 [
   {
+    "request_id": "CR-2026-205",
+    "completed_at": "2026-12-22",
+    "request_type": "系列追加圖卡",
+    "series_id": "nasal",
+    "series_title": "鼻噴劑使用與選擇",
+    "card_count": 2,
+    "first_page_id": "nasal_spray_types",
+    "first_step_index": 0,
+    "first_image": "img/nasal_spray_types.webp"
+  },
+  {
+    "request_id": "CR-2026-204",
+    "completed_at": "2026-12-22",
+    "request_type": "新增系列",
+    "series_id": "pediatric_cough",
+    "series_title": "兒童咳嗽與居家照護",
+    "card_count": 5,
+    "first_page_id": "child_cough_urgent_care",
+    "first_step_index": 0,
+    "first_image": "img/child_cough_urgent_care.webp"
+  },
+  {
     "request_id": "CR-2026-199",
     "completed_at": "2026-12-20",
     "request_type": "新增系列",

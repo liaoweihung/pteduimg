@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：461
+- 成功加入文字頁數：473
 - 失敗頁數：109
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -575,3 +575,15 @@
 | voren_diclofenac | 非炎凝膠（Voren-G Gel）一天擦幾次、擦多少？用法、洗手提醒與注意事項 | https://liaoweihung.github.io/pteduimg/cards/voren_gel_10mg_g.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | voren_diclofenac | 非炎栓劑 12.5／50 毫克怎麼用？兒童與成人劑量、保存與重複用藥提醒 | https://liaoweihung.github.io/pteduimg/cards/voren_suppositories_12_5_50mg.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | voren_diclofenac | 非炎注射液（止痛針）是什麼？院所施打限制、打針後為何不可再吃止痛藥 | https://liaoweihung.github.io/pteduimg/cards/voren_injection_25mg_ml.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pediatric_cough | 孩子一直咳，要去急診還是先觀察？ | https://liaoweihung.github.io/pteduimg/cards/child_cough_urgent_care.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_cough | 小孩咳兩週還沒好，多久該回診、看哪一科？ | https://liaoweihung.github.io/pteduimg/cards/child_cough_persistent.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_cough | 寶寶喉嚨有痰音，拍不出來怎麼辦？ | https://liaoweihung.github.io/pteduimg/cards/infant_phlegm_chest_percussion.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_cough | 小孩白天還好，晚上一直咳，能墊高枕頭嗎？ | https://liaoweihung.github.io/pteduimg/cards/child_night_cough.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_cough | 孩子有痰，止咳藥水和化痰藥可以一起吃嗎？ | https://liaoweihung.github.io/pteduimg/cards/child_cough_medicine_combination.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nasal | 鼻噴劑越噴越塞？不同成分，用法不同 | https://liaoweihung.github.io/pteduimg/cards/nasal_spray_types.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nasal | 噴鼻劑前要擤鼻涕嗎？洗鼻和噴藥哪個先？ | https://liaoweihung.github.io/pteduimg/cards/nasal_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nasal | 第一次用鼻噴劑，要先搖一搖、對空試噴嗎？ | https://liaoweihung.github.io/pteduimg/cards/nasal_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nasal | 鼻噴劑流到喉嚨，頭要抬高嗎？ | https://liaoweihung.github.io/pteduimg/cards/nasal_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nasal | 噴鼻劑要朝哪裡？用對側手，讓噴頭朝外 | https://liaoweihung.github.io/pteduimg/cards/nasal_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nasal | 鼻噴劑噴完可以馬上擤鼻涕嗎？開封後能放多久？ | https://liaoweihung.github.io/pteduimg/cards/nasal_5.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nasal | 兒童鼻噴劑幾歲能用？長期使用會影響長高嗎？ | https://liaoweihung.github.io/pteduimg/cards/nasal_spray_children.html | 是 | 是 | 是 | 是 | 是 | 無 |

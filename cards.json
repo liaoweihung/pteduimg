@@ -1781,31 +1781,55 @@
     ]
   },
   "nasal": {
-    "title": "鼻噴劑",
-    "category": "pharmacist_general",
+    "title_from_card_text": true,
+    "title": "鼻噴劑使用與選擇",
+    "category": "public_education",
+    "topics": [
+      "throat"
+    ],
     "departments": [
       "ent"
     ],
     "order": 40,
     "hidden": false,
     "icon": "👃",
+    "tags": [
+      "鼻噴劑",
+      "噴鼻劑",
+      "鼻塞噴劑",
+      "鼻過敏",
+      "鼻噴劑怎麼用",
+      "鼻噴劑副作用",
+      "鼻噴劑成癮",
+      "鼻噴劑長期使用",
+      "類固醇鼻噴劑",
+      "兒童鼻噴劑",
+      "鼻噴劑流鼻血",
+      "鼻噴劑流到喉嚨",
+      "鼻噴劑開封期限",
+      "反彈性鼻塞"
+    ],
+    "related_series": [
+      "pediatric_cough"
+    ],
+    "showFooter": true,
     "steps": [
+      "img/nasal_spray_types.webp",
       "img/nasal_1.png",
       "img/nasal_2.png",
       "img/nasal_3.png",
       "img/nasal_4.png",
-      "img/nasal_5.png"
+      "img/nasal_5.png",
+      "img/nasal_spray_children.webp"
     ],
-    "texts": [
-      "鼻噴劑怎麼噴？步驟一：溫和清鼻腔",
-      "鼻噴劑怎麼噴？步驟二：搖勻藥瓶並朝空噴壓",
-      "鼻噴劑怎麼噴？步驟三：擺正姿勢，避免後仰",
-      "鼻噴劑怎麼噴？步驟四：交叉手噴藥，噴頭朝外側",
-      "鼻噴劑怎麼噴？步驟五：配合呼吸，蓋回瓶蓋"
-    ],
-    "showFooter": true,
-    "topics": [
-      "throat"
+    "favorite_keys": [
+      "nasal-nasal_spray_types",
+      "nasal-0",
+      "nasal-1",
+      "nasal-2",
+      "nasal-3",
+      "nasal-4",
+      "nasal-nasal_spray_children"
     ]
   },
   "throat_spray": {
@@ -6635,6 +6659,46 @@
       "img/voren_gel_10mg_g.webp",
       "img/voren_suppositories_12_5_50mg.webp",
       "img/voren_injection_25mg_ml.webp"
+    ]
+  },
+  "pediatric_cough": {
+    "title": "兒童咳嗽與居家照護",
+    "category": "public_education",
+    "topics": [
+      "infant_care",
+      "throat"
+    ],
+    "departments": [
+      "pediatrics"
+    ],
+    "order": 36.5,
+    "hidden": false,
+    "icon": "🧒",
+    "tags": [
+      "小孩咳嗽",
+      "兒童咳嗽",
+      "寶寶咳嗽",
+      "嬰兒咳嗽",
+      "小孩夜咳",
+      "小孩久咳",
+      "小孩咳不停",
+      "寶寶有痰",
+      "拍痰",
+      "咳到吐",
+      "兒童止咳藥",
+      "兒童化痰藥",
+      "小孩咳嗽藥水"
+    ],
+    "related_series": [
+      "nasal"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/child_cough_urgent_care.webp",
+      "img/child_cough_persistent.webp",
+      "img/infant_phlegm_chest_percussion.webp",
+      "img/child_night_cough.webp",
+      "img/child_cough_medicine_combination.webp"
     ]
   }
 }

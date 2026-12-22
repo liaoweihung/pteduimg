@@ -44999,5 +44999,804 @@
     ],
     "matchConfidence": "high",
     "needsMedicalReview": true
+  },
+  {
+    "cardId": "pediatric_cough",
+    "image": "img/child_cough_urgent_care.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/child_cough_urgent_care.html",
+    "title": "孩子一直咳，要去急診還是先觀察？",
+    "summary": "先讓孩子安靜下來，看看每次吸氣時胸口有沒有明顯凹陷，嘴唇顏色和反應是否和平常一樣。",
+    "sections": [
+      {
+        "heading": "哪些狀況不能等？",
+        "text": "呼吸暫停、呼吸困難、吸氣時胸口明顯凹陷、嘴唇發紫、叫不醒，或噎住後無法出聲或呼吸，立即打 119，依派遣員指示急救。未滿 3 個月體溫達 38°C，或出現呼吸呻吟、安靜時吸氣有尖銳聲、異常嗜睡或哭聲微弱，立即就醫。若懷疑吸入食物或小物，即使咳嗽暫停，也要儘快到急診評估。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "還能喝奶、玩耍嗎？",
+        "answer": "呼吸平順、精神和進食如常，可以先照顧並觀察變化。若喝奶明顯變少、尿布濕得少或精神變差，應儘速就醫。"
+      },
+      {
+        "question": "沒發燒就能放心嗎？",
+        "answer": "不能只看體溫。呼吸吃力或反應變差，即使沒有發燒也要立即求助。"
+      }
+    ],
+    "altText": "兒童咳嗽與居家照護衛教圖卡第 1 張：小孩咳嗽，要立刻就醫嗎？",
+    "keywords": "小孩咳嗽怎麼辦、兒童咳嗽",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "references": [
+      {
+        "title": "墨爾本皇家兒童醫院 RCH｜Cough",
+        "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Cough/"
+      },
+      {
+        "title": "美國 FDA｜Should You Give Kids Medicine for Coughs and Colds?",
+        "url": "https://www.fda.gov/consumers/consumer-updates/should-you-give-kids-medicine-coughs-and-colds"
+      },
+      {
+        "title": "NICE CG160／NG143 Fever in under 5s traffic light table",
+        "url": "https://www.nice.org.uk/guidance/ng143"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "吸鼻器常見錯誤與就醫警訊：嬰兒鼻塞安全提醒",
+        "url": "../cards/baby_nasal_aspirator_6.html"
+      },
+      {
+        "title": "什麼時候需要使用吸鼻器？寶寶鼻塞與就醫提醒",
+        "url": "../cards/baby_nasal_aspirator_3.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "pediatric_cough",
+    "image": "img/child_cough_persistent.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/child_cough_persistent.html",
+    "title": "小孩咳兩週還沒好，多久該回診、看哪一科？",
+    "summary": "先看兒科。描述咳嗽多久、是乾咳還是每天都有痰音，比只說「藥吃完了」更能幫助醫師了解變化。",
+    "sections": [
+      {
+        "heading": "何時提前回診？",
+        "text": "咳嗽加重、妨礙睡眠或日常活動，或孩子看起來很不舒服，就要提早看診。每天咳超過 4 週，尤其持續有痰音，更要找原因。4 週並非觀察的最低期限。"
+      },
+      {
+        "heading": "回診前記三件事",
+        "text": "記下開始日期、最常咳的時段，以及有沒有連續幾天完全不咳。可帶上用過的藥袋，讓醫師了解先前的處理。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "吃完藥還咳，要再吃抗生素嗎？",
+        "answer": "感冒後乾咳可能延續數週，抗生素通常幫不上忙。是否需要使用，要由醫師評估病因。若每天有痰音且咳超過 4 週，醫師會評估病因及是否需要抗生素。"
+      },
+      {
+        "question": "自己買的藥可以吃多久？",
+        "answer": "晟德息咳寧糖漿不可自行連用超過 7 天。愛克痰顆粒與晟德咳酚糖漿也有咳嗽持續一週以上應停用就醫的提醒。若症狀加重或仿單要求更早停用，就不要等到第 7 天。醫師開的藥依處方使用。"
+      },
+      {
+        "question": "看了好幾次還在咳，要換哪一科？",
+        "answer": "可先帶紀錄回原兒科。若久咳或有喘鳴，再由醫師評估是否轉兒童胸腔科或兒童過敏免疫科。"
+      }
+    ],
+    "altText": "兒童咳嗽與居家照護衛教圖卡第 2 張：感冒快好了，怎麼還在咳？",
+    "keywords": "小孩咳嗽看不好、小孩咳嗽",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "references": [
+      {
+        "title": "墨爾本皇家兒童醫院 RCH｜Cough",
+        "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Cough/"
+      },
+      {
+        "title": "Chang AB et al.｜Etiologies of Chronic Cough in Pediatric Cohorts: CHEST Guideline",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6026225/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "息咳寧糖漿怎麼吃？成分、兒童用量與注意事項",
+        "url": "../cards/ped_cold_secorine.html"
+      },
+      {
+        "title": "咳酚糖漿是什麼？兒童化痰藥水劑量與用法",
+        "url": "../cards/ped_cold_guaphen_syrup.html"
+      },
+      {
+        "title": "愛克痰（小鳥粉）：化痰藥怎麼吃、顆粒／發泡錠差別與睡前／感冒藥注意",
+        "url": "../cards/actein_acetylcysteine.html"
+      },
+      {
+        "title": "孩子一直打噴嚏，是鼻過敏嗎？",
+        "url": "../cards/allergic_rhinitis_01.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "pediatric_cough",
+    "image": "img/infant_phlegm_chest_percussion.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/infant_phlegm_chest_percussion.html",
+    "title": "寶寶喉嚨有痰音，拍不出來怎麼辦？",
+    "summary": "咳嗽能幫忙清除呼吸道分泌物。先觀察孩子呼吸是否費力、能否順利喝奶，別只用有沒有把痰吐出來判斷。",
+    "sections": [
+      {
+        "heading": "鼻塞時可以做什麼？",
+        "text": "若鼻涕堵住鼻子，可在餵奶前使用不含藥物的生理食鹽水滴鼻，必要時輕柔吸鼻。鼻塞影響喝奶或睡覺時才需要考慮吸鼻，吸頭別伸太深。吸鼻只能處理鼻腔分泌物。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "需要請人教拍痰嗎？",
+        "answer": "以沒有相關共病的急性細支氣管炎為例，指引不建議例行做胸腔物理治療。若孩子有特殊疾病或排痰困難，應由照護團隊個別評估。"
+      },
+      {
+        "question": "拍了沒看到痰，需要更用力嗎？",
+        "answer": "不要自行加重力道。若孩子因喘而喝不下奶、呼吸明顯吃力，立即求助。"
+      },
+      {
+        "question": "醫護人員有教拍痰，什麼時候要停？",
+        "answer": "依個別指導做，避開剛喝完奶的時段。吐奶或嘔吐就停下來，確認呼吸。若嘴唇發紫或呼吸困難，立即打 119。吃化痰藥後痰變多卻咳不出來，請回診評估，不要硬拍。"
+      }
+    ],
+    "altText": "兒童咳嗽與居家照護衛教圖卡第 3 張：寶寶有痰音，一定要拍痰嗎？",
+    "keywords": "寶寶有痰咳不出來、小孩有痰咳不出來",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "references": [
+      {
+        "title": "墨爾本皇家兒童醫院 RCH｜Cough",
+        "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Cough/"
+      },
+      {
+        "title": "美國兒科學會 AAP｜Coughs and Colds: Medicines or Home Remedies?",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx"
+      },
+      {
+        "title": "NICE NG9｜Bronchiolitis in children",
+        "url": "https://www.nice.org.uk/guidance/ng9/chapter/Recommendations"
+      },
+      {
+        "title": "美國兒科學會 AAP｜My baby has a stuffy nose. How can I help them sleep safely?",
+        "url": "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/my-baby-has-a-stuffy-nose-how-can-I-help-them-sleep-safely.aspx"
+      },
+      {
+        "title": "Cochrane CD004873｜Chest physiotherapy for acute bronchiolitis",
+        "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004873.pub6/full"
+      },
+      {
+        "title": "Cochrane CD003124｜Acetylcysteine and carbocysteine for acute upper and lower respiratory tract infections in paediatric patients without chronic broncho-pulmonary disease",
+        "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD003124.pub5/full"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "吸鼻器怎麼用？嬰兒吸鼻四步驟與操作注意",
+        "url": "../cards/baby_nasal_aspirator_4.html"
+      },
+      {
+        "title": "吸鼻器常見問題 Q&A：次數、生理食鹽水與鼻塞",
+        "url": "../cards/baby_nasal_aspirator_7.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "pediatric_cough",
+    "image": "img/child_night_cough.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/child_night_cough.html",
+    "title": "小孩白天還好，晚上一直咳，能墊高枕頭嗎？",
+    "summary": "嬰兒即使鼻塞，也要在平坦、堅實的睡眠表面仰睡。別用枕頭、毛巾或斜墊把頭墊高。",
+    "sections": [
+      {
+        "heading": "今晚先注意什麼？",
+        "text": "先確認呼吸和反應。若呼吸平順，可處理鼻塞，並讓孩子遠離菸霧。若咳到吐，先確認呼吸是否正常、能否繼續喝奶或補充水分。"
+      },
+      {
+        "heading": "接連幾晚都咳醒",
+        "text": "記下躺下多久開始咳、是否有鼻塞或喘鳴。若反覆影響睡眠，安排兒科評估，不必等到滿 4 週。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "只在晚上咳，就是鼻涕倒流嗎？",
+        "answer": "單靠時段無法確定原因。感染後咳嗽、氣喘或鼻過敏都可能需要評估。"
+      },
+      {
+        "question": "房間太乾，可以吸蒸氣嗎？",
+        "answer": "可用冷霧加濕器，每天清潔。別讓孩子靠近熱水吸蒸氣，以免燙傷。"
+      },
+      {
+        "question": "洋蔥水、燉水梨或蜂蜜能舒緩夜咳嗎？",
+        "answer": "洋蔥水、燉水梨的止咳效果缺乏可靠證據。滿 1 歲可試睡前吃 2～5 mL 蜂蜜，可能稍微減輕夜咳。未滿 1 歲不可吃蜂蜜，也不能加進奶或水裡，以免嬰兒肉毒桿菌中毒。"
+      },
+      {
+        "question": "咳到吐，剛吃的藥要補嗎？",
+        "answer": "孩子清醒時先扶坐或側身，清掉口中看得見的嘔吐物，確認呼吸。休息後少量多次餵奶或補充適齡水分。嬰兒入睡仍要仰睡。反覆吐、喝不下或尿量變少要儘速就醫，呼吸困難打 119。先問藥師再決定要不要補藥，不要自己再給一次。"
+      }
+    ],
+    "altText": "兒童咳嗽與居家照護衛教圖卡第 4 張：小孩半夜咳不停，今晚怎麼辦？",
+    "keywords": "小孩半夜咳不停、小孩半夜咳嗽咳到吐",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "references": [
+      {
+        "title": "墨爾本皇家兒童醫院 RCH｜Cough",
+        "url": "https://www.rch.org.au/kidsinfo/fact_sheets/Cough/"
+      },
+      {
+        "title": "美國 FDA｜Should You Give Kids Medicine for Coughs and Colds?",
+        "url": "https://www.fda.gov/consumers/consumer-updates/should-you-give-kids-medicine-coughs-and-colds"
+      },
+      {
+        "title": "美國兒科學會 AAP｜Coughs and Colds: Medicines or Home Remedies?",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx"
+      },
+      {
+        "title": "美國兒科學會 AAP｜My baby has a stuffy nose. How can I help them sleep safely?",
+        "url": "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/my-baby-has-a-stuffy-nose-how-can-I-help-them-sleep-safely.aspx"
+      },
+      {
+        "title": "Cochrane CD007094｜Honey for acute cough in children",
+        "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD007094.pub5/full"
+      },
+      {
+        "title": "衛福部國健署｜嬰兒安全睡眠",
+        "url": "https://www.mohw.gov.tw/cp-16-51421-1.html"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "孩子一直打噴嚏，是鼻過敏嗎？",
+        "url": "../cards/allergic_rhinitis_01.html"
+      },
+      {
+        "title": "吸鼻器怎麼用？嬰兒吸鼻四步驟與操作注意",
+        "url": "../cards/baby_nasal_aspirator_4.html"
+      },
+      {
+        "title": "小孩吃藥後吐了要補嗎？先看時間、吐出多少和孩子狀態再決定",
+        "url": "../cards/child_medicine_feeding_06.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "pediatric_cough",
+    "image": "img/child_cough_medicine_combination.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/child_cough_medicine_combination.html",
+    "title": "孩子有痰，止咳藥水和化痰藥可以一起吃嗎？",
+    "summary": "先分清楚是醫師一起開立，還是想自行加用。已開立的藥照處方使用，有疑問請先向原診所或藥師核對。",
+    "sections": [
+      {
+        "heading": "藥袋上要找什麼？",
+        "text": "有些感冒藥一次含多種成分。把處方、自己買的藥和家中打算再用的藥一起交給藥師核對。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "量藥怎麼做？",
+        "answer": "先核對藥袋上的單次用量與單位，再用刻度相符的口服針筒或量杯量取。不要用家用湯匙估量。"
+      },
+      {
+        "question": "兩種藥錯開幾小時就可以嗎？",
+        "answer": "錯開時間仍可能重複用到同一成分。未確認成分和用量前，先不要自行加藥。"
+      },
+      {
+        "question": "幾歲可以自己買藥給孩子？",
+        "answer": "年齡只是其中一項限制。未滿 6 歲用晟德息咳寧糖漿、未滿 3 歲用愛克痰顆粒或晟德咳酚糖漿，先洽醫師。剛滿界線年齡也請核對手上仿單。晟德甘草止咳水是處方藥，含鴉片類成分，仿單只列成人用量，不自行給孩子喝。"
+      },
+      {
+        "question": "家裡還有上一瓶，可以先用嗎？",
+        "answer": "不要直接使用上次剩藥或手足的藥。優先用原附量具，標示須搖勻的產品先搖勻。"
+      }
+    ],
+    "altText": "兒童咳嗽與居家照護衛教圖卡第 5 張：已經喝了咳嗽藥水，還能加化痰藥嗎？",
+    "keywords": "小孩咳嗽藥水、兒童化痰藥",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "references": [
+      {
+        "title": "美國 FDA｜Should You Give Kids Medicine for Coughs and Colds?",
+        "url": "https://www.fda.gov/consumers/consumer-updates/should-you-give-kids-medicine-coughs-and-colds"
+      },
+      {
+        "title": "美國兒科學會 AAP｜Coughs and Colds: Medicines or Home Remedies?",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx"
+      },
+      {
+        "title": "Cochrane CD003124｜Acetylcysteine and carbocysteine for acute upper and lower respiratory tract infections in paediatric patients without chronic broncho-pulmonary disease",
+        "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD003124.pub5/full"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "息咳寧糖漿怎麼吃？成分、兒童用量與注意事項",
+        "url": "../cards/ped_cold_secorine.html"
+      },
+      {
+        "title": "息咳液（Sortuss）怎麼喝？兒童鎮咳祛痰藥水使用指南",
+        "url": "../cards/ped_cold_sortuss.html"
+      },
+      {
+        "title": "咳酚糖漿是什麼？兒童化痰藥水劑量與用法",
+        "url": "../cards/ped_cold_guaphen_syrup.html"
+      },
+      {
+        "title": "兒童藥水劑量查詢",
+        "url": "../ped-dose-calculator.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nasal",
+    "image": "img/nasal_spray_types.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/nasal_spray_types.html",
+    "title": "鼻噴劑越噴越塞？不同成分，用法不同",
+    "summary": "同樣是往鼻子噴，清潔鼻腔、暫時通鼻和長期控制發炎，用法差很多。先找外盒成分或藥袋上的藥名。",
+    "sections": [
+      {
+        "heading": "一停就塞，是成癮嗎？",
+        "text": "血管收縮型噴劑連續用太久，可能出現反彈性鼻塞。若越用越頻繁，別自行增加次數，請醫師或藥師協助確認。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "為什麼另一瓶要天天噴？",
+        "answer": "有些類固醇鼻噴劑要規律用一段時間才有明顯效果。不能因為沒有立刻通鼻，就自行增加用量。生理食鹽水則主要用於清潔與保濕。"
+      },
+      {
+        "question": "還有哪些抗過敏噴劑？",
+        "answer": "噴立停含抗組織胺，帝伏寧含抗組織胺和類固醇，兩者依處方使用。若不確定是哪一類，請藥師看成分，別只靠外觀或噴完的感覺判斷。"
+      },
+      {
+        "question": "通鼻劑可以連噴幾天？",
+        "answer": "不同產品的使用上限為 3～7 天。例如鼻那通 0.1% 最多 3 天，歐治鼻 0.1% 不超過 7 天，用 3 天仍未改善就要就醫。別一律用到第 7 天。自行購買的類固醇鼻噴劑也有限制，例如內舒拿使用 7 天沒改善，應停用並就醫。"
+      }
+    ],
+    "altText": "鼻噴劑使用與選擇衛教圖卡第 1 張：鼻噴劑可以每天噴嗎？先看是哪一種",
+    "keywords": "鼻噴劑種類、鼻噴劑可以每天噴嗎、鼻噴劑成癮",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "references": [
+      {
+        "title": "NHS｜Mometasone nasal spray",
+        "url": "https://www.nhs.uk/medicines/mometasone-nasal-spray/"
+      },
+      {
+        "title": "AAP｜Coughs and Colds: Medicines or Home Remedies?",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Coughs-and-Colds-Medicines-or-Home-Remedies.aspx"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "鼻噴劑分兩種：救急 vs 每天用",
+        "url": "../cards/allergic_rhinitis_07.html"
+      },
+      {
+        "title": "歐治鼻噴鼻液 0.1%：通鼻噴劑只能短期用",
+        "url": "../cards/adult_cold_brands_08.html"
+      },
+      {
+        "title": "如何使用洗鼻器？洗鼻用途與四步驟",
+        "url": "../cards/nasal_rinse_1.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nasal",
+    "image": "img/nasal_1.png",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/nasal_1.html",
+    "title": "噴鼻劑前要擤鼻涕嗎？洗鼻和噴藥哪個先？",
+    "summary": "使用一般按壓式鼻噴藥前，先輕輕擤鼻涕。若原本就有洗鼻，先洗鼻，再噴藥。",
+    "sections": [
+      {
+        "heading": "先把鼻腔清一清",
+        "text": "鼻涕多時，先輕擤，讓藥霧較容易接觸鼻腔內壁。"
+      },
+      {
+        "heading": "也要洗鼻時",
+        "text": "先完成洗鼻，待多餘的液體流出，輕輕擤鼻，再照藥袋指示噴藥。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "每次噴藥前都要洗鼻嗎？",
+        "answer": "不必為了噴藥另外增加洗鼻程序。有需要洗鼻的人，再依醫療人員教的方式操作。"
+      }
+    ],
+    "altText": "鼻噴劑使用與選擇衛教圖卡第 2 張：噴鼻劑前，先清鼻腔",
+    "keywords": "鼻噴劑使用方式、鼻噴劑怎麼用",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "imageUpdatedAt": "2026-12-22",
+    "references": [
+      {
+        "title": "North Kerrier East PCN｜How to use nasal sprays",
+        "url": "https://northkerriereastpcn.nhs.uk/pcn-services/pcn-service-information/pharmacy-team/how-to-use-nasal-sprays"
+      },
+      {
+        "title": "West Suffolk NHS｜6788-2 Nasal sprays",
+        "url": "https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/ENT/6788-2-Nasal-sprays-how-to-use-a-nasal-spray.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "如何使用洗鼻器？洗鼻用途與四步驟",
+        "url": "../cards/nasal_rinse_1.html"
+      },
+      {
+        "title": "洗鼻液怎麼準備？安全水源與洗鼻鹽調配",
+        "url": "../cards/nasal_rinse_2.html"
+      },
+      {
+        "title": "洗鼻後如何排水？輕輕擤鼻與殘留液處理",
+        "url": "../cards/nasal_rinse_4.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nasal",
+    "image": "img/nasal_2.png",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/nasal_2.html",
+    "title": "第一次用鼻噴劑，要先搖一搖、對空試噴嗎？",
+    "summary": "拿到新瓶，先看說明書的「使用前準備」。是否要搖勻、試噴幾次，各種噴瓶可能不同。",
+    "sections": [
+      {
+        "heading": "先看瓶身說明",
+        "text": "標明使用前要搖勻的產品，請按說明操作。需要試噴的裝置，先朝遠離臉部的方向對空按壓，確認噴霧狀態。"
+      },
+      {
+        "heading": "放了一陣子再用",
+        "text": "先確認開封後仍在可使用期限內，再查說明書是否需要重新試噴。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "試噴幾下，就要往鼻孔噴幾下嗎？",
+        "answer": "試噴是為了準備噴瓶。實際每側幾下、每天幾次，要看自己的藥袋，兩者分開看。"
+      }
+    ],
+    "altText": "鼻噴劑使用與選擇衛教圖卡第 3 張：第一次用，要先搖、先試噴嗎？",
+    "keywords": "鼻噴劑用法、鼻噴劑一天幾次",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "imageUpdatedAt": "2026-12-22",
+    "references": [
+      {
+        "title": "North Kerrier East PCN｜How to use nasal sprays",
+        "url": "https://northkerriereastpcn.nhs.uk/pcn-services/pcn-service-information/pharmacy-team/how-to-use-nasal-sprays"
+      },
+      {
+        "title": "鼻噴劑使用方式（桃園榮民醫院網站檔案）",
+        "url": "https://www.tyvh.gov.tw/content/uploads/%E9%BC%BB%E5%99%B4%E5%8A%91%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F-2.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "類固醇鼻噴劑，怎麼噴？",
+        "url": "../cards/allergic_rhinitis_03.html"
+      },
+      {
+        "title": "歐治鼻噴鼻液 0.1%：通鼻噴劑只能短期用",
+        "url": "../cards/adult_cold_brands_08.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nasal",
+    "image": "img/nasal_3.png",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/nasal_3.html",
+    "title": "鼻噴劑流到喉嚨，頭要抬高嗎？",
+    "summary": "頭不要往後仰。坐直或站直，眼睛看前下方，頭稍微往前傾，再把噴頭放進鼻孔前端。",
+    "sections": [
+      {
+        "heading": "先調整頭的位置",
+        "text": "保持身體直立，頭微微前傾。仰頭容易讓藥液往喉嚨流。"
+      },
+      {
+        "heading": "再檢查吸氣力道",
+        "text": "按壓時輕輕用鼻子吸氣。用力往後吸，也可能讓嘴裡出現藥味。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "有苦味就是噴太多嗎？",
+        "answer": "含 azelastine 的噴劑本身就可能有苦味，可以喝口水。光憑味道無法知道用了多少。先核對按壓次數及操作方式，不確定時不要自行補噴，帶著噴瓶請藥師示範。"
+      }
+    ],
+    "altText": "鼻噴劑使用與選擇衛教圖卡第 4 張：頭微微前傾，別往後仰",
+    "keywords": "鼻噴劑流到喉嚨、鼻噴劑怎麼用",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "imageUpdatedAt": "2026-12-22",
+    "references": [
+      {
+        "title": "North Kerrier East PCN｜How to use nasal sprays",
+        "url": "https://northkerriereastpcn.nhs.uk/pcn-services/pcn-service-information/pharmacy-team/how-to-use-nasal-sprays"
+      },
+      {
+        "title": "West Suffolk NHS｜6788-2 Nasal sprays",
+        "url": "https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/ENT/6788-2-Nasal-sprays-how-to-use-a-nasal-spray.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "類固醇鼻噴劑，怎麼噴？",
+        "url": "../cards/allergic_rhinitis_03.html"
+      },
+      {
+        "title": "洗鼻器正確操作：姿勢、嘴巴呼吸與氣孔控制",
+        "url": "../cards/nasal_rinse_3.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nasal",
+    "image": "img/nasal_4.png",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/nasal_4.html",
+    "title": "噴鼻劑要朝哪裡？用對側手，讓噴頭朝外",
+    "summary": "噴右鼻孔時可用左手，噴左鼻孔時可用右手。把噴頭朝向同側耳朵，避開兩個鼻孔中間的鼻中隔。",
+    "sections": [
+      {
+        "heading": "試試交叉手",
+        "text": "例如噴左鼻孔時，用右手拿瓶，噴頭朝左耳方向。換邊時手也跟著換。"
+      },
+      {
+        "heading": "別對著鼻子中間噴",
+        "text": "朝鼻腔外側噴，有助減少鼻中隔受到刺激和流鼻血的機會。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "一定要換手嗎？",
+        "answer": "換手是幫助調整方向的方法。重點是握穩噴瓶，讓噴頭朝外。若出血嚴重或反覆流鼻血，先暫停噴藥並帶藥就醫。"
+      }
+    ],
+    "altText": "鼻噴劑使用與選擇衛教圖卡第 5 張：噴頭朝外，避開鼻中隔",
+    "keywords": "鼻噴劑流鼻血、鼻噴劑使用方式",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "imageUpdatedAt": "2026-12-22",
+    "references": [
+      {
+        "title": "North Kerrier East PCN｜How to use nasal sprays",
+        "url": "https://northkerriereastpcn.nhs.uk/pcn-services/pcn-service-information/pharmacy-team/how-to-use-nasal-sprays"
+      },
+      {
+        "title": "鼻噴劑使用方式（桃園榮民醫院網站檔案）",
+        "url": "https://www.tyvh.gov.tw/content/uploads/%E9%BC%BB%E5%99%B4%E5%8A%91%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F-2.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "類固醇鼻噴劑，怎麼噴？",
+        "url": "../cards/allergic_rhinitis_03.html"
+      },
+      {
+        "title": "洗鼻用什麼水？何時要就醫？",
+        "url": "../cards/allergic_rhinitis_06.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nasal",
+    "image": "img/nasal_5.png",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/nasal_5.html",
+    "title": "鼻噴劑噴完可以馬上擤鼻涕嗎？開封後能放多久？",
+    "summary": "輕吸、慢吐，噴完先別急著擤鼻涕。用後擦淨噴頭、蓋回瓶蓋，第一次開封時記下日期。",
+    "sections": [
+      {
+        "heading": "噴的時候怎麼呼吸？",
+        "text": "一般按壓時用鼻子輕輕吸氣，部分產品要求緩緩深吸氣，依裝置說明操作，移開噴頭後用嘴慢慢吐氣。不要用力把藥吸到喉嚨，也不要立刻用力擤鼻。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "用完怎麼收？",
+        "answer": "擦乾淨噴頭、蓋回保護蓋。定期清洗方式看這款噴瓶的說明書。"
+      },
+      {
+        "question": "瓶上還沒過期，開封很久還能用嗎？",
+        "answer": "要同時看包裝效期和開封後使用期限，以較早到期的限制為準。若不記得何時開封或看不懂標示，先請藥師確認。例如內舒拿初次使用後 75 天要丟棄，帝伏寧開封後使用期限是 3 個月。其他產品不能套用同一期限。"
+      },
+      {
+        "question": "家人可以共用嗎？",
+        "answer": "一人一瓶，不共用。噴頭堵住時依說明清洗，不要用針戳。"
+      }
+    ],
+    "altText": "鼻噴劑使用與選擇衛教圖卡第 6 張：配合呼吸，用完蓋好",
+    "keywords": "鼻噴劑開封後可以放多久、鼻噴劑流到喉嚨",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "imageUpdatedAt": "2026-12-22",
+    "references": [
+      {
+        "title": "North Kerrier East PCN｜How to use nasal sprays",
+        "url": "https://northkerriereastpcn.nhs.uk/pcn-services/pcn-service-information/pharmacy-team/how-to-use-nasal-sprays"
+      },
+      {
+        "title": "鼻噴劑使用方式（桃園榮民醫院網站檔案）",
+        "url": "https://www.tyvh.gov.tw/content/uploads/%E9%BC%BB%E5%99%B4%E5%8A%91%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F-2.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "洗鼻器怎麼清潔？拆洗、晾乾與收納",
+        "url": "../cards/nasal_rinse_5.html"
+      },
+      {
+        "title": "鼻噴劑分兩種：救急 vs 每天用",
+        "url": "../cards/allergic_rhinitis_07.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "nasal",
+    "image": "img/nasal_spray_children.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/nasal_spray_children.html",
+    "title": "兒童鼻噴劑幾歲能用？長期使用會影響長高嗎？",
+    "summary": "適用年齡和用量要看這一瓶的成分與規格。就算家人症狀很像，也別把成人的用法套到孩子身上。",
+    "sections": [
+      {
+        "heading": "噴完一瓶還要繼續嗎？",
+        "text": "先核對是短期緩解鼻塞，還是醫師安排的長期控制。若藥袋沒寫何時停，回診時帶上噴瓶和最近症狀紀錄，確認是否調整。是否減量、何時停，依仿單或醫囑。"
+      },
+      {
+        "heading": "常見鼻噴劑幾歲能用？",
+        "text": "請同時核對品名、濃度與許可證。表中年齡不能代替醫師診斷或處方。通鼻型只短期使用，各瓶上限為 3～7 天。",
+        "table": {
+          "headers": [
+            "品名",
+            "許可證字號",
+            "年齡及限制"
+          ],
+          "rows": [
+            [
+              "艾敏釋鼻用噴液懸浮劑",
+              "衛署藥輸字第024877號",
+              "過敏性鼻炎 2 歲起"
+            ],
+            [
+              "內舒拿水溶性鼻用噴液劑",
+              "衛署藥輸字第022924號",
+              "現行指示藥 18 歲起，未滿 18 歲先問醫師"
+            ],
+            [
+              "謀敏態鼻用噴液劑",
+              "衛部藥輸字第028510號",
+              "指示藥 18 歲起，未滿 18 歲先問醫師"
+            ],
+            [
+              "樂鼻寧水性鼻用噴液劑50 µg",
+              "衛部藥製字第058777號",
+              "過敏性鼻炎 2 歲起，處方用"
+            ],
+            [
+              "歐治鼻舒敏抗過敏鼻噴劑",
+              "衛署藥輸字第021477號",
+              "未滿 4 歲禁用，兒童先問醫師。4～11 歲最長 2 個月"
+            ],
+            [
+              "特索寧水性鼻用噴液劑55 µg",
+              "衛署藥製字第057919號",
+              "仿單適應症列成人，用法用量另列6歲以上兒童，兒童使用請依醫師指示。"
+            ],
+            [
+              "碧適清鼻腔定量噴液劑50 µg",
+              "衛署藥製字第045719號",
+              "6 歲起"
+            ],
+            [
+              "歐治鼻噴鼻液0.1%",
+              "衛署藥輸字第024654號",
+              "12 歲起，未滿 12 歲禁用"
+            ],
+            [
+              "歐治鼻噴鼻液0.05%",
+              "衛署藥輸字第025186號",
+              "3 歲起，家長監督"
+            ],
+            [
+              "\"羅得\"利鼻通液0.05%",
+              "衛署藥製字第033076號",
+              "未滿 6 歲先問醫師"
+            ],
+            [
+              "\"中美\"鼻那通噴鼻液0.1%",
+              "衛署藥製字第038772號",
+              "未滿 12 歲先問醫師"
+            ],
+            [
+              "噴立停鼻用噴液劑140 µg",
+              "衛署藥製字第048635號",
+              "5 歲起"
+            ],
+            [
+              "健喬帝伏寧137/50定量鼻噴懸液劑",
+              "衛部藥製字第060851號",
+              "6 歲起，中重度過敏性鼻炎"
+            ]
+          ]
+        }
+      }
+    ],
+    "faq": [
+      {
+        "question": "會不會影響身高？",
+        "answer": "部分類固醇鼻噴劑長期使用時，少數孩子可能出現生長速度變慢。對成年最終身高的影響還不清楚。請醫師評估能控制症狀的最低有效劑量，定期量身高並請醫師評估生長變化，不要因擔心而自行改藥。"
+      },
+      {
+        "question": "小孩睡前又塞住，可以多噴一次嗎？",
+        "answer": "先核對今天已用的次數，別自行加量。如果夜間鼻塞仍影響睡眠，請醫師評估控制情形。"
+      }
+    ],
+    "altText": "鼻噴劑使用與選擇衛教圖卡第 7 張：小孩的鼻噴劑，要一直噴嗎？",
+    "keywords": "兒童鼻噴劑、類固醇鼻噴劑可以長期使用嗎",
+    "updatedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-20",
+    "revisionCredit": "藥師規劃與審閱，AI 協助資料查核與網頁文字撰寫",
+    "references": [
+      {
+        "title": "NHS｜Mometasone nasal spray",
+        "url": "https://www.nhs.uk/medicines/mometasone-nasal-spray/"
+      },
+      {
+        "title": "Kent and Medway formulary｜rhinitis",
+        "url": "https://www.kentandmedwayformulary.nhs.uk/therapeutic-sections/ear-nose-and-oropharynx/nose/nasal-inflammation-nasal-polyps-and-rhinitis/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "懷孕鼻塞流鼻水可以用什麼？",
+        "url": "../cards/pregnancy_minor_rhinitis.html"
+      },
+      {
+        "title": "哺乳期間鼻塞、流鼻水可以用什麼？",
+        "url": "../cards/breastfeeding_minor_rhinitis.html"
+      },
+      {
+        "title": "去鼻塞噴劑，只能短期用",
+        "url": "../cards/allergic_rhinitis_05.html"
+      },
+      {
+        "title": "小孩白天還好，晚上一直咳，能墊高枕頭嗎？",
+        "url": "../cards/child_night_cough.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
   }
 ]
