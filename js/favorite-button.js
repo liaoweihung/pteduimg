@@ -218,6 +218,14 @@
                 showToast('儲存空間不足，未能儲存');
                 return;
             }
+            if (typeof global.shouldTrackAnalytics === 'function' && global.shouldTrackAnalytics() && typeof global.gtag === 'function') {
+                global.gtag('event', 'favorites_toggle', {
+                    action: res.added ? 'add' : 'remove',
+                    item_type: page.type || 'calc',
+                    surface: 'top_bar',
+                    item_key: page.key
+                });
+            }
             showToast(res.added ? '已加入⭐ 常用' : '已從⭐ 常用移除');
         });
 

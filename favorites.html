@@ -220,6 +220,12 @@
         undoStack = Fav.saveUndoStack(undoStack);
     }
 
+    function trackFavEvent(eventName, params) {
+        if (typeof shouldTrackAnalytics === 'function' && shouldTrackAnalytics() && typeof gtag === 'function') {
+            gtag('event', eventName, params || {});
+        }
+    }
+
     function performUndo() {
         if (!undoStack.length) return;
         const last = undoStack[undoStack.length - 1];
@@ -234,6 +240,7 @@
         workspace = wRes.workspace;
         undoStack = Fav.saveUndoStack(undoStack);
         render();
+        trackFavEvent('favorites_layout_change', { action: 'undo' });
         showToast(`已復原：${last.label}（剩餘 ${undoStack.length} 步）`);
     }
 
@@ -800,6 +807,9 @@
                 undoStack.push({ label, favorites: preDragFavs, workspace: preDragWorkspace });
                 undoStack = Fav.saveUndoStack(undoStack);
                 render();
+                trackFavEvent('favorites_layout_change', {
+                    action: result.targetGroupId !== initialDragGroupId ? 'drag_cross_group' : 'drag_reorder'
+                });
                 showToast(label);
             }
         }
@@ -903,6 +913,7 @@
                     undoStack.push({ label, favorites: Fav.getFavorites(), workspace: preGrpDragWorkspace });
                     undoStack = Fav.saveUndoStack(undoStack);
                     render();
+                    trackFavEvent('favorites_group_action', { action: 'reorder', group_count: workspace.groups.length });
                     showToast(label);
                 }
             }
@@ -1071,6 +1082,7 @@
             undoStack = Fav.saveUndoStack(undoStack);
             closeGroupModal();
             render();
+            trackFavEvent('favorites_group_action', { action: 'edit', group_count: workspace.groups.length });
             showToast(`已更新群組「${name}」（${grp.items.length} 項）`);
             return;
         }
@@ -1088,6 +1100,7 @@
         undoStack = Fav.saveUndoStack(undoStack);
         closeGroupModal();
         render();
+        trackFavEvent('favorites_group_action', { action: 'create', group_count: workspace.groups.length });
         showToast(`已建立群組「${name}」${picked.length ? `（含 ${picked.length} 項）` : ''}`);
     }
 
@@ -1125,14 +1138,31 @@
             renderSearch();
         });
         document.getElementById('search-results').addEventListener('click', e => {
-            if (e.target.closest('.search-row-main')) {
+            const searchRow = e.target.closest('.search-row-main');
+            if (searchRow) {
                 rememberReturnToFavorites();
+                const rowBtn = searchRow.parentElement?.querySelector('[data-toggle-key]');
+                const key = rowBtn?.dataset.toggleKey || '';
+                const it = resolveItem(key);
+                trackFavEvent('favorites_open_item', {
+                    item_type: it?.itemType || (pagesByKey[key]?.type || 'card'),
+                    source_area: 'search',
+                    item_key: key
+                });
                 return;
             }
             const toggleBtn = e.target.closest('[data-toggle-key]');
             if (!toggleBtn) return;
-            const res = toggleFavoriteWithUndo(toggleBtn.dataset.toggleKey, toggleBtn.dataset.toggleTitle);
+            const key = toggleBtn.dataset.toggleKey;
+            const res = toggleFavoriteWithUndo(key, toggleBtn.dataset.toggleTitle);
             if (!res.ok) return;
+            const it = resolveItem(key);
+            trackFavEvent('favorites_toggle', {
+                action: res.added ? 'add' : 'remove',
+                item_type: it?.itemType || (pagesByKey[key]?.type || 'card'),
+                surface: 'favorites_search',
+                item_key: key
+            });
             render();
             showToast(res.added ? '已加入⭐ 常用' : '已從⭐ 常用移除');
         });
@@ -1142,6 +1172,7 @@
                 workspace.density = btn.dataset.density;
                 persistWorkspace();
                 render();
+                trackFavEvent('favorites_layout_change', { action: 'density', density: workspace.density });
             });
         });
 
@@ -1201,6 +1232,7 @@
             persistWorkspace();
             closeGroupModal();
             render();
+            trackFavEvent('favorites_group_action', { action: 'delete', group_count: workspace.groups.length });
             showToast(`已刪除群組「${g.name}」（項目已移回基礎群組）`);
         });
         document.getElementById('group-modal').addEventListener('click', e => {
@@ -1225,8 +1257,18 @@
         const groupsRoot = document.getElementById('groups-root');
         groupsRoot.addEventListener('click', e => {
             if (dragStarted || grpDragStarted) return;
-            if (e.target.closest('.item-open-link')) {
+            const openLink = e.target.closest('.item-open-link');
+            if (openLink) {
                 rememberReturnToFavorites();
+                const cardEl = openLink.closest('.fav-card');
+                const key = cardEl?.dataset.favKey || '';
+                const gid = cardEl?.dataset.groupId || '';
+                const it = resolveItem(key);
+                trackFavEvent('favorites_open_item', {
+                    item_type: it?.itemType || 'card',
+                    source_area: gid ? 'group' : 'base_group',
+                    item_key: key
+                });
                 return;
             }
 
@@ -1275,6 +1317,12 @@
                 const item = resolveItem(key);
                 const res = toggleFavoriteWithUndo(key, item?.title);
                 if (!res.ok) return;
+                trackFavEvent('favorites_toggle', {
+                    action: 'remove',
+                    item_type: item?.itemType || 'card',
+                    surface: 'favorites_edit',
+                    item_key: key
+                });
                 render(); showToast('已從⭐ 常用移除（可按復原）'); return;
             }
 
