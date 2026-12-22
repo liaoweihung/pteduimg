@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：473
-- 失敗頁數：109
+- 失敗頁數：110
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -587,3 +587,4 @@
 | nasal | 噴鼻劑要朝哪裡？用對側手，讓噴頭朝外 | https://liaoweihung.github.io/pteduimg/cards/nasal_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | nasal | 鼻噴劑噴完可以馬上擤鼻涕嗎？開封後能放多久？ | https://liaoweihung.github.io/pteduimg/cards/nasal_5.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | nasal | 兒童鼻噴劑幾歲能用？長期使用會影響長高嗎？ | https://liaoweihung.github.io/pteduimg/cards/nasal_spray_children.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| low_dose_aspirin | 伯基、安心平（低劑量阿斯匹靈）怎麼吃？飯前吃、忘記吃、拔牙要停嗎 | https://liaoweihung.github.io/pteduimg/cards/low_dose_aspirin_bokey_espin.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

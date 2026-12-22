@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-vf019be6770282809b4e9f22e';
+const CACHE_NAME = 'pwa-cache-vf6c204bf1d06fb9d5d115c02';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -503,6 +503,7 @@ const urlsToCache = [
   "./img/lecotin_solution.webp",
   "./img/liquid_medicine_storage_01.webp",
   "./img/liquid_medicine_storage_02.webp",
+  "./img/low_dose_aspirin_bokey_espin.webp",
   "./img/macsafe_suspension.webp",
   "./img/magnesium_oxide_constipation.webp",
   "./img/mebendazole_two_weeks.webp",
@@ -1428,6 +1429,7 @@ const urlsToCache = [
   "./cards/infant_phlegm_chest_percussion.html",
   "./cards/child_night_cough.html",
   "./cards/child_cough_medicine_combination.html",
+  "./cards/low_dose_aspirin_bokey_espin.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -1910,6 +1912,7 @@ const imageVersions = {
   "./img/lecotin_solution.webp": "02e6ca64fca690359c5b8f45a507e1651cf23e5bbcfb1338a299af3ad9521cf5",
   "./img/liquid_medicine_storage_01.webp": "537c21f6043c16d5b136c5d337fd7ea224ed05f93bc1b719e828322b6fe3b949",
   "./img/liquid_medicine_storage_02.webp": "f07a4dc76261ad71ecff5dddf23895f24567113e3b7b1fa2718aef59708d7d91",
+  "./img/low_dose_aspirin_bokey_espin.webp": "29a35b8d3c4f9192cf93a8159bd5acc9ba53fc5b3791f48835191d43251e17c2",
   "./img/macsafe_suspension.webp": "54fb8fb2b968df30231b03e24fab582513a23fef3183838f940235ace89c7a2e",
   "./img/magnesium_oxide_constipation.webp": "e95f52d6ad678a2ef4ee8f1fca80ae66b84d06fe086105aebc290744024c6421",
   "./img/mebendazole_two_weeks.webp": "530c04439eef573ddd57bd41afcf1cb3a641a34f5313ded5754868ac8b97ae29",

@@ -6700,5 +6700,34 @@
       "img/child_night_cough.webp",
       "img/child_cough_medicine_combination.webp"
     ]
+  },
+  "low_dose_aspirin": {
+    "title": "低劑量阿斯匹靈",
+    "category": "pharmacist_product",
+    "topics": [
+      "chronic_conditions",
+      "elderly_care"
+    ],
+    "departments": [
+      "cardiology",
+      "family_medicine"
+    ],
+    "order": 131,
+    "hidden": false,
+    "icon": "💊",
+    "tags": [
+      "低劑量阿斯匹靈",
+      "阿斯匹靈",
+      "Aspirin",
+      "抗血小板藥",
+      "伯基",
+      "安心平",
+      "心血管預防",
+      "中風預防"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/low_dose_aspirin_bokey_espin.webp"
+    ]
   }
 }
