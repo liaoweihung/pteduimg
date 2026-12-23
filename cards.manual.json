@@ -1495,6 +1495,9 @@
     "showFooter": true,
     "topics": [
       "intimate_health"
+    ],
+    "related_series": [
+      "vulvar_itch"
     ]
   },
   "vag_oint": {
@@ -6665,7 +6668,8 @@
     ],
     "showFooter": true,
     "related_series": [
-      "condom_use"
+      "condom_use",
+      "vulvar_itch"
     ],
     "steps": [
       "img/urethritis_what_and_causes.webp",
@@ -6703,6 +6707,43 @@
       "img/mosquito_bite_itch_medicines.webp",
       "img/mycomb_cream.webp",
       "img/gentasone_cream.webp"
+    ]
+  },
+  "vulvar_itch": {
+    "title": "私密處癢怎麼辦？原因、用藥與清潔",
+    "category": "public_education",
+    "topics": [
+      "intimate_health"
+    ],
+    "departments": [
+      "obstetrics_gynecology",
+      "family_medicine",
+      "dermatology"
+    ],
+    "order": 134,
+    "hidden": false,
+    "icon": "🌷",
+    "tags": [
+      "私密處癢",
+      "私密處搔癢",
+      "外陰癢",
+      "陰道炎",
+      "念珠菌感染",
+      "陰道塞劑",
+      "陰道分泌物"
+    ],
+    "showFooter": true,
+    "related_series": [
+      "vaginal",
+      "urethritis"
+    ],
+    "steps": [
+      "img/vulvar_itch_causes.webp",
+      "img/vulvar_itch_discharge_when_to_see_doctor.webp",
+      "img/vulvar_itch_creams.webp",
+      "img/vulvar_itch_otc_vaginal_tablet.webp",
+      "img/vulvar_itch_recurrent.webp",
+      "img/vulvar_itch_cleaning.webp"
     ]
   }
 }

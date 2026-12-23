@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v9c454282861c968d9c309943';
+const CACHE_NAME = 'pwa-cache-v5df35c13e0d1f1c5e95e2c80';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -751,6 +751,12 @@ const urlsToCache = [
   "./img/voren_patch_60mg.webp",
   "./img/voren_sr_100mg_tablet.webp",
   "./img/voren_suppositories_12_5_50mg.webp",
+  "./img/vulvar_itch_causes.webp",
+  "./img/vulvar_itch_cleaning.webp",
+  "./img/vulvar_itch_creams.webp",
+  "./img/vulvar_itch_discharge_when_to_see_doctor.webp",
+  "./img/vulvar_itch_otc_vaginal_tablet.webp",
+  "./img/vulvar_itch_recurrent.webp",
   "./img/wakamoto_probiotic.webp",
   "./img/wakamoto_strong.webp",
   "./img/wakamoto_vs_biofermin.webp",
@@ -1471,6 +1477,12 @@ const urlsToCache = [
   "./cards/mosquito_bite_itch_medicines.html",
   "./cards/mycomb_cream.html",
   "./cards/gentasone_cream.html",
+  "./cards/vulvar_itch_causes.html",
+  "./cards/vulvar_itch_discharge_when_to_see_doctor.html",
+  "./cards/vulvar_itch_creams.html",
+  "./cards/vulvar_itch_otc_vaginal_tablet.html",
+  "./cards/vulvar_itch_recurrent.html",
+  "./cards/vulvar_itch_cleaning.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -2201,6 +2213,12 @@ const imageVersions = {
   "./img/voren_patch_60mg.webp": "ae904ffaf004f8bfd7d2bfa92e32b42112cdbc710ea66012e5009f46aca3f66e",
   "./img/voren_sr_100mg_tablet.webp": "d3cc24c758aabeae86ebe9b482072ab011ae6498e5fdec152a21329f274a2399",
   "./img/voren_suppositories_12_5_50mg.webp": "3c412f65fa04489e0e0a39f88e45fecc3c4d76568c999518655fd2cf1e2a5716",
+  "./img/vulvar_itch_causes.webp": "d5f70525069f21f839d599e568252c31c84f470a732cdcd736684e165de670c5",
+  "./img/vulvar_itch_cleaning.webp": "ba0e706037fc79cd8a4ffde83629ff8b3be856f4f1647a76a2c94030afee4590",
+  "./img/vulvar_itch_creams.webp": "bd3c6c22ff4a3d7534c215457787897c22ebf36b8273311dd64fb56903391733",
+  "./img/vulvar_itch_discharge_when_to_see_doctor.webp": "d7fcb05996bf0ec1354881513b0634c8b9592bd6761de423d8696f2fd1501f36",
+  "./img/vulvar_itch_otc_vaginal_tablet.webp": "c2fa20ca68ad740fc292e5219fcbaddfb610314bb7b672866491d5a0086435a3",
+  "./img/vulvar_itch_recurrent.webp": "720741042d501456900a5d6e401cfdd61e866a3288dde8c7540d0828de03a122",
   "./img/wakamoto_probiotic.webp": "5a74ca1ac626f68bbec6877f7dd7584744872072834746c532f87f9b283d0933",
   "./img/wakamoto_strong.webp": "785241f192154b3fbca30adc7f2652860aa451354daeb032d2ddba8177514b72",
   "./img/wakamoto_vs_biofermin.webp": "8904640f531962c4c8fce51df05964ec50b112da28a27c799e9694f470562387",

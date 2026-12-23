@@ -47366,5 +47366,539 @@
     "matchConfidence": "high",
     "needsMedicalReview": true,
     "keywords": "甘德松親水性軟膏、Gentasone、原味、薄荷版、小孩能擦嗎、一天幾次"
+  },
+  {
+    "cardId": "vulvar_itch",
+    "image": "img/vulvar_itch_causes.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_causes.html",
+    "title": "私密處癢，一定是念珠菌感染嗎？",
+    "summary": "不一定。感染、清潔用品刺激、皮膚病和停經後的變化都可能造成私密處搔癢。原因不同，用藥也不同。",
+    "sections": [
+      {
+        "heading": "常見原因有四類",
+        "text": "",
+        "blocks": [
+          {
+            "items": [
+              "感染：念珠菌、滴蟲等。",
+              "刺激或過敏：衛生棉、香味濕紙巾、清潔用品、緊身褲，也可能是擦在外陰的藥膏。",
+              "皮膚病：濕疹、乾癬、慢性單純性苔癬、硬化性苔癬。",
+              "荷爾蒙變化：停經後雌激素下降，可能乾澀、搔癢或性交疼痛。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "為什麼不能先當成念珠菌來治？",
+        "text": "搔癢、疼痛和分泌物改變，都不是念珠菌感染獨有的症狀。自行用錯藥，可能延誤其他疾病的治療。"
+      },
+      {
+        "heading": "停經後一直癢，要留意什麼？",
+        "text": "除了乾澀，也可能是硬化性苔癬。這種皮膚病會出現發癢的白斑，皮膚容易破，50 歲以上女性較常見。它不是感染，也不會傳染，但會增加外陰癌的風險。整體風險不高，仍需就醫並定期回診。平常也要自己檢查，如果擦藥後皮膚仍增厚、疼痛或潰瘍超過兩週，請提早回診。",
+        "blocks": [
+          "停經後的萎縮性陰道炎也會乾燥、搔癢、灼熱，同樣可以治療，請先就醫確認。"
+        ]
+      },
+      {
+        "heading": "什麼情況要檢查？",
+        "text": "外陰出現白斑、破皮、腫塊、皮膚變厚，或潰瘍一直不好，請看婦產科。醫師可能採集分泌物，必要時取一小塊皮膚化驗。"
+      }
+    ],
+    "altText": "私密處癢怎麼辦？原因、用藥與清潔衛教圖卡第 1 張：私密處癢，一定是念珠菌感染嗎？",
+    "keywords": "私密處癢原因、外陰癢不是念珠菌、停經後私密處癢、外陰白斑",
+    "updatedAt": "2026-12-23",
+    "sourceCheckedAt": "2026-12-23",
+    "revisionCredit": "Claude Code 撰寫與查核（v3），Codex 覆核 v2",
+    "references": [
+      {
+        "title": "臺北榮民總醫院家庭醫學科：私密處癢怎麼辦？淺談女性陰部搔癢",
+        "url": "https://wd.vghtpe.gov.tw/fm/files/11303%E6%A6%AE%E7%B8%BD%E4%BA%BA%E7%B0%A1%E6%B7%B3%E7%BE%BD%E9%86%AB%E5%B8%AB_%E7%A7%81%E5%AF%86%E8%99%95%E7%99%A2%E6%80%8E%E9%BA%BC%E8%BE%A6%EF%BC%9F%E6%B7%BA%E8%AB%87%E5%A5%B3%E6%80%A7%E9%99%B0%E9%83%A8%E6%90%94%E7%99%A2.pdf"
+      },
+      {
+        "title": "美國 CDC 性傳染感染治療指引 2021",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/"
+      },
+      {
+        "title": "Vulvar Pruritus 綜論（2021）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8058221/"
+      },
+      {
+        "title": "NHS：Lichen sclerosus",
+        "url": "https://www.nhs.uk/conditions/lichen-sclerosus/"
+      },
+      {
+        "title": "NHS：Vaginal dryness",
+        "url": "https://www.nhs.uk/symptoms/vaginal-dryness/"
+      },
+      {
+        "title": "英國皇家婦產科醫學會：Skin conditions of the vulva（2013）",
+        "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/skin-conditions-of-the-vulva/"
+      },
+      {
+        "title": "美國婦產科醫學會：Disorders of the Vulva",
+        "url": "https://www.acog.org/womens-health/faqs/disorders-of-the-vulva-common-causes-of-vulvar-pain-burning-and-itching"
+      },
+      {
+        "title": "英國 BASHH 外陰疾病指引（2024）",
+        "url": "https://www.bashh.org/_userfiles/pages/files/bashh_vulval_guidelines_2024.pdf"
+      },
+      {
+        "title": "英國皮膚科醫學會：Lichen sclerosus in females（2026 年 9 月更新）",
+        "url": "https://bad.org.uk/pils/lichen-sclerosus-in-females"
+      },
+      {
+        "title": "高雄榮民總醫院：惱人的陰道炎（2023 修訂）",
+        "url": "https://wwwfs.vghks.gov.tw/Download.ashx?icon=.pdf&n=5oOx5Lq655qE6Zmw6YGT54KOLnBkZg%3D%3D&u=LzAwMS9WZ2hrc1VwbG9hZEZpbGVzLzI5NS9yZWxmaWxlLzEyODIyLzE0MDIwOC8yZGFlOGIzZC0wOGUyLTQ0YjUtYjYwYS1jZmZhMDAyNjJmYmUucGRm"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "vulvar_itch",
+    "image": "img/vulvar_itch_discharge_when_to_see_doctor.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_discharge_when_to_see_doctor.html",
+    "title": "分泌物變了又很癢，要看醫師嗎？",
+    "summary": "第一次發生、分泌物異常、疼痛，或搔癢超過一週沒有改善，都應該就醫。顏色和氣味只能當線索，不能確診。",
+    "sections": [
+      {
+        "heading": "分泌物有哪些線索？",
+        "text": "",
+        "blocks": [
+          {
+            "items": [
+              "白色塊狀，多半沒有異味：可能是念珠菌感染，常合併外陰搔癢。",
+              "灰白色、有異味：可能是細菌性陰道炎，很多人沒有症狀。",
+              "黃到黃綠色、有異味：可能是滴蟲感染，也有很多人沒有明顯症狀。"
+            ]
+          },
+          "這些表現會重疊，也可能同時有兩種感染，需要檢查分泌物才能確認。"
+        ]
+      },
+      {
+        "heading": "分泌物都是生病嗎？",
+        "text": "不是。透明或白色、沒有異味的分泌物通常是正常的。如果量、顏色、氣味或濃稠度和平常不同，再留意是否發炎。"
+      },
+      {
+        "heading": "要盡快就醫的情況",
+        "text": "發燒或發冷、下腹痛、外陰或陰道有潰瘍或水泡、不正常陰道出血，請盡快就醫，不要先買藥試。"
+      },
+      {
+        "heading": "看診前可以記下",
+        "text": "",
+        "blocks": [
+          {
+            "items": [
+              "什麼時候開始癢，癢在外陰還是陰道裡。",
+              "分泌物的顏色、氣味和量。",
+              "最近用過的藥膏、塞劑、抗生素和清潔用品。",
+              "是否懷孕、有沒有糖尿病、近期性接觸。"
+            ]
+          }
+        ]
+      }
+    ],
+    "altText": "私密處癢怎麼辦？原因、用藥與清潔衛教圖卡第 2 張：分泌物變了又很癢，要看醫師嗎？",
+    "keywords": "分泌物豆腐渣、分泌物黃綠色、白帶異味、私密處癢看哪科",
+    "updatedAt": "2026-12-23",
+    "sourceCheckedAt": "2026-12-23",
+    "revisionCredit": "Claude Code 撰寫與查核（v3），Codex 覆核 v2",
+    "references": [
+      {
+        "title": "臺北榮民總醫院家庭醫學科：私密處癢怎麼辦？淺談女性陰部搔癢",
+        "url": "https://wd.vghtpe.gov.tw/fm/files/11303%E6%A6%AE%E7%B8%BD%E4%BA%BA%E7%B0%A1%E6%B7%B3%E7%BE%BD%E9%86%AB%E5%B8%AB_%E7%A7%81%E5%AF%86%E8%99%95%E7%99%A2%E6%80%8E%E9%BA%BC%E8%BE%A6%EF%BC%9F%E6%B7%BA%E8%AB%87%E5%A5%B3%E6%80%A7%E9%99%B0%E9%83%A8%E6%90%94%E7%99%A2.pdf"
+      },
+      {
+        "title": "臺大醫院健康電子報：陰道炎的治療（2012）",
+        "url": "https://epaper.ntuh.gov.tw/health/201205/pdf/%E9%99%B0%E9%81%93%E7%82%8E%E7%9A%84%E6%B2%BB%E7%99%82.pdf"
+      },
+      {
+        "title": "美國 CDC 性傳染感染治療指引 2021",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：卡黴速停陰道錠500毫克 衛署藥輸字第017335號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC017335%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：黴可治陰道錠500毫克 衛部藥製字第059899號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC059899%E8%99%9F"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "vulvar_itch",
+    "image": "img/vulvar_itch_creams.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_creams.html",
+    "title": "強力施美、美康可以擦私密處嗎？",
+    "summary": "強力施美藥膏的仿單寫明不可用於陰道、外陰部。美康乳膏是含類固醇的處方藥，要由醫師指定位置和天數。倍絡宜的仿單把生殖器搔癢症列為禁忌。不要拿剩藥來擦。",
+    "sections": [
+      {
+        "heading": "強力施美藥膏",
+        "text": "這是止癢的指示藥，含抗組織胺、局部麻醉劑、水楊酸甲酯、薄荷腦和樟腦。仿單規定不可用在黏膜，並列出陰道、陰囊和外陰部。擦了出現灼熱、刺痛或發紅，請立即停用，帶著仿單問醫師或藥師。"
+      },
+      {
+        "heading": "醫師說可以擦，藥局卻說不行，要聽誰？",
+        "text": "強力施美的仿單寫明不可用於外陰部或陰道。如果聽到的指示不同，先不要擦。請帶藥袋和藥膏，請藥師與開方醫師核對藥名、部位和替代的處理方式。"
+      },
+      {
+        "heading": "美康乳膏",
+        "text": "美康含類固醇、兩種抗生素和對付念珠菌的 nystatin。醫師可能用在濕疹合併細菌或念珠菌感染。仿單沒有寫明能不能擦外陰，所以要照醫師指定的部位和天數使用。長期使用可能讓皮膚萎縮。懷孕或可能懷孕時應避免使用，除非醫師評估有必要。"
+      },
+      {
+        "heading": "倍絡宜呢？",
+        "text": "倍絡宜乳膏和軟膏含強效類固醇 clobetasol，須由醫師處方。兩者的仿單都把肛門及生殖器搔癢症列為禁忌，也不適合用來治療黴菌或細菌引起的皮膚感染。私密處癢時，不要自行拿來擦。硬化性苔癬等外陰皮膚病有時需要強效類固醇，要由醫師診斷後決定。"
+      },
+      {
+        "heading": "有些藥膏寫著可治外陰搔癢，就能一直擦嗎？",
+        "text": "不行。這類藥膏可能含類固醇。感染和濕疹有時不容易分辨，誤用類固醇可能讓感染惡化。"
+      }
+    ],
+    "altText": "私密處癢怎麼辦？原因、用藥與清潔衛教圖卡第 3 張：強力施美、美康可以擦私密處嗎？",
+    "keywords": "施美可以擦私密處嗎、強力施美外陰、美康私密處、倍絡宜外陰、私密處癢擦什麼藥膏",
+    "updatedAt": "2026-12-23",
+    "sourceCheckedAt": "2026-12-23",
+    "revisionCredit": "Claude Code 撰寫與查核（v3），Codex 覆核 v2",
+    "references": [
+      {
+        "title": "食品藥物管理署藥品仿單：強力施美藥膏 內衛藥製字第004550號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E5%85%A7%E8%A1%9B%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC004550%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：\"杏輝\"美康乳膏 衛署藥製字第021924號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC021924%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：倍絡宜乳膏0.5毫克/公克 衛署藥製字第044919號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC044919%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：倍絡宜軟膏0.5毫克/公克 衛署藥製字第045105號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC045105%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：\"黃氏\"好膚康軟膏 內衛藥製字第000813號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E5%85%A7%E8%A1%9B%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC000813%E8%99%9F"
+      },
+      {
+        "title": "NHS：Lichen sclerosus",
+        "url": "https://www.nhs.uk/conditions/lichen-sclerosus/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "vulvar_itch",
+    "image": "img/vulvar_itch_otc_vaginal_tablet.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_otc_vaginal_tablet.html",
+    "title": "可以自己到藥局買陰道塞劑嗎？",
+    "summary": "曾由醫師診斷過念珠菌感染，而且這次症狀相同，可以先問藥師。第一次發生、懷孕、可能懷孕、哺乳、18 歲以下（含 18 歲）或半年內發作 2 次以上，請先看醫師。",
+    "sections": [
+      {
+        "heading": "哪些塞劑不用處方？",
+        "text": "部分 clotrimazole 陰道錠和 miconazole 陰道乳膏屬於指示藥，可向藥師諮詢購買。同樣成分也有處方藥，請看外盒標示。clotrimazole 指示藥的例子有卡黴速停陰道錠500毫克和黴可治陰道錠500毫克。"
+      },
+      {
+        "heading": "先看醫師的情況",
+        "text": "",
+        "blocks": [
+          {
+            "items": [
+              "第一次出現症狀。",
+              "懷孕、可能懷孕或正在哺乳。懷孕最初 3 個月請勿使用卡黴速停陰道錠500毫克。",
+              "18 歲以下（含 18 歲）。",
+              "半年內發作 2 次以上，或治療後 2 個月內又發作。",
+              "有糖尿病、免疫功能低下，或陰唇、陰道口也有感染症狀。",
+              "曾有性病，或伴侶有性病。",
+              "發燒、下腹痛、背痛、解尿疼痛、分泌物惡臭、潰瘍、水泡或陰道出血。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "月經來可以用嗎？",
+        "text": "要看產品。上述兩款陰道錠的仿單都寫明月經期不可使用，要在月經來之前用完。有些 miconazole 陰道乳膏的仿單則寫月經期仍可使用。買藥時請告訴藥師月經大約何時會來。"
+      },
+      {
+        "heading": "要用幾天？",
+        "text": "卡黴速停和黴可治陰道錠500毫克都是一錠一個療程，用一次就好，不要自行加用。可寧、膚柔陰道乳膏的療程是連續 7 天。"
+      },
+      {
+        "heading": "用藥期間要注意",
+        "text": "",
+        "blocks": [
+          {
+            "items": [
+              "陰道錠在睡前放入，盡量放到陰道深處。",
+              "不要使用衛生棉條、陰道沖洗器或殺精劑。",
+              "避免性行為。陰道錠可能降低保險套和子宮帽等乳膠產品的效果。",
+              "太乾燥時，陰道錠可能無法完全溶解而掉出碎屑，可請教藥師是否改用乳膏。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "用了沒好怎麼辦？",
+        "text": "用上述陰道錠後 3 天沒有改善，請看醫師，不要再買一盒來試。不論陰道錠或乳膏，症狀變嚴重時請立即停用並就醫。乳膏用了沒有改善，也要停用並就醫。"
+      }
+    ],
+    "altText": "私密處癢怎麼辦？原因、用藥與清潔衛教圖卡第 4 張：可以自己到藥局買陰道塞劑嗎？",
+    "keywords": "陰道塞劑藥局可以買嗎、念珠菌塞劑、月經來可以塞塞劑嗎、陰道塞劑藥渣、塞劑保險套",
+    "updatedAt": "2026-12-23",
+    "sourceCheckedAt": "2026-12-23",
+    "revisionCredit": "Claude Code 撰寫與查核（v3），Codex 覆核 v2",
+    "references": [
+      {
+        "title": "食品藥物管理署藥品仿單：卡黴速停陰道錠500毫克 衛署藥輸字第017335號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC017335%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：黴可治陰道錠500毫克 衛部藥製字第059899號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC059899%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：可寧陰道乳膏 衛署藥製字第023035號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC023035%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：膚柔私密乳膏 衛部藥製字第061855號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC061855%E8%99%9F"
+      },
+      {
+        "title": "NHS：Thrush in men and women",
+        "url": "https://www.nhs.uk/conditions/thrush-in-men-and-women/"
+      },
+      {
+        "title": "美國 CDC 性傳染感染治療指引 2021",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "related_links": [
+      {
+        "title": "陰道塞劑怎麼塞？",
+        "url": "../cards/vag_1.html"
+      }
+    ]
+  },
+  {
+    "cardId": "vulvar_itch",
+    "image": "img/vulvar_itch_recurrent.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_recurrent.html",
+    "title": "念珠菌為什麼一直復發？",
+    "summary": "一直復發時，可能不是念珠菌，也可能是菌種不同，或有血糖控制不佳等因素。請回診採樣檢查，不要一直換塞劑。",
+    "sections": [
+      {
+        "heading": "可能的原因",
+        "text": "",
+        "blocks": [
+          {
+            "items": [
+              "其實是細菌性陰道炎、滴蟲感染或皮膚病。",
+              "不是最常見的白色念珠菌，一般抗黴菌藥效果較差。",
+              "常用抗生素、血糖控制不佳或免疫力較差。"
+            ]
+          },
+          "多數反覆感染的人找不到明顯原因，不代表清潔沒做好。"
+        ]
+      },
+      {
+        "heading": "回診會做什麼？",
+        "text": "美國指引把一年內有症狀的念珠菌感染 3 次以上視為反覆發作，歐洲和英國指引是 4 次以上。不必等到這個次數，半年內發作 2 次以上就請就醫。醫師可能採樣培養、確認菌種，並評估是否需要驗血糖。治療時間可能比單次感染長，請依醫師安排。"
+      },
+      {
+        "heading": "伴侶要一起治療嗎？",
+        "text": "",
+        "blocks": [
+          {
+            "items": [
+              "念珠菌：通常不必。伴侶也癢或發炎時，才需要就醫治療。",
+              "滴蟲：現任性伴侶要同時治療。雙方完成治療、症狀消失前，避免性行為。",
+              "細菌性陰道炎：美國婦產科醫學會 2025 年更新建議，成人反覆發作且有症狀時，可和醫師討論男性性伴侶是否同時治療。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "吃或塞益生菌有用嗎？",
+        "text": "正在發作時，不要用益生菌取代藥物。美國和英國指引都認為，用益生菌治療念珠菌感染的證據不足。",
+        "blocks": [
+          "至於預防復發，有些研究發現復發較少，但研究品質和使用的菌種不一，英國指引仍認為證據不足。想搭配使用，先問醫師或藥師。"
+        ]
+      },
+      {
+        "heading": "可以自己買硼酸塞劑嗎？",
+        "text": "不建議。國外指引只在特定情況使用，例如非白色念珠菌感染反覆發作。截至網頁製作日，硼酸陰道塞劑在台灣無有效藥證。硼酸誤食可能致命，懷孕或可能懷孕時不要使用。需要時請由醫師評估。"
+      }
+    ],
+    "altText": "私密處癢怎麼辦？原因、用藥與清潔衛教圖卡第 5 張：念珠菌為什麼一直復發？",
+    "keywords": "念珠菌反覆感染、念珠菌一直復發、念珠菌伴侶要治療嗎、硼酸塞劑、陰道益生菌",
+    "updatedAt": "2026-12-23",
+    "sourceCheckedAt": "2026-12-23",
+    "revisionCredit": "Claude Code 撰寫與查核（v3），Codex 覆核 v2",
+    "references": [
+      {
+        "title": "美國 CDC 性傳染感染治療指引 2021",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/"
+      },
+      {
+        "title": "英國 BASHH 外陰陰道念珠菌指引（2019）",
+        "url": "https://www.bashh.org/_userfiles/pages/files/resources/vvc_ijsa_pdf.pdf"
+      },
+      {
+        "title": "歐洲 IUSTI/WHO 陰道分泌物指引（2018，託管頁）",
+        "url": "https://abptgic-rj.com.br/wp-content/uploads/2020/10/2018-IUSTI-WHO-MANEJO-CORRIMENTO-VAGINAL.pdf"
+      },
+      {
+        "title": "澳洲 STI 指引：Candidiasis",
+        "url": "https://sti.guidelines.org.au/sexually-transmissible-infections/candidiasis/"
+      },
+      {
+        "title": "硼酸陰道使用安全性回顧（2021）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10100571/"
+      },
+      {
+        "title": "益生菌統合分析（2024）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38802199/"
+      },
+      {
+        "title": "益生菌系統性回顧（2023）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38784519/"
+      },
+      {
+        "title": "臺大醫院健康電子報：陰道炎的治療（2012）",
+        "url": "https://epaper.ntuh.gov.tw/health/201205/pdf/%E9%99%B0%E9%81%93%E7%82%8E%E7%9A%84%E6%B2%BB%E7%99%82.pdf"
+      },
+      {
+        "title": "NHS：Thrush in men and women",
+        "url": "https://www.nhs.uk/conditions/thrush-in-men-and-women/"
+      },
+      {
+        "title": "美國婦產科醫學會 Clinical Practice Update：Concurrent Sexual Partner Therapy to Prevent Bacterial Vaginosis Recurrence（2025，文獻紀錄）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41100865/"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：卡黴速停陰道錠500毫克 衛署藥輸字第017335號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC017335%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：黴可治陰道錠500毫克 衛部藥製字第059899號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC059899%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署：全部藥品許可證資料集（2026-12-22 版）",
+        "url": "https://data.gov.tw/dataset/9122"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "vulvar_itch",
+    "image": "img/vulvar_itch_cleaning.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_cleaning.html",
+    "title": "私密處越洗越癢？怎麼清潔才對",
+    "summary": "平常用溫水清洗外陰，再輕輕拍乾就好。過度清潔、沖洗陰道和香味產品，都可能造成刺激。",
+    "sections": [
+      {
+        "heading": "怎麼洗？",
+        "text": "用溫水沖洗外陰，輕輕拍乾，不要搓揉。避免反覆清洗。陰道裡面不需要沖洗，沖洗可能破壞正常菌叢，也和細菌性陰道炎有關。"
+      },
+      {
+        "heading": "需要買弱酸性私密清潔露嗎？",
+        "text": "不一定需要，清水就可以。如果想用清潔用品，選溫和、無香料的，只洗外陰，若覺得刺激就停用。目前沒有找到證據支持弱酸性清潔用品可以預防搔癢。"
+      },
+      {
+        "heading": "除毛後很癢怎麼辦？",
+        "text": "陰毛沒有非除不可的醫學理由。刮除可能傷到皮膚，造成疹子、毛髮內生或感染；除毛膏也可能刺激外陰。想整理時，用修剪的方式較安全。"
+      },
+      {
+        "heading": "哪些東西容易刺激？",
+        "text": "含香料的肥皂、濕紙巾、衛生紙、噴霧、衛生棉和護墊都可能刺激外陰。換了新產品後開始癢，先停用該產品。"
+      },
+      {
+        "heading": "藥局賣的灌洗液可以天天用嗎？",
+        "text": "不要當成日常清潔用品。有些陰道灌洗液是指示藥，各有使用次數和禁忌，例如含碘產品不適合甲狀腺疾病患者。需要使用時，先問醫師或藥師，並照仿單使用。"
+      },
+      {
+        "heading": "衣物和經期",
+        "text": "穿透氣棉質內褲，避免緊身褲。衛生棉要勤更換，護墊只在需要時使用。"
+      },
+      {
+        "heading": "很癢時可以先怎麼做？",
+        "text": "如果懷疑是產品刺激，先停用，再用毛巾包著冰敷袋短時間冷敷。也可以薄薄擦一層純凡士林保護外陰皮膚，不要塗進陰道，也避免接觸乳膠保險套，以免破裂。"
+      },
+      {
+        "heading": "什麼時候要就醫？",
+        "text": "第一次癢、分泌物異常或疼痛，請就醫。發燒或下腹痛要盡快就醫。如果只是輕微搔癢、懷疑是產品刺激，停用後超過一週沒有改善，也要就醫。"
+      }
+    ],
+    "altText": "私密處癢怎麼辦？原因、用藥與清潔衛教圖卡第 6 張：私密處越洗越癢？怎麼清潔才對",
+    "keywords": "私密處清潔、弱酸性私密清潔露、私密處除毛很癢、私密處越洗越癢、私密處可以用沐浴乳嗎、陰道灌洗、護墊癢",
+    "updatedAt": "2026-12-23",
+    "sourceCheckedAt": "2026-12-23",
+    "revisionCredit": "Claude Code 撰寫與查核（v3），Codex 覆核 v2",
+    "references": [
+      {
+        "title": "臺北榮民總醫院家庭醫學科：私密處癢怎麼辦？淺談女性陰部搔癢",
+        "url": "https://wd.vghtpe.gov.tw/fm/files/11303%E6%A6%AE%E7%B8%BD%E4%BA%BA%E7%B0%A1%E6%B7%B3%E7%BE%BD%E9%86%AB%E5%B8%AB_%E7%A7%81%E5%AF%86%E8%99%95%E7%99%A2%E6%80%8E%E9%BA%BC%E8%BE%A6%EF%BC%9F%E6%B7%BA%E8%AB%87%E5%A5%B3%E6%80%A7%E9%99%B0%E9%83%A8%E6%90%94%E7%99%A2.pdf"
+      },
+      {
+        "title": "臺大醫院健康電子報：陰道炎的治療（2012）",
+        "url": "https://epaper.ntuh.gov.tw/health/201205/pdf/%E9%99%B0%E9%81%93%E7%82%8E%E7%9A%84%E6%B2%BB%E7%99%82.pdf"
+      },
+      {
+        "title": "NHS：Thrush in men and women",
+        "url": "https://www.nhs.uk/conditions/thrush-in-men-and-women/"
+      },
+      {
+        "title": "美國婦產科醫學會：Disorders of the Vulva",
+        "url": "https://www.acog.org/womens-health/faqs/disorders-of-the-vulva-common-causes-of-vulvar-pain-burning-and-itching"
+      },
+      {
+        "title": "美國婦產科醫學會：Think You Have a Vaginal Infection?（2025 年 12 月更新）",
+        "url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/think-you-have-a-vaginal-infection-heres-what-you-need-to-know"
+      },
+      {
+        "title": "美國婦產科醫學會：Pubic Hair Care（2025 年 9 月檢視）",
+        "url": "https://www.acog.org/womens-health/experts-and-stories/the-latest/to-shave-or-not-to-shave-an-ob-gyns-guide-to-pubic-hair-care"
+      },
+      {
+        "title": "高雄榮民總醫院：惱人的陰道炎（2023 修訂）",
+        "url": "https://wwwfs.vghks.gov.tw/Download.ashx?icon=.pdf&n=5oOx5Lq655qE6Zmw6YGT54KOLnBkZg%3D%3D&u=LzAwMS9WZ2hrc1VwbG9hZEZpbGVzLzI5NS9yZWxmaWxlLzEyODIyLzE0MDIwOC8yZGFlOGIzZC0wOGUyLTQ0YjUtYjYwYS1jZmZhMDAyNjJmYmUucGRm"
+      },
+      {
+        "title": "高雄醫學大學附設中和紀念醫院：陰道炎知多少（2019 審閱）",
+        "url": "https://www.kmuh.org.tw/www/nurse/teach/18/%E8%AD%B7%E7%90%86-%E8%A1%9B%E6%95%99-18-003-%E9%99%B0%E9%81%93%E7%82%8E%E7%9F%A5%E5%A4%9A%E5%B0%91.pdf"
+      },
+      {
+        "title": "英國皇家婦產科醫學會：Skin conditions of the vulva（2013）",
+        "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/skin-conditions-of-the-vulva/"
+      },
+      {
+        "title": "NHS：Condoms",
+        "url": "https://www.nhs.uk/contraception/methods-of-contraception/condoms/"
+      },
+      {
+        "title": "美國 CDC 性傳染感染治療指引 2021",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：必達定陰道灌洗液 衛部藥輸字第026365號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC026365%E8%99%9F"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "related_links": [
+      {
+        "title": "月經來屁股癢，怎麼分辨衛生棉刺激或感染",
+        "url": "../cards/period_pad_irritation.html"
+      }
+    ]
   }
 ]

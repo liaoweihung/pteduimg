@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：479
-- 失敗頁數：122
+- 成功加入文字頁數：481
+- 失敗頁數：126
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -606,3 +606,9 @@
 | pediatric_skin_itch | 吉舒、曼秀雷敦止癢消炎乳膏（AD）、粉紅洗液，幾歲可以擦？ | https://liaoweihung.github.io/pteduimg/cards/mosquito_bite_itch_medicines.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_skin_itch | 杏輝美康乳膏 My Comb Cream｜寶寶能擦臉嗎？原味和清涼型怎麼認？ | https://liaoweihung.github.io/pteduimg/cards/mycomb_cream.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_skin_itch | 甘德松親水性軟膏 Gentasone Cream｜小兒科開給孩子，怎麼擦？ | https://liaoweihung.github.io/pteduimg/cards/gentasone_cream.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| vulvar_itch | 私密處癢，一定是念珠菌感染嗎？ | https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_causes.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| vulvar_itch | 分泌物變了又很癢，要看醫師嗎？ | https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_discharge_when_to_see_doctor.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| vulvar_itch | 強力施美、美康可以擦私密處嗎？ | https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_creams.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| vulvar_itch | 可以自己到藥局買陰道塞劑嗎？ | https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_otc_vaginal_tablet.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| vulvar_itch | 念珠菌為什麼一直復發？ | https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_recurrent.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| vulvar_itch | 私密處越洗越癢？怎麼清潔才對 | https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_cleaning.html | 是 | 是 | 是 | 是 | 是 | 無 |

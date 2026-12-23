@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-218",
+    "completed_at": "2026-12-23",
+    "request_type": "新增系列",
+    "series_id": "vulvar_itch",
+    "series_title": "私密處癢怎麼辦？原因、用藥與清潔",
+    "card_count": 6,
+    "first_page_id": "vulvar_itch_causes",
+    "first_step_index": 0,
+    "first_image": "img/vulvar_itch_causes.webp"
+  },
+  {
     "request_id": "CR-2026-214",
     "completed_at": "2026-12-22",
     "request_type": "新增系列",
