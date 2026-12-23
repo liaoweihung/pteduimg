@@ -314,3 +314,26 @@
 | — | `cards/forlax_macrogol.html` | 僅檢查狀態，未送出 |
 
 「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 2 頁；受理不等於完成收錄。下次從 `cards/ped_abx_01.html` 接續第二批其餘 7 頁（跳過 `ohta_isan.html`），再接第三批。
+
+<a id="day-2026-12-23-later"></a>
+
+## 2026-12-23 Search Console 索引要求續作（稍後）
+
+資源：`https://liaoweihung.github.io/`。同日上午 `ped_abx_01.html` 因單日配額未受理；台灣時間約 17:45 起重新送件，配額已恢復。先完成第二批，再接第三批。下列各頁提交前均顯示「網址不在 Google 服務中／Google 無法辨識的網址」。逐頁精確時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/ped_abx_01.html` | 受理 |
+| 2 | `cards/ped_abx_02.html` | 受理 |
+| 3 | `cards/ped_abx_03.html` | 受理 |
+| 4 | `cards/eve_vs_taiwan_ibuprofen.html` | 受理 |
+| 5 | `cards/alinamin_taiwan_vs_japan.html` | 受理 |
+| 6 | `cards/japan_cold_medicine_dihydrocodeine.html` | 受理 |
+| 7 | `cards/forlax_macrogol.html` | 受理 |
+| 8 | `cards/cataflam_diclofenac_oral.html` | 受理 |
+| 9 | `cards/celebrex_celecoxib.html` | 受理 |
+| 10 | `cards/arcoxia_etoricoxib_generics.html` | 受理 |
+| 11 | `cards/ibuprofen_painkiller_guide.html` | 受理 |
+| 12 | `cards/colchicine_use_and_safety.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
+
+「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 11 頁；受理不等於完成收錄。第二批已處理完畢。下次從 `cards/colchicine_use_and_safety.html` 接續第三批其餘 6 頁：其後依序為 `gout_drug_colchicine.html`、`gout_drug_febuxostat.html`、`gout_drug_benzbromarone.html`、`gout_drug_allopurinol.html`、`gout_flare_first_aid.html`。
