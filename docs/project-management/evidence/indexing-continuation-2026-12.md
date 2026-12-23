@@ -293,3 +293,24 @@
 | 2 | `cards/flu_oseltamivir_02.html` | 僅檢查狀態，未要求建立索引；依使用者指示暫停 |
 
 本次受理 1 頁，連同同日稍早 11 頁，當日共受理 12 頁；停止原因不是配額，未出現超過配額訊息。下次從 `cards/flu_oseltamivir_02.html` 接續。受理不等於完成收錄。
+
+<a id="day-2026-12-23"></a>
+
+## 2026-12-23 Search Console 索引要求續作
+
+資源：`https://liaoweihung.github.io/`。依[優先清單](../search-tracking.md#下次手動提交優先順序)接續第二批，先逐頁檢查索引狀態再送件。除 `ohta_isan.html` 外，下列各頁均顯示「網址不在 Google 服務中／Google 無法辨識的網址」。操作於台灣時間上午，逐頁精確時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/flu_oseltamivir_02.html` | 受理 |
+| 2 | `cards/flu_oseltamivir_03.html` | 受理 |
+| 3 | `cards/ped_abx_01.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
+| — | `cards/ped_abx_02.html` | 僅檢查狀態，未送出 |
+| — | `cards/ped_abx_03.html` | 僅檢查狀態，未送出 |
+| — | `cards/eve_vs_taiwan_ibuprofen.html` | 僅檢查狀態，未送出 |
+| — | `cards/alinamin_taiwan_vs_japan.html` | 僅檢查狀態，未送出 |
+| — | `cards/japan_cold_medicine_dihydrocodeine.html` | 僅檢查狀態，未送出 |
+| — | `cards/ohta_isan.html` | 網址在 Google 服務中，網頁已編入索引；跳過，不需送件 |
+| — | `cards/forlax_macrogol.html` | 僅檢查狀態，未送出 |
+
+「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 2 頁；受理不等於完成收錄。下次從 `cards/ped_abx_01.html` 接續第二批其餘 7 頁（跳過 `ohta_isan.html`），再接第三批。
