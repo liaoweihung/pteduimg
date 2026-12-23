@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T00:30:42+08:00",
-  "baseline": "53e8d9b3c892deadf28311132b665fa4d209fac4",
-  "scope": "網站來源快照；版本 53e8d9b3",
+  "generatedAt": "2026-12-23T11:53:05+08:00",
+  "baseline": "ad0ab57f56fb9f0f9032c1ddbac2a34f9170b89e",
+  "scope": "網站來源快照；版本 ad0ab57f",
   "counts": {
-    "cards": 700,
-    "series": 132,
-    "allSeries": 136,
+    "cards": 706,
+    "series": 133,
+    "allSeries": 137,
     "hidden": 4,
     "retired": 14,
     "areas": 20,
@@ -28,7 +28,7 @@
     "medication_basics": 11,
     "smoking_cessation": 3,
     "chronic_conditions": 11,
-    "intimate_health": 5,
+    "intimate_health": 6,
     "elimination_care": 10,
     "sleep": 3,
     "travel_medication": 4,
@@ -1791,6 +1791,20 @@
         "infant_care"
       ],
       "departments": []
+    },
+    {
+      "id": "vulvar_itch",
+      "title": "私密處癢怎麼辦？原因、用藥與清潔",
+      "count": 6,
+      "hidden": false,
+      "areas": [
+        "intimate_health"
+      ],
+      "departments": [
+        "obstetrics_gynecology",
+        "family_medicine",
+        "dermatology"
+      ]
     }
   ],
   "issues": [
@@ -4613,6 +4627,38 @@
       ]
     },
     {
+      "title": "私密處癢，一定是念珠菌感染嗎？",
+      "path": "cards/vulvar_itch_causes.html",
+      "series": "vulvar_itch",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "分泌物變了又很癢，要看醫師嗎？",
+      "path": "cards/vulvar_itch_discharge_when_to_see_doctor.html",
+      "series": "vulvar_itch",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "可以自己到藥局買陰道塞劑嗎？",
+      "path": "cards/vulvar_itch_otc_vaginal_tablet.html",
+      "series": "vulvar_itch",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "念珠菌為什麼一直復發？",
+      "path": "cards/vulvar_itch_recurrent.html",
+      "series": "vulvar_itch",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "若元益生菌錠（白色包裝）：比菲德氏菌＋乳酸菌，與強效若元錠差別一次看",
       "path": "cards/wakamoto_probiotic.html",
       "series": "probiotic_powder",
@@ -4725,30 +4771,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 473,
+      "machine_pass": 475,
       "missing": 99,
-      "partial": 128
+      "partial": 132
     },
     "reference_status": {
-      "machine_pass": 495,
+      "machine_pass": 501,
       "missing": 164,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 458,
+      "machine_pass": 464,
       "missing": 163,
       "partial": 79
     },
     "footer_status": {
-      "machine_pass": 700
+      "machine_pass": 706
     },
     "jsonld_status": {
-      "machine_pass": 700
+      "machine_pass": 706
     }
   },
   "sync": {
-    "pages": 704,
-    "fields": 735,
+    "pages": 710,
+    "fields": 741,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -8905,6 +8951,42 @@
       },
       {
         "page": "voren_suppositories_12_5_50mg",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "vulvar_itch_causes",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "vulvar_itch_cleaning",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "vulvar_itch_creams",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "vulvar_itch_discharge_when_to_see_doctor",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "vulvar_itch_otc_vaginal_tablet",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "vulvar_itch_recurrent",
         "fields": [
           "rules_sha256"
         ]
