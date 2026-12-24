@@ -337,3 +337,25 @@
 | 12 | `cards/colchicine_use_and_safety.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
 
 「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 11 頁；受理不等於完成收錄。第二批已處理完畢。下次從 `cards/colchicine_use_and_safety.html` 接續第三批其餘 6 頁：其後依序為 `gout_drug_colchicine.html`、`gout_drug_febuxostat.html`、`gout_drug_benzbromarone.html`、`gout_drug_allopurinol.html`、`gout_flare_first_aid.html`。
+
+<a id="day-2026-12-24"></a>
+
+## 2026-12-24 Search Console 索引要求續作（跨午夜至 12/25）
+
+資源：`https://liaoweihung.github.io/`。依[優先清單](../search-tracking.md#下次手動提交優先順序)先送第三批其餘 6 頁，再接第四批。台灣時間 12/24 約 23:53 開始，跨午夜至 12/25 約 00:03 結束；同一輪操作，逐頁精確時間未記錄。下列各頁提交前均顯示「網址不在 Google 服務中／Google 無法辨識的網址」。
+
+| 次序 | 日期 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|---|
+| 1 | 12/24 | `cards/colchicine_use_and_safety.html` | 受理 |
+| 2 | 12/24 | `cards/gout_drug_allopurinol.html` | 受理 |
+| 3 | 12/24 | `cards/gout_drug_febuxostat.html` | 受理 |
+| 4 | 12/24 | `cards/gout_drug_colchicine.html` | 受理；首次要求時瀏覽器連線中斷、未看到結果，重送一次後顯示受理 |
+| 5 | 12/24 | `cards/gout_drug_benzbromarone.html` | 受理 |
+| 6 | 12/24 | `cards/gout_flare_first_aid.html` | 受理 |
+| 7 | 12/24 | `cards/vulvar_itch_causes.html` | 受理 |
+| 8 | 12/25 | `cards/vulvar_itch_discharge_when_to_see_doctor.html` | 受理 |
+| 9 | 12/25 | `cards/vulvar_itch_creams.html` | 受理；操作時多觸發一次重複要求，同樣顯示受理 |
+| 10 | 12/25 | `cards/vulvar_itch_otc_vaginal_tablet.html` | 受理 |
+| 11 | 12/25 | `cards/vulvar_itch_recurrent.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
+
+「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 10 頁；受理不等於完成收錄。第一至三批已處理完畢。下次從 `cards/vulvar_itch_recurrent.html` 接續第四批，其後為 `vulvar_itch_cleaning.html`，再接小孩皮膚癢系列。
