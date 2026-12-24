@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T11:53:05+08:00",
-  "baseline": "ad0ab57f56fb9f0f9032c1ddbac2a34f9170b89e",
-  "scope": "網站來源快照；版本 ad0ab57f",
+  "generatedAt": "2026-12-25T00:50:50+08:00",
+  "baseline": "6cddcce6938becaa5b10f9f588b69d83a01c7972",
+  "scope": "網站來源快照；版本 6cddcce6",
   "counts": {
     "cards": 706,
     "series": 133,
@@ -4544,13 +4544,11 @@
       ]
     },
     {
-      "title": "完成陰道軟膏療程，留意經期與使用禁忌",
+      "title": "陰道藥膏要用多久？月經來可以用嗎？",
       "path": "cards/vag_oint_6.html",
       "series": "vag_oint",
       "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
+        "text_status"
       ]
     },
     {
@@ -4772,17 +4770,17 @@
   "statusCounts": {
     "text_status": {
       "machine_pass": 475,
-      "missing": 99,
-      "partial": 132
+      "missing": 98,
+      "partial": 133
     },
     "reference_status": {
-      "machine_pass": 501,
-      "missing": 164,
+      "machine_pass": 502,
+      "missing": 163,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 464,
-      "missing": 163,
+      "machine_pass": 465,
+      "missing": 162,
       "partial": 79
     },
     "footer_status": {
