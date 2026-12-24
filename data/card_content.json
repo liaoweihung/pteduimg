@@ -47900,5 +47900,88 @@
         "url": "../cards/period_pad_irritation.html"
       }
     ]
+  },
+  {
+    "cardId": "vag_oint",
+    "image": "img/vag_oint_6.png",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/vag_oint_6.html",
+    "title": "陰道藥膏要用多久？月經來可以用嗎？",
+    "seoTitle": "陰道藥膏要用多久？月經來可以用嗎？｜藥局衛教助手",
+    "summary": "症狀好轉後，仍要依醫囑或仿單用完療程。經期能不能用要看產品：有些乳膏可以，有些陰道錠不行。",
+    "sections": [
+      {
+        "heading": "症狀好了可以停藥嗎？",
+        "text": "不要因為症狀減輕就提早停藥，請依醫囑或仿單用完。"
+      },
+      {
+        "heading": "用了沒改善怎麼辦？",
+        "text": "",
+        "blocks": [
+          {
+            "items": [
+              "自己在藥局買的指示藥：沒有改善時，請停用並就醫，不要自行加量或再買一盒。卡黴速停、黴可治陰道錠500毫克用後 3 天沒有改善，就要看醫師。",
+              "醫師開的處方藥：請先聯絡醫師或藥師，不要自行停藥。",
+              "不論哪一種，症狀變嚴重、嚴重紅腫刺激或出現過敏時，請停用並就醫。呼吸困難或臉、喉嚨腫脹時，請立即送急診。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "月經來可以用嗎？",
+        "text": "部分 miconazole 乳膏（如可寧陰道乳膏、膚柔私密乳膏）的仿單寫明月經期間仍可使用。部分 clotrimazole 陰道錠（如卡黴速停陰道錠500毫克、黴可治陰道錠500毫克）則規定經期不可使用，要在月經來之前用完。其他產品請看仿單，或詢問醫師、藥師。"
+      },
+      {
+        "heading": "可以用衛生棉條嗎？",
+        "text": "治療感染期間不要使用衛生棉條或陰道沖洗器，經期請改用衛生棉。部分陰道錠的台灣仿單和美國 miconazole 陰道乳膏標示都有這項提醒。"
+      },
+      {
+        "heading": "可以有性行為嗎？",
+        "text": "治療感染期間請避免。部分陰道藥品可能降低保險套、子宮帽等乳膠產品的效果，雌激素乳膏也可能有這種影響。"
+      },
+      {
+        "heading": "使用雌激素乳膏的人",
+        "text": "這類藥不是用來治療感染，使用天數和停藥方式請依醫師指示。使用前或使用期間有不正常陰道出血，請儘快就醫。"
+      }
+    ],
+    "altText": "陰道軟膏衛教圖卡第 6 張：陰道藥膏要用多久？月經來可以用嗎？",
+    "keywords": "陰道藥膏月經來可以用嗎、陰道藥膏要擦幾天、陰道藥膏衛生棉條、陰道藥膏保險套",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "imageUpdatedAt": "2026-12-25",
+    "revisionCredit": "Claude Code 撰寫與查核（v2），另一 AI 覆核 v1",
+    "references": [
+      {
+        "title": "食品藥物管理署藥品仿單：卡黴速停陰道錠500毫克 衛署藥輸字第017335號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC017335%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：黴可治陰道錠500毫克 衛部藥製字第059899號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC059899%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：可寧陰道乳膏 衛署藥製字第023035號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC023035%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：膚柔私密乳膏 衛部藥製字第061855號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC061855%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：普力馬林陰道乳膏 衛署藥輸字第019489號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC019489%E8%99%9F"
+      },
+      {
+        "title": "美國國家醫學圖書館 DailyMed：Miconazole 7 標示",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cef9212-201d-4fd2-8afb-ae06ea6b6ee4"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "related_links": [
+      {
+        "title": "可以自己到藥局買陰道塞劑嗎？",
+        "url": "../cards/vulvar_itch_otc_vaginal_tablet.html"
+      }
+    ]
   }
 ]

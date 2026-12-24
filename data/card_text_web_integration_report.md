@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：481
-- 失敗頁數：126
+- 失敗頁數：127
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -612,3 +612,4 @@
 | vulvar_itch | 可以自己到藥局買陰道塞劑嗎？ | https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_otc_vaginal_tablet.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | vulvar_itch | 念珠菌為什麼一直復發？ | https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_recurrent.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | vulvar_itch | 私密處越洗越癢？怎麼清潔才對 | https://liaoweihung.github.io/pteduimg/cards/vulvar_itch_cleaning.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| vag_oint | 陰道藥膏要用多久？月經來可以用嗎？ | https://liaoweihung.github.io/pteduimg/cards/vag_oint_6.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
