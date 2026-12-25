@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T00:50:50+08:00",
-  "baseline": "6cddcce6938becaa5b10f9f588b69d83a01c7972",
-  "scope": "網站來源快照；版本 6cddcce6",
+  "generatedAt": "2026-12-25T09:00:23+08:00",
+  "baseline": "e9da02ebe7575936a14a10c8dd1538eea6c4024a",
+  "scope": "網站來源快照；版本 e9da02eb",
   "counts": {
     "cards": 706,
     "series": 133,
@@ -4514,26 +4514,6 @@
       ]
     },
     {
-      "title": "步驟三：選擇姿勢並放鬆骨盆肌肉",
-      "path": "cards/vag_oint_3.html",
-      "series": "vag_oint",
-      "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "步驟四：置入投藥器並推入藥膏",
-      "path": "cards/vag_oint_4.html",
-      "series": "vag_oint",
-      "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
       "title": "步驟五：清潔投藥器並休息",
       "path": "cards/vag_oint_5.html",
       "series": "vag_oint",
@@ -4769,18 +4749,18 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 475,
-      "missing": 98,
+      "machine_pass": 477,
+      "missing": 96,
       "partial": 133
     },
     "reference_status": {
-      "machine_pass": 502,
-      "missing": 163,
+      "machine_pass": 504,
+      "missing": 161,
       "partial": 41
     },
     "date_status": {
-      "machine_pass": 465,
-      "missing": 162,
+      "machine_pass": 467,
+      "missing": 160,
       "partial": 79
     },
     "footer_status": {
