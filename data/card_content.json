@@ -48643,5 +48643,150 @@
     ],
     "matchConfidence": "high",
     "needsMedicalReview": false
+  },
+  {
+    "cardId": "DM_damage",
+    "image": "img/DM_damage.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/DM_damage.html",
+    "title": "長期高血糖的危害",
+    "metaDescription": "長期高血糖即使沒症狀，也會傷害眼、腎、神經與心腦血管。整理大小血管併發症、每年定期檢查、控糖五做法、119就醫警訊與常見問答。",
+    "altText": "血糖偏高的危害衛教圖卡：小血管傷害影響眼睛、神經、腎臟與性功能，大血管傷害包含中風、心肌梗塞、心臟衰竭與周邊動脈疾病，以及控制血糖的五個做法",
+    "summary": "血糖長期偏高就算沒有不舒服，也會慢慢傷害全身大小血管與神經；及早穩定控糖、控制血壓與血脂並定期檢查，可以降低失明、洗腎、中風與截肢的風險。",
+    "sections": [
+      {
+        "heading": "為什麼沒症狀也要控制血糖？",
+        "text": "高血糖早期常沒有明顯不適，但長期偏高的血糖會逐步傷害血管壁與神經。等到出現視力模糊、手腳麻痛、泡泡尿或傷口不易癒合時，器官往往已經受損。穩定控糖加上定期篩檢，是預防併發症最有效的方式。"
+      },
+      {
+        "heading": "小血管的傷害：眼、神經、腎臟與性功能",
+        "text": "長期高血糖會影響全身微血管，早期通常沒有明顯症狀，須靠定期檢查才能及早發現與治療：",
+        "blocks": [
+          {
+            "items": [
+              "**眼睛**：視網膜微血管受損可能導致糖尿病視網膜病變，也會增加白內障與青光眼風險，嚴重時可能失明。",
+              "**神經**：周邊神經受損常見手腳末端麻木、刺痛、灼熱感或感覺遲鈍，踩到異物或磨破皮不易察覺，容易演變成足部潰瘍與感染（延伸閱讀：糖尿病足：腳有傷口，不痛也要處理）。若自律神經受影響，也可能出現腸胃蠕動變慢或起身頭暈。",
+              "**腎臟**：腎臟微血管受損初期可能先出現蛋白尿（尿液白蛋白上升），若未及早控制，腎功能會逐漸下降，嚴重時可能需要洗腎（透析）。",
+              "**性功能與排尿功能**：血管與神經受損可能影響性功能，男性常見勃起功能障礙，女性也可能出現陰道乾澀或性慾下降；自律神經受損亦可能伴隨頻尿、排尿不順等排尿異常。若有困擾請主動與醫師討論，切勿自行購買來路不明的壯陽產品。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "大血管的傷害：腦、心臟與下肢循環",
+        "text": "長期高血糖會加速動脈硬化，若合併高血壓、高血脂或吸菸，心血管風險會明顯增加：",
+        "blocks": [
+          {
+            "items": [
+              "**中風**：腦血管阻塞或破裂，可能導致單側無力、半身不遂或語言障礙。",
+              "**心肌梗塞與心臟衰竭**：冠狀動脈阻塞會造成心臟缺血或功能受損。部分糖友因神經感覺遲鈍，發作時不一定有典型劇烈胸痛，也可能以喘不過氣、冒冷汗、上腹或下巴不適表現。",
+              "**周邊動脈疾病**：下肢血液循環不良，可能出現走路小腿痠痛、腳部冰冷、傷口難癒合，嚴重時可能面臨截肢。",
+              "**三高共病**：同時把血糖、血壓與血脂控制在目標範圍，對降低心臟病與中風風險同樣關鍵。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "建議定期追蹤的檢查項目",
+        "blocks": [
+          {
+            "items": [
+              "**醣化血色素（HbA1c）**：反映近 2 至 3 個月的平均血糖。多數人每 3 個月檢查一次；長期穩定者依醫師評估，至少每半年一次。",
+              "**眼底檢查**：第 2 型糖尿病確診時即應檢查，第 1 型最晚在發病滿 5 年時開始；之後每年至少 1 次，是否延長間隔由眼科醫師評估決定。懷孕或準備懷孕的糖友，請提早另外安排眼科檢查。",
+              "**腎臟檢查**：包含尿液白蛋白檢查（UACR）與抽血看腎功能（eGFR）。第 2 型確診時即應檢查，第 1 型最晚在發病滿 5 年時開始；之後每年至少 1 次，若已有腎病變則依分期增加頻率。",
+              "**足部檢查**：每年至少由醫療人員完整檢查神經與血管循環 1 次；平時在家也應每天檢視腳底與趾縫。若雙腳已出現感覺變差、麻木或曾有傷口，每次回診都應請醫師檢查雙腳。",
+              "**血壓與血脂**：每次回診追蹤血壓，並依醫囑定期抽血檢查血脂。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "控制血糖的 5 個日常做法",
+        "blocks": [
+          {
+            "items": [
+              "**定期監測血糖**：依醫囑記錄空腹或飯後數值，回診時帶給醫師與藥師參考，協助微調飲食與用藥。",
+              "**均衡飲食**：少油、少糖、減少精緻澱粉，多攝取蔬菜與全穀雜糧，留意每餐份量。",
+              "**規律運動**：多數成人建議每週累積至少 150 分鐘中等強度有氧運動，例如快走、游泳或騎腳踏車。建議分散在至少 3 天進行，不要連續超過 2 天不運動；並可搭配每週 2 至 3 次非連續日的阻力訓練，平常每坐 30 分鐘就起身活動。若已有心血管疾病、嚴重視網膜病變或足部神經病變，運動前請先與醫師確認合適的運動類型。",
+              "**維持理想體重**：過重者適度減重，有助改善血糖與三高控制，降低併發症風險。",
+              "**按時用藥、定期回診**：依處方規律服藥或施打針劑，與醫療團隊合作穩定控糖。"
+            ],
+            "ordered": true
+          },
+          "此外，若有吸菸習慣，戒菸對保護全身大小血管、降低中風與下肢循環惡化風險非常重要。"
+        ]
+      },
+      {
+        "heading": "重要警訊",
+        "blocks": [
+          {
+            "items": [
+              "**立即撥打 119**：突發胸悶、胸痛、喘不過氣或冒冷汗（疑似心肌梗塞）；突然臉歪嘴斜、單側手腳無力或口齒不清（疑似中風）。",
+              "**立即掛急診（若意識不清或行動困難，請直接撥打 119）**：嚴重低血糖（意識不清、抽搐，或補充含糖食物後仍無法改善）；嚴重高血糖急症（極度口渴、頻尿、嗜睡、呼吸急促、腹痛嘔吐或意識混亂）；視力突然模糊、視野缺損或大量飛蚊閃光；足部傷口合併發燒畏寒、腳趾發黑或突然冰冷變色。",
+              "**儘快門診評估**：足部出現破皮或紅、腫、熱、痛，請於 1 至 2 天內就醫，不要自己處理；手腳新出現持續麻木或刺痛、尿液持續明顯泡泡或下肢水腫、走路小腿反覆痠痛。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "平常沒有不舒服，還需要吃藥或定期檢查嗎？",
+        "answer": "需要。高血糖初期與眼睛、腎臟、神經等小血管病變早期大多沒有明顯症狀，等到出現不適時，有時傷害已經難以完全恢復。規律用藥與定期檢查，才能在器官受損前及早介入。"
+      },
+      {
+        "question": "最近自己測血糖都很漂亮，可以自行停藥或減藥嗎？",
+        "answer": "不建議自行停藥或減量。血糖穩定通常是藥物、飲食與運動共同維持的結果；若希望評估調整劑量，請帶著血糖紀錄回診與醫師討論，切勿自行中斷治療。如果常出現血糖過低（例如手抖、冒冷汗），也要儘快回診調整藥物。"
+      },
+      {
+        "question": "血糖已經控制不錯了，還需要注意血壓和血脂嗎？",
+        "answer": "要。中風、心肌梗塞與下肢血管阻塞與「血糖、血壓、血脂」三高息息相關；同時把血壓與膽固醇控制在目標範圍並戒菸，才能更完整地保護大血管。"
+      }
+    ],
+    "references": [
+      {
+        "title": "衛生福利部國民健康署：控糖五招，降低糖尿病併發症保平安！",
+        "url": "https://mohw.gov.tw/cp-16-76488-1.html"
+      },
+      {
+        "title": "NIDDK：Preventing Diabetes Problems",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems"
+      },
+      {
+        "title": "NIDDK：Managing Diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes"
+      },
+      {
+        "title": "NIDDK：Diabetes, Heart Disease, & Stroke",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/heart-disease-stroke"
+      },
+      {
+        "title": "NIDDK：Diabetic Kidney Disease",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      },
+      {
+        "title": "NIDDK：Nerve Damage (Diabetic Neuropathies)",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/nerve-damage-diabetic-neuropathies"
+      },
+      {
+        "title": "NIDDK：Diabetic Eye Disease",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-eye-disease"
+      },
+      {
+        "title": "NHS：Health problems - Type 2 diabetes",
+        "url": "https://www.nhs.uk/conditions/type-2-diabetes/health-problems/"
+      }
+    ],
+    "sourceType": "user_approved_text",
+    "matchConfidence": "high",
+    "needsMedicalReview": true,
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "Antigravity 撰寫與修訂（v2），Claude 獨立查核 v1",
+    "related_links": [
+      {
+        "title": "糖尿病足：腳有傷口，不痛也要處理",
+        "url": "../cards/diabetic_foot.html"
+      }
+    ]
   }
 ]

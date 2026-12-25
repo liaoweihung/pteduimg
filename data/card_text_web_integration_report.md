@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：486
-- 失敗頁數：130
+- 失敗頁數：131
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -621,3 +621,4 @@
 | hemorrhoids | 達促朗怎麼吃？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_daflon.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | hemorrhoids | 艾歐復隆怎麼吃？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_alvolon.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | hemorrhoids | 艾歐復隆和達促朗差在哪？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_oral_compare.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| DM_damage | 長期高血糖的危害 | https://liaoweihung.github.io/pteduimg/cards/DM_damage.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
