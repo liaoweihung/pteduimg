@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v898a2d36448f11c40aae9d86';
+const CACHE_NAME = 'pwa-cache-vbaa732303deea07dfbdb71da';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -2200,8 +2200,8 @@ const imageVersions = {
   "./img/vag_4.png": "46de4d9c578d148bff44cd332465d783ef3fe95016377414f07c6bd49043817f",
   "./img/vag_oint_1.png": "0b4f319de3e58c83143c7f38caf4dce77c14eee4998c230df5198973871060b7",
   "./img/vag_oint_2.png": "d5f80e8c8f0e0fc93435c1f3a3bb14ac80410278dd7b150e349f09e51df01bc7",
-  "./img/vag_oint_3.png": "bb8a554cadfea1328d82c92c78195734b77a1a73c752caa629e495fb6980e850",
-  "./img/vag_oint_4.png": "c70b39b3dd629edc7dcee2304d2e976951650f6a3e4e42fccb872ed71e90f73a",
+  "./img/vag_oint_3.png": "6b22ba9e9e6b01854c956cd2cb0039eb6af7775c2ae9888dabfd08a08ca6178e",
+  "./img/vag_oint_4.png": "dbfa943e504a41402198b76d607c5ba27d511434ea26dfbf0bd930fe2e75110c",
   "./img/vag_oint_5.png": "db2b930585111ca1267085e76f970198985806c2fac3510c431a6443d4435c2f",
   "./img/vag_oint_6.png": "b127f63ecc50e56b8c953c461d473c38878cf9b8571eb9cf718d6306a0d48703",
   "./img/voltaren_sr_diclofenac_sodium.webp": "8a06942d5d1c508b5847a771d1ea941fd8244f06a15610295bf56277bd96f9b0",

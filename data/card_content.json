@@ -47983,5 +47983,105 @@
         "url": "../cards/vulvar_itch_otc_vaginal_tablet.html"
       }
     ]
+  },
+  {
+    "cardId": "vag_oint",
+    "image": "img/vag_oint_3.png",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/vag_oint_3.html",
+    "title": "陰道藥膏要用什麼姿勢放？",
+    "seoTitle": "陰道藥膏要用什麼姿勢放？｜藥局衛教助手",
+    "summary": "建議仰躺，雙膝彎曲並分開。也可以選舒適的坐姿，或站著將雙腳分開、膝蓋微彎。",
+    "sections": [
+      {
+        "heading": "哪一種姿勢比較好放？",
+        "text": "建議仰躺，雙膝彎曲並分開，比較容易放鬆，也不怕站不穩。"
+      },
+      {
+        "heading": "可以坐著或站著放嗎？",
+        "text": "可以選舒適的坐姿。站著時雙腳分開、膝蓋微彎。站不穩或頭暈時，請改用躺姿。"
+      },
+      {
+        "heading": "太緊張放不進去怎麼辦？",
+        "text": "先停下來，慢慢深呼吸，放鬆後再試。仍會痛或放不進去時，不要硬推，請詢問醫師或藥師。"
+      }
+    ],
+    "altText": "陰道軟膏衛教圖卡第 3 張：陰道藥膏要用什麼姿勢放？",
+    "keywords": "陰道藥膏姿勢、陰道藥膏怎麼放、陰道藥膏放不進去",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "imageUpdatedAt": "2026-12-25",
+    "revisionCredit": "Claude Code 撰寫與查核（v1）",
+    "references": [
+      {
+        "title": "食品藥物管理署藥品仿單：普力馬林陰道乳膏 衛署藥輸字第019489號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC019489%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：素女潔陰道用凝膠 衛署藥製字第045386號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC045386%E8%99%9F"
+      },
+      {
+        "title": "美國國家醫學圖書館 DailyMed：Clotrimazole 陰道乳膏標示",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=325a40b0-3e17-47c6-8988-d5396ca5d53f"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "vag_oint",
+    "image": "img/vag_oint_4.png",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/vag_oint_4.html",
+    "title": "陰道藥膏投藥器要放多深？",
+    "seoTitle": "陰道藥膏投藥器要放多深？｜藥局衛教助手",
+    "summary": "將投藥器輕輕放入陰道深處，以不會痛為限，再慢慢將推桿推到底。會痛或卡住時，不要硬推。",
+    "sections": [
+      {
+        "heading": "投藥器要放多深？",
+        "text": "輕輕放入陰道深處，到舒適的深度就好。每款投藥器長度不同，請看產品的說明書。"
+      },
+      {
+        "heading": "怎麼把藥膏推進去？",
+        "text": "一手固定投藥器外管，另一手慢慢將推桿推到底，讓藥膏全部進入陰道，再取出投藥器。"
+      },
+      {
+        "heading": "放完可以馬上起來嗎？",
+        "text": "先躺著休息，不要馬上起身走動，可以減少藥膏流出。"
+      },
+      {
+        "heading": "懷孕可以用投藥器嗎？",
+        "text": "先問醫師。有些陰道用藥的仿單寫明，懷孕期間不要使用投藥器。"
+      }
+    ],
+    "altText": "陰道軟膏衛教圖卡第 4 張：陰道藥膏投藥器要放多深？",
+    "keywords": "陰道藥膏投藥器放多深、陰道藥膏投藥器怎麼用、陰道藥膏流出來、懷孕陰道藥膏投藥器",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "imageUpdatedAt": "2026-12-25",
+    "revisionCredit": "Claude Code 撰寫與查核（v1）",
+    "references": [
+      {
+        "title": "食品藥物管理署藥品仿單：普力馬林陰道乳膏 衛署藥輸字第019489號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC019489%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：素女潔陰道用凝膠 衛署藥製字第045386號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC045386%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：黴可治陰道錠500毫克 衛部藥製字第059899號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC059899%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：卡黴速停陰道錠500毫克 衛署藥輸字第017335號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC017335%E8%99%9F"
+      },
+      {
+        "title": "美國國家醫學圖書館 DailyMed：Clotrimazole 陰道乳膏標示",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=325a40b0-3e17-47c6-8988-d5396ca5d53f"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
   }
 ]
