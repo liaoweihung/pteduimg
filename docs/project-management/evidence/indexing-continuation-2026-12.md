@@ -359,3 +359,20 @@
 | 11 | 12/25 | `cards/vulvar_itch_recurrent.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
 
 「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 10 頁；受理不等於完成收錄。第一至三批已處理完畢。下次從 `cards/vulvar_itch_recurrent.html` 接續第四批，其後為 `vulvar_itch_cleaning.html`，再接小孩皮膚癢系列。
+
+<a id="day-2026-12-25"></a>
+
+## 2026-12-25 Search Console 索引要求續作（晚間）
+
+資源：`https://liaoweihung.github.io/`。台灣時間約 23:11–23:14。依「較新的頁面排在最前面」，先送 12/25 新發布的痔瘡藥品系列。除未完成檢查的 `vag_oint_4.html` 外，下列各頁均顯示「網址不在 Google 服務中／Google 無法辨識的網址」。逐頁精確時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/hemorrhoids_leyuzhi.html` | 受理 |
+| 2 | `cards/hemorrhoids_xylmol.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
+| — | `cards/hemorrhoids_ointment_compare.html` | 僅檢查狀態，未送出 |
+| — | `cards/vag_oint_6.html` | 僅檢查狀態，未送出 |
+| — | `cards/vag_oint_3.html` | 僅檢查狀態，未送出 |
+| — | `cards/vag_oint_4.html` | 檢查未完成，狀態未取得 |
+
+「受理」以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 1 頁；受理不等於完成收錄。前一輪 12/24 約 23:53 至 12/25 約 00:03 已受理 10 頁，距本次不到 24 小時；配額可能以近 24 小時計算，這是推測，未經查證。下次從 `cards/hemorrhoids_xylmol.html` 接續。
