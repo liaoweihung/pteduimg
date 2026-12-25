@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T09:14:16+08:00",
-  "baseline": "eea38a4dceceeb23da98c59a186048de0cb4c58f",
-  "scope": "網站來源快照；版本 eea38a4d",
+  "generatedAt": "2026-12-25T09:54:13+08:00",
+  "baseline": "cb3014d8caa6950c11e638139b581d5d8da23bda",
+  "scope": "網站來源快照；版本 cb3014d8",
   "counts": {
-    "cards": 706,
-    "series": 133,
-    "allSeries": 137,
+    "cards": 710,
+    "series": 132,
+    "allSeries": 136,
     "hidden": 4,
-    "retired": 14,
+    "retired": 16,
     "areas": 20,
     "topics": 1,
     "tools": 7
@@ -29,7 +29,7 @@
     "smoking_cessation": 3,
     "chronic_conditions": 11,
     "intimate_health": 6,
-    "elimination_care": 10,
+    "elimination_care": 9,
     "sleep": 3,
     "travel_medication": 4,
     "pregnancy": 4
@@ -1022,19 +1022,6 @@
       ]
     },
     {
-      "id": "diosmin_use",
-      "title": "Diosmin/MPFF使用說明",
-      "count": 2,
-      "hidden": false,
-      "areas": [
-        "elimination_care"
-      ],
-      "departments": [
-        "colorectal_surgery",
-        "cardiology"
-      ]
-    },
-    {
       "id": "pregnancy_minor_ailments",
       "title": "懷孕期間小毛病",
       "count": 9,
@@ -1564,7 +1551,7 @@
     {
       "id": "hemorrhoids",
       "title": "痔瘡怎麼辦？",
-      "count": 6,
+      "count": 12,
       "hidden": false,
       "areas": [
         "elimination_care"
@@ -2699,16 +2686,6 @@
       ]
     },
     {
-      "title": "Diosmin/MPFF使用說明",
-      "path": "cards/diosmin_use.html",
-      "series": "diosmin_use",
-      "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
       "title": "頭暈或頭痛又想吐怎麼辦？先分天旋地轉還是偏頭痛再就醫",
       "path": "cards/dizziness_headache_nausea.html",
       "series": "nausea_adult",
@@ -3224,8 +3201,7 @@
       "path": "cards/hemorrhoids_bleeding.html",
       "series": "hemorrhoids",
       "issues": [
-        "text_status",
-        "date_status"
+        "text_status"
       ]
     },
     {
@@ -3234,6 +3210,14 @@
       "series": "hemorrhoids",
       "issues": [
         "date_status"
+      ]
+    },
+    {
+      "title": "達促朗怎麼吃？",
+      "path": "cards/hemorrhoids_daflon.html",
+      "series": "hemorrhoids",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -3246,23 +3230,36 @@
       ]
     },
     {
-      "title": "痔瘡藥膏怎麼擦？外痔、內痔不一樣",
+      "title": "樂癒痔、喜癒痔差在哪？",
+      "path": "cards/hemorrhoids_ointment_compare.html",
+      "series": "hemorrhoids",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "痔瘡藥膏怎麼擦？一天幾次、可以擦多久",
       "path": "cards/hemorrhoids_ointment_how_to.html",
       "series": "hemorrhoids",
       "issues": [
         "text_status",
-        "reference_status",
-        "date_status"
+        "reference_status"
       ]
     },
     {
-      "title": "痔瘡塞劑怎麼塞？塞約 1～2 指節深",
+      "title": "艾歐復隆和達促朗差在哪？",
+      "path": "cards/hemorrhoids_oral_compare.html",
+      "series": "hemorrhoids",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "痔瘡塞劑怎麼用？成人塞約 2.5 公分深",
       "path": "cards/hemorrhoids_suppository_how_to.html",
       "series": "hemorrhoids",
       "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
+        "text_status"
       ]
     },
     {
@@ -3270,8 +3267,7 @@
       "path": "cards/hemorrhoids_what_to_do.html",
       "series": "hemorrhoids",
       "issues": [
-        "text_status",
-        "date_status"
+        "text_status"
       ]
     },
     {
@@ -3473,16 +3469,6 @@
       "path": "cards/methodology_of_exam_Hp.html",
       "series": "Hpylori_exam",
       "issues": [
-        "reference_status",
-        "date_status"
-      ]
-    },
-    {
-      "title": "Diosmin/MPFF使用說明",
-      "path": "cards/mpff_use.html",
-      "series": "diosmin_use",
-      "issues": [
-        "text_status",
         "reference_status",
         "date_status"
       ]
@@ -4749,30 +4735,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 477,
-      "missing": 96,
-      "partial": 133
+      "machine_pass": 480,
+      "missing": 94,
+      "partial": 136
     },
     "reference_status": {
-      "machine_pass": 504,
-      "missing": 161,
-      "partial": 41
+      "machine_pass": 511,
+      "missing": 159,
+      "partial": 40
     },
     "date_status": {
-      "machine_pass": 467,
-      "missing": 160,
-      "partial": 79
+      "machine_pass": 477,
+      "missing": 158,
+      "partial": 75
     },
     "footer_status": {
-      "machine_pass": 706
+      "machine_pass": 710
     },
     "jsonld_status": {
-      "machine_pass": 706
+      "machine_pass": 710
     }
   },
   "sync": {
-    "pages": 710,
-    "fields": 741,
+    "pages": 714,
+    "fields": 745,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -6405,12 +6391,6 @@
         ]
       },
       {
-        "page": "diosmin_use",
-        "fields": [
-          "rules_sha256"
-        ]
-      },
-      {
         "page": "dizziness_headache_nausea",
         "fields": [
           "rules_sha256"
@@ -7023,6 +7003,12 @@
         ]
       },
       {
+        "page": "hemorrhoids_alvolon",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "hemorrhoids_bleeding",
         "fields": [
           "rules_sha256"
@@ -7035,13 +7021,37 @@
         ]
       },
       {
+        "page": "hemorrhoids_daflon",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "hemorrhoids_leyuzhi",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "hemorrhoids_medicines",
         "fields": [
           "rules_sha256"
         ]
       },
       {
+        "page": "hemorrhoids_ointment_compare",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "hemorrhoids_ointment_how_to",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "hemorrhoids_oral_compare",
         "fields": [
           "rules_sha256"
         ]
@@ -7054,6 +7064,12 @@
       },
       {
         "page": "hemorrhoids_what_to_do",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "hemorrhoids_xylmol",
         "fields": [
           "rules_sha256"
         ]
@@ -7537,12 +7553,6 @@
       },
       {
         "page": "motion_sickness_meds_3",
-        "fields": [
-          "rules_sha256"
-        ]
-      },
-      {
-        "page": "mpff_use",
         "fields": [
           "rules_sha256"
         ]
