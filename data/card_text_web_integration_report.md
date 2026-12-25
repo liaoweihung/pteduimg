@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：483
-- 失敗頁數：127
+- 成功加入文字頁數：486
+- 失敗頁數：130
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -454,8 +454,8 @@
 | hemorrhoids | 痔瘡流血要看醫生嗎？看什麼科？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_bleeding.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | hemorrhoids | 痔瘡會變成癌症嗎？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_cancer_worry.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | hemorrhoids | 痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪 | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| hemorrhoids | 痔瘡藥膏怎麼擦？外痔、內痔不一樣 | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_ointment_how_to.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| hemorrhoids | 痔瘡塞劑怎麼塞？塞約 1～2 指節深 | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_suppository_how_to.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 痔瘡藥膏怎麼擦？一天幾次、可以擦多久 | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_ointment_how_to.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 痔瘡塞劑怎麼用？成人塞約 2.5 公分深 | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_suppository_how_to.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | gastroenteritis | 腸胃炎吃什麼？可以吃香蕉、喝豆漿嗎？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_what_to_eat.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | gastroenteritis | 腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_vomiting_cant_drink.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | gastroenteritis | 腸胃炎（腸胃型感冒）多久會好？會發燒嗎？ | https://liaoweihung.github.io/pteduimg/cards/gastroenteritis_how_long.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
@@ -615,3 +615,9 @@
 | vag_oint | 陰道藥膏要用多久？月經來可以用嗎？ | https://liaoweihung.github.io/pteduimg/cards/vag_oint_6.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | vag_oint | 陰道藥膏要用什麼姿勢放？ | https://liaoweihung.github.io/pteduimg/cards/vag_oint_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | vag_oint | 陰道藥膏投藥器要放多深？ | https://liaoweihung.github.io/pteduimg/cards/vag_oint_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| hemorrhoids | 樂癒痔軟膏怎麼擦？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_leyuzhi.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| hemorrhoids | 喜癒痔軟膏怎麼擦？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_xylmol.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| hemorrhoids | 樂癒痔、喜癒痔差在哪？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_ointment_compare.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 達促朗怎麼吃？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_daflon.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 艾歐復隆怎麼吃？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_alvolon.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| hemorrhoids | 艾歐復隆和達促朗差在哪？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_oral_compare.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

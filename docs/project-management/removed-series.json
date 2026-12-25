@@ -7,6 +7,13 @@
       "removed_at": "2026-11-24",
       "reason": "依規劃分入新系列 ped_abx 與既有系列 pediatric_cold_syrup、pediatric_gi_syrup",
       "request_id": "CR-2026-123"
+    },
+    {
+      "id": "diosmin_use",
+      "title": "Diosmin/MPFF使用說明",
+      "removed_at": "2026-12-25",
+      "reason": "舊口服藥圖卡退出，痔瘡用法改由 hemorrhoids 系列新圖卡說明",
+      "request_id": "CR-2026-219"
     }
   ]
 }

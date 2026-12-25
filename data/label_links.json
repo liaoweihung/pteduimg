@@ -1978,6 +1978,11 @@
         "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC021455%E8%99%9F"
       },
       {
+        "name": "樂癒痔軟膏",
+        "license": "衛部藥製字第058209號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC058209%E8%99%9F"
+      },
+      {
         "name": "賀莫痔痔瘡乳膏",
         "license": "衛部藥輸字第028663號",
         "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028663%E8%99%9F"
@@ -3408,6 +3413,103 @@
         "name": "黴可治陰道錠500毫克",
         "license": "衛部藥製字第059899號",
         "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC059899%E8%99%9F"
+      }
+    ],
+    "img/hemorrhoids_leyuzhi.webp": [
+      {
+        "name": "「杏輝」樂癒痔軟膏",
+        "license": "衛部藥製字第058209號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC058209%E8%99%9F"
+      }
+    ],
+    "img/hemorrhoids_xylmol.webp": [
+      {
+        "name": "「杏輝」喜癒痔軟膏",
+        "license": "衛署藥製字第021455號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC021455%E8%99%9F"
+      },
+      {
+        "name": "喜癒痔栓劑",
+        "license": "衛署藥製字第022200號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC022200%E8%99%9F"
+      }
+    ],
+    "img/hemorrhoids_ointment_compare.webp": [
+      {
+        "name": "「杏輝」樂癒痔軟膏",
+        "license": "衛部藥製字第058209號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC058209%E8%99%9F"
+      },
+      {
+        "name": "「杏輝」喜癒痔軟膏",
+        "license": "衛署藥製字第021455號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC021455%E8%99%9F"
+      }
+    ],
+    "img/hemorrhoids_daflon.webp": [
+      {
+        "name": "達促朗膜衣錠500毫克",
+        "license": "衛部藥輸字第027668號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC027668%E8%99%9F"
+      },
+      {
+        "name": "達促朗膜衣錠1000毫克",
+        "license": "衛部藥輸字第027667號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC027667%E8%99%9F"
+      },
+      {
+        "name": "達促朗咀嚼錠1000毫克",
+        "license": "衛部藥輸字第028968號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028968%E8%99%9F"
+      }
+    ],
+    "img/hemorrhoids_alvolon.webp": [
+      {
+        "name": "艾歐復隆膜衣錠500毫克",
+        "license": "衛部藥輸字第026665號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC026665%E8%99%9F"
+      },
+      {
+        "name": "法迪朗膜衣錠500毫克",
+        "license": "衛部藥製字第060902號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC060902%E8%99%9F"
+      },
+      {
+        "name": "迪歐明膜衣錠500毫克",
+        "license": "衛部藥製字第061185號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC061185%E8%99%9F"
+      },
+      {
+        "name": "淨脈舒膜衣錠500毫克",
+        "license": "衛部藥製字第061418號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC061418%E8%99%9F"
+      },
+      {
+        "name": "治昌優膜衣錠500毫克",
+        "license": "衛部藥製字第061424號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC061424%E8%99%9F"
+      }
+    ],
+    "img/hemorrhoids_oral_compare.webp": [
+      {
+        "name": "艾歐復隆膜衣錠500毫克",
+        "license": "衛部藥輸字第026665號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC026665%E8%99%9F"
+      },
+      {
+        "name": "達促朗膜衣錠500毫克",
+        "license": "衛部藥輸字第027668號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC027668%E8%99%9F"
+      },
+      {
+        "name": "達促朗膜衣錠1000毫克",
+        "license": "衛部藥輸字第027667號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC027667%E8%99%9F"
+      },
+      {
+        "name": "達促朗咀嚼錠1000毫克",
+        "license": "衛部藥輸字第028968號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028968%E8%99%9F"
       }
     ]
   }

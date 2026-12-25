@@ -302,8 +302,6 @@ REL-9b478264c5630344,series:condom_use,has_card,page:condom_lubricant_use,source
 REL-3cd2e9e83e0ed528,series:condom_use,has_card,page:condom_after_use,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
 REL-e34bc5687efe4683,series:condom_use,has_card,page:condom_common_mistakes,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
 REL-304245f8ccfc0219,series:condom_use,has_card,page:condom_faq,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
-REL-2b8afe8d8c622681,series:diosmin_use,has_card,page:diosmin_use,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
-REL-44a0bcec2b17c132,series:diosmin_use,has_card,page:mpff_use,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
 REL-f96a6870be512306,series:pregnancy_minor_ailments,has_card,page:pregnancy_minor_fever_pain,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
 REL-dcdc432e426714be,series:pregnancy_minor_ailments,has_card,page:pregnancy_minor_rhinitis,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
 REL-5afcad6682f103dd,series:pregnancy_minor_ailments,has_card,page:pregnancy_minor_cough,source_observed,series_membership,cards.json,沿用原系列與圖片；多系列不複製頁面
@@ -800,3 +798,9 @@ REL-544f24b0a5c02509,series:vulvar_itch,has_card,page:vulvar_itch_creams,source_
 REL-82f6367e9ebf3ba2,series:vulvar_itch,has_card,page:vulvar_itch_otc_vaginal_tablet,source_observed,series_membership,cards.json,CR-2026-218
 REL-760cba00eff3bbb1,series:vulvar_itch,has_card,page:vulvar_itch_recurrent,source_observed,series_membership,cards.json,CR-2026-218
 REL-2f173b96dd60377a,series:vulvar_itch,has_card,page:vulvar_itch_cleaning,source_observed,series_membership,cards.json,CR-2026-218
+REL-8bb4e2ba0b7d6513,series:hemorrhoids,has_card,page:hemorrhoids_leyuzhi,source_observed,series_membership,cards.json,CR-2026-223
+REL-5096caaf8fcb23b1,series:hemorrhoids,has_card,page:hemorrhoids_xylmol,source_observed,series_membership,cards.json,CR-2026-223
+REL-0e7efe63637f535d,series:hemorrhoids,has_card,page:hemorrhoids_ointment_compare,source_observed,series_membership,cards.json,CR-2026-223
+REL-39ec3cbe8c15a06a,series:hemorrhoids,has_card,page:hemorrhoids_daflon,source_observed,series_membership,cards.json,CR-2026-223
+REL-bf2f80b03a1c3c97,series:hemorrhoids,has_card,page:hemorrhoids_alvolon,source_observed,series_membership,cards.json,CR-2026-223
+REL-7d1167e8eeace84d,series:hemorrhoids,has_card,page:hemorrhoids_oral_compare,source_observed,series_membership,cards.json,CR-2026-223

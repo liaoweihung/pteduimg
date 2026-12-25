@@ -29817,9 +29817,9 @@
     "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_what_to_do.html",
     "title": "痔瘡怎麼辦？會自己好嗎？",
     "seoTitle": "痔瘡會自己好嗎？內痔外痔症狀、多久會好、在家怎麼照顧｜藥局衛教助手",
-    "metaDescription": "輕微痔瘡照顧好，通常約 1 週會緩解，但痔瘡本身不會消失，便祕、久坐會再發。內痔通常不痛、大便後有鮮紅色的血；外痔是肛門口腫痛、摸得到一顆。在家讓大便變軟、不用力解便、溫水坐浴，必要時短期用痔瘡藥膏或塞劑。",
+    "metaDescription": "輕微不適常在幾天內逐漸緩解，仍可能復發。若越來越痛、在家照顧後仍沒好轉或反覆出血，請就醫檢查。內痔通常不痛、大便後有鮮紅色的血；外痔是肛門口腫痛、摸得到一顆。在家讓大便變軟、不用力解便、溫水坐浴，必要時短期用痔瘡藥膏或塞劑。",
     "altText": "痔瘡怎麼辦會自己好嗎衛教圖卡：內痔通常不痛大便後鮮紅色血、外痔肛門口腫痛摸得到一顆、輕微約 1 週緩解但會再發、在家多喝水吃蔬果不用力解便溫水坐浴短期用藥、照顧 1 週沒改善或血多黑便劇痛推不回去要看大腸直腸外科",
-    "summary": "輕微的痔瘡發作，照顧好通常約 1 週會緩解；但痔瘡本身不會消失，便祕、久坐時容易再發。先分清楚是內痔還是外痔，在家讓大便變軟、避免用力，照顧 1 週沒改善再看醫生。",
+    "summary": "輕微不適常在幾天內逐漸緩解，仍可能復發。若越來越痛、在家照顧後仍沒好轉或反覆出血，請就醫檢查。先分清楚是內痔還是外痔，在家讓大便變軟、避免用力，照顧 1 週沒改善再看醫生。",
     "sections": [
       {
         "heading": "內痔和外痔怎麼分？",
@@ -29902,6 +29902,10 @@
       {
         "title": "臺北醫學大學附設醫院 痔瘡及術後照護",
         "url": "https://www.tmuh.org.tw/UploadFile/HE/M558.pdf"
+      },
+      {
+        "title": "NHS：痔瘡",
+        "url": "https://www.nhs.uk/conditions/piles-haemorrhoids/"
       }
     ],
     "related_links": [
@@ -29938,11 +29942,12 @@
         "url": "../cards/breastfeeding_minor_constipation.html"
       }
     ],
-    "updatedAt": "2026-12-07",
-    "sourceCheckedAt": "2026-12-07",
-    "revisionCredit": "",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-24",
+    "revisionCredit": "Codex 撰寫與查核（v3），Claude Code 覆核",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false,
+    "keywords": "痔瘡會自己好嗎、痔瘡多久會好、內痔、外痔"
   },
   {
     "cardId": "hemorrhoids",
@@ -30005,6 +30010,10 @@
       {
         "question": "痔瘡流血可以坐浴嗎？",
         "answer": "可以，溫水坐浴可以減輕不舒服。流血量多或止不住，先看醫生。"
+      },
+      {
+        "question": "懷孕大便出血要看醫生嗎？",
+        "answer": "若可能是陰道出血，或分不清血從哪裡來，請立即聯絡產科。若確定來自肛門，排便後的鮮血可能與痔瘡有關，仍建議告訴產檢醫師，反覆出血要就醫檢查。若大量出血、流血不止或頭暈快昏倒，立即急診。孕期使用痔瘡藥前先問醫師或藥師。"
       }
     ],
     "references": [
@@ -30019,6 +30028,18 @@
       {
         "title": "Harvard Health「A pain in the rear」",
         "url": "https://www.health.harvard.edu/diseases-and-conditions/a-pain-in-the-rear"
+      },
+      {
+        "title": "NHS：孕期痔瘡",
+        "url": "https://www.nhs.uk/pregnancy/common-symptoms/piles/"
+      },
+      {
+        "title": "NHS：孕期陰道出血",
+        "url": "https://www.nhs.uk/pregnancy/common-symptoms/vaginal-bleeding/"
+      },
+      {
+        "title": "NHS：直腸出血",
+        "url": "https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/"
       }
     ],
     "related_links": [
@@ -30047,11 +30068,12 @@
         "url": "../cards/colonoscopy_period_hemorrhoids.html"
       }
     ],
-    "updatedAt": "2026-12-07",
-    "sourceCheckedAt": "2026-12-07",
-    "revisionCredit": "",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-24",
+    "revisionCredit": "Codex 撰寫與查核（v3），Claude Code 覆核",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false,
+    "keywords": "懷孕大便出血要看醫生嗎、孕期便血、懷孕痔瘡出血"
   },
   {
     "cardId": "hemorrhoids",
@@ -30136,21 +30158,13 @@
     "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_medicines.html",
     "title": "痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪",
     "seoTitle": "痔瘡藥膏推薦怎麼選？喜癒痔、不含類固醇、痔瘡塞劑、口服痔瘡藥 Diosmin｜藥局衛教助手",
-    "metaDescription": "外痔、肛門口痛癢用藥膏；內痔、裡面流血用塞劑或注入軟膏；口服藥輔助消腫。藥局的痔瘡藥膏、塞劑多是綜合配方，含止痛的 Lidocaine、消腫止癢的類固醇、保護的氧化鋅，例如喜癒痔；不想用類固醇有賀莫痔。口服 Diosmin 500 毫克（艾歐復隆、淨脈舒）平常 1 天 2 次，急性發作前 4 天 1 天 3 次。",
-    "altText": "痔瘡藥怎麼選衛教圖卡：外痔用藥膏內痔用塞劑或注入軟膏口服藥輔助消腫、藥膏塞劑常見成分 Lidocaine 類固醇氧化鋅例喜癒痔軟膏栓劑、不含類固醇例賀莫痔痔瘡乳膏、口服 Diosmin 500 毫克例艾歐復隆淨脈舒平常 1 天 2 次急性發作前 4 天 1 天 3 次後 3 天 1 天 2 次、照說明書短期用 1 週沒改善看醫生",
-    "summary": "先看痔瘡在哪裡：外痔、肛門口痛癢用藥膏；內痔、裡面流血用塞劑或注入軟膏；口服藥是輔助消腫。藥局的痔瘡藥膏、塞劑大多是綜合配方，多數含類固醇；也有不含類固醇的選擇。",
+    "metaDescription": "痔瘡藥怎麼選？肛門外不適可用適合外擦的軟膏。需直腸內用藥時，可依指示選栓劑或可注入的軟膏。口服藥先核對成分和劑型，別自行重複用藥。",
+    "altText": "痔瘡藥怎麼選衛教圖卡：肛門外不舒服選可外擦的軟膏、需要在直腸內用藥可用栓劑或可注入的軟膏、單方 Diosmin 和 MPFF 吃法不同急性療程別自行延長當保養、別自行疊用成分相近的藥、反覆出血要就醫大量出血請急診",
+    "summary": "痔瘡藥怎麼選？肛門外不適可用適合外擦的軟膏。需直腸內用藥時，可依指示選栓劑或可注入的軟膏。口服藥先核對成分和劑型，別自行重複用藥。",
     "sections": [
       {
-        "heading": "痔瘡藥膏、塞劑、口服藥怎麼選？",
-        "blocks": [
-          {
-            "items": [
-              "外痔、肛門口痛癢：藥膏",
-              "內痔、裡面流血：塞劑，或附注入管的軟膏",
-              "口服藥：輔助消腫，搭配外用藥"
-            ]
-          }
-        ]
+        "heading": "內痔、外痔怎麼選？",
+        "text": "先確認症狀和用藥部位。外用軟膏不一定可注入。若用栓劑先拆殼，若用可注入的軟膏則依產品說明使用注入器。選藥前先讓藥師確認成分是否重複。"
       },
       {
         "heading": "痔瘡藥膏、塞劑裡有什麼成分？",
@@ -30172,18 +30186,8 @@
         "text": "有，但選擇較少。例如賀莫痔痔瘡乳膏，成分只有局部麻醉的 Pramoxine，用來緩解痔瘡疼痛、灼熱、搔癢。"
       },
       {
-        "heading": "口服痔瘡藥有效嗎？怎麼吃？",
-        "text": "Diosmin 500 毫克（例如艾歐復隆、淨脈舒，屬指示藥）可以緩解痔瘡症狀，搭配外用藥使用。依仿單，隨餐吃：",
-        "blocks": [
-          {
-            "items": [
-              "平常：1 天 2 次，每次 1 錠（午餐、晚餐各 1 錠）",
-              "急性發作：前 4 天 1 天 3 次，每次 1 錠；接下來 3 天 1 天 2 次，每次 1 錠"
-            ]
-          },
-          "急性發作用藥後沒有很快改善，要給醫師檢查。艾歐復隆含乳糖，有半乳糖不耐症等罕見遺傳問題的人不要吃。",
-          "達促朗（Daflon）膜衣錠是處方藥，咀嚼錠是指示藥。"
-        ]
+        "heading": "口服藥要每天保養嗎？",
+        "text": "急性痔瘡用藥以短期緩解為主，別自行長期吃。單方 Diosmin 500 mg 與達促朗 MPFF 吃法不同，請核對手上的藥。若症狀未迅速改善或反覆出血，請就醫。大量或持續出血請立即急診。"
       },
       {
         "heading": "用痔瘡藥要注意什麼？",
@@ -30208,10 +30212,6 @@
       {
         "question": "痔瘡藥膏和塞劑可以一起用嗎？",
         "answer": "有些人外痔和內痔同時有症狀，用之前先問藥師，避免重複用到同樣的成分。"
-      },
-      {
-        "question": "艾歐復隆、淨脈舒（Diosmin 500 毫克）要吃多久？可以長期天天吃當痔瘡保養嗎？",
-        "answer": "用於緩解痔瘡症狀時，不建議自行長期天天吃當日常保養藥。依台灣官方仿單，艾歐復隆膜衣錠與淨脈舒膜衣錠（皆含 Diosmin 500 毫克，屬指示藥）針對「急性痔瘡發作」的建議療程共 7 天（前 4 天每日 3 次、每次 1 錠，接下來 3 天每日 2 次、每次 1 錠，隨餐服用），屬於短期症狀治療；仿單中「每日 2 錠（午、晚餐各 1 錠）」主要用於協助改善慢性靜脈功能不全。若急性痔瘡用藥後症狀未快速緩解，或 7 天療程結束仍反覆發作、持續出血，應就醫進行直腸檢查並重新評估治療方式，不可只靠口服藥長期壓症狀，也不排除其他肛門疾病的可能。日常預防復發仍應以規律排便、避免久坐久站與過度用力為主。"
       },
       {
         "question": "艾歐復隆、淨脈舒或達促朗（Daflon）在哺乳期間或懷孕時可以吃嗎？真的不會影響母乳嗎？",
@@ -30264,54 +30264,79 @@
       {
         "title": "食藥署仿單平台：達促朗咀嚼錠 1000 毫克（衛部藥輸字第028968號，指示藥）",
         "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028968%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：「杏輝」喜癒痔軟膏 衛署藥製字第021455號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC021455%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：喜癒痔栓劑 衛署藥製字第022200號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC022200%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：達促朗膜衣錠500毫克 衛部藥輸字第027668號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC027668%E8%99%9F"
+      },
+      {
+        "title": "NHS：直腸出血",
+        "url": "https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/"
       }
     ],
     "related_links": [
       {
-        "title": "痔瘡藥膏怎麼擦？外痔、內痔不一樣",
+        "title": "痔瘡藥膏怎麼擦？一天幾次、可以擦多久",
         "url": "../cards/hemorrhoids_ointment_how_to.html"
       },
       {
-        "title": "痔瘡塞劑怎麼塞？塞約 1～2 指節深",
+        "title": "痔瘡塞劑怎麼用？成人塞約 2.5 公分深",
         "url": "../cards/hemorrhoids_suppository_how_to.html"
       },
       {
-        "title": "Diosmin 500 mg（單方）使用方式",
-        "url": "../cards/diosmin_use.html"
+        "title": "樂癒痔軟膏怎麼擦？",
+        "url": "../cards/hemorrhoids_leyuzhi.html"
       },
       {
-        "title": "MPFF（複方）使用方式",
-        "url": "../cards/mpff_use.html"
+        "title": "喜癒痔軟膏怎麼擦？",
+        "url": "../cards/hemorrhoids_xylmol.html"
+      },
+      {
+        "title": "樂癒痔、喜癒痔差在哪？",
+        "url": "../cards/hemorrhoids_ointment_compare.html"
+      },
+      {
+        "title": "達促朗怎麼吃？",
+        "url": "../cards/hemorrhoids_daflon.html"
+      },
+      {
+        "title": "艾歐復隆怎麼吃？",
+        "url": "../cards/hemorrhoids_alvolon.html"
+      },
+      {
+        "title": "艾歐復隆和達促朗差在哪？",
+        "url": "../cards/hemorrhoids_oral_compare.html"
       }
     ],
-    "updatedAt": "2026-12-15",
-    "sourceCheckedAt": "2026-12-14",
-    "revisionCredit": "AI 依食藥署核准官方仿單增補 FAQ；待藥師複核",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-24",
+    "revisionCredit": "Codex 撰寫與查核（v3），Claude Code 覆核",
     "matchConfidence": "high",
-    "needsMedicalReview": true,
-    "keywords": "痔瘡藥、痔瘡藥膏、痔瘡塞劑、艾歐復隆、淨脈舒、Diosmin、保能痔、保能痔注入軟膏、保能痔栓劑、喜癒痔、賀莫痔、達促朗、Daflon"
+    "needsMedicalReview": false,
+    "keywords": "痔瘡藥、痔瘡藥膏、痔瘡塞劑、艾歐復隆、淨脈舒、Diosmin、保能痔、保能痔注入軟膏、保能痔栓劑、喜癒痔、賀莫痔、達促朗、Daflon、內痔外痔怎麼選、痔瘡藥膏塞劑差別、痔瘡藥怎麼選",
+    "imageUpdatedAt": "2026-12-25"
   },
   {
     "cardId": "hemorrhoids",
     "image": "img/hemorrhoids_ointment_how_to.webp",
     "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_ointment_how_to.html",
-    "title": "痔瘡藥膏怎麼擦？外痔、內痔不一樣",
+    "title": "痔瘡藥膏怎麼擦？一天幾次、可以擦多久",
     "seoTitle": "痔瘡藥膏怎麼擦？一天擦幾次、擦多久、內痔注入管怎麼用｜藥局衛教助手",
-    "metaDescription": "痔瘡藥膏最好排便後擦，先用溫水洗淨、輕輕按乾、洗手。外痔擠一點薄薄塗在腫痛處；內痔用附的注入管，套上管口慢慢插進肛門輕擠藥膏。早、晚和排便後擦，1 天最多 3 次；含類固醇的最多連續 7 天，7 天沒改善看醫生。",
-    "altText": "痔瘡藥膏怎麼擦衛教圖卡：擦藥前排便後溫水洗淨按乾洗手、外痔薄薄塗在腫痛處、內痔用附的注入管套上管口插進肛門輕擠藥膏、早晚和排便後 1 天最多 3 次、含類固醇最多連續 7 天、7 天沒改善看醫生",
-    "summary": "痔瘡藥膏最好在排便、清洗後擦。外痔直接薄塗在外面，內痔用藥膏附的注入管擠進肛門。早、晚和排便後擦，1 天最多 3 次；含類固醇的最多連續 7 天。",
+    "metaDescription": "先看軟管上的品名。喜癒痔軟膏早、晚及排便後各擦一次，連續使用不可超過 7 天。樂癒痔軟膏通常一天 2～3 次，使用天數依醫囑。",
+    "altText": "痔瘡藥膏怎麼擦衛教圖卡：先核對軟管上的藥名、洗手清洗患處並輕拍乾、外擦取適量塗在患處、直腸內用藥先確認產品適用、喜癒痔軟膏早晚及排便後各擦 1 次連用不可超過 7 天、樂癒痔軟膏通常一天 2～3 次天數依醫囑、症狀惡化請就醫",
+    "summary": "先看軟管上的品名。喜癒痔軟膏早、晚及排便後各擦一次，連續使用不可超過 7 天。樂癒痔軟膏通常一天 2～3 次，使用天數依醫囑。",
     "sections": [
       {
-        "heading": "擦痔瘡藥膏前要做什麼？",
-        "blocks": [
-          {
-            "items": [
-              "最好排便後擦",
-              "用溫水洗淨，衛生紙輕輕按乾",
-              "洗手"
-            ]
-          }
-        ]
+        "heading": "痔瘡藥膏怎麼擦？",
+        "text": "使用前洗手、清潔肛門周圍並輕拍乾，外擦時取適量塗在患處。只有說明書允許直腸內使用的產品才可這樣用。喜癒痔軟膏使用隨附注入器，患處潰爛、龜裂或嚴重外傷不得使用，肛裂先問醫師或藥師。使用後洗手。"
       },
       {
         "heading": "外痔的藥膏怎麼擦？",
@@ -30324,13 +30349,8 @@
       {
         "heading": "痔瘡藥膏一天擦幾次？擦多久？",
         "blocks": [
-          {
-            "items": [
-              "早、晚和排便後，1 天最多 3 次。不同產品次數不同，照手上那盒的說明書（例如喜癒痔軟膏：早、晚和排便後各 1 次；賀莫痔痔瘡乳膏：每日不超過 3 次）。",
-              "含類固醇的：最多連續 7 天。",
-              "7 天沒改善，看醫生。"
-            ]
-          }
+          "先看軟管上的品名。喜癒痔軟膏早、晚及排便後各擦一次，連續使用不可超過 7 天。若惡化或用了 7 天仍沒改善，請停用就醫。樂癒痔軟膏通常一天 2～3 次，使用天數依醫囑。排便頻繁先問藥師，別自行加量。兩款都含類固醇，別自行長期連續擦。",
+          "賀莫痔痔瘡乳膏：每日不超過 3 次。"
         ]
       }
     ],
@@ -30347,11 +30367,35 @@
     "references": [
       {
         "title": "食藥署仿單平台：喜癒痔軟膏、賀莫痔痔瘡乳膏用法用量與注意事項"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：「杏輝」喜癒痔軟膏 衛署藥製字第021455號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC021455%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：「杏輝」樂癒痔軟膏 衛部藥製字第058209號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC058209%E8%99%9F"
+      },
+      {
+        "title": "NHS：局部清潔及使用方式",
+        "url": "https://www.nhs.uk/medicines/hydrocortisone-for-piles-and-itchy-bottom/how-and-when-to-use-hydrocortisone-for-piles-and-itchy-bottom/"
       }
     ],
     "related_links": [
       {
-        "title": "痔瘡塞劑怎麼塞？塞約 1～2 指節深",
+        "title": "喜癒痔軟膏怎麼擦？",
+        "url": "../cards/hemorrhoids_xylmol.html"
+      },
+      {
+        "title": "樂癒痔軟膏怎麼擦？",
+        "url": "../cards/hemorrhoids_leyuzhi.html"
+      },
+      {
+        "title": "樂癒痔、喜癒痔差在哪？",
+        "url": "../cards/hemorrhoids_ointment_compare.html"
+      },
+      {
+        "title": "痔瘡塞劑怎麼用？成人塞約 2.5 公分深",
         "url": "../cards/hemorrhoids_suppository_how_to.html"
       },
       {
@@ -30359,43 +30403,38 @@
         "url": "../cards/hem_oint_1.html"
       }
     ],
-    "updatedAt": "2026-12-07",
-    "sourceCheckedAt": "2026-12-07",
-    "revisionCredit": "",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-24",
+    "revisionCredit": "Codex 撰寫與查核（v3），Claude Code 覆核",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false,
+    "keywords": "痔瘡藥膏擦多久、痔瘡藥膏一天幾次、喜癒痔軟膏、樂癒痔軟膏",
+    "imageUpdatedAt": "2026-12-25"
   },
   {
     "cardId": "hemorrhoids",
     "image": "img/hemorrhoids_suppository_how_to.webp",
     "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_suppository_how_to.html",
-    "title": "痔瘡塞劑怎麼塞？塞約 1～2 指節深",
+    "title": "痔瘡塞劑怎麼用？成人塞約 2.5 公分深",
     "seoTitle": "痔瘡塞劑怎麼用？塞多深、多久可以大便、一天幾次、變軟怎麼辦｜藥局衛教助手",
-    "metaDescription": "痔瘡塞劑排便後塞最好，早、晚和排便後，1 天最多 3 次。洗手拆殼、尖端沾點水，側躺上腳彎起來，尖的那頭先進，塞入約 1～2 指節深，夾緊屁股 1 分鐘再躺 15 分鐘。除非是為了通便，否則儘量忍住 1 小時內不要排便。變軟冷藏或泡冷水約 10 分鐘，變形不要用。",
-    "altText": "痔瘡塞劑怎麼塞衛教圖卡：排便後塞早晚和排便後 1 天最多 3 次、洗手拆殼尖端沾水、側躺上腳彎起、尖端先進塞入約 1 到 2 指節深、夾緊 1 分鐘再躺 15 分鐘、除非通便否則 1 小時內不要排便、變軟冷藏或泡冷水約 10 分鐘變形不要用、1 週沒改善看醫生",
-    "summary": "痔瘡塞劑最好在排便後塞。側躺、尖的那頭先進，塞入約 1～2 指節深，夾緊 1 分鐘再躺 15 分鐘。除非是為了通便，否則儘量忍住 1 小時內不要排便。",
+    "metaDescription": "痔瘡塞劑可安排在排便後使用，塞完盡量約 1 小時內不要排便，讓藥物有時間吸收。一天幾次要看品名及藥袋。",
+    "altText": "痔瘡塞劑怎麼用衛教圖卡：洗手拆殼、側躺下方腿伸直上方腿彎曲、尖端先入輕推約 2.5 公分、塞完躺約 15 分鐘、盡量約 1 小時內不排便、喜癒痔栓劑早晚及排便後各用 1 次、未改善或惡化請停用就醫",
+    "summary": "痔瘡塞劑可安排在排便後使用，塞完盡量約 1 小時內不要排便，讓藥物有時間吸收。一天幾次要看品名及藥袋。",
     "sections": [
       {
         "heading": "痔瘡塞劑什麼時候塞？一天幾次？",
-        "text": "排便後塞最好。早、晚和排便後，1 天最多 3 次；不同產品依說明書。"
+        "text": "以喜癒痔栓劑為例，早上、晚上及排便後各用一次。若一天排便多次，先詢問藥師如何安排。其他產品依各自的藥袋或說明書。"
       },
       {
         "heading": "痔瘡塞劑怎麼塞？塞多深？",
         "blocks": [
-          {
-            "items": [
-              "1. 洗手，拆掉外殼，尖端沾點水。潤滑用水或水性潤滑劑，不要用凡士林。",
-              "2. 側躺，下面的腳伸直、上面的腳彎起來。",
-              "3. 尖的那頭先進，塞入約 1～2 指節深。",
-              "4. 夾緊屁股 1 分鐘，再躺 15 分鐘。"
-            ]
-          },
+          "洗手拆殼，側躺，下方腿伸直、上方腿彎曲。尖端先入，輕推過括約肌，成人約 2.5 公分。躺約 15 分鐘，使用後洗手。",
           "完整步驟圖解請看「肛門塞劑怎麼用」。"
         ]
       },
       {
         "heading": "塞完多久可以大便？",
-        "text": "除非是為了通便，否則請儘量忍住 1 小時內不要排便。"
+        "text": "使用痔瘡塞劑後，盡量等約 1 小時再排便。這是一般使用建議。若很快就排便，不確定要不要補塞，先問藥師，別自行多塞一顆。"
       },
       {
         "heading": "塞劑變軟了怎麼辦？",
@@ -30408,8 +30447,8 @@
         "answer": "可能有輕微搔癢或黏黏的液體流出，通常不嚴重；持續刺痛、肚子痛或過敏，停用並問醫師。"
       },
       {
-        "question": "痔瘡塞劑要用多久？",
-        "answer": "照說明書短期使用；1 週沒改善，看醫生。含類固醇的塞劑不要大量、長期使用。"
+        "question": "喜癒痔栓劑可以用多久？",
+        "answer": "仿單未列固定天數。未改善或惡化請停用就醫。3 歲以下先由醫師診治。"
       },
       {
         "question": "小孩、孕婦可以用痔瘡塞劑嗎？",
@@ -30418,28 +30457,39 @@
     ],
     "references": [
       {
-        "title": "食藥署仿單平台：喜癒痔栓劑用法用量與注意事項"
+        "title": "食品藥物管理署藥品仿單：喜癒痔栓劑 衛署藥製字第022200號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC022200%E8%99%9F"
       },
       {
         "title": "臺北市立聯合醫院 痔瘡栓劑用藥指導單張",
         "url": "https://www-ws.gov.taipei/001/Upload/446/relfile/22055/9101903/27f1c2ed-597a-4004-b652-89d3bcbe14db.pdf"
+      },
+      {
+        "title": "MedlinePlus：直腸塞劑操作",
+        "url": "https://medlineplus.gov/druginfo/meds/a601174.html"
       }
     ],
     "related_links": [
       {
-        "title": "痔瘡藥膏怎麼擦？外痔、內痔不一樣",
+        "title": "痔瘡藥膏怎麼擦？一天幾次、可以擦多久",
         "url": "../cards/hemorrhoids_ointment_how_to.html"
+      },
+      {
+        "title": "喜癒痔軟膏怎麼擦？",
+        "url": "../cards/hemorrhoids_xylmol.html"
       },
       {
         "title": "肛門塞劑步驟圖解",
         "url": "../cards/rec_1.html"
       }
     ],
-    "updatedAt": "2026-12-07",
-    "sourceCheckedAt": "2026-12-07",
-    "revisionCredit": "",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-24",
+    "revisionCredit": "Codex 撰寫與查核（v3），Claude Code 覆核",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false,
+    "keywords": "喜癒痔栓劑、痔瘡塞劑多久可以大便、痔瘡塞劑一天用幾次、塞完就大便要補塞嗎",
+    "imageUpdatedAt": "2026-12-25"
   },
   {
     "cardId": "gastroenteritis",
@@ -48012,6 +48062,583 @@
       {
         "title": "美國國家醫學圖書館 DailyMed：Clotrimazole 陰道乳膏標示",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=325a40b0-3e17-47c6-8988-d5396ca5d53f"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_leyuzhi.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_leyuzhi.html",
+    "title": "樂癒痔軟膏怎麼擦？",
+    "seoTitle": "樂癒痔軟膏一天擦幾次？有類固醇嗎？藥局買得到嗎？｜藥局衛教助手",
+    "summary": "樂癒痔是處方藥，通常一天擦 2～3 次。能否用在直腸內、要擦幾天，請按醫師指示。",
+    "sections": [
+      {
+        "heading": "樂癒痔有效嗎？",
+        "text": "核准用途包括外痔、痔出血、痔疼痛和肛門搔癢。可緩解這些不適。仿單未提供可比較不同藥膏療效的臨床試驗資料。未改善或反覆出血請回診。"
+      },
+      {
+        "heading": "怎麼擦？可以擦內痔嗎？",
+        "text": "先洗淨患處，取適量直接塗抹。通常一天 2～3 次，以處方為準。仿單允許直腸內使用。若不確定出血原因或塗藥位置，請先就診，別自行往裡面擦。"
+      },
+      {
+        "heading": "有類固醇嗎？能一直擦嗎？",
+        "text": "每公克含 betamethasone valerate 0.5 mg（類固醇）、lidocaine hydrochloride 25 mg（局部麻醉）及 phenylephrine hydrochloride 1 mg（血管收縮）。仿單沒有列出固定使用天數。"
+      },
+      {
+        "heading": "樂癒痔有什麼副作用？",
+        "text": "長期連續使用或用法不當，停藥後可能出現反彈。若停藥後發紅、灼熱、刺痛、發癢、脫皮或滲膿，範圍可能超出原本擦藥的位置。請先回診，別自行再擦。"
+      },
+      {
+        "heading": "有慢性病或正在吃其他藥，能擦嗎？",
+        "text": "樂癒痔含血管收縮成分。台灣仿單的禁忌與交互作用欄均載明「目前尚無資訊」。請將病史及用藥清單提供給開藥醫師評估。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "屈臣氏或藥局可以直接買嗎？多少錢？",
+        "answer": "須由醫師開立處方。可先詢問藥局能否調劑及實際費用。"
+      },
+      {
+        "question": "懷孕或哺乳能擦嗎？",
+        "answer": "仿單沒有足夠的孕哺用藥資訊，請先讓開藥醫師評估。2 歲以下兒童使用前須詢問醫師或藥師。"
+      }
+    ],
+    "altText": "痔瘡怎麼辦？衛教圖卡第 7 張：樂癒痔軟膏怎麼擦？",
+    "keywords": "樂癒痔、樂癒痔軟膏、樂癒痔有效嗎、樂癒痔副作用、樂癒痔價格、樂癒痔屈臣氏、樂癒痔類固醇、樂癒痔擦多久",
+    "updatedAt": "2026-12-24",
+    "sourceCheckedAt": "2026-12-24",
+    "revisionCredit": "Codex 撰寫與查核（v3），Claude Code 覆核",
+    "references": [
+      {
+        "title": "食品藥物管理署藥品仿單：「杏輝」樂癒痔軟膏 衛部藥製字第058209號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC058209%E8%99%9F"
+      },
+      {
+        "title": "NHS 直腸出血",
+        "url": "https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "樂癒痔、喜癒痔差在哪？",
+        "url": "../cards/hemorrhoids_ointment_compare.html"
+      },
+      {
+        "title": "喜癒痔軟膏怎麼擦？",
+        "url": "../cards/hemorrhoids_xylmol.html"
+      },
+      {
+        "title": "痔瘡藥膏怎麼擦？一天幾次、可以擦多久",
+        "url": "../cards/hemorrhoids_ointment_how_to.html"
+      },
+      {
+        "title": "痔瘡流血要看醫生嗎？看什麼科？",
+        "url": "../cards/hemorrhoids_bleeding.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_xylmol.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_xylmol.html",
+    "title": "喜癒痔軟膏怎麼擦？",
+    "seoTitle": "喜癒痔軟膏怎麼擦？可以擦幾天？擦了刺痛怎麼辦？｜藥局衛教助手",
+    "summary": "喜癒痔軟膏含類固醇，早上、晚上及排便後各擦一次，連續使用不可超過 7 天。若刺痛或出現紅斑，請停用並諮詢。",
+    "sections": [
+      {
+        "heading": "先分清楚軟膏和栓劑",
+        "text": "喜癒痔軟膏與栓劑都是指示藥，可緩解痔瘡症狀。看到軟管，請按軟膏說明使用。若是單顆包裝的栓劑，要先去除膠殼再由肛門放入，詳見「痔瘡塞劑怎麼用」。軟膏的 7 天上限不能套用到栓劑。栓劑未列固定天數，未改善或惡化請停用就醫。3 歲以下使用栓劑前先由醫師診治。"
+      },
+      {
+        "heading": "軟膏怎麼用？一天幾次？",
+        "text": "早上、晚上和排便後各塗一次。需要用於直腸內時，將隨附的注入器裝在軟管口，依指示使用。排便頻繁時先詢問藥師，別自行反覆追加。避免大量塗抹或密封包覆。"
+      },
+      {
+        "heading": "有肛裂可以擦嗎？",
+        "text": "喜癒痔軟膏仿單列有肛門裂傷，也明列不得用在潰爛、龜裂或嚴重外傷的患部。若有肛裂，先請醫師或藥師確認患處是否適用，勿自行塗在傷口。"
+      },
+      {
+        "heading": "停藥後又不舒服怎麼辦？",
+        "text": "停藥後幾週內若症狀復發，或皮膚出現發紅、刺痛、灼熱、劇癢、脫皮或滲膿，可能是停藥反應。請帶說明書詢問醫師或藥師，別自行重擦。"
+      },
+      {
+        "heading": "含什麼成分？擦多久？",
+        "text": "每公克含 hydrocortisone acetate 2.75 mg（類固醇）、lidocaine 50 mg（局部麻醉）、醋酸鋁 35 mg、氧化鋅 180 mg。軟膏不可連用超過 7 天。若症狀惡化或用了 7 天仍無改善，停用就醫。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "涼涼的和刺痛一樣嗎？",
+        "answer": "軟膏含薄荷醇。若出現刺痛、搔癢或紅斑，請停用並帶說明書詢問醫師或藥師。"
+      },
+      {
+        "question": "哪些人要先問？",
+        "answer": "對成分過敏者勿用。深部皮膚組織感染須先看醫師。懷孕、可能懷孕、哺乳或 2 歲以下兒童，使用前先諮詢醫師或藥師。"
+      },
+      {
+        "question": "一直流血怎麼辦？",
+        "answer": "肛門出血不一定是痔瘡。反覆出血或血混在糞便裡請就醫，黑便請儘速就醫。大量或持續出血請立即到急診。"
+      }
+    ],
+    "altText": "痔瘡怎麼辦？衛教圖卡第 8 張：喜癒痔軟膏怎麼擦？",
+    "keywords": "喜癒痔、喜癒痔軟膏、喜癒痔類固醇、喜癒痔擦多久、喜癒痔刺痛、痔瘡注入器",
+    "updatedAt": "2026-12-24",
+    "sourceCheckedAt": "2026-12-24",
+    "revisionCredit": "Codex 撰寫與查核（v3），Claude Code 覆核",
+    "references": [
+      {
+        "title": "NHS 直腸出血",
+        "url": "https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：「杏輝」喜癒痔軟膏 衛署藥製字第021455號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC021455%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：喜癒痔栓劑 衛署藥製字第022200號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC022200%E8%99%9F"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "樂癒痔、喜癒痔差在哪？",
+        "url": "../cards/hemorrhoids_ointment_compare.html"
+      },
+      {
+        "title": "樂癒痔軟膏怎麼擦？",
+        "url": "../cards/hemorrhoids_leyuzhi.html"
+      },
+      {
+        "title": "痔瘡塞劑怎麼用？成人塞約 2.5 公分深",
+        "url": "../cards/hemorrhoids_suppository_how_to.html"
+      },
+      {
+        "title": "痔瘡藥膏怎麼擦？一天幾次、可以擦多久",
+        "url": "../cards/hemorrhoids_ointment_how_to.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_ointment_compare.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_ointment_compare.html",
+    "title": "樂癒痔、喜癒痔差在哪？",
+    "seoTitle": "樂癒痔和喜癒痔差別在哪？都有類固醇嗎？能一起擦嗎？｜藥局衛教助手",
+    "summary": "兩款軟膏都含類固醇和局部麻醉藥。樂癒痔須有處方，喜癒痔軟膏是指示藥，連用上限為 7 天。",
+    "sections": [
+      {
+        "heading": "拿出軟管，先核對完整品名",
+        "blocks": [
+          "以下只比較用於緩解痔瘡不適的兩款軟膏。若包裝寫「喜癒痔栓劑」，請另看栓劑用法。",
+          {
+            "table": {
+              "headers": [
+                "比較項目",
+                "樂癒痔軟膏",
+                "喜癒痔軟膏"
+              ],
+              "rows": [
+                [
+                  "取得方式",
+                  "醫師處方",
+                  "依醫師、藥師或藥劑生指示"
+                ],
+                [
+                  "類固醇",
+                  "Betamethasone valerate",
+                  "Hydrocortisone acetate"
+                ],
+                [
+                  "局部麻醉",
+                  "Lidocaine hydrochloride",
+                  "Lidocaine"
+                ],
+                [
+                  "其他有效成分",
+                  "Phenylephrine hydrochloride",
+                  "醋酸鋁、氧化鋅"
+                ],
+                [
+                  "使用時機",
+                  "通常一天 2～3 次，按醫囑",
+                  "早上、晚上及排便後各一次"
+                ],
+                [
+                  "使用天數",
+                  "依醫囑，勿自行長期連用",
+                  "不可連用超過 7 天"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "哪支比較有效？",
+        "answer": "兩份仿單沒有直接比較療效。內外痔也不能只靠品牌區分，兩款都有直腸內用法。請先確認症狀、患部和用藥史。"
+      },
+      {
+        "question": "可以交替擦嗎？",
+        "answer": "兩款都有類固醇和局部麻醉成分。為避免重複用藥，請先帶兩支藥給藥師核對。若疼痛加劇或反覆出血，應就醫檢查。"
+      }
+    ],
+    "altText": "痔瘡怎麼辦？衛教圖卡第 9 張：樂癒痔、喜癒痔差在哪？",
+    "keywords": "樂癒痔喜癒痔差別、喜癒痔樂癒痔比較、痔瘡藥膏類固醇、痔瘡藥膏可以一起擦嗎",
+    "updatedAt": "2026-12-24",
+    "sourceCheckedAt": "2026-12-24",
+    "revisionCredit": "Codex 撰寫與查核（v3），Claude Code 覆核",
+    "references": [
+      {
+        "title": "食品藥物管理署藥品仿單：「杏輝」樂癒痔軟膏 衛部藥製字第058209號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC058209%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：「杏輝」喜癒痔軟膏 衛署藥製字第021455號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC021455%E8%99%9F"
+      },
+      {
+        "title": "NHS 直腸出血",
+        "url": "https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "樂癒痔軟膏怎麼擦？",
+        "url": "../cards/hemorrhoids_leyuzhi.html"
+      },
+      {
+        "title": "喜癒痔軟膏怎麼擦？",
+        "url": "../cards/hemorrhoids_xylmol.html"
+      },
+      {
+        "title": "痔瘡塞劑怎麼用？成人塞約 2.5 公分深",
+        "url": "../cards/hemorrhoids_suppository_how_to.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_daflon.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_daflon.html",
+    "title": "達促朗怎麼吃？",
+    "seoTitle": "達促朗吃多久？500 mg、1000 mg 膜衣錠與咀嚼錠怎麼分？｜藥局衛教助手",
+    "summary": "成人急性痔瘡使用達促朗處方膜衣錠，仿單分前 4 天和後 3 天，兩種規格的錠數和餐次不同。咀嚼錠不可套用。",
+    "sections": [
+      {
+        "heading": "只剩鋁箔，怎麼知道是哪一種？",
+        "text": "先看藥袋或外盒的「膜衣錠」或「咀嚼錠」，再看每錠含量。兩款都有 1000 mg。若只剩鋁箔，無法確認劑型，先拿給藥師辨認，別直接照表吃。達促朗含微粒化純化類黃酮成分（MPFF）。以下只談成人痔瘡發作，不適用於慢性靜脈功能不全的療程。"
+      },
+      {
+        "heading": "處方膜衣錠怎麼吃？",
+        "blocks": [
+          "依醫師處方核對其中一列，兩列不要相加。若藥袋和表格不同，服用前請向開藥院所確認。",
+          {
+            "table": {
+              "headers": [
+                "每錠規格",
+                "第 1～4 天",
+                "第 5～7 天"
+              ],
+              "rows": [
+                [
+                  "500 mg 膜衣錠",
+                  "早、晚餐各 3 錠",
+                  "早、晚餐各 2 錠"
+                ],
+                [
+                  "1000 mg 膜衣錠",
+                  "三餐各 1 錠",
+                  "早、晚餐各 1 錠"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "1000 mg 咀嚼錠也吃七天嗎？",
+        "blocks": [
+          "咀嚼錠是指示藥，仿單列成人每日早餐 1 錠，整錠咀嚼後吞服。急性痔瘡發作時，仿單另要求先請醫師評估合適療法。勿自行套用膜衣錠的七天用法。",
+          "若服用咀嚼錠後未改善或更嚴重，請告訴醫師。7 天內沒有緩解務必諮詢醫師。發生副作用請停用並帶說明書諮詢醫師或藥師。咀嚼錠含山梨醇和苯甲醇，可能引發過敏。年長者或肝腎功能不佳者請先諮詢。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "要吃完才回診嗎？",
+        "answer": "若症狀沒有迅速緩解，請及早回診檢查，別等滿七天或自行再吃一輪。"
+      },
+      {
+        "question": "達促朗有哪些副作用？",
+        "answer": "可能腹瀉、消化不良、噁心或嘔吐。膜衣錠使用後若持續不適，請聯絡醫師。若臉部或眼皮腫脹，停藥並立即就醫。若嘴唇、舌頭或喉嚨突然腫起來，或呼吸困難，立即打 119。對藥物成分過敏者勿用。"
+      },
+      {
+        "question": "孕婦或哺乳者可以吃嗎？",
+        "answer": "孕期最好避免使用。哺乳期間請由醫師評估用藥與哺乳的利弊。未滿 18 歲勿套用成人用量。"
+      },
+      {
+        "question": "一直流血怎麼辦？",
+        "answer": "肛門出血不一定是痔瘡。反覆出血或血混在糞便裡請就醫，黑便請儘速就醫。大量或持續出血請立即到急診。"
+      }
+    ],
+    "altText": "痔瘡怎麼辦？衛教圖卡第 10 張：達促朗怎麼吃？",
+    "keywords": "達促朗、Daflon、MPFF、達促朗吃多久、達促朗500、達促朗1000、達促朗膜衣錠、達促朗咀嚼錠、達促朗副作用、Daflon 500、Daflon 1000",
+    "updatedAt": "2026-12-24",
+    "sourceCheckedAt": "2026-12-24",
+    "revisionCredit": "Codex 撰寫與查核（v3），Claude Code 覆核",
+    "references": [
+      {
+        "title": "NHS 直腸出血",
+        "url": "https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/"
+      },
+      {
+        "title": "NHS 血管性水腫與急症處置",
+        "url": "https://www.nhs.uk/conditions/angioedema/"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：達促朗膜衣錠500毫克 衛部藥輸字第027668號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC027668%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：達促朗膜衣錠1000毫克 衛部藥輸字第027667號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC027667%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：達促朗咀嚼錠1000毫克 衛部藥輸字第028968號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028968%E8%99%9F"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "艾歐復隆和達促朗差在哪？",
+        "url": "../cards/hemorrhoids_oral_compare.html"
+      },
+      {
+        "title": "艾歐復隆怎麼吃？",
+        "url": "../cards/hemorrhoids_alvolon.html"
+      },
+      {
+        "title": "痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪",
+        "url": "../cards/hemorrhoids_medicines.html"
+      },
+      {
+        "title": "痔瘡流血要看醫生嗎？看什麼科？",
+        "url": "../cards/hemorrhoids_bleeding.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_alvolon.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_alvolon.html",
+    "title": "艾歐復隆怎麼吃？",
+    "seoTitle": "艾歐復隆怎麼吃？單方 Diosmin 500 mg 痔瘡用量與同成分品牌｜藥局衛教助手",
+    "summary": "艾歐復隆用於成人急性痔瘡時，前 4 天每天 3 次，後 3 天每天 2 次，每次都是 1 錠。建議隨餐服用。",
+    "sections": [
+      {
+        "heading": "哪些品牌也是單方 Diosmin 500 mg？",
+        "text": "艾歐復隆、法迪朗、迪歐明、淨脈舒、治昌優這五款膜衣錠都屬指示藥，核准用途包括緩解痔瘡症狀。核對完整品名、單方成分與每錠含量。以下只適用口服膜衣錠，「淨脈舒消炎消腫軟膏」用於輔助改善慢性靜脈功能不全引起的局部腫脹，不能用在黏膜，請勿拿來擦痔瘡。"
+      },
+      {
+        "heading": "第幾天要改成每天兩次？",
+        "text": "成人急性痔瘡發作時，第 1～4 天每天 3 次，第 5～7 天每天 2 次，每次 1 錠，建議隨餐服用。五款仿單的這段用法一致。其他用途請依藥袋或仿單另行核對。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "可以每天吃來保養嗎？",
+        "answer": "痔瘡發作用於短期緩解。若沒很快改善或更嚴重，請停用就醫，別自行延長療程。"
+      },
+      {
+        "question": "艾歐復隆有哪些副作用？",
+        "answer": "可能頭痛、暈眩、噁心、腸胃不適、皮膚搔癢或過敏。出現這些症狀請停用並帶說明書諮詢醫師或藥師。有心悸或低血壓請立即停用就醫。"
+      },
+      {
+        "question": "哪些人要先確認？",
+        "answer": "對成分過敏者勿用。艾歐復隆含乳糖，有半乳糖不耐症、Lapp 乳糖酵素缺乏症或葡萄糖－半乳糖吸收不良等罕見遺傳問題者勿用。兒童、孕婦、可能懷孕或哺乳者先就醫。合併其他藥品前先詢問醫師或藥師。其餘四款的仿單賦形劑清單未列乳糖。迪歐明另列食用黃色 4 號及 5 號色素，對色素過敏請先問藥師。"
+      },
+      {
+        "question": "和達促朗可以互換嗎？",
+        "answer": "達促朗含 MPFF，不能照這張表換算錠數。"
+      },
+      {
+        "question": "一直流血怎麼辦？",
+        "answer": "肛門出血不一定是痔瘡。反覆出血或血混在糞便裡請就醫，黑便請儘速就醫。大量或持續出血請立即到急診。"
+      }
+    ],
+    "altText": "痔瘡怎麼辦？衛教圖卡第 11 張：艾歐復隆怎麼吃？",
+    "keywords": "艾歐復隆、艾歐復隆膜衣錠、Alvolon、Dasmin、Tiormy、Vencare、Veinlax、地奧司明、Diosmin 單方、法迪朗、法迪朗膜衣錠、迪歐明、迪歐明膜衣錠、淨脈舒、淨脈舒膜衣錠、治昌優、治昌優膜衣錠、Diosmin 500 mg、艾歐復隆吃多久、艾歐復隆副作用",
+    "updatedAt": "2026-12-24",
+    "sourceCheckedAt": "2026-12-24",
+    "revisionCredit": "Codex 撰寫與查核（v3），Claude Code 覆核",
+    "references": [
+      {
+        "title": "NHS 直腸出血",
+        "url": "https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：淨脈舒消炎消腫軟膏 衛署藥製字第021577號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC021577%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：艾歐復隆膜衣錠500毫克 衛部藥輸字第026665號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC026665%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：法迪朗膜衣錠500毫克 衛部藥製字第060902號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC060902%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：迪歐明膜衣錠500毫克 衛部藥製字第061185號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC061185%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：淨脈舒膜衣錠500毫克 衛部藥製字第061418號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC061418%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：治昌優膜衣錠500毫克 衛部藥製字第061424號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC061424%E8%99%9F"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "艾歐復隆和達促朗差在哪？",
+        "url": "../cards/hemorrhoids_oral_compare.html"
+      },
+      {
+        "title": "達促朗怎麼吃？",
+        "url": "../cards/hemorrhoids_daflon.html"
+      },
+      {
+        "title": "痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪",
+        "url": "../cards/hemorrhoids_medicines.html"
+      },
+      {
+        "title": "痔瘡流血要看醫生嗎？看什麼科？",
+        "url": "../cards/hemorrhoids_bleeding.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "hemorrhoids",
+    "image": "img/hemorrhoids_oral_compare.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_oral_compare.html",
+    "title": "艾歐復隆和達促朗差在哪？",
+    "seoTitle": "艾歐復隆和達促朗差別在哪？同樣 500 mg 可以換著吃嗎？｜藥局衛教助手",
+    "summary": "艾歐復隆 500 mg 是單方 Diosmin，達促朗 500 mg 是 MPFF。即使都標 500 mg，每次服用的錠數和一天的次數也不同。",
+    "sections": [
+      {
+        "heading": "500 mg 是什麼的重量？",
+        "text": "艾歐復隆每錠含 Diosmin 500 mg。達促朗每錠含 MPFF 500 mg，其中 Diosmin 是 450 mg，其他類黃酮以 hesperidin 計為 50 mg。只看毫克數容易拿錯。"
+      },
+      {
+        "heading": "成人急性痔瘡的兩種 500 mg 膜衣錠",
+        "blocks": [
+          {
+            "table": {
+              "headers": [
+                "品名",
+                "第 1～4 天",
+                "第 5～7 天"
+              ],
+              "rows": [
+                [
+                  "艾歐復隆，指示藥，建議隨餐",
+                  "每天 3 次，每次 1 錠",
+                  "每天 2 次，每次 1 錠"
+                ],
+                [
+                  "達促朗，處方藥，遵醫囑",
+                  "早、晚餐各 3 錠",
+                  "早、晚餐各 2 錠"
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "兩種可以一起吃嗎？",
+        "answer": "都含 Diosmin，同時吃會重複用到這個成分，請勿自行併用。"
+      },
+      {
+        "question": "痔瘡口服藥推薦哪一種？",
+        "answer": "艾歐復隆是指示藥，可先問藥師是否適合。達促朗膜衣錠需要醫師處方。孕哺期間或第一次出血請先看醫師。"
+      },
+      {
+        "question": "哪一種比較強？",
+        "answer": "兩份仿單無法判定哪一種對你比較有效。不要用總錠數判斷藥效，也不要自行合併或換藥。"
+      },
+      {
+        "question": "我拿到達促朗 1000 mg 怎麼辦？",
+        "answer": "先找「膜衣錠」或「咀嚼錠」，兩種都不適用上表。請依藥袋核對，咀嚼錠用於急性發作前應請醫師評估。"
+      },
+      {
+        "question": "吃藥後還是出血怎麼辦？",
+        "answer": "若未迅速緩解或反覆出血，請就醫確認原因。大量或持續出血請立即到急診。"
+      }
+    ],
+    "altText": "痔瘡怎麼辦？衛教圖卡第 12 張：艾歐復隆和達促朗差在哪？",
+    "keywords": "艾歐復隆達促朗差別、達促朗艾歐復隆可以一起吃嗎、Diosmin MPFF 差別、痔瘡口服藥推薦、500 mg 痔瘡藥",
+    "updatedAt": "2026-12-24",
+    "sourceCheckedAt": "2026-12-24",
+    "revisionCredit": "Codex 撰寫與查核（v3），Claude Code 覆核",
+    "references": [
+      {
+        "title": "食品藥物管理署藥品仿單：艾歐復隆膜衣錠500毫克 衛部藥輸字第026665號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC026665%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：達促朗膜衣錠500毫克 衛部藥輸字第027668號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC027668%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：達促朗膜衣錠1000毫克 衛部藥輸字第027667號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC027667%E8%99%9F"
+      },
+      {
+        "title": "食品藥物管理署藥品仿單：達促朗咀嚼錠1000毫克 衛部藥輸字第028968號",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028968%E8%99%9F"
+      },
+      {
+        "title": "NHS 直腸出血",
+        "url": "https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "艾歐復隆怎麼吃？",
+        "url": "../cards/hemorrhoids_alvolon.html"
+      },
+      {
+        "title": "達促朗怎麼吃？",
+        "url": "../cards/hemorrhoids_daflon.html"
+      },
+      {
+        "title": "痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪",
+        "url": "../cards/hemorrhoids_medicines.html"
+      },
+      {
+        "title": "痔瘡流血要看醫生嗎？看什麼科？",
+        "url": "../cards/hemorrhoids_bleeding.html"
       }
     ],
     "matchConfidence": "high",
