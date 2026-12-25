@@ -51,12 +51,10 @@ GSC 手動送件紀錄按月彙整。同月續送時，在當月檔案末尾追�
 
 ### 第四批：最近完成的頁面（45 頁）
 
-2026-12-23 使用者指定：第三批其餘 6 頁（從 `cards/colchicine_use_and_safety.html` 起）送完後，單日配額若有剩，接著送最近完成的頁面。以下為截至當日已發布、尚無受理紀錄的圖卡，由新到舊排列，同系列依卡片順序。之後若有更新的頁面，排在最前面。
+2026-12-23 使用者指定：第三批其餘 6 頁（從 `cards/colchicine_use_and_safety.html` 起）送完後，單日配額若有剩，接著送最近完成的頁面。以下為截至當日已發布、尚無受理紀錄的圖卡，由新到舊排列，同系列依卡片順序。2026-12-25 使用者改定：舊的頁面優先，之後新建置的頁面排在清單最後。
 
-進度（2026-12-25 晚間）：第三批已全數受理；下列 12/23 起的原清單已受理前 4 頁，尚餘 41 頁，從 `cards/vulvar_itch_recurrent.html` 接續。12/25 新增或補上網頁文字的頁面先送，下次從 `cards/hemorrhoids_xylmol.html` 開始。詳見[送件紀錄](evidence/indexing-continuation-2026-12.md#day-2026-12-25)。
+進度（2026-12-25 晚間）：第三批已全數受理；下列原清單（12/23 至 12/17）已受理前 4 頁，尚餘 41 頁。下次從 `cards/vulvar_itch_recurrent.html` 接續，原清單送完後再送 12/25 的頁面（痔瘡藥品其餘 5 頁、陰道軟膏 3 頁）。詳見[送件紀錄](evidence/indexing-continuation-2026-12.md#day-2026-12-25)。
 
-- 12/25 痔瘡藥品（6 頁，第 1 頁已受理）：`cards/hemorrhoids_leyuzhi.html`、`cards/hemorrhoids_xylmol.html`、`cards/hemorrhoids_ointment_compare.html`、`cards/hemorrhoids_daflon.html`、`cards/hemorrhoids_alvolon.html`、`cards/hemorrhoids_oral_compare.html`
-- 12/25 陰道軟膏補上網頁文字（3 頁）：`cards/vag_oint_6.html`、`cards/vag_oint_3.html`、`cards/vag_oint_4.html`
 - 12/23 私密處搔癢（6 頁）：`cards/vulvar_itch_causes.html`、`cards/vulvar_itch_discharge_when_to_see_doctor.html`、`cards/vulvar_itch_creams.html`、`cards/vulvar_itch_otc_vaginal_tablet.html`、`cards/vulvar_itch_recurrent.html`、`cards/vulvar_itch_cleaning.html`
 - 12/22 小孩皮膚癢（7 頁）：`cards/child_skin_itch.html`、`cards/topical_cream_comparison.html`、`cards/child_topical_steroid.html`、`cards/household_itch_remedies.html`、`cards/mosquito_bite_itch_medicines.html`、`cards/mycomb_cream.html`、`cards/gentasone_cream.html`
 - 12/22 尿道炎（7 頁）：`cards/urethritis_what_and_causes.html`、`cards/urethritis_vs_uti.html`、`cards/urethritis_tests.html`、`cards/urethritis_treatment.html`、`cards/urethritis_finish_and_follow_up.html`、`cards/urethritis_partner.html`、`cards/urethritis_prevent_recurrence.html`
@@ -66,6 +64,8 @@ GSC 手動送件紀錄按月彙整。同月續送時，在當月檔案末尾追�
 - 12/22 永信非炎（7 頁）：`cards/voren_k_tablets_25_50mg.html`、`cards/voren_enteric_tablets_capsules.html`、`cards/voren_sr_100mg_tablet.html`、`cards/voren_patch_60mg.html`、`cards/voren_gel_10mg_g.html`、`cards/voren_suppositories_12_5_50mg.html`、`cards/voren_injection_25mg_ml.html`
 - 12/21 服他寧 SR（1 頁）：`cards/voltaren_sr_diclofenac_sodium.html`
 - 12/17 痛風與尿酸其餘頁面（5 頁）：`cards/urate_lowering_medicines_safety.html`、`cards/gout_urate_lowering_long_term.html`、`cards/gout_diet_food_choices.html`、`cards/gout_diet_fish_meat_soy_fruit.html`、`cards/gout_lifestyle_uric_acid.html`
+- 12/25 痔瘡藥品（6 頁，第 1 頁已受理）：`cards/hemorrhoids_leyuzhi.html`、`cards/hemorrhoids_xylmol.html`、`cards/hemorrhoids_ointment_compare.html`、`cards/hemorrhoids_daflon.html`、`cards/hemorrhoids_alvolon.html`、`cards/hemorrhoids_oral_compare.html`
+- 12/25 陰道軟膏補上網頁文字（3 頁）：`cards/vag_oint_6.html`、`cards/vag_oint_3.html`、`cards/vag_oint_4.html`
 
 其中 `ohta_isan.html` 曾於 2026-12-13 觀察到已收錄，`gout_flare_first_aid.html` 於 2026-12-21 因單日配額未受理。後續以當下 GSC 檢查結果為準。先前續送及已檢查的腸胃炎頁面，詳見 [12 月送件紀錄](evidence/indexing-continuation-2026-12.md)及[腸胃炎逐頁檢查紀錄](evidence/gastroenteritis-index-check-2026-12-19.md)。
 
