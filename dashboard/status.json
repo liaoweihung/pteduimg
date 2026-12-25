@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T10:18:26+08:00",
-  "baseline": "c563aa1dfdc2e5a7dcd95a372258b8520316c748",
-  "scope": "網站來源快照；版本 c563aa1d",
+  "generatedAt": "2026-12-25T17:13:26+08:00",
+  "baseline": "b9b2756771ba6e6da5ab8adc0826c7d1864719ef",
+  "scope": "網站來源快照；版本 b9b27567",
   "counts": {
     "cards": 710,
     "series": 132,
@@ -1820,9 +1820,7 @@
       "path": "cards/DM_damage.html",
       "series": "DM_damage",
       "issues": [
-        "text_status",
-        "reference_status",
-        "date_status"
+        "text_status"
       ]
     },
     {
@@ -4736,17 +4734,17 @@
   "statusCounts": {
     "text_status": {
       "machine_pass": 480,
-      "missing": 94,
-      "partial": 136
+      "missing": 93,
+      "partial": 137
     },
     "reference_status": {
-      "machine_pass": 511,
-      "missing": 159,
+      "machine_pass": 512,
+      "missing": 158,
       "partial": 40
     },
     "date_status": {
-      "machine_pass": 477,
-      "missing": 158,
+      "machine_pass": 478,
+      "missing": 157,
       "partial": 75
     },
     "footer_status": {
