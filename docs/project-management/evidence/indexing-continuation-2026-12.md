@@ -376,3 +376,29 @@
 | — | `cards/vag_oint_4.html` | 檢查未完成，狀態未取得 |
 
 「受理」以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 1 頁；受理不等於完成收錄。前一輪 12/24 約 23:53 至 12/25 約 00:03 已受理 10 頁，距本次不到 24 小時；配額可能以近 24 小時計算，這是推測，未經查證。使用者隨後改定舊的頁面優先，下次從 `cards/vulvar_itch_recurrent.html` 接續，痔瘡藥品其餘頁面移到清單最後。
+
+<a id="day-2026-12-26"></a>
+
+## 2026-12-26 Search Console 索引要求續作（晚間）
+
+資源：`https://liaoweihung.github.io/`。台灣時間約 23:16–23:31。依使用者 12/25 改定的順序，從原清單接續。下列各頁提交前均顯示「網址不在 Google 服務中／Google 無法辨識的網址」。逐頁精確時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://liaoweihung.github.io/pteduimg/`） | 結果 |
+|---:|---|---|
+| 1 | `cards/vulvar_itch_recurrent.html` | 受理 |
+| 2 | `cards/vulvar_itch_cleaning.html` | 受理 |
+| 3 | `cards/child_skin_itch.html` | 受理 |
+| 4 | `cards/topical_cream_comparison.html` | 顯示「糟糕！發生錯誤／提交索引建立要求時發生問題，請稍後再試」，未受理；於第 6 次重試 |
+| 5 | `cards/child_topical_steroid.html` | 受理 |
+| 6 | `cards/topical_cream_comparison.html` | 重試後受理 |
+| 7 | `cards/household_itch_remedies.html` | 受理 |
+| 8 | `cards/mosquito_bite_itch_medicines.html` | 受理 |
+| 9 | `cards/mycomb_cream.html` | 受理 |
+| 10 | `cards/gentasone_cream.html` | 受理 |
+| 11 | `cards/urethritis_what_and_causes.html` | 受理；首次要求時瀏覽器逾時、未看到結果，重送一次後顯示受理 |
+| 12 | `cards/urethritis_vs_uti.html` | 受理 |
+| 13 | `cards/urethritis_tests.html` | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
+
+「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 11 頁；受理不等於完成收錄。私密處搔癢及小孩皮膚癢系列已全數受理。下次從 `cards/urethritis_tests.html` 接續尿道炎系列。
+
+同日約 12:41 另查 `cards/antiemetics_pharmacy_vs_prescription.html`（12/19 已受理）：仍顯示「網址不在 Google 服務中／Google 無法辨識的網址」。使用者決定不重送。

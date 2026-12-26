@@ -53,7 +53,7 @@ GSC 手動送件紀錄按月彙整。同月續送時，在當月檔案末尾追�
 
 2026-12-23 使用者指定：第三批其餘 6 頁（從 `cards/colchicine_use_and_safety.html` 起）送完後，單日配額若有剩，接著送最近完成的頁面。以下為截至當日已發布、尚無受理紀錄的圖卡，由新到舊排列，同系列依卡片順序。2026-12-25 使用者改定：舊的頁面優先，之後新建置的頁面排在清單最後。
 
-進度（2026-12-25 晚間）：第三批已全數受理；下列原清單（12/23 至 12/17）已受理前 4 頁，尚餘 41 頁。下次從 `cards/vulvar_itch_recurrent.html` 接續，原清單送完後再送 12/25 的頁面（痔瘡藥品其餘 5 頁、陰道軟膏 3 頁）。詳見[送件紀錄](evidence/indexing-continuation-2026-12.md#day-2026-12-25)。
+進度（2026-12-26 晚間）：第三批已全數受理；下列原清單（12/23 至 12/17）已受理 15 頁，尚餘 30 頁。下次從 `cards/urethritis_tests.html` 接續，原清單送完後再送 12/25 的頁面（痔瘡藥品其餘 5 頁、陰道軟膏 3 頁）與 12/26 新發布的 13 頁。詳見[送件紀錄](evidence/indexing-continuation-2026-12.md#day-2026-12-26)。
 
 - 12/23 私密處搔癢（6 頁）：`cards/vulvar_itch_causes.html`、`cards/vulvar_itch_discharge_when_to_see_doctor.html`、`cards/vulvar_itch_creams.html`、`cards/vulvar_itch_otc_vaginal_tablet.html`、`cards/vulvar_itch_recurrent.html`、`cards/vulvar_itch_cleaning.html`
 - 12/22 小孩皮膚癢（7 頁）：`cards/child_skin_itch.html`、`cards/topical_cream_comparison.html`、`cards/child_topical_steroid.html`、`cards/household_itch_remedies.html`、`cards/mosquito_bite_itch_medicines.html`、`cards/mycomb_cream.html`、`cards/gentasone_cream.html`
@@ -66,6 +66,8 @@ GSC 手動送件紀錄按月彙整。同月續送時，在當月檔案末尾追�
 - 12/17 痛風與尿酸其餘頁面（5 頁）：`cards/urate_lowering_medicines_safety.html`、`cards/gout_urate_lowering_long_term.html`、`cards/gout_diet_food_choices.html`、`cards/gout_diet_fish_meat_soy_fruit.html`、`cards/gout_lifestyle_uric_acid.html`
 - 12/25 痔瘡藥品（6 頁，第 1 頁已受理）：`cards/hemorrhoids_leyuzhi.html`、`cards/hemorrhoids_xylmol.html`、`cards/hemorrhoids_ointment_compare.html`、`cards/hemorrhoids_daflon.html`、`cards/hemorrhoids_alvolon.html`、`cards/hemorrhoids_oral_compare.html`
 - 12/25 陰道軟膏補上網頁文字（3 頁）：`cards/vag_oint_6.html`、`cards/vag_oint_3.html`、`cards/vag_oint_4.html`
+- 12/26 感冒與過敏中成藥複方（7 頁）：`cards/tcm_cold_allergy_overview.html`、`cards/tcm_gegentang_guide.html`、`cards/tcm_xiaoqinglongtang_guide.html`、`cards/tcm_yinqiaosan_guide.html`、`cards/tcm_xinyisan_guide.html`、`cards/tcm_chuanxiong_chatiaosan_guide.html`、`cards/tcm_zhisousan_guide.html`
+- 12/26 腹部微創手術後照護（6 頁）：`cards/laparoscopic_surgery_discharge_checklist.html`、`cards/laparoscopic_wound_shower_dressing.html`、`cards/laparoscopic_shoulder_pain.html`、`cards/laparoscopic_surgery_pain_medicine.html`、`cards/laparoscopic_surgery_activity_lifting.html`、`cards/laparoscopic_surgery_warning_signs.html`
 
 其中 `ohta_isan.html` 曾於 2026-12-13 觀察到已收錄，`gout_flare_first_aid.html` 於 2026-12-21 因單日配額未受理。後續以當下 GSC 檢查結果為準。先前續送及已檢查的腸胃炎頁面，詳見 [12 月送件紀錄](evidence/indexing-continuation-2026-12.md)及[腸胃炎逐頁檢查紀錄](evidence/gastroenteritis-index-check-2026-12-19.md)。
 
