@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T11:10:49+08:00",
-  "baseline": "eb7e20cd9b01adc51fa1772dc90de5edc1041d8b",
-  "scope": "網站來源快照；版本 eb7e20cd",
+  "generatedAt": "2026-12-26T11:56:53+08:00",
+  "baseline": "c367c0b84b9e943c1f0a77f329cade54e263c83c",
+  "scope": "網站來源快照；版本 c367c0b8",
   "counts": {
-    "cards": 717,
-    "series": 133,
-    "allSeries": 137,
+    "cards": 723,
+    "series": 134,
+    "allSeries": 138,
     "hidden": 4,
     "retired": 16,
     "areas": 20,
@@ -21,7 +21,7 @@
     "infant_care": 28,
     "infectious_diseases": 8,
     "eyes": 6,
-    "wound_care": 12,
+    "wound_care": 13,
     "gastrointestinal": 16,
     "oral_health": 6,
     "insect_repellent": 3,
@@ -1807,6 +1807,19 @@
         "family_medicine",
         "ent"
       ]
+    },
+    {
+      "id": "laparoscopic_surgery_care",
+      "title": "腹腔鏡／腹部微創手術後，回家怎麼照顧？",
+      "count": 6,
+      "hidden": false,
+      "areas": [
+        "wound_care"
+      ],
+      "departments": [
+        "general_surgery",
+        "obstetrics_gynecology"
+      ]
     }
   ],
   "issues": [
@@ -3445,6 +3458,30 @@
       ]
     },
     {
+      "title": "腹腔鏡／微創手術後多久能提重物、上班、騎機車？束腹帶要用嗎",
+      "path": "cards/laparoscopic_surgery_activity_lifting.html",
+      "series": "laparoscopic_surgery_care",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "腹腔鏡／微創手術後止痛藥怎麼吃？沒藥還痛、過敏怎麼辦",
+      "path": "cards/laparoscopic_surgery_pain_medicine.html",
+      "series": "laparoscopic_surgery_care",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "腹腔鏡／微創手術後哪些症狀要就醫？發燒、紅腫、肚臍滲液警訊",
+      "path": "cards/laparoscopic_surgery_warning_signs.html",
+      "series": "laparoscopic_surgery_care",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "伯基、安心平（低劑量阿斯匹靈）怎麼吃？飯前吃、忘記吃、拔牙要停嗎",
       "path": "cards/low_dose_aspirin_bokey_espin.html",
       "series": "low_dose_aspirin",
@@ -4804,30 +4841,30 @@
   ],
   "statusCounts": {
     "text_status": {
-      "machine_pass": 480,
+      "machine_pass": 483,
       "missing": 93,
-      "partial": 144
+      "partial": 147
     },
     "reference_status": {
-      "machine_pass": 519,
+      "machine_pass": 525,
       "missing": 158,
       "partial": 40
     },
     "date_status": {
-      "machine_pass": 485,
+      "machine_pass": 491,
       "missing": 157,
       "partial": 75
     },
     "footer_status": {
-      "machine_pass": 717
+      "machine_pass": 723
     },
     "jsonld_status": {
-      "machine_pass": 717
+      "machine_pass": 723
     }
   },
   "sync": {
-    "pages": 721,
-    "fields": 752,
+    "pages": 727,
+    "fields": 758,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -7501,6 +7538,42 @@
       },
       {
         "page": "lan_5",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "laparoscopic_shoulder_pain",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "laparoscopic_surgery_activity_lifting",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "laparoscopic_surgery_discharge_checklist",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "laparoscopic_surgery_pain_medicine",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "laparoscopic_surgery_warning_signs",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "laparoscopic_wound_shower_dressing",
         "fields": [
           "rules_sha256"
         ]
