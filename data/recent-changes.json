@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-228",
+    "completed_at": "2026-12-26",
+    "request_type": "新增系列",
+    "series_id": "tcm_cold_allergy",
+    "series_title": "感冒與過敏中成藥複方",
+    "card_count": 7,
+    "first_page_id": "tcm_cold_allergy_overview",
+    "first_step_index": 0,
+    "first_image": "img/tcm_cold_allergy_overview.webp"
+  },
+  {
     "request_id": "CR-2026-223",
     "completed_at": "2026-12-25",
     "request_type": "系列追加圖卡",

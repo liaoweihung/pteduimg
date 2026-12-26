@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：486
-- 失敗頁數：131
+- 失敗頁數：138
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -622,3 +622,10 @@
 | hemorrhoids | 艾歐復隆怎麼吃？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_alvolon.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | hemorrhoids | 艾歐復隆和達促朗差在哪？ | https://liaoweihung.github.io/pteduimg/cards/hemorrhoids_oral_compare.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | DM_damage | 長期高血糖的危害 | https://liaoweihung.github.io/pteduimg/cards/DM_damage.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_cold_allergy | 感冒、鼻塞、咳嗽中成藥怎麼分？6 大經典複方成分、適應症與用藥提醒 | https://liaoweihung.github.io/pteduimg/cards/tcm_cold_allergy_overview.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_cold_allergy | 葛根湯成分與適應症：用法用量、含麻黃禁忌與臨床研究整理 | https://liaoweihung.github.io/pteduimg/cards/tcm_gegentang_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_cold_allergy | 小青龍湯成分、適應症與鼻過敏研究：含麻黃禁忌與用藥提醒 | https://liaoweihung.github.io/pteduimg/cards/tcm_xiaoqinglongtang_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_cold_allergy | 銀翹散成分與適應症：喉嚨痛用法、純中藥辨識與維C銀翹片區分 | https://liaoweihung.github.io/pteduimg/cards/tcm_yinqiaosan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_cold_allergy | 辛夷散成分與適應症：鼻塞、肥厚性鼻炎用法、合法選購與相似品區分 | https://liaoweihung.github.io/pteduimg/cards/tcm_xinyisan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_cold_allergy | 川芎茶調散成分與適應症：偏正頭痛用法、清茶送服與急症警訊 | https://liaoweihung.github.io/pteduimg/cards/tcm_chuanxiong_chatiaosan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_cold_allergy | 止嗽散成分與適應症：外感咳嗽用法、陰虛勞嗽禁忌與久咳警訊 | https://liaoweihung.github.io/pteduimg/cards/tcm_zhisousan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

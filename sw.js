@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v3f6cb9e42ecf17c32e09a3f0';
+const CACHE_NAME = 'pwa-cache-v3b53324aee24436ac5c80a6c';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -706,6 +706,13 @@ const urlsToCache = [
   "./img/stomach_pain_what_to_do.webp",
   "./img/strepsils_dry_cough.webp",
   "./img/stretch_marks.webp",
+  "./img/tcm_chuanxiong_chatiaosan_guide.webp",
+  "./img/tcm_cold_allergy_overview.webp",
+  "./img/tcm_gegentang_guide.webp",
+  "./img/tcm_xiaoqinglongtang_guide.webp",
+  "./img/tcm_xinyisan_guide.webp",
+  "./img/tcm_yinqiaosan_guide.webp",
+  "./img/tcm_zhisousan_guide.webp",
   "./img/terbinafine_7_days.webp",
   "./img/terbinafine_daily_cream.webp",
   "./img/terbinafine_once_treatment.webp",
@@ -1491,6 +1498,13 @@ const urlsToCache = [
   "./cards/vulvar_itch_otc_vaginal_tablet.html",
   "./cards/vulvar_itch_recurrent.html",
   "./cards/vulvar_itch_cleaning.html",
+  "./cards/tcm_cold_allergy_overview.html",
+  "./cards/tcm_gegentang_guide.html",
+  "./cards/tcm_xiaoqinglongtang_guide.html",
+  "./cards/tcm_yinqiaosan_guide.html",
+  "./cards/tcm_xinyisan_guide.html",
+  "./cards/tcm_chuanxiong_chatiaosan_guide.html",
+  "./cards/tcm_zhisousan_guide.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -2178,6 +2192,13 @@ const imageVersions = {
   "./img/stomach_pain_what_to_do.webp": "b1a6061fb7aeb3ac6fb5deed6cdaf55a193e9ff3b8348820fb3dcc9ab6a2f588",
   "./img/strepsils_dry_cough.webp": "35cbfe11676b4a18b5af55fedcdea41e62d6d7db54cfc9772e81e66ebce277d7",
   "./img/stretch_marks.webp": "9d1f4caf5abbf4d0dfe22c40035f00ab49dd7f6cdb6be88a173f8e335a3b5acc",
+  "./img/tcm_chuanxiong_chatiaosan_guide.webp": "dea077fb1ac918a6e2d3ef9037220371cb2d384dc78d79000e195339d8a2ee6a",
+  "./img/tcm_cold_allergy_overview.webp": "0028f1528a3639ad179f861abc90ab754358c6c78d4f679db6af5db33db176d8",
+  "./img/tcm_gegentang_guide.webp": "eb9431b0db288cc959beaff77dc1da33065b1a5819156713f76099083aa87922",
+  "./img/tcm_xiaoqinglongtang_guide.webp": "df22368e73247f06c3d114bd73a0418a2e121f97e20390cd26a94aae58fc54f0",
+  "./img/tcm_xinyisan_guide.webp": "d32feb3faeee50dbddaa044274e565c6809a09397e3d2d449b48e6c9f87a4044",
+  "./img/tcm_yinqiaosan_guide.webp": "0a761d4ab7191114f28ae44aa1e813f79d7e7d079804aa8cb4068038ff5ebd63",
+  "./img/tcm_zhisousan_guide.webp": "69f45e88e353e6c2ddb45a67b4982c513f262c731c798806c29b75fcce1e489c",
   "./img/terbinafine_7_days.webp": "b1f74219a7f17f92c9d7788252ff57872a27186abb0441c806574f872f77c1ff",
   "./img/terbinafine_daily_cream.webp": "2fe2025db2ee621a3938364309e3ee7a0d7fd2698f8410065cac4d0a5dc98772",
   "./img/terbinafine_once_treatment.webp": "367196583e3daf794fda9dd8cb750a3828af167608e31344c5ff785b41df7ae7",

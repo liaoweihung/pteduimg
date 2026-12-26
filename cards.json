@@ -6818,5 +6818,45 @@
       "img/vulvar_itch_recurrent.webp",
       "img/vulvar_itch_cleaning.webp"
     ]
+  },
+  "tcm_cold_allergy": {
+    "title": "感冒與過敏中成藥複方",
+    "category": "public_education",
+    "topics": [
+      "throat",
+      "medication_basics"
+    ],
+    "departments": [
+      "chinese_medicine",
+      "family_medicine",
+      "ent"
+    ],
+    "order": 135,
+    "hidden": false,
+    "icon": "🌿",
+    "tags": [
+      "中成藥",
+      "感冒中藥",
+      "過敏中藥",
+      "葛根湯",
+      "小青龍湯",
+      "銀翹散",
+      "辛夷散",
+      "川芎茶調散",
+      "止嗽散",
+      "麻黃",
+      "甘草",
+      "中西藥交互作用"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/tcm_cold_allergy_overview.webp",
+      "img/tcm_gegentang_guide.webp",
+      "img/tcm_xiaoqinglongtang_guide.webp",
+      "img/tcm_yinqiaosan_guide.webp",
+      "img/tcm_xinyisan_guide.webp",
+      "img/tcm_chuanxiong_chatiaosan_guide.webp",
+      "img/tcm_zhisousan_guide.webp"
+    ]
   }
 }
