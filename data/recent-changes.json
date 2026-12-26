@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-230",
+    "completed_at": "2026-12-26",
+    "request_type": "新增系列",
+    "series_id": "laparoscopic_surgery_care",
+    "series_title": "腹腔鏡／腹部微創手術後，回家怎麼照顧？",
+    "card_count": 6,
+    "first_page_id": "laparoscopic_surgery_discharge_checklist",
+    "first_step_index": 0,
+    "first_image": "img/laparoscopic_surgery_discharge_checklist.webp"
+  },
+  {
     "request_id": "CR-2026-228",
     "completed_at": "2026-12-26",
     "request_type": "新增系列",

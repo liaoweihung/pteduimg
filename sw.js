@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v3b53324aee24436ac5c80a6c';
+const CACHE_NAME = 'pwa-cache-vf67a08bbabb016344461a5ba';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -508,6 +508,12 @@ const urlsToCache = [
   "./img/lan_3.webp",
   "./img/lan_4.webp",
   "./img/lan_5.webp",
+  "./img/laparoscopic_shoulder_pain.webp",
+  "./img/laparoscopic_surgery_activity_lifting.webp",
+  "./img/laparoscopic_surgery_discharge_checklist.webp",
+  "./img/laparoscopic_surgery_pain_medicine.webp",
+  "./img/laparoscopic_surgery_warning_signs.webp",
+  "./img/laparoscopic_wound_shower_dressing.webp",
   "./img/laxative_bulk.webp",
   "./img/laxative_comparison.webp",
   "./img/laxative_duration.webp",
@@ -1505,6 +1511,12 @@ const urlsToCache = [
   "./cards/tcm_xinyisan_guide.html",
   "./cards/tcm_chuanxiong_chatiaosan_guide.html",
   "./cards/tcm_zhisousan_guide.html",
+  "./cards/laparoscopic_surgery_discharge_checklist.html",
+  "./cards/laparoscopic_wound_shower_dressing.html",
+  "./cards/laparoscopic_shoulder_pain.html",
+  "./cards/laparoscopic_surgery_pain_medicine.html",
+  "./cards/laparoscopic_surgery_activity_lifting.html",
+  "./cards/laparoscopic_surgery_warning_signs.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -1994,6 +2006,12 @@ const imageVersions = {
   "./img/lan_3.webp": "163632c6dcca85d75d1650331e2bee031f06b66c1af18633b7be2dcb1b48711d",
   "./img/lan_4.webp": "902cebe7f4641204b879114cbbd39ebf692117d3fb1de76d072fed40c2c96482",
   "./img/lan_5.webp": "a8a6fd3fd76ba2ad27f17df64f14d47219483d56ff342064278325782560b8e4",
+  "./img/laparoscopic_shoulder_pain.webp": "a67330fabaf6df7ae9134b29770ba8a3d5cd6fa5ac6ad96a5cdffcf117b307f1",
+  "./img/laparoscopic_surgery_activity_lifting.webp": "24581b6f6fc03719347dc08abe10804ba5443cdd13281b8f8c03934a9ab9dbc2",
+  "./img/laparoscopic_surgery_discharge_checklist.webp": "009102dbabd49cf7cce348caaa8f8c525ed656a80318e15c254baea3a6a6e351",
+  "./img/laparoscopic_surgery_pain_medicine.webp": "2bedaae5beb1ff6aabb45981acad7832263754235a3d380d6ae93b7c795aa29a",
+  "./img/laparoscopic_surgery_warning_signs.webp": "8c1c40897168da259e331d66acf7d4c979e9de6b861651248bb5f0499a3ec8c2",
+  "./img/laparoscopic_wound_shower_dressing.webp": "98004c89209d663e0101b123a68fb1c9649179e1ead69c3cc2b2a29d94dc6f4d",
   "./img/laxative_bulk.webp": "941d5e36cf1e82a8fd575fb4e7c0dd8c842314c792f853e966f9cff11f5aa70a",
   "./img/laxative_comparison.webp": "d04fd4bd922b68e48d9581d23b2ea50d2726c24226e63b07c6b5e2928c22fdfe",
   "./img/laxative_duration.webp": "4203f0215add50a3bccb8f3f8da51bfc9460d8457f3681e97cd353e38ae817ea",

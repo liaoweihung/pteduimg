@@ -3981,7 +3981,8 @@
     "related_series": [
       "fall_wound",
       "burn_first_aid",
-      "stretch_marks_care"
+      "stretch_marks_care",
+      "laparoscopic_surgery_care"
     ],
     "showFooter": true,
     "departments": [
@@ -4034,7 +4035,8 @@
     "related_series": [
       "scar_care",
       "postoperative_wound",
-      "burn_first_aid"
+      "burn_first_aid",
+      "laparoscopic_surgery_care"
     ],
     "departments": [
       "plastic_surgery",
@@ -4152,7 +4154,8 @@
     "related_series": [
       "wound_dressings",
       "scar_care",
-      "fall_wound"
+      "fall_wound",
+      "laparoscopic_surgery_care"
     ],
     "showFooter": true,
     "departments": [
@@ -4818,7 +4821,8 @@
       "postoperative_wound",
       "wound_dressings",
       "scar_care",
-      "fall_wound"
+      "fall_wound",
+      "laparoscopic_surgery_care"
     ],
     "showFooter": true,
     "departments": [
@@ -6732,6 +6736,49 @@
       "img/tcm_xinyisan_guide.webp",
       "img/tcm_chuanxiong_chatiaosan_guide.webp",
       "img/tcm_zhisousan_guide.webp"
+    ]
+  },
+  "laparoscopic_surgery_care": {
+    "title": "腹腔鏡／腹部微創手術後，回家怎麼照顧？",
+    "category": "public_education",
+    "topics": [
+      "wound_care"
+    ],
+    "departments": [
+      "general_surgery",
+      "obstetrics_gynecology"
+    ],
+    "order": 3.56,
+    "hidden": false,
+    "icon": "🩹",
+    "tags": [
+      "腹腔鏡",
+      "腹腔鏡手術",
+      "達文西手術",
+      "腹部微創手術",
+      "術後照護",
+      "傷口照護",
+      "膽囊切除",
+      "盲腸炎",
+      "闌尾炎",
+      "子宮肌瘤",
+      "巧克力囊腫",
+      "疝氣"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/laparoscopic_surgery_discharge_checklist.webp",
+      "img/laparoscopic_wound_shower_dressing.webp",
+      "img/laparoscopic_shoulder_pain.webp",
+      "img/laparoscopic_surgery_pain_medicine.webp",
+      "img/laparoscopic_surgery_activity_lifting.webp",
+      "img/laparoscopic_surgery_warning_signs.webp"
+    ],
+    "related_series": [
+      "postoperative_wound",
+      "skin_glue_care",
+      "silicone_scar_care",
+      "scar_care"
     ]
   }
 }

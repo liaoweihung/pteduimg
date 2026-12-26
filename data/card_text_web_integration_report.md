@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：486
-- 失敗頁數：138
+- 成功加入文字頁數：489
+- 失敗頁數：141
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -629,3 +629,9 @@
 | tcm_cold_allergy | 辛夷散成分與適應症：鼻塞、肥厚性鼻炎用法、合法選購與相似品區分 | https://liaoweihung.github.io/pteduimg/cards/tcm_xinyisan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | tcm_cold_allergy | 川芎茶調散成分與適應症：偏正頭痛用法、清茶送服與急症警訊 | https://liaoweihung.github.io/pteduimg/cards/tcm_chuanxiong_chatiaosan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | tcm_cold_allergy | 止嗽散成分與適應症：外感咳嗽用法、陰虛勞嗽禁忌與久咳警訊 | https://liaoweihung.github.io/pteduimg/cards/tcm_zhisousan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| laparoscopic_surgery_care | 腹腔鏡／微創手術後回家，先確認這 4 件事 | https://liaoweihung.github.io/pteduimg/cards/laparoscopic_surgery_discharge_checklist.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| laparoscopic_surgery_care | 腹腔鏡／微創手術後可以洗澡嗎？美容膠、防水敷料與肚臍傷口 | https://liaoweihung.github.io/pteduimg/cards/laparoscopic_wound_shower_dressing.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| laparoscopic_surgery_care | 腹腔鏡手術後，為什麼肩膀會痛？ | https://liaoweihung.github.io/pteduimg/cards/laparoscopic_shoulder_pain.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| laparoscopic_surgery_care | 腹腔鏡／微創手術後止痛藥怎麼吃？沒藥還痛、過敏怎麼辦 | https://liaoweihung.github.io/pteduimg/cards/laparoscopic_surgery_pain_medicine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| laparoscopic_surgery_care | 腹腔鏡／微創手術後多久能提重物、上班、騎機車？束腹帶要用嗎 | https://liaoweihung.github.io/pteduimg/cards/laparoscopic_surgery_activity_lifting.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| laparoscopic_surgery_care | 腹腔鏡／微創手術後哪些症狀要就醫？發燒、紅腫、肚臍滲液警訊 | https://liaoweihung.github.io/pteduimg/cards/laparoscopic_surgery_warning_signs.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

@@ -49374,5 +49374,599 @@
     ],
     "matchConfidence": "high",
     "needsMedicalReview": false
+  },
+  {
+    "cardId": "laparoscopic_surgery_care",
+    "image": "img/laparoscopic_surgery_discharge_checklist.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/laparoscopic_surgery_discharge_checklist.html",
+    "title": "腹腔鏡／微創手術後回家，先確認這 4 件事",
+    "summary": "腹部腹腔鏡或達文西手術後，傷口的縫合方式、敷料和手術種類都會影響照顧方法。出院前問清楚傷口、敷料、淋浴，以及回診與聯絡方式。",
+    "sections": [
+      {
+        "heading": "傷口怎麼固定？",
+        "text": "可能使用縫線、美容膠（免縫膠帶）或組織膠。有些縫線會自行吸收，也就是常說的「肉線」；有些需要回診拆除。出院前先確認自己是哪一種。"
+      },
+      {
+        "heading": "線頭露出來，可以自己剪嗎？",
+        "text": "不要拉扯，也不要自行剪除。可吸收縫線的線頭有時會露出傷口，之後會慢慢吸收。線頭一直勾到衣服、沒有消失，或傷口紅腫流膿，請聯絡手術院所處理。"
+      },
+      {
+        "heading": "敷料和引流管怎麼照顧？",
+        "text": "問清楚敷料或美容膠何時更換、拆除。帶引流管回家的人，要學會記錄引流量和顏色，並知道何時要回醫院。何時能拔管由手術團隊決定。"
+      },
+      {
+        "heading": "哪天可以淋浴？",
+        "text": "各院指示差異很大，不要照親友的經驗做。詳見下一頁。"
+      },
+      {
+        "heading": "之後找誰？",
+        "text": "確認回診日期、提重物的限制，以及白天和夜間不舒服時的聯絡電話。"
+      },
+      {
+        "heading": "適用範圍",
+        "text": "本系列適用成人腹部腹腔鏡與達文西手術，包括膽囊、闌尾、疝氣等手術，以及子宮肌瘤、卵巢囊腫等婦科手術。不適用關節鏡、胸腔鏡、脊椎微創或兒童手術。荷爾蒙藥、攝護腺追蹤等專科問題，請問原手術醫師。手術團隊的指示與本頁不同時，以手術團隊為準。"
+      }
+    ],
+    "altText": "腹腔鏡微創手術出院前確認傷口固定、敷料、淋浴與回診聯絡四件事圖卡",
+    "keywords": "微創手術後照顧、腹腔鏡術後照護、腹腔鏡術後注意、達文西手術後注意事項、膽囊切除出院注意、單孔腹腔鏡、出院注意事項、引流管照顧、免拆線線頭外露、肉線要拆嗎",
+    "updatedAt": "2026-12-26",
+    "sourceCheckedAt": "2026-12-26",
+    "revisionCredit": "藥師審閱；AI 依醫院衛教、指引與食藥署核准仿單整理",
+    "references": [
+      {
+        "title": "中國醫藥大學附設醫院：腹腔鏡手術照護須知（中文）",
+        "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=5442"
+      },
+      {
+        "title": "亞東醫院：術後腹部傷口照顧需知",
+        "url": "https://www.femh.org.tw//NRPUnload/20251020175932.pdf"
+      },
+      {
+        "title": "University Hospitals Plymouth：Surgical Wound Care",
+        "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-surgical-wound-care-7107"
+      },
+      {
+        "title": "Royal Berkshire：腹腔鏡腹部手術後建議",
+        "url": "https://www.royalberkshire.nhs.uk/media/qqzngfph/advice-following-laparoscopic-abdominal-surgery_may25.pdf"
+      },
+      {
+        "title": "中國醫藥大學新竹附設醫院：了解腹腔鏡膽囊切除手術",
+        "url": "https://www.cmu-hch.cmu.edu.tw/NewsInfo/NewsArticle?no=2307"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "related_links": [
+      {
+        "title": "縫合／術後傷口，回家怎麼照顧？",
+        "url": "../cards/postoperative_wound.html"
+      },
+      {
+        "title": "傷口用了皮膚組織膠，回家怎麼照顧？",
+        "url": "../cards/skin_glue_care_1.html"
+      }
+    ]
+  },
+  {
+    "cardId": "laparoscopic_surgery_care",
+    "image": "img/laparoscopic_wound_shower_dressing.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/laparoscopic_wound_shower_dressing.html",
+    "title": "腹腔鏡／微創手術後可以洗澡嗎？美容膠、防水敷料與肚臍傷口",
+    "summary": "何時能淋浴要依出院指示，有引流管、組織膠或紗布可能要更晚。可以淋浴後不搓揉傷口，洗後輕拍乾；傷口癒合前不泡澡。貼膠處紅腫、起疹或很癢，聯絡手術院所。",
+    "sections": [
+      {
+        "heading": "為什麼每家醫院說的時間不同？",
+        "text": "傷口的固定方式和敷料不同，指示也不同：",
+        "blocks": [
+          {
+            "items": [
+              "英國 NHS 建議術後 24 小時內保持乾燥，之後可淋浴；NICE 指引為術後 48 小時。",
+              "嘉義長庚一般外科的腹腔鏡衛教，寫術後 48 小時後經醫師許可可淋浴，但避免傷口直接碰水。",
+              "新加坡中央醫院使用防水敷料，可照常淋浴。",
+              "中國醫藥大學新竹附設醫院的膽囊手術衛教單，要求拆線前（約 6～7 天）敷料不可弄濕。",
+              "臺安醫院的婦科腹腔鏡衛教單，約術後第 10 天返診後才開始淋浴。",
+              "組織膠傷口，英國兩家醫院分別要求保持乾燥 5 天和 7 天。"
+            ]
+          },
+          "這些時間只用來說明差異，請以自己的出院指示為準。"
+        ]
+      },
+      {
+        "heading": "可以淋浴後怎麼洗？",
+        "text": "水不要太熱，不搓揉傷口，洗後輕拍乾。NHS 建議術後 2 週內或傷口癒合前不泡澡。"
+      },
+      {
+        "heading": "敷料要換嗎？",
+        "text": "沒有滲濕或鬆脫，先不動它。濕透或鬆脫時，依出院指示更換。"
+      },
+      {
+        "heading": "美容膠弄濕怎麼辦？多久換一次？",
+        "text": "用乾淨毛巾壓乾，或用吹風機冷風吹乾，不用每天換。更換間隔各院不同，從 2～3 天到每週都有，請依院所指示。要更換時慢慢撕，不要硬扯。"
+      },
+      {
+        "heading": "貼美容膠會癢、起疹子怎麼辦？",
+        "text": "可能是對膠帶過敏。成大醫院和臺大醫院的衛教都建議先停止使用。剛手術不久、美容膠還在固定傷口時，先聯絡手術院所，問清楚怎麼拆、改用什麼。"
+      },
+      {
+        "heading": "什麼時候可以擦除疤凝膠？",
+        "text": "等傷口完全癒合，沒有滲液、出血、結痂或破皮再開始。除疤凝膠不是傷口藥，不能用來消毒或治療傷口。"
+      },
+      {
+        "heading": "可以自己擦藥膏或優碘嗎？",
+        "text": "除非醫師開立或指示換藥，不自行塗抗生素藥膏、優碘或其他消毒藥水。如果醫院已教你用優碘換藥，照醫院教的方法做。組織膠上不要塗藥膏或消毒水，以免膠膜提早脫落。"
+      },
+      {
+        "heading": "肚臍的傷口要特別清潔嗎？",
+        "text": "保持乾燥，不摳結痂，不自行深入清潔。需要特別清潔時，依手術團隊指示。肚臍持續滲液或愈來愈紅腫疼痛，聯絡手術院所。"
+      }
+    ],
+    "altText": "腹腔鏡微創手術後淋浴、美容膠與敷料照護圖卡",
+    "keywords": "微創手術後洗澡、腹腔鏡傷口碰水、美容膠弄濕、美容膠貼多久、美容膠過敏、防水敷料要換嗎、防水貼布過敏、組織膠脫落、肚臍傷口照顧、肚臍傷口滲液、美容膠除疤凝膠",
+    "updatedAt": "2026-12-26",
+    "sourceCheckedAt": "2026-12-26",
+    "revisionCredit": "藥師審閱；AI 依醫院衛教、指引與食藥署核准仿單整理",
+    "references": [
+      {
+        "title": "NICE NG125",
+        "url": "https://www.nice.org.uk/guidance/ng125/chapter/Recommendations"
+      },
+      {
+        "title": "NHS：Laparoscopy",
+        "url": "https://www.nhs.uk/tests-and-treatments/laparoscopy/"
+      },
+      {
+        "title": "亞東醫院：術後腹部傷口照顧需知",
+        "url": "https://www.femh.org.tw//NRPUnload/20251020175932.pdf"
+      },
+      {
+        "title": "University Hospitals Plymouth：Surgical Wound Care",
+        "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-surgical-wound-care-7107"
+      },
+      {
+        "title": "新加坡中央醫院：腹腔鏡術後照護",
+        "url": "https://www.sgh.com.sg/our-specialties/general-surgery/post-laparoscopic-surgery-care"
+      },
+      {
+        "title": "Guy's and St Thomas'：Glued wounds",
+        "url": "https://www.guysandstthomas.nhs.uk/health-information/glued-wounds"
+      },
+      {
+        "title": "臺中榮總：婦科腹腔鏡手術後須知 GYN-002",
+        "url": "https://www3.vghtc.gov.tw:8443/html/images/upimages/17457CF3D10.pdf"
+      },
+      {
+        "title": "中國醫藥大學新竹附設醫院：了解腹腔鏡膽囊切除手術",
+        "url": "https://www.cmu-hch.cmu.edu.tw/NewsInfo/NewsArticle?no=2307"
+      },
+      {
+        "title": "臺安醫院：婦科腹腔鏡術後護理指導",
+        "url": "https://www.tahsda.org.tw/m/files2/6000-4-105-3%E5%A9%A6%E7%A7%91%E8%85%B9%E8%85%94%E9%8F%A1%E8%A1%93%E5%BE%8C%E4%B9%8B%E8%AD%B7%E7%90%86%E6%8C%87%E5%B0%8E.pdf"
+      },
+      {
+        "title": "成大醫院皮膚部：拆線後美容膠帶、除疤凝膠使用注意事項",
+        "url": "https://derm.hosp.ncku.edu.tw/var/file/91/1091/img/3920/712705191.pdf"
+      },
+      {
+        "title": "臺大醫院脊椎腫瘤中心：傷口拆線時間與美容膠照顧",
+        "url": "https://www.ntuh.gov.tw/STC/Fpage.action?muid=7145&fid=7699"
+      },
+      {
+        "title": "嘉義長庚一般外科：腹腔鏡手術術後衛教",
+        "url": "https://www1.cgmh.org.tw/intr/intr5/c6210/Laparoscopic%20surgery%20post-op%20education.html"
+      },
+      {
+        "title": "站內：傷口用了皮膚組織膠，回家怎麼照顧？",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/skin_glue_care_1.html"
+      },
+      {
+        "title": "站內：傷口癒合後，什麼時候開始使用除疤矽膠？",
+        "url": "https://liaoweihung.github.io/pteduimg/cards/silicone_scar_when_to_start.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "related_links": [
+      {
+        "title": "縫合／術後傷口，回家怎麼照顧？",
+        "url": "../cards/postoperative_wound.html"
+      },
+      {
+        "title": "傷口用了皮膚組織膠，回家怎麼照顧？",
+        "url": "../cards/skin_glue_care_1.html"
+      },
+      {
+        "title": "傷口癒合後，什麼時候開始使用除疤矽膠？",
+        "url": "../cards/silicone_scar_when_to_start.html"
+      },
+      {
+        "title": "傷口好了，開始疤痕照護",
+        "url": "../cards/prevent_scar.html"
+      }
+    ]
+  },
+  {
+    "cardId": "laparoscopic_surgery_care",
+    "image": "img/laparoscopic_shoulder_pain.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/laparoscopic_shoulder_pain.html",
+    "title": "腹腔鏡手術後，為什麼肩膀會痛？",
+    "summary": "手術時灌入的二氧化碳會刺激橫膈膜，可能引起肩膀痠痛和腹脹，多在幾天內緩解。若有胸痛、明顯胸悶、呼吸困難、心跳很快、咳血、暈倒或快暈倒，要立即急診。",
+    "sections": [
+      {
+        "heading": "肩膀痛是怎麼來的？",
+        "text": "醫師會在腹腔灌入二氧化碳，讓手術視野更清楚。殘留氣體刺激橫膈膜，疼痛可能傳到肩膀。"
+      },
+      {
+        "heading": "多久會好？",
+        "text": "肩膀痛多在幾天內緩解：英國醫院的衛教單寫約 1～3 天，嘉義長庚寫一般 3～4 天。肚子脹可能比較久，臺安醫院寫約 2～4 週慢慢消失。疼痛或腹脹沒有逐漸改善，聯絡手術院所；愈來愈脹痛或一直吐，當天就醫。"
+      },
+      {
+        "heading": "怎麼做比較舒服？",
+        "text": "體力允許時慢慢增加走動。熱敷時只敷肩膀、不敷傷口，熱敷袋包毛巾，每次最多 20 分鐘，間隔至少 1 小時。感覺遲鈍的人要特別小心燙傷。"
+      },
+      {
+        "heading": "什麼時候不是單純脹氣痛？",
+        "text": "胸痛、明顯胸悶、呼吸困難或比平常喘、心跳很快、咳血、暈倒或快暈倒，立即急診或撥 119。"
+      }
+    ],
+    "altText": "腹腔鏡手術後肩膀痛原因、熱敷方法與急診警訊圖卡",
+    "keywords": "腹腔鏡手術後肩膀痛、微創手術肩膀痠痛、二氧化碳肩膀痛、腹腔鏡二氧化碳多久排出、腹腔鏡脹氣多久、術後氣體排不出去、術後脹氣",
+    "updatedAt": "2026-12-26",
+    "sourceCheckedAt": "2026-12-26",
+    "revisionCredit": "藥師審閱；AI 依醫院衛教、指引與食藥署核准仿單整理",
+    "references": [
+      {
+        "title": "NHS：Laparoscopy",
+        "url": "https://www.nhs.uk/tests-and-treatments/laparoscopy/"
+      },
+      {
+        "title": "中國醫藥大學附設醫院：腹腔鏡手術照護須知（中文）",
+        "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=5442"
+      },
+      {
+        "title": "East Kent Hospitals：腹腔鏡術後照護",
+        "url": "https://leaflets.ekhuft.nhs.uk/laparoscopic-keyhole-procedures-aftercare-advice/html"
+      },
+      {
+        "title": "Royal Berkshire：腹腔鏡腹部手術後建議",
+        "url": "https://www.royalberkshire.nhs.uk/media/qqzngfph/advice-following-laparoscopic-abdominal-surgery_may25.pdf"
+      },
+      {
+        "title": "MSKCC：腹腔鏡／機器人腹部手術後疼痛",
+        "url": "https://www.mskcc.org/cancer-care/patient-education/ways-manage-pain-after-laparoscopic-abdominal-surgery"
+      },
+      {
+        "title": "臺大醫院：泌尿科手術後疼痛護理指導",
+        "url": "https://epaper.ntuh.gov.tw/health/201911/PDF/%E6%B3%8C%E5%B0%BF%E7%A7%91%E6%89%8B%E8%A1%93%E5%BE%8C%E7%96%BC%E7%97%9B%E4%B9%8B%E8%AD%B7%E7%90%86%E6%8C%87%E5%B0%8E.pdf"
+      },
+      {
+        "title": "臺安醫院：婦科腹腔鏡術後護理指導",
+        "url": "https://www.tahsda.org.tw/m/files2/6000-4-105-3%E5%A9%A6%E7%A7%91%E8%85%B9%E8%85%94%E9%8F%A1%E8%A1%93%E5%BE%8C%E4%B9%8B%E8%AD%B7%E7%90%86%E6%8C%87%E5%B0%8E.pdf"
+      },
+      {
+        "title": "嘉義長庚一般外科：腹腔鏡手術術後衛教",
+        "url": "https://www1.cgmh.org.tw/intr/intr5/c6210/Laparoscopic%20surgery%20post-op%20education.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "laparoscopic_surgery_care",
+    "image": "img/laparoscopic_surgery_pain_medicine.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/laparoscopic_surgery_pain_medicine.html",
+    "title": "腹腔鏡／微創手術後止痛藥怎麼吃？沒藥還痛、過敏怎麼辦",
+    "summary": "先照出院藥袋吃，不自行加量或加買止痛藥、感冒藥。Acetaminophen 要避免和感冒藥重複；Ibuprofen 不適合有消化性潰瘍、腸胃出血、嚴重出血傾向、嚴重肝或腎衰竭，或對同類藥過敏的人，懷孕 30 週以上應避免。",
+    "sections": [
+      {
+        "heading": "為什麼先看出院藥袋？",
+        "text": "藥袋裡可能已有相同成分或同類止痛藥，再自行購買容易重複。看不懂成分時，帶藥袋給藥師確認。"
+      },
+      {
+        "heading": "Acetaminophen 要注意什麼？",
+        "blocks": [
+          {
+            "items": [
+              "所有來源合計，24 小時不超過 4,000 毫克。這是上限，不是每個人都該吃到的量，請照藥袋。",
+              "許多感冒藥、止痛藥含相同成分，不要一起吃。",
+              "有肝腎問題、體重過輕、營養不良、常喝酒或使用 Warfarin，先問醫師。",
+              "服藥期間不要喝酒。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ibuprofen 要注意什麼？",
+        "blocks": [
+          {
+            "items": [
+              "不可使用：目前有消化性潰瘍、出血或穿孔；反覆發作的消化性潰瘍或出血病史；曾因同類止痛藥造成腸胃出血或穿孔；嚴重出血傾向；嚴重肝或腎衰竭；曾因 Aspirin 或同類止痛藥引發氣喘、蕁麻疹或過敏；冠狀動脈繞道手術後 14 天內。",
+              "懷孕：30 週以上應避免使用；20～30 週須由醫師評估確有必要才使用；未滿 20 週或可能懷孕，先問醫師或藥師。",
+              "先問醫師：65 歲以上、計畫懷孕、哺乳、曾有消化性潰瘍、凝血異常、心臟病、肝病、氣喘、曾有藥物過敏。",
+              "正在吃任何藥、有高血壓、高血脂、糖尿病、吸菸或常喝酒，先問醫師或藥師。",
+              "不與其他消炎止痛藥併用。",
+              "服藥期間不要喝酒。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "兩種可以一起吃嗎？",
+        "text": "歐洲 PROSPECT 指引建議，腹腔鏡膽囊切除術後若沒有禁忌，醫療團隊可合併使用 Acetaminophen 與消炎止痛藥。這是給醫療人員的建議，是否適合你由醫師決定。"
+      },
+      {
+        "heading": "藥吃完了還是痛怎麼辦？",
+        "text": "疼痛有慢慢減輕，但仍需要止痛藥時，先聯絡手術院所，或帶藥袋問藥師，不要自行接著買藥。疼痛愈來愈嚴重，或止痛藥壓不下來，當天就醫。夜間、假日或很不舒服，直接急診。"
+      },
+      {
+        "heading": "對止痛藥過敏，或吃了會胃痛怎麼辦？",
+        "text": "手術前和領藥時，主動告訴醫師和藥師曾對哪種藥過敏、當時有什麼反應，由醫師選擇適合的藥。吃藥後胃痛或起疹子，先停藥並聯絡醫師；若臉或嘴唇腫、呼吸困難，立即急診或撥 119。吐血或解黑便，也要立即急診。"
+      }
+    ],
+    "altText": "腹腔鏡微創手術後 Acetaminophen 與 Ibuprofen 用藥注意圖卡",
+    "keywords": "腹腔鏡術後止痛藥、手術後 Acetaminophen、手術後 Ibuprofen、止痛藥可以一起吃嗎、普拿疼 布洛芬 併用、腹腔鏡止痛藥吃完還痛、止痛藥過敏、術後吃止痛藥胃痛、傷口痛",
+    "updatedAt": "2026-12-26",
+    "sourceCheckedAt": "2026-12-26",
+    "revisionCredit": "藥師審閱；AI 依醫院衛教、指引與食藥署核准仿單整理",
+    "references": [
+      {
+        "title": "NHS：Laparoscopy",
+        "url": "https://www.nhs.uk/tests-and-treatments/laparoscopy/"
+      },
+      {
+        "title": "East Kent Hospitals：腹腔鏡術後照護",
+        "url": "https://leaflets.ekhuft.nhs.uk/laparoscopic-keyhole-procedures-aftercare-advice/html"
+      },
+      {
+        "title": "Royal Berkshire：腹腔鏡腹部手術後建議",
+        "url": "https://www.royalberkshire.nhs.uk/media/qqzngfph/advice-following-laparoscopic-abdominal-surgery_may25.pdf"
+      },
+      {
+        "title": "PROSPECT：腹腔鏡膽囊切除術後止痛",
+        "url": "https://esraeurope.org/wp-content/uploads/2024/08/Summary-recommendations_Lap-cholecystectomy-EN.pdf"
+      },
+      {
+        "title": "食藥署核准仿單：Acetaminophen 500 毫克（衛署藥輸字第023624號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC023624%E8%99%9F"
+      },
+      {
+        "title": "食藥署核准仿單：Ibuprofen 400 毫克（衛署藥輸字第024488號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024488%E8%99%9F"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "related_links": [
+      {
+        "title": "普拿疼膜衣錠 500 毫克：單方乙醯胺酚退燒止痛",
+        "url": "../cards/adult_cold_brands_01.html"
+      },
+      {
+        "title": "舒抑痛止痛錠：單方 Ibuprofen 消炎止痛",
+        "url": "../cards/adult_cold_brands_02.html"
+      },
+      {
+        "title": "布洛芬（Ibuprofen）比較不傷胃怎麼吃？200 mg、400 mg 用法與傷腎提醒",
+        "url": "../cards/ibuprofen_painkiller_guide.html"
+      }
+    ]
+  },
+  {
+    "cardId": "laparoscopic_surgery_care",
+    "image": "img/laparoscopic_surgery_activity_lifting.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/laparoscopic_surgery_activity_lifting.html",
+    "title": "腹腔鏡／微創手術後多久能提重物、上班、騎機車？束腹帶要用嗎",
+    "summary": "沒有適用所有人的統一時間，要依手術種類問醫師。抱小孩也算提重物；綁了束腹帶，仍要遵守提重限制。返家後可慢慢增加走動，劇烈運動和粗重工作先問醫師再恢復。",
+    "sections": [
+      {
+        "heading": "為什麼查到的提重物時間都不一樣？",
+        "blocks": [
+          {
+            "items": [
+              "中國醫藥大學附設醫院：1 個月內避免提超過 5 公斤。",
+              "亞洲大學附屬醫院：2 個月內避免提超過 5 公斤。",
+              "嘉義長庚一般外科：4～6 週內不提超過 7 公斤。",
+              "新加坡中央醫院：至少 6 週避免提超過 5 公斤。",
+              "臺安醫院：6～8 週內避免提重物。",
+              "中國醫藥大學新竹附設醫院的疝氣衛教單：3 個月內不提 2 公斤以上。",
+              "歐洲疝氣學會年會的專家調查：超過 90% 建議腹腔鏡術後減少用力 2 週或更短，但作者指出證據不足。"
+            ]
+          },
+          "手術種類不同，限制也不同，不要自行選最短的時間。"
+        ]
+      },
+      {
+        "heading": "可以抱小孩嗎？",
+        "text": "抱小孩也算提重物。先問醫師多久能抱、可以抱多重，出院前安排家人幫忙。"
+      },
+      {
+        "heading": "束腹帶要用嗎？",
+        "text": "亞東醫院的衛教寫，可使用束腹帶減少傷口牽扯。是否需要、綁多久，依手術團隊指示。綁了束腹帶，仍要遵守提重限制。"
+      },
+      {
+        "heading": "回家後可以做什麼？",
+        "text": "體力允許時慢慢增加走動。起身前先在床邊坐一下，不頭暈再站，避免跌倒。咳嗽或起身時，用手或枕頭輕壓傷口，可減少牽扯疼痛。"
+      },
+      {
+        "heading": "什麼時候可以上班、運動？",
+        "text": "嘉義長庚一般外科寫，辦公室工作通常術後 1～2 週可恢復，較費力的工作約 4 週；NHS 則說可能需要到 3 週。實際依手術和體力而定。劇烈運動和粗重工作先問醫師，回診時說明平常的工作內容和需要搬的重量。"
+      },
+      {
+        "heading": "可以開車、騎機車、搭飛機嗎？",
+        "blocks": [
+          {
+            "items": [
+              "開車：NHS 建議至少等 48 小時，或等到能緊急煞車再開。嘉義長庚也提醒，還需要吃止痛藥時不要開車。",
+              "騎機車：請先問手術團隊，說明通勤時間與距離。",
+              "搭飛機：NHS 建議術後 48 小時內不要搭機。手術較大、有併發症或要長途飛行，先問醫師。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "什麼時候可以有性生活？",
+        "text": "依手術種類而不同。臺中榮總的婦科腹腔鏡衛教寫，返診經醫師評估後再恢復；臺安醫院寫術後 6 週回診，檢查正常再恢復；嘉義長庚一般外科寫，恢復良好約 2 週後可逐漸恢復。婦科或疝氣手術後，請先問醫師。"
+      },
+      {
+        "heading": "飲食要注意什麼？",
+        "text": "依手術種類和出院指示。膽囊切除後，中國醫藥大學新竹附設醫院建議初期 1～2 個月採低油飲食，沒有腹脹或腹瀉再慢慢增加油脂。其他手術或有慢性病，請問手術團隊或營養師。NHS 建議術後 48 小時內不要喝酒。"
+      }
+    ],
+    "altText": "腹腔鏡微創手術後走動、提重物與抱小孩注意事項圖卡",
+    "keywords": "微創手術後提重物、腹腔鏡術後運動、腹腔鏡術後多久可以工作、腹腔鏡多久可以上班、達文西手術恢復、術後抱小孩、術後束腹帶、術後騎機車、術後搭飛機、腹腔鏡重訓、膽囊切除飲食",
+    "updatedAt": "2026-12-26",
+    "sourceCheckedAt": "2026-12-26",
+    "revisionCredit": "藥師審閱；AI 依醫院衛教、指引與食藥署核准仿單整理",
+    "references": [
+      {
+        "title": "NHS：Laparoscopy",
+        "url": "https://www.nhs.uk/tests-and-treatments/laparoscopy/"
+      },
+      {
+        "title": "中國醫藥大學附設醫院：腹腔鏡手術照護須知（中文）",
+        "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=5442"
+      },
+      {
+        "title": "亞洲大學附屬醫院：腹腔鏡手術照護須知",
+        "url": "https://www.auh.org.tw/NewsInfo/HealthEducationInfo?docid=1632"
+      },
+      {
+        "title": "亞東醫院：術後腹部傷口照顧需知",
+        "url": "https://www.femh.org.tw//NRPUnload/20251020175932.pdf"
+      },
+      {
+        "title": "新加坡中央醫院：腹腔鏡術後照護",
+        "url": "https://www.sgh.com.sg/our-specialties/general-surgery/post-laparoscopic-surgery-care"
+      },
+      {
+        "title": "Schaaf 等，Hernia 2022：術後活動專家意見調查",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9200870/"
+      },
+      {
+        "title": "臺中榮總：婦科腹腔鏡手術後須知 GYN-002",
+        "url": "https://www3.vghtc.gov.tw:8443/html/images/upimages/17457CF3D10.pdf"
+      },
+      {
+        "title": "中國醫藥大學新竹附設醫院：了解腹腔鏡膽囊切除手術",
+        "url": "https://www.cmu-hch.cmu.edu.tw/NewsInfo/NewsArticle?no=2307"
+      },
+      {
+        "title": "臺安醫院：婦科腹腔鏡術後護理指導",
+        "url": "https://www.tahsda.org.tw/m/files2/6000-4-105-3%E5%A9%A6%E7%A7%91%E8%85%B9%E8%85%94%E9%8F%A1%E8%A1%93%E5%BE%8C%E4%B9%8B%E8%AD%B7%E7%90%86%E6%8C%87%E5%B0%8E.pdf"
+      },
+      {
+        "title": "嘉義長庚一般外科：腹腔鏡手術術後衛教",
+        "url": "https://www1.cgmh.org.tw/intr/intr5/c6210/Laparoscopic%20surgery%20post-op%20education.html"
+      },
+      {
+        "title": "中國醫藥大學新竹附設醫院：疝氣手術後注意事項",
+        "url": "https://www.cmu-hch.cmu.edu.tw/NewsInfo/NewsArticle?no=2415"
+      },
+      {
+        "title": "MyHealth Alberta：Pelvic Laparoscopy: What to Expect at Home",
+        "url": "https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=zy1280"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false
+  },
+  {
+    "cardId": "laparoscopic_surgery_care",
+    "image": "img/laparoscopic_surgery_warning_signs.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/laparoscopic_surgery_warning_signs.html",
+    "title": "腹腔鏡／微創手術後哪些症狀要就醫？發燒、紅腫、肚臍滲液警訊",
+    "summary": "發燒 38°C 以上、傷口紅腫流膿、腹痛加劇、一直吐或單側小腿腫痛，要當天就醫。胸痛、呼吸困難、咳血、暈倒或大量出血，立即急診或撥 119。過了幾週才紅腫流膿，也要就醫。",
+    "sections": [
+      {
+        "heading": "聯絡手術院所",
+        "text": "傷口輕微滲液或小範圍裂開。白天可先打給手術病房或個管師。"
+      },
+      {
+        "heading": "當天就醫；夜間、假日或很不舒服，直接急診",
+        "blocks": [
+          {
+            "items": [
+              "發燒 38°C 以上",
+              "傷口愈來愈紅腫熱痛、流膿或有異味",
+              "肚子愈來愈痛、止痛藥無效、腹脹痛、一直吐",
+              "排尿困難",
+              "單側小腿腫痛",
+              "引流管滑脫、引流液變鮮紅，或引流量突然變多、變少"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "立即急診或撥 119",
+        "blocks": [
+          {
+            "items": [
+              "胸痛、呼吸困難或比平常喘",
+              "咳血、心跳很快、暈倒或快暈倒",
+              "大量出血（包括陰道出血），或持續加壓仍止不住血",
+              "傷口突然大幅裂開"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "婦科手術後，陰道出血正常嗎？",
+        "text": "少量出血可能會有。臺中榮總寫，約 7～14 天會有少量暗紅色或咖啡色分泌物、點狀出血；中國醫藥大學附設醫院寫約 2～3 週結束。超過醫院告知的時間仍持續，聯絡手術院所。大量出血，立即急診。"
+      },
+      {
+        "heading": "為什麼回家後還要留意？",
+        "text": "腸道或血管損傷很少見，但症狀可能在術後 1～5 天才出現，這時多半已經回家。若腹痛愈來愈重、發燒、心跳很快或快暈倒，不要等到回診。"
+      },
+      {
+        "heading": "過了幾週，傷口還會感染嗎？",
+        "text": "會。英國 Guy's and St Thomas' 醫院指出，傷口感染可能在術後 2～3 天到傷口癒合前發生，有時甚至在幾個月後才出現。包括肚臍在內，傷口紅腫、發熱、疼痛增加、流膿或重新裂開，都要就醫。"
+      }
+    ],
+    "altText": "腹腔鏡微創手術後三級就醫警訊圖卡",
+    "keywords": "腹腔鏡術後發燒、微創手術後肚子痛、傷口流膿、傷口裂開、腹腔鏡一個月肚臍紅腫、肚臍傷口滲液、婦科腹腔鏡術後出血、術後小腿腫、引流管滑脫、術後警訊",
+    "updatedAt": "2026-12-26",
+    "sourceCheckedAt": "2026-12-26",
+    "revisionCredit": "藥師審閱；AI 依醫院衛教、指引與食藥署核准仿單整理",
+    "references": [
+      {
+        "title": "NHS：Laparoscopy",
+        "url": "https://www.nhs.uk/tests-and-treatments/laparoscopy/"
+      },
+      {
+        "title": "中國醫藥大學附設醫院：腹腔鏡手術照護須知（中文）",
+        "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=5442"
+      },
+      {
+        "title": "亞東醫院：術後腹部傷口照顧需知",
+        "url": "https://www.femh.org.tw//NRPUnload/20251020175932.pdf"
+      },
+      {
+        "title": "University Hospitals Plymouth：Surgical Wound Care",
+        "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-surgical-wound-care-7107"
+      },
+      {
+        "title": "Royal Berkshire：腹腔鏡腹部手術後建議",
+        "url": "https://www.royalberkshire.nhs.uk/media/qqzngfph/advice-following-laparoscopic-abdominal-surgery_may25.pdf"
+      },
+      {
+        "title": "臺中榮總：婦科腹腔鏡手術後須知 GYN-002",
+        "url": "https://www3.vghtc.gov.tw:8443/html/images/upimages/17457CF3D10.pdf"
+      },
+      {
+        "title": "中國醫藥大學新竹附設醫院：了解腹腔鏡膽囊切除手術",
+        "url": "https://www.cmu-hch.cmu.edu.tw/NewsInfo/NewsArticle?no=2307"
+      },
+      {
+        "title": "Guy's and St Thomas'：Surgical wounds and preventing infections",
+        "url": "https://www.guysandstthomas.nhs.uk/health-information/surgical-wounds-and-preventing-infections"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": false,
+    "related_links": [
+      {
+        "title": "縫合／術後傷口，回家怎麼照顧？",
+        "url": "../cards/postoperative_wound.html"
+      }
+    ]
   }
 ]
