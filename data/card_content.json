@@ -48891,7 +48891,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "tcm_cold_allergy",
@@ -48965,7 +48965,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "tcm_cold_allergy",
@@ -49056,7 +49056,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "tcm_cold_allergy",
@@ -49141,7 +49141,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "tcm_cold_allergy",
@@ -49225,7 +49225,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "tcm_cold_allergy",
@@ -49303,7 +49303,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "tcm_cold_allergy",
@@ -49373,6 +49373,6 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   }
 ]
