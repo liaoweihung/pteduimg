@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f5f4ee">
   <title>GA4 與 Search Console 流量對不上？工作階段與搜尋點擊查核案例</title>
   <meta name="description" content="GA4 的 Google 自然工作階段比 Search Console 搜尋點擊多？以息咳寧頁面的 48 個工作階段與 20 次點擊為例，重現網站流量查核、到達網頁篩選、來源歸因及全站比較。附中英雙語報告。">
-  <link rel="canonical" href="https://liaoweihung.github.io/pteduimg/ga4-search-console-secorine-case-study.html">
+  <link rel="canonical" href="https://rxaid.tw/ga4-search-console-secorine-case-study.html">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-mono-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-mono-192.png">
   <meta property="og:type" content="article">
@@ -14,13 +14,13 @@
   <meta property="og:site_name" content="藥局衛教助手">
   <meta property="og:title" content="GA4 與 Search Console 流量對不上？工作階段與搜尋點擊查核案例">
   <meta property="og:description" content="GA4 的 Google 自然工作階段比 Search Console 搜尋點擊多？以息咳寧頁面的 48 個工作階段與 20 次點擊為例，重現網站流量查核、到達網頁篩選、來源歸因及全站比較。附中英雙語報告。">
-  <meta property="og:url" content="https://liaoweihung.github.io/pteduimg/ga4-search-console-secorine-case-study.html">
-  <meta property="og:image" content="https://liaoweihung.github.io/pteduimg/icon.png">
+  <meta property="og:url" content="https://rxaid.tw/ga4-search-console-secorine-case-study.html">
+  <meta property="og:image" content="https://rxaid.tw/icon.png">
   <meta property="og:image:alt" content="藥局衛教助手網站圖示">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="GA4 與 Search Console 流量對不上？工作階段與搜尋點擊查核案例">
   <meta name="twitter:description" content="GA4 的 Google 自然工作階段比 Search Console 搜尋點擊多？以息咳寧頁面的 48 個工作階段與 20 次點擊為例，重現網站流量查核、到達網頁篩選、來源歸因及全站比較。附中英雙語報告。">
-  <meta name="twitter:image" content="https://liaoweihung.github.io/pteduimg/icon.png">
+  <meta name="twitter:image" content="https://rxaid.tw/icon.png">
   <meta name="twitter:image:alt" content="藥局衛教助手網站圖示">
   <script>
     (() => {
@@ -58,10 +58,10 @@
       "@type": "Article",
       "headline": "GA4 與 Search Console 流量對不上？工作階段與搜尋點擊查核案例",
       "description": "GA4 的 Google 自然工作階段比 Search Console 搜尋點擊多？以息咳寧頁面的 48 個工作階段與 20 次點擊為例，重現網站流量查核、到達網頁篩選、來源歸因及全站比較。附中英雙語報告。",
-      "url": "https://liaoweihung.github.io/pteduimg/ga4-search-console-secorine-case-study.html",
+      "url": "https://rxaid.tw/ga4-search-console-secorine-case-study.html",
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": "https://liaoweihung.github.io/pteduimg/ga4-search-console-secorine-case-study.html"
+        "@id": "https://rxaid.tw/ga4-search-console-secorine-case-study.html"
       },
       "inLanguage": [
         "zh-Hant",
@@ -391,7 +391,7 @@
           <ol>
           <li><strong>Fix the date range and site scope.</strong> Both reports used November 12–18, 2026. The GA4 property uses Taiwan time (UTC+8). Search Console daily data use Pacific time, which was PST (UTC−8) in this period. The matching date labels therefore have boundaries 16 hours apart. The sitewide comparison covered <code>/pteduimg/</code> on <code>liaoweihung.github.io</code> and excluded other tools on that host. <a href="https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console">Google&#39;s guide to reporting discrepancies</a></li>
           <li><strong>Use GA4 to examine views, paths, and landing sessions.</strong> We read page views in Pages and screens and set the page title as a starting or ending point in Path exploration. In Free form, <code>Landing page</code> exactly matched <code>/pteduimg/cards/ped_cold_secorine.html</code> and <code>Session source / medium</code> exactly matched <code>google / organic</code>. For the sitewide comparison, the landing page matched <code>^/pteduimg/.*$</code> on the production hostname. A separate view grouped page referrers with <code>Event name = session_start</code>. <a href="https://support.google.com/analytics/answer/9317498">GA4 path exploration</a> · <a href="https://support.google.com/analytics/answer/9191807">GA4 sessions and attribution</a></li>
-          <li><strong>Check clicks, search types, and the canonical URL in Search Console.</strong> The Search results performance report used an exact full-URL filter for the page and the <code>https://liaoweihung.github.io/pteduimg/</code> prefix for the site. We checked text-based web, image, web multimodal, video, and news search separately, reviewed daily, device, and country breakdowns, and confirmed the Google-selected canonical in URL Inspection. <a href="https://support.google.com/webmasters/answer/7576553">Search Console performance report and search types</a></li>
+          <li><strong>Check clicks, search types, and the canonical URL in Search Console.</strong> The Search results performance report used an exact full-URL filter for the page and the <code>https://rxaid.tw/</code> prefix for the site. We checked text-based web, image, web multimodal, video, and news search separately, reviewed daily, device, and country breakdowns, and confirmed the Google-selected canonical in URL Inspection. <a href="https://support.google.com/webmasters/answer/7576553">Search Console performance report and search types</a></li>
           <li><strong>Compare with other pages and spot-check two days.</strong> We subtracted the Secorine page&#39;s counts from the corresponding sitewide sessions and click totals. For the seven sessions on November 12 and 14, we examined geography, city, operating system, browser, engagement time, and the New / returning dimension. We cross-checked the classification with the First visits metric (<code>first_visit</code>). <a href="https://support.google.com/analytics/answer/12253918">GA4 user metrics</a></li>
           </ol>
           <h3>What we tried and found</h3>

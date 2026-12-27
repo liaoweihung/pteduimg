@@ -67,7 +67,7 @@ class WoundRegroupingTests(unittest.TestCase):
         manual["fall_wound"] = copy.deepcopy(cards["fall_wound"])
         seo["cards/wound_extra_test.html"] = {
             "keywords": "、".join(cards["fall_wound"]["tags"]),
-            "og_image": f"https://liaoweihung.github.io/pteduimg/{new_img}",
+            "og_image": f"https://rxaid.tw/{new_img}",
         }
         records = list(records) + [{"image": new_img}]
         html_by_stem["wound_extra_test"] = f'<script>var cardFavoriteKey = "{new_fav}";</script>'
@@ -93,7 +93,7 @@ class WoundRegroupingTests(unittest.TestCase):
         manual["fall_wound"] = copy.deepcopy(cards["fall_wound"])
         seo["cards/wound_extra_test.html"] = {
             "keywords": "、".join(cards["fall_wound"]["tags"]),
-            "og_image": f"https://liaoweihung.github.io/pteduimg/{new_img}",
+            "og_image": f"https://rxaid.tw/{new_img}",
         }
         records = list(records) + [{"image": new_img}]
         html_by_stem["wound_extra_test"] = f'<script>var cardFavoriteKey = "{dup_fav}";</script>'

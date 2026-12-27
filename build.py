@@ -16,7 +16,10 @@ from scripts.site_footer import render_footer, footer_styles, sync_footer
 from scripts.site_header import HEADER_STYLES, RETURN_STYLES, TOPIC_ACTIONS, render_header
 
 
-BASE_URL = "https://liaoweihung.github.io/pteduimg/"
+BASE_URL = "https://rxaid.tw/"
+# Former GitHub Pages address. data/card_content.json still stores it (changing that file
+# would expire pharmacist reviews), so it is translated when the file is read.
+LEGACY_BASE_URL = "https://liaoweihung.github.io/pteduimg/"
 GA_MEASUREMENT_ID = "G-T5R33JYTC0"
 ROOT = Path(__file__).resolve().parent
 CARDS_JSON = ROOT / "cards.json"
@@ -84,6 +87,16 @@ def read_seo():
     return data if isinstance(data, dict) else {}
 
 
+def current_urls(value):
+    if isinstance(value, str):
+        return value.replace(LEGACY_BASE_URL, BASE_URL)
+    if isinstance(value, list):
+        return [current_urls(item) for item in value]
+    if isinstance(value, dict):
+        return {key: current_urls(item) for key, item in value.items()}
+    return value
+
+
 def read_card_content():
     if not CARD_CONTENT_JSON.exists():
         return {}
@@ -99,7 +112,7 @@ def read_card_content():
         image = record.get("image")
         if not isinstance(image, str) or not image:
             continue
-        content_index[image.replace("\\", "/")] = record
+        content_index[image.replace("\\", "/")] = current_urls(record)
     return content_index
 
 

@@ -33,7 +33,8 @@ except ImportError:
 ROOT = Path(__file__).resolve().parents[1]
 PM = "docs/project-management"
 REMOVED_SERIES = f"{PM}/removed-series.json"
-BASE = "https://liaoweihung.github.io/pteduimg/"
+BASE = "https://rxaid.tw/"
+LEGACY_BASE = "https://liaoweihung.github.io/pteduimg/"
 RULE_FILES = ["build.py", "scripts/site_footer.py", "templates/site-footer.html",
               "scripts/site_header.py"]
 MANUAL_FIELDS = ["medical_review_status", "medical_review_evidence", "reviewer",
@@ -207,7 +208,8 @@ def _machine_snapshot(root, checked_at, page_ids=None):
         high = [r for r in recs if r.get("matchConfidence") == "high"]
         if len(recs) > 1:
             errors.append(f"{pid}: multiple card_content records")
-        record = high[-1] if high else {}
+        record = json.loads(json.dumps(high[-1] if high else {}, ensure_ascii=False)
+                            .replace(LEGACY_BASE, BASE))
         eligible = [g for g in group if not (g[1].get("hidden") is True and g[1].get("publish_at"))]
         primary = (eligible or group)[0] if group else None
         visibility = ("retired" if old else "current" if any(not g[1].get("hidden") for g in group)

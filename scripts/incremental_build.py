@@ -422,8 +422,8 @@ def run_incremental(build, requested):
         old_manual_cards = old.get(CARDS_MANUAL) or {}
         retired = build.read_retired_cards(root, cards)
         retired_images = {r["image"] for r in retired}
-        contents = {i: r for i, r in content_index(new["data/card_content.json"]).items() if i not in retired_images}
-        old_contents = {i: r for i, r in content_index(old["data/card_content.json"]).items() if i not in retired_images}
+        contents = {i: r for i, r in build.current_urls(content_index(new["data/card_content.json"])).items() if i not in retired_images}
+        old_contents = {i: r for i, r in build.current_urls(content_index(old["data/card_content.json"])).items() if i not in retired_images}
         label_links = label_links_index(new.get(LABEL_LINKS))
         old_label_links = label_links_index(old.get(LABEL_LINKS))
         seo = build.build_seo_index(cards, contents, False, new["seo.json"])
