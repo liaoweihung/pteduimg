@@ -51,8 +51,9 @@
     </script>
     <link rel="stylesheet" href="./css/base.css?v=7">
     <link rel="stylesheet" href="./css/brand-header.css">
-    <link rel="stylesheet" href="./css/favorites.css?v=2">
+    <link rel="stylesheet" href="./css/favorites.css?v=3">
     <script src="./js/favorites-core.js"></script>
+    <script src="./js/favorites-transfer.js"></script>
 </head>
 <body class="favorites-page">
 
@@ -92,6 +93,11 @@
             </div>
         </div>
 
+        <div id="transfer-banner" class="ft-banner" hidden>
+            <p>以前在舊網址存過收藏嗎？</p>
+            <button type="button" class="guide-pill-btn">找回舊版收藏</button>
+        </div>
+
         <div id="groups-root"></div>
 
         <!-- 3. 使用說明（預設展開，隨內容變多自然往下移） -->
@@ -108,6 +114,7 @@
                     <li><strong>調整顯示與復原</strong>：點「<strong>大／中／列</strong>」可切換卡片大小；按「<strong>↩ 復原</strong>」可恢復前一個動作（最多保留 15 步）。</li>
                     <li><strong>資料保存方式</strong>：所有常用紀錄與群組設定都只會存在這支手機或這台電腦中，不會上傳到網路；若更換手機、電腦或清除瀏覽資料，需要重新再記錄一次。</li>
                 </ol>
+                <button type="button" class="ft-guide-btn" id="transfer-guide-btn" hidden>找回舊版收藏</button>
                 <div class="guide-cta" id="guide-cta">
                     <button type="button" class="guide-pill-btn" id="guide-focus-search">🔍 立即搜尋加入第一項</button>
                 </div>
@@ -163,6 +170,18 @@
     </div>
 </div>
 
+<!-- 找回舊版收藏 -->
+<div class="modal-backdrop" id="transfer-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="transfer-title">
+        <div class="modal-head">
+            <h2 id="transfer-title" tabindex="-1">找回舊版收藏</h2>
+            <button type="button" class="mini-btn" id="transfer-close" aria-label="關閉">✕</button>
+        </div>
+        <div class="modal-body" id="transfer-body"></div>
+        <div class="modal-foot ft-foot" id="transfer-foot"></div>
+    </div>
+</div>
+
 <div id="fav-toast" class="fav-toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -170,6 +189,7 @@
     'use strict';
 
     const Fav = window.PteduFavorites;
+    const Transfer = window.PteduFavTransfer;
     const CARD_DATA_CACHE_KEY = 'pteduimg:cardsData:v1';
     const SEO_DATA_CACHE_KEY = 'pteduimg:seoData:v1';
     try {
@@ -188,6 +208,7 @@
     let guideExpanded = true;
     let editingGroupId = null;
     let toastTimer = null;
+    let transferUi = null;
 
     function clone(obj) {
         return JSON.parse(JSON.stringify(obj));
@@ -215,7 +236,8 @@
         undoStack.push({
             label,
             favorites: Fav.getFavorites(),
-            workspace: clone(workspace)
+            workspace: clone(workspace),
+            adds: []
         });
         undoStack = Fav.saveUndoStack(undoStack);
     }
@@ -229,7 +251,15 @@
     function performUndo() {
         if (!undoStack.length) return;
         const last = undoStack[undoStack.length - 1];
-        const fRes = Fav.saveFavorites(last.favorites);
+        if (last.kind === 'import') {
+            undoTransfer(last);
+            return;
+        }
+        // adds 是該動作自己加入的項目。其他多出來的收藏來自別的頁面，復原時要保留。
+        const keep = Array.isArray(last.adds)
+            ? Fav.getFavorites().filter(key => !last.favorites.includes(key) && !last.adds.includes(key))
+            : [];
+        const fRes = Fav.saveFavorites([...last.favorites, ...keep]);
         const wRes = Fav.saveWorkspace(last.workspace);
         if (!fRes.ok || !wRes.ok) {
             workspace = Fav.loadWorkspace();
@@ -242,6 +272,27 @@
         render();
         trackFavEvent('favorites_layout_change', { action: 'undo' });
         showToast(`已復原：${last.label}（剩餘 ${undoStack.length} 步）`);
+    }
+
+    function undoTransfer(entry) {
+        if (!Transfer) {
+            showToast('請連上網路並重新整理，再按復原');
+            return;
+        }
+        const res = Transfer.undoImport(entry);
+        undoStack = Fav.loadUndoStack();
+        workspace = Fav.loadWorkspace();
+        render();
+        if (res.blocked) {
+            alert('加入舊版收藏後，收藏的順序或分組有變動。\n\n為避免刪錯，這次沒有復原，目前的收藏都保留。若要移除，請按 ⚙️ 逐項處理。');
+            return;
+        }
+        if (!res.ok) {
+            showToast('未能復原，現有收藏沒有變動');
+            return;
+        }
+        trackFavEvent('favorites_transfer', { result: 'undone' });
+        showToast('已復原，後來新增的收藏仍保留');
     }
 
     function persistWorkspace() {
@@ -387,7 +438,8 @@
         undoStack.push({
             label: wasFav ? `移除「${title || key}」` : `加入「${title || key}」`,
             favorites: prevFavs,
-            workspace: prevWs
+            workspace: prevWs,
+            adds: wasFav ? [] : [key]
         });
         undoStack = Fav.saveUndoStack(undoStack);
         workspace = Fav.loadWorkspace();
@@ -572,6 +624,7 @@
         document.getElementById('groups-root').innerHTML = blocks.join('');
 
         renderGuideBox(totalCount);
+        transferUi?.updateEntry(totalCount);
         initDragSorting();
         initGroupDragSorting();
     }
@@ -804,7 +857,7 @@
                         : '基礎群組';
                     label = `將「${title}」移至「${destName}」`;
                 }
-                undoStack.push({ label, favorites: preDragFavs, workspace: preDragWorkspace });
+                undoStack.push({ label, favorites: preDragFavs, workspace: preDragWorkspace, adds: [] });
                 undoStack = Fav.saveUndoStack(undoStack);
                 render();
                 trackFavEvent('favorites_layout_change', {
@@ -910,7 +963,7 @@
                 workspace.groups.splice(toIdx, 0, moved);
                 if (persistWorkspace()) {
                     const label = `調整群組「${moved.name}」順序`;
-                    undoStack.push({ label, favorites: Fav.getFavorites(), workspace: preGrpDragWorkspace });
+                    undoStack.push({ label, favorites: Fav.getFavorites(), workspace: preGrpDragWorkspace, adds: [] });
                     undoStack = Fav.saveUndoStack(undoStack);
                     render();
                     trackFavEvent('favorites_group_action', { action: 'reorder', group_count: workspace.groups.length });
@@ -1078,7 +1131,7 @@
                 if (missingFromFavs.length) Fav.saveFavorites(currentFavs);
                 return;
             }
-            undoStack.push({ label: `編輯群組「${prevName}」`, favorites: currentFavs, workspace: prevWs });
+            undoStack.push({ label: `編輯群組「${prevName}」`, favorites: currentFavs, workspace: prevWs, adds: missingFromFavs });
             undoStack = Fav.saveUndoStack(undoStack);
             closeGroupModal();
             render();
@@ -1096,7 +1149,7 @@
             if (missingFromFavs.length) Fav.saveFavorites(currentFavs);
             return;
         }
-        undoStack.push({ label: `新增群組「${name}」`, favorites: currentFavs, workspace: prevWs });
+        undoStack.push({ label: `新增群組「${name}」`, favorites: currentFavs, workspace: prevWs, adds: missingFromFavs });
         undoStack = Fav.saveUndoStack(undoStack);
         closeGroupModal();
         render();
@@ -1384,12 +1437,30 @@
             if (e.key === Fav.FAV_STORAGE_KEY || e.key === Fav.WORKSPACE_STORAGE_KEY) {
                 workspace = Fav.loadWorkspace();
                 render();
+            } else if (e.key === Fav.UNDO_STORAGE_KEY) {
+                undoStack = Fav.loadUndoStack();
+                render();
             }
         });
     }
 
     async function init() {
         bindEvents();
+        let markReady = () => {};
+        // 離線時可能載不到 favorites-transfer.js，常用頁其他功能仍要能使用。
+        transferUi = Transfer && Transfer.init({
+            ready: new Promise(resolve => { markReady = resolve; }),
+            hasCatalog: () => Object.keys(educationData).length > 0 && favoritePages.length > 0,
+            resolveItem,
+            onChanged() {
+                undoStack = Fav.loadUndoStack();
+                workspace = Fav.loadWorkspace();
+                render();
+            },
+            onUndo: performUndo,
+            // 只送結果代碼，不可加入筆數、收藏代碼、標題或群組名稱。
+            onResult: result => trackFavEvent('favorites_transfer', { result })
+        });
         const [pagesData] = await Promise.all([
             Fav.loadFavoritePages('./'),
             loadCardsData(),
@@ -1398,6 +1469,7 @@
         favoritePages = pagesData.pages;
         pagesByKey = pagesData.byKey;
         render();
+        markReady();
 
         if ('serviceWorker' in navigator) {
             if (isLocalPreview) {

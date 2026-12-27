@@ -683,6 +683,31 @@ details.topic-section[open] .topic-section-chev { transform: rotate(90deg); }
         return { type, idx };
     }
 
+    // 收藏可能已在「⭐ 常用」、圖卡頁或其他分頁更新，修改前先讀最新清單，避免用舊清單覆蓋。
+    function refreshFavorites() {
+        try {
+            const latest = JSON.parse(localStorage.getItem('favImages') || '[]');
+            if (!Array.isArray(latest) || JSON.stringify(latest) === JSON.stringify(favoriteImages)) return false;
+            favoriteImages = latest;
+            return true;
+        } catch (err) {
+            return false;
+        }
+    }
+
+    function syncFavoritesView() {
+        if (dragActive || !refreshFavorites() || !Object.keys(educationData || {}).length) return;
+        if (document.getElementById('viewer').style.display === 'flex') {
+            const currentKey = getCardFavoriteKey(currentType, currentIdx);
+            document.getElementById('viewer-fav-btn').className = favoriteImages.includes(currentKey) ? 'viewer-icon-btn active' : 'viewer-icon-btn';
+            return;
+        }
+        renderHome();
+    }
+
+    window.addEventListener('pageshow', event => { if (event.persisted) syncFavoritesView(); });
+    window.addEventListener('storage', event => { if (event.key === 'favImages') syncFavoritesView(); });
+
     function saveFavorites() {
         localStorage.setItem('favImages', JSON.stringify(favoriteImages));
     }
@@ -816,10 +841,6 @@ details.topic-section[open] .topic-section-chev { transform: rotate(90deg); }
             dragGhost = null;
         }
 
-        if (dragActive) {
-            saveFavorites();
-        }
-
         dragActive = false;
         draggedFavKey = null;
         document.body.classList.remove('fav-dragging');
@@ -845,6 +866,7 @@ details.topic-section[open] .topic-section-chev { transform: rotate(90deg); }
     }
 
     function moveFavoriteBefore(fromKey, toKey) {
+    refreshFavorites();
     const fromIndex = favoriteImages.indexOf(fromKey);
     const toIndex = favoriteImages.indexOf(toKey);
 
@@ -1243,6 +1265,7 @@ function updateContent() {
     
 
     function toggleCurrentFav() {
+        refreshFavorites();
         const currentKey = getCardFavoriteKey(currentType, currentIdx);
         const isFavorite = favoriteImages.includes(currentKey);
         if (isFavorite) favoriteImages = favoriteImages.filter(k => k !== currentKey);

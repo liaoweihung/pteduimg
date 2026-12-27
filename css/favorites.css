@@ -925,3 +925,132 @@ body.fav-dragging {
     opacity: 1;
     transform: translateX(-50%) translateY(0);
 }
+
+/* 找回舊版收藏 */
+.ft-banner {
+    margin: 0 0 14px;
+    padding: 14px;
+    background: #ffffff;
+    border: 1.5px solid #99d5d9;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.ft-banner[hidden],
+.ft-guide-btn[hidden],
+.ft-btn[hidden] {
+    display: none;
+}
+
+.ft-banner p {
+    margin: 0 0 10px;
+    font-weight: 700;
+}
+
+.ft-guide-btn,
+.ft-btn {
+    min-height: 46px;
+    padding: 10px 16px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #1e293b;
+    font: inherit;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.ft-guide-btn {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.ft-btn.primary {
+    background: #007b83;
+    border-color: #007b83;
+    color: #ffffff;
+}
+
+.ft-btn:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+
+.ft-foot .ft-btn {
+    flex: 1;
+}
+
+#transfer-title:focus {
+    outline: none;
+}
+
+#transfer-body > * {
+    flex-shrink: 0;
+}
+
+.ft-text,
+.ft-note,
+.ft-error {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.ft-note {
+    color: #475569;
+    font-size: 0.88rem;
+}
+
+.ft-error {
+    color: #b91c1c;
+    font-weight: 700;
+}
+
+.ft-error:empty {
+    display: none;
+}
+
+.ft-paste-box {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 12px;
+    border-top: 1px solid #e3ebee;
+}
+
+.ft-paste {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    font: inherit;
+    font-size: 16px;
+}
+
+#transfer-body .check-row {
+    min-height: 48px;
+}
+
+#transfer-body .check-row input {
+    flex: none;
+    width: 22px;
+    height: 22px;
+}
+
+#transfer-body .check-row small {
+    display: block;
+    color: #475569;
+}
+
+.ft-exists {
+    background: #f1f5f9;
+    cursor: default;
+}
+
+.ft-groups ul {
+    margin: 8px 0;
+    padding-left: 1.6em;
+    overflow-wrap: anywhere;
+}

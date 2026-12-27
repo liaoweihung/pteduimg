@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v7daf199c9817ae1536f568af';
+const CACHE_NAME = 'pwa-cache-vb1e3378f68101ea60124a5ed';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -9,7 +9,7 @@ const urlsToCache = [
   "./favorites.html",
   "./all-cards.html",
   "./calc.html",
-  "./css/favorites.css?v=2",
+  "./css/favorites.css?v=3",
   "./js/favorites-core.js",
   "./js/favorite-button.js",
   "./data/favorite-pages.json",
@@ -1579,7 +1579,7 @@ const coreUrlsToCache = [
   "./qrious.min.js",
   "./css/base.css?v=7",
   "./css/brand-header.css",
-  "./css/favorites.css?v=2",
+  "./css/favorites.css?v=3",
   "./css/pharmacist.css?v=2",
   "./css/public.css?v=3",
   "./icon.png"
