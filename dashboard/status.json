@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T11:56:53+08:00",
-  "baseline": "c367c0b84b9e943c1f0a77f329cade54e263c83c",
-  "scope": "網站來源快照；版本 c367c0b8",
+  "generatedAt": "2026-12-27T11:43:04+08:00",
+  "baseline": "03a98e96b94f3d01f30157c9d201357eec47a756",
+  "scope": "網站來源快照；版本 03a98e96",
   "counts": {
-    "cards": 723,
-    "series": 134,
-    "allSeries": 138,
+    "cards": 732,
+    "series": 135,
+    "allSeries": 139,
     "hidden": 4,
     "retired": 16,
     "areas": 20,
@@ -13,7 +13,7 @@
     "tools": 7
   },
   "areas": {
-    "elderly_care": 6,
+    "elderly_care": 7,
     "sports_injury": 8,
     "skin_wound": 22,
     "acne": 7,
@@ -23,7 +23,7 @@
     "eyes": 6,
     "wound_care": 13,
     "gastrointestinal": 16,
-    "oral_health": 6,
+    "oral_health": 7,
     "insect_repellent": 3,
     "medication_basics": 12,
     "smoking_cessation": 3,
@@ -1820,6 +1820,20 @@
         "general_surgery",
         "obstetrics_gynecology"
       ]
+    },
+    {
+      "id": "denture_daily_care",
+      "title": "活動假牙日常照護",
+      "count": 9,
+      "hidden": false,
+      "areas": [
+        "oral_health",
+        "elderly_care"
+      ],
+      "departments": [
+        "dentistry",
+        "pharmacy_general"
+      ]
     }
   ],
   "issues": [
@@ -2693,6 +2707,78 @@
       "issues": [
         "text_status",
         "date_status"
+      ]
+    },
+    {
+      "title": "假牙可以用牙膏、洗碗精、肥皂或熱水洗嗎？清潔用品紅綠燈總整理",
+      "path": "cards/denture_cleaning_agents.html",
+      "series": "denture_daily_care",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "假牙清潔錠怎麼用？要泡多久、多久用一次、能否泡整晚與防誤食提醒",
+      "path": "cards/denture_cleanser_tablet.html",
+      "series": "denture_daily_care",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "活動假牙每天怎麼洗？防摔拿法、最易漏刷部位與口腔清潔步驟",
+      "path": "cards/denture_daily_brushing.html",
+      "series": "denture_daily_care",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "爸媽常忘了洗假牙？家屬觀察 3 種卡關與失智、臥床照護安全界線",
+      "path": "cards/denture_family_care_guide.html",
+      "series": "denture_daily_care",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "活動假牙怎麼戴？先分清能不能自己拿，避免硬咬壓壞鉤環",
+      "path": "cards/denture_insert_guide.html",
+      "series": "denture_daily_care",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "獨居長輩洗假牙怎麼不忘記？固定動線與手抖無力好拿 3 招",
+      "path": "cards/denture_living_alone_tips.html",
+      "series": "denture_daily_care",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "剛戴假牙磨痛、吃不下、講話含糊正常嗎？適應期技巧與回診警訊",
+      "path": "cards/denture_pain_and_adjustment.html",
+      "series": "denture_daily_care",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "活動假牙怎麼拿？卡住拿不下、斷裂或鉤環變形怎麼辦？",
+      "path": "cards/denture_remove_and_troubleshoot.html",
+      "series": "denture_daily_care",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "活動假牙睡覺要拿下來嗎？洗完要泡水還是乾放？",
+      "path": "cards/denture_sleep_and_storage.html",
+      "series": "denture_daily_care",
+      "issues": [
+        "text_status"
       ]
     },
     {
@@ -4843,28 +4929,28 @@
     "text_status": {
       "machine_pass": 483,
       "missing": 93,
-      "partial": 147
+      "partial": 156
     },
     "reference_status": {
-      "machine_pass": 525,
+      "machine_pass": 534,
       "missing": 158,
       "partial": 40
     },
     "date_status": {
-      "machine_pass": 491,
+      "machine_pass": 500,
       "missing": 157,
       "partial": 75
     },
     "footer_status": {
-      "machine_pass": 723
+      "machine_pass": 732
     },
     "jsonld_status": {
-      "machine_pass": 723
+      "machine_pass": 732
     }
   },
   "sync": {
-    "pages": 727,
-    "fields": 758,
+    "pages": 736,
+    "fields": 767,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -6378,6 +6464,60 @@
       },
       {
         "page": "cough_without_cold",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "denture_cleaning_agents",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "denture_cleanser_tablet",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "denture_daily_brushing",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "denture_family_care_guide",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "denture_insert_guide",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "denture_living_alone_tips",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "denture_pain_and_adjustment",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "denture_remove_and_troubleshoot",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "denture_sleep_and_storage",
         "fields": [
           "rules_sha256"
         ]
