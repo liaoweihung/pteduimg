@@ -87,7 +87,7 @@ def convert(src, dst, color=None):  # color 可指定 "black" 或 "white"，預�
 {
   "cardId": "<系列ID>",
   "image": "img/<頁ID>.webp",
-  "url": "https://liaoweihung.github.io/pteduimg/cards/<頁ID>.html",
+  "url": "https://rxaid.tw/cards/<頁ID>.html",
   "title": "", "summary": "",
   "sections": [{"heading": "", "text": ""}],
   "altText": "<系列標題>衛教圖卡第 N 張：<標題>",
