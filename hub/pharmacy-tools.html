@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>藥局工作用工具｜DiamondL</title>
+    <link rel="canonical" href="https://rxaid.tw/hub/pharmacy-tools.html">
+    <meta name="description" content="藥局工作常用工具清單：慢箋領藥計算、各類藥品資料查詢與中藥外用配方分析。">
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      const host = location.hostname;
+      const localPreview = location.protocol === 'file:' || ['localhost', '127.0.0.1', '::1', '[::1]'].includes(host)
+        || /^192\.168\./.test(host) || /^10\./.test(host) || /^172\.(1[6-9]|2\d|3[0-1])\./.test(host);
+      let developer = false;
+      try { developer = localStorage.getItem('isDeveloper') === 'true'; } catch (_) {}
+      if (!localPreview && !developer) {
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-T5R33JYTC0';
+        document.head.appendChild(script);
+        gtag('js', new Date());
+        gtag('config', 'G-T5R33JYTC0');
+      }
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💎%3C/text%3E%3C/svg%3E">
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #1a1a1a; color: #fff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.7; }
+        main { max-width: 800px; margin: auto; padding: 28px 20px 40px; }
+        a { color: #8cded1; }
+        a:focus-visible { outline: 3px solid #8cc9ff; outline-offset: 4px; }
+        .back { display: inline-block; margin-bottom: 24px; text-decoration: none; }
+        h1 { margin: 0 0 8px; font-size: clamp(26px, 5vw, 34px); color: #8cded1; }
+        .intro { margin: 0 0 28px; color: #bac5c5; }
+        .tool-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid #404747; }
+        .tool-list li { border-bottom: 1px solid #404747; }
+        .tool-card { display: flex; align-items: flex-start; gap: 16px; padding: 22px 12px; color: #fff; text-decoration: none; border-radius: 8px; }
+        .tool-card:hover { background: #252f30; }
+        .tool-icon { font-size: 25px; flex: 0 0 34px; text-align: center; }
+        .tool-content { flex: 1; min-width: 0; }
+        .tool-content h2 { margin: 0 0 6px; font-size: 18px; line-height: 1.6; }
+        .tool-content p { margin: 0; color: #bac5c5; font-size: 14px; }
+        .tool-arrow { color: #8cded1; font-size: 24px; }
+        footer { text-align: center; padding: 24px 20px; color: #aaa; font-size: 13px; }
+        footer a { color: #aaa; }
+        @media (max-width: 480px) { main { padding-inline: 16px; } .tool-card { padding-inline: 4px; gap: 10px; } }
+    </style>
+</head>
+<body>
+    <main>
+        <a class="back" href="./index.html">‹ 返回 DiamondL 首頁</a>
+        <h1>藥局工作用工具</h1>
+        <p class="intro">10 項工作常用工具，從領藥計算到藥品查詢，點選即可使用。</p>
+        <ul class="tool-list">
+      <li><a class="tool-card" href="../rx-refillable-date.html" aria-label="開啟慢箋領藥計算器">
+                    <div class="tool-icon" aria-hidden="true">💊</div>
+                    <div class="tool-content">
+                        <h2>慢箋領藥計算器</h2>
+                        <p>輸入開立日期、慢箋次數與給藥天數，估算合法過卡區間與後續領藥提醒。</p>
+                    </div>
+                    <span class="tool-arrow" aria-hidden="true">›</span>
+                </a></li>
+      <li><a class="tool-card" href="../ingredient-explorer.html" aria-label="開啟外用藥成分查詢工具">
+                    <div class="tool-icon" aria-hidden="true">🔎</div>
+                    <div class="tool-content">
+                        <h2>外用藥成分查詢工具</h2>
+                        <p>查詢外用藥成分、適應症關聯、常見共現成分與代表產品，供藥局工作整理參考。</p>
+                    </div>
+                    <span class="tool-arrow" aria-hidden="true">›</span>
+                </a></li>
+      <li><a class="tool-card" href="../eye_drop_explorer.html" aria-label="開啟眼科外用藥品查詢工具">
+                    <div class="tool-icon" aria-hidden="true">👁</div>
+                    <div class="tool-content">
+                        <h2>眼科外用藥品查詢工具</h2>
+                        <p>查詢台灣局部眼用藥品、有效成分、適應症、劑型與藥品分類。</p>
+                    </div>
+                    <span class="tool-arrow" aria-hidden="true">›</span>
+                </a></li>
+      <li><a class="tool-card" href="../oral_liquid_medicine_explorer.html" aria-label="開啟台灣口服液劑查詢工具">
+                    <div class="tool-icon" aria-hidden="true">🥄</div>
+                    <div class="tool-content">
+                        <h2>台灣口服液劑查詢工具</h2>
+                        <p>依配製方式、劑型、治療分類、適應症與有效成分查詢台灣正式口服液劑；可查看官方濃度與待確認標記。</p>
+                    </div>
+                    <span class="tool-arrow" aria-hidden="true">›</span>
+                </a></li>
+      <li><a class="tool-card" href="../inhaler_medicine_explorer.html" aria-label="開啟台灣吸入劑藥品查詢工具">
+                    <div class="tool-icon" aria-hidden="true">🫁</div>
+                    <div class="tool-content">
+                        <h2>台灣吸入劑藥品查詢工具</h2>
+                        <p>依裝置種類、成分分類、適用疾病與維持／急救角色查詢台灣正式收錄吸入劑；可查看 ICS 漱口與急救使用提醒。</p>
+                    </div>
+                    <span class="tool-arrow" aria-hidden="true">›</span>
+                </a></li>
+      <li><a class="tool-card" href="../spray_medicine_explorer.html" aria-label="鼻腔與口咽噴劑查詢工具">
+                    <div class="tool-icon" aria-hidden="true">💨</div>
+                    <div class="tool-content">
+                        <h2>鼻腔與口咽噴劑查詢工具</h2>
+                        <p>依使用部位、治療分類、適應症與有效成分查詢台灣局部噴劑。</p>
+                    </div>
+                    <span class="tool-arrow" aria-hidden="true">›</span>
+                </a></li>
+      <li><a class="tool-card" href="../suppository_medicine_explorer.html" aria-label="肛門與陰道塞劑查詢工具">
+                    <div class="tool-icon" aria-hidden="true">◒</div>
+                    <div class="tool-content">
+                        <h2>肛門與陰道塞劑查詢工具</h2>
+                        <p>依台灣藥品許可證結構化資料查詢肛門／直腸及陰道固體置入製劑，可依使用部位、作用範圍、治療分類、適應症與有效成分篩選。</p>
+                    </div>
+                    <span class="tool-arrow" aria-hidden="true">›</span>
+                </a></li>
+      <li><a class="tool-card" href="../web/taiwan_medicinal_patch_database_v2.html" aria-label="開啟台灣外用貼布藥品資料庫">
+                    <div class="tool-icon" aria-hidden="true">▣</div>
+                    <div class="tool-content">
+                        <h2>台灣外用貼布藥品資料庫</h2>
+                        <p>查詢具藥品許可證之外用貼布產品、主成分、適應症大類與關聯資料。</p>
+                    </div>
+                    <span class="tool-arrow" aria-hidden="true">›</span>
+                </a></li>
+      <li><a class="tool-card" href="../tcm_external_patch_explorer.html" aria-label="開啟中藥外用貼布與處方外用藥查詢工具">
+                    <div class="tool-icon" aria-hidden="true">🩹</div>
+                    <div class="tool-content">
+                        <h2>中藥外用貼布與處方外用藥</h2>
+                        <p>查詢 564 張中藥外用貼布與 13 張須由中醫師處方使用的外用藥。</p>
+                    </div>
+                    <span class="tool-arrow" aria-hidden="true">›</span>
+                </a></li>
+      <li><a class="tool-card" href="../tcm_external_formula_patterns.html" aria-label="開啟中藥外用貼布配方組合分析">
+                    <div class="tool-icon" aria-hidden="true">🧪</div>
+                    <div class="tool-content">
+                        <h2>中藥外用貼布配方組合分析</h2>
+                        <p>檢視 577 項產品的材料分類、常見傳統藥材配對與相似組成群；不將統計群視為傳統母方。</p>
+                    </div>
+                    <span class="tool-arrow" aria-hidden="true">›</span>
+                </a></li>
+        </ul>
+    </main>
+    <footer>
+        <a href="./index.html">© 2026 💎 DiamondL 藥師開發設計</a> ｜
+        <a href="./feedback.html?source=藥局工作用工具">意見回饋</a>
+    </footer>
+</body>
+</html>

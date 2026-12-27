@@ -417,9 +417,9 @@
   "v1_mapping_sha256": "a700850aadba98a9af90d4f8c075dd82c0f36e0e4193b176d9f7efa1b75048b2",
   "domains": {
     "page": "cdfca113baf51fbd8e622af2a0695c423c7b04ae9eb3a4621f45c5f03f177aa2",
-    "footer": "c70edf301262057a2843fdcc3dbf1d8a45ad8116dfcf09fc249cb1bf29d0de29",
+    "footer": "e5a236f163d34034634cbfc9b17ad18690b97c0c53f9b5428c7e84522b35631d",
     "retirement": "dbab51cdc15d4a07798f9548c7954f627dd6e942c4bba69c3a36c12153b7ea42",
-    "global": "6e464424bf69d1660e2f2bf107d543108d52e8aedfc44c87563b8327042dc5c9",
+    "global": "82b7a7d64b548dd472364af6509db542c8decf9955e155e70fc3d132903c121c",
     "engine": "2cfb5da1cda5e28a3443a3d7bad89e7b8d30ab5764be788ba3864d3ebc0b2fba"
   },
   "integration_history": [
@@ -902,6 +902,17 @@
         "global": "68d95c4593f4b49f71030f535a40610bafd0721bb31ba6d858939a2dc47e2fe4",
         "engine": "2cfb5da1cda5e28a3443a3d7bad89e7b8d30ab5764be788ba3864d3ebc0b2fba"
       }
+    },
+    {
+      "source_revision": "7317099ac40f8d9896d4a856ea008978cb03f309",
+      "previous_domains": {
+        "page": "cdfca113baf51fbd8e622af2a0695c423c7b04ae9eb3a4621f45c5f03f177aa2",
+        "footer": "c70edf301262057a2843fdcc3dbf1d8a45ad8116dfcf09fc249cb1bf29d0de29",
+        "retirement": "dbab51cdc15d4a07798f9548c7954f627dd6e942c4bba69c3a36c12153b7ea42",
+        "global": "6e464424bf69d1660e2f2bf107d543108d52e8aedfc44c87563b8327042dc5c9",
+        "engine": "2cfb5da1cda5e28a3443a3d7bad89e7b8d30ab5764be788ba3864d3ebc0b2fba"
+      },
+      "request_id": "CR-2026-234"
     }
   ]
 }
