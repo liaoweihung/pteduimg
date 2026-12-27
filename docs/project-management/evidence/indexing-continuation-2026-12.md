@@ -402,3 +402,36 @@
 「受理」均以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 11 頁；受理不等於完成收錄。私密處搔癢及小孩皮膚癢系列已全數受理。下次從 `cards/urethritis_tests.html` 接續尿道炎系列。
 
 同日約 12:41 另查 `cards/antiemetics_pharmacy_vs_prescription.html`（12/19 已受理）：仍顯示「網址不在 Google 服務中／Google 無法辨識的網址」。使用者決定不重送。
+
+<a id="day-2026-12-27"></a>
+
+## 2026-12-27 Search Console 索引要求續作（16:30，未送出）
+
+網站同日已轉移至 `rxaid.tw`（CR-2026-232）。送件前檢查 `cards/urethritis_tests.html`：舊網址回應 301，轉到 `https://rxaid.tw/cards/urethritis_tests.html`；新網址回應 200，canonical 也指向新網址。
+
+以目前登入的帳號開啟 Search Console 的 `sc-domain:rxaid.tw` 與 `https://rxaid.tw/`，兩者均顯示「你沒有存取這項資源的權限」。因此停止，未送出任何頁面，也未測試當日配額；`search-console-history.json` 不新增紀錄。待新資源驗證後，仍從 `cards/urethritis_tests.html` 接續。
+
+<a id="day-2026-12-28"></a>
+
+## 2026-12-28 Search Console 索引要求續作（凌晨）
+
+資源：`rxaid.tw`（網域資源，本次確認已可存取）。台灣時間約 00:00–00:10。自本次起送新網址，依原清單接續。逐頁精確時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://rxaid.tw/`） | 提交前狀態 | 結果 |
+|---:|---|---|---|
+| 1 | `cards/urethritis_tests.html` | Google 無法辨識的網址 | 受理 |
+| 2 | `cards/urethritis_treatment.html` | Google 無法辨識的網址 | 受理 |
+| 3 | `cards/urethritis_finish_and_follow_up.html` | Google 無法辨識的網址 | 受理 |
+| 4 | `cards/urethritis_partner.html` | 已找到，目前尚未建立索引 | 受理 |
+| 5 | `cards/urethritis_prevent_recurrence.html` | Google 無法辨識的網址 | 受理 |
+| 6 | `cards/salonpas_classic_patch.html` | 已找到，目前尚未建立索引 | 受理 |
+| 7 | `cards/salonpas_pain_relief_patch.html` | 已找到，目前尚未建立索引 | 受理 |
+| 8 | `cards/salonpas_jet_spray.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 9 | `cards/salonsip_gel_patch.html` | Google 無法辨識的網址 | 受理 |
+| 10 | `cards/low_dose_aspirin_bokey_espin.html` | Google 無法辨識的網址 | 受理 |
+| 11 | `cards/nasal_spray_types.html` | 已找到，目前尚未建立索引 | 受理 |
+| 12 | `cards/nasal_spray_children.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 13 | `cards/child_cough_urgent_care.html` | 已找到，目前尚未建立索引 | 受理 |
+| 14 | `cards/child_cough_persistent.html` | 已找到，目前尚未建立索引 | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
+
+「受理」以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 11 頁；受理不等於完成收錄。另有 2 頁已收錄，未送出。尿道炎、撒隆巴斯與低劑量阿斯匹靈系列已處理完。下次從 `cards/child_cough_persistent.html` 接續。12/27 新發布的活動假牙日常照護 9 頁與假牙黏著劑 4 頁已排到清單最後。
