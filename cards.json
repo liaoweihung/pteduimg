@@ -700,6 +700,9 @@
     ],
     "departments": [
       "dentistry"
+    ],
+    "related_series": [
+      "denture_daily_care"
     ]
   },
   "bugspray": {
@@ -6904,6 +6907,49 @@
       "skin_glue_care",
       "silicone_scar_care",
       "scar_care"
+    ]
+  },
+  "denture_daily_care": {
+    "title": "活動假牙日常照護",
+    "category": "public_education",
+    "topics": [
+      "oral_health",
+      "elderly_care"
+    ],
+    "departments": [
+      "dentistry",
+      "pharmacy_general"
+    ],
+    "order": 27.1,
+    "hidden": false,
+    "icon": "🦷",
+    "tags": [
+      "活動假牙",
+      "假牙清潔",
+      "假牙保養",
+      "假牙清潔錠",
+      "假牙睡覺",
+      "假牙泡水",
+      "假牙怎麼戴",
+      "假牙怎麼拿",
+      "假牙磨痛",
+      "老人假牙清潔",
+      "長輩照護"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/denture_daily_brushing.webp",
+      "img/denture_cleaning_agents.webp",
+      "img/denture_cleanser_tablet.webp",
+      "img/denture_sleep_and_storage.webp",
+      "img/denture_insert_guide.webp",
+      "img/denture_remove_and_troubleshoot.webp",
+      "img/denture_pain_and_adjustment.webp",
+      "img/denture_living_alone_tips.webp",
+      "img/denture_family_care_guide.webp"
+    ],
+    "related_series": [
+      "oral_hygiene"
     ]
   }
 }

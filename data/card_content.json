@@ -49968,5 +49968,863 @@
         "url": "../cards/postoperative_wound.html"
       }
     ]
+  },
+  {
+    "cardId": "denture_daily_care",
+    "image": "img/denture_daily_brushing.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/denture_daily_brushing.html",
+    "title": "活動假牙每天怎麼洗？防摔拿法、最易漏刷部位與口腔清潔步驟",
+    "summary": "活動假牙不能只用水沖一沖，每天至少應徹底刷洗一次、睡前最重要。本頁整理防摔準備、下排安全拿法、最容易漏刷的貼牙齦面與鉤環內側，以及全無牙長輩也不可忽略的口腔清潔方式。",
+    "sections": [
+      {
+        "heading": "清洗前先防摔，避免摔裂或折斷",
+        "blocks": [
+          {
+            "items": [
+              "洗手後，在明亮處坐著或站在洗手台前操作。",
+              "**洗手台先裝水或鋪一條濕毛巾**，將假牙保持在低位清洗，萬一手滑才不會直接撞上硬水槽摔裂。",
+              "拿取下排活動假牙時，**把假牙托在拇指與食指根部**，不要只捏住左右兩端用力刷，避免受力過大折斷。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "完整刷洗步驟與最易漏刷的 2 個盲區",
+        "blocks": [
+          {
+            "items": [
+              "**飯後**：取下假牙用冷水沖掉食物殘渣（若外出不方便，至少先漱口，回家再取下清潔）。",
+              "**睡前**：一天中最完整的一次清潔。先用冷水沖掉殘渣與殘留黏著劑，再以**軟毛牙刷或假牙專用刷**（與刷自然牙的牙刷分開）刷洗外側、內側與咬合面。"
+            ]
+          },
+          "**兩個最容易漏刷的死角**：",
+          {
+            "items": [
+              "**貼牙齦的內側（組織面）**：直接貼合口腔黏膜，最容易堆積牙菌斑與念珠菌。",
+              "**局部假牙的金屬鉤環內側與小連接處**：常卡菜渣與軟垢，需用小刷頭輕刷，切勿硬扳鉤環。"
+            ]
+          },
+          {
+            "items": [
+              "刷完後務必用冷水或室溫水徹底沖淨。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "全口沒有真牙，也要每天清潔口腔",
+        "blocks": [
+          {
+            "items": [
+              "即使口中已無自然牙，牙齦、舌頭與上顎黏膜仍會附著細菌與念珠菌。每天早晚戴假牙前或取下後，應用**另一支軟毛牙刷輕輕刷洗牙齦、舌頭與上顎**。",
+              "若仍有剩餘自然牙（特別是被局部假牙鉤環扣住的牙齒），早晚須用含氟牙膏仔細刷牙並清潔牙縫，以防蛀牙或牙周病。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "怎麼確認有沒有洗乾淨？",
+        "blocks": [
+          {
+            "items": [
+              "**看**：在亮光下轉動假牙，檢查貼牙齦面、鉤環內側與牙縫有無菜渣、白膜或殘膠。",
+              "**摸**：用乾淨手指輕摸，不應有黏滑感。",
+              "**聞**：沒有明顯異味。假牙盒也應每天洗淨晾乾。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "特殊材質例外提醒",
+        "blocks": [
+          "若假牙內側有牙醫師製作的**短期軟襯（軟墊）**，可能**不可刷洗**，清潔與保存方式須依原診所牙醫師指示。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "假牙每天要刷幾次？",
+        "answer": "至少每天徹底刷洗一次（睡前最重要），多數醫院建議早晚各刷一次；三餐飯後則建議取下用清水沖掉食物殘渣。"
+      },
+      {
+        "question": "需要買專用的假牙刷嗎？",
+        "answer": "可使用假牙專用刷或軟毛牙刷，重點是不可使用硬毛刷，且刷假牙的刷子要與刷自然牙的牙刷分開。"
+      }
+    ],
+    "altText": "活動假牙日常照護衛教圖卡第 1 張：活動假牙每天怎麼洗？防摔拿法、最易漏刷部位與口腔清潔步驟",
+    "keywords": "活動假牙怎麼洗、假牙清潔、假牙怎麼刷、假牙多久洗一次、洗假牙、活動假牙清潔、假牙保養、假牙刷",
+    "updatedAt": "2026-12-27",
+    "sourceCheckedAt": "2026-12-27",
+    "revisionCredit": "藥局衛教助手製作者（Antigravity 起草）",
+    "references": [
+      {
+        "title": "英國 NHS：Dentures",
+        "url": "https://www.nhs.uk/tests-and-treatments/dentures/"
+      },
+      {
+        "title": "美國牙醫學會（ADA）MouthHealthy：Dentures",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/dentures"
+      },
+      {
+        "title": "衛福部《老年人及慢性病患者之口腔保健》教材",
+        "url": "https://www.mohw.gov.tw/dl-79829-d96981dc-c916-458a-8a59-6a4c1fea1203.html"
+      },
+      {
+        "title": "臺北榮總贋復牙科：局部活動假牙說明書",
+        "url": "https://wd.vghtpe.gov.tw/dent/files/Prostho/2%E8%87%BA%E5%8C%97%E6%A6%AE%E6%B0%91%E7%B8%BD%E9%86%AB%E9%99%A2%E8%B4%8B%E5%BE%A9%E7%89%99%E7%A7%91RPD%E6%B4%BB%E5%8B%95%E5%81%87%E7%89%99%E8%AA%AA%E6%98%8E%E6%9B%B8.pdf"
+      },
+      {
+        "title": "南澳牙科服務：Care of dentures",
+        "url": "https://www.dental.sa.gov.au/assets/downloads/Care-for-older-people-toolkit/BBOHC-Care-of-dentures-web.pdf"
+      },
+      {
+        "title": "Bristol 牙科醫院：Denture care",
+        "url": "https://bristol.ac.uk/dental/treatment/patient-information/denture-care"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "denture_daily_care",
+    "image": "img/denture_cleaning_agents.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/denture_cleaning_agents.html",
+    "title": "假牙可以用牙膏、洗碗精、肥皂或熱水洗嗎？清潔用品紅綠燈總整理",
+    "summary": "許多長輩習慣用一般牙膏刷假牙，或用熱水、酒精、漂白水消毒，反而容易刮傷表面、造成變形或腐蝕金屬。本頁以紅綠燈整理常見居家清潔用品的適用範圍、牙結石處理界線與超音波清洗機定位。",
+    "sections": [
+      {
+        "heading": "○ 可以安心使用的日常清潔品",
+        "blocks": [
+          {
+            "items": [
+              "**清水（冷水或室溫水）**：適合飯後沖掉食物殘渣；但只沖水無法去除牙菌斑，睡前仍須刷洗。",
+              "**溫和洗碗精或中性肥皂**：英國 NHS、美國牙醫學會與台南市衛生局均認可，可選**溫和、不含研磨顆粒、不含漂白劑**的洗碗精或中性肥皂，少量沾水刷洗。使用時手容易滑，務必先鋪毛巾或裝水防摔，並以清水**反覆徹底沖淨**避免殘留刺激口腔。洗手乳配方差異大（常含酒精、磨砂或濃香料），不確定成分時建議改用中性肥皂或專用品。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "△ 依標示與材質選用",
+        "blocks": [
+          {
+            "items": [
+              "**假牙專用牙膏**：研磨度較低，但仍不等於零磨損，須確認外盒標示「假牙專用」並徹底沖淨。",
+              "**假牙清潔錠**：屬醫療器材，須依該款說明書與假牙材質（全樹脂、含金屬、彈性材質或軟襯）選用，詳見下一張。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "× 不建議自行使用的用品與危險禁忌",
+        "blocks": [
+          {
+            "items": [
+              "**熱水或滾水**：**所有活動假牙皆不可**泡熱水或煮沸，會導致樹脂變形、密合度變差。",
+              "**一般牙膏**：多數國際與國內指引（如 NHS、ADA 民眾衛教、南澳牙科）**不建議**用來刷活動假牙，因研磨顆粒易刮粗樹脂表面、增加染色與藏菌（註：ADA 專業頁與部分台灣醫院仍允許使用牙膏，說法不一，本頁採較保守做法；建議一般含氟牙膏留給口中自然牙與固定假牙使用，尤其避免美白或粗顆粒牙膏）。",
+              "**酒精與含酒精漱口水**：體外研究顯示酒精會使假牙樹脂龜裂、變軟；漱口水也不能取代刷洗或拿來長時間浸泡假牙。",
+              "**漂白水（次氯酸鹽）**：會腐蝕金屬支架、造成樹脂褪色變粗，且有誤食風險。居家切勿自行稀釋浸泡，僅在牙醫師針對特定狀況明確指示下使用。",
+              "**食用白醋**：網路舊文偶爾提及「泡白醋去牙結石」，但酸性會**腐蝕含金屬的局部假牙**，不建議自行拿來刷泡。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "假牙變黃、發黑或長牙結石怎麼辦？",
+        "blocks": [
+          "茶漬、咖啡漬與早期軟垢可透過每天刷洗與正確使用清潔錠減少；但一旦形成硬化的**牙結石**或頑固染色，切勿用刀片、牙籤硬刮或用漂白水、白醋猛泡，應帶回牙科由專業設備清除與拋光。"
+        ]
+      },
+      {
+        "heading": "超音波清洗機與紫外線盒有用嗎？",
+        "blocks": [
+          {
+            "items": [
+              "**家用超音波清洗機**：小型臨床試驗顯示超音波搭配清潔液對清潔度有幫助，但目前國際指引仍以**每天手刷為基本**。可將超音波機當作加強輔助；若長輩因手部無力完全刷不動，可攜帶機型資訊與牙醫師討論是否適合輔助使用（軟襯、破損或植體零件假牙應先詢問牙醫）。",
+              "**紫外線消毒盒**：照射不到的陰影處效果有限，且無法去除牙菌斑與結石，不可取代刷洗。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "長輩習慣用洗碗精洗假牙，會不會有毒或吃下去？",
+        "answer": "選擇溫和、無漂白、無磨砂的一般洗碗精，只需少量刷洗並用大量清水徹底沖淨即可，這是多國牙科機構認可的居家方式。重點是一定要沖乾淨、且操作時防滑防摔。"
+      },
+      {
+        "question": "假牙發臭怎麼辦？",
+        "answer": "異味多來自未刷淨的貼牙齦面、鉤環內側、舌苔或口乾。先落實每天刷假牙與清口腔、夜間取下；若徹底清潔後仍有異味，或伴隨牙齦紅腫疼痛，建議回診檢查是否已有牙周病、假牙性口炎或假牙老化孔隙。"
+      }
+    ],
+    "altText": "活動假牙日常照護衛教圖卡第 2 張：假牙可以用牙膏、洗碗精、肥皂或熱水洗嗎？清潔用品紅綠燈總整理",
+    "keywords": "假牙可以用牙膏刷嗎、假牙牙膏、假牙洗碗精、假牙肥皂、假牙泡熱水、假牙可以用漱口水嗎、假牙可以用漂白水或酒精消毒嗎、假牙變黃怎麼辦、假牙牙結石、假牙超音波清洗機",
+    "updatedAt": "2026-12-27",
+    "sourceCheckedAt": "2026-12-27",
+    "revisionCredit": "藥局衛教助手製作者（Antigravity 起草與修訂 v2）",
+    "references": [
+      {
+        "title": "英國 NHS：Dentures",
+        "url": "https://www.nhs.uk/tests-and-treatments/dentures/"
+      },
+      {
+        "title": "美國牙醫學會（ADA）MouthHealthy：局部假牙",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/dentures-partial"
+      },
+      {
+        "title": "美國牙醫學會（ADA）：Dentures 專業主題頁",
+        "url": "https://www.ada.org/resources/ada-library/oral-health-topics/dentures"
+      },
+      {
+        "title": "台南市衛生局：假牙清潔單張",
+        "url": "https://health.tainan.gov.tw/warehouse/4AE844FA-243B-4559-A18B-57857E909594/F_1684822604391e.pdf"
+      },
+      {
+        "title": "臺北醫學大學附設醫院贋復牙科單張",
+        "url": "https://www.tmuh.org.tw/UploadFile/HE/T004.pdf"
+      },
+      {
+        "title": "南澳牙科服務：Care of dentures",
+        "url": "https://www.dental.sa.gov.au/assets/downloads/Care-for-older-people-toolkit/BBOHC-Care-of-dentures-web.pdf"
+      },
+      {
+        "title": "Bristol 牙科醫院：假牙照護",
+        "url": "https://bristol.ac.uk/dental/treatment/patient-information/denture-care"
+      },
+      {
+        "title": "Campos 2025，牙膏對假牙磨耗系統性回顧（體外研究）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37612194/"
+      },
+      {
+        "title": "乙醇對假牙樹脂表面影響（PMID 26410760）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26410760/"
+      },
+      {
+        "title": "Lim 2024，家用超音波假牙清潔隨機交叉試驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38944265/"
+      },
+      {
+        "title": "Harada 2025，攜帶式紫外線裝置",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39672354/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "denture_daily_care",
+    "image": "img/denture_cleanser_tablet.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/denture_cleanser_tablet.html",
+    "title": "假牙清潔錠怎麼用？要泡多久、多久用一次、能否泡整晚與防誤食提醒",
+    "summary": "假牙清潔錠在台灣屬第一等級醫療器材，不能放入口中或取代刷洗。各款產品的浸泡時間、水溫與適用材質各不相同，本頁整理通用 4 步驟、頻率、過夜浸泡原則，以及過硫酸鹽過敏與誤食處置。",
+    "sections": [
+      {
+        "heading": "使用前必看：不同款式時間與材質限制都不同",
+        "blocks": [
+          "假牙清潔錠在台灣屬於**第一等級醫療器材**，即使同一品牌，一般款、淨白款、局部假牙款與牙套維持器款的配方和浸泡時間也可能不同，**不可把別款的分鐘數互相套用**。",
+          {
+            "items": [
+              "含金屬鉤環或支架的局部假牙，應選標示「適用金屬／局部假牙」的款式；**彈性假牙（隱形假牙）與軟襯材質**對部分發泡成分較敏感，使用前先確認原診所或產品標示。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "通用 4 步驟（泡完一定要倒掉並沖淨）",
+        "blocks": [
+          {
+            "items": [
+              "**步驟 1｜看說明書**：先清除假牙上大塊食物殘渣，確認該產品標示的水量、水溫（不可用滾水，部分產品要求約 40°C 溫水，切勿更熱）與浸泡時間。",
+              "**步驟 2｜杯中浸泡**：在專用杯或假牙盒中加水蓋過假牙，再投入清潔錠，浸泡至說明書指定時間。",
+              "**步驟 3｜刷洗並倒掉浸泡液**：若說明書要求浸後刷洗，以軟毛刷輕刷；使用完畢**立刻倒掉浸泡液**並洗手，不可留到隔天重複使用，也不要兩人共用一杯。",
+              "**步驟 4｜清水徹底沖淨**：在流動清水下徹底沖乾淨，才能放回口中配戴或收存。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "多久用一次？可以泡一整晚嗎？",
+        "blocks": [
+          {
+            "items": [
+              "**頻率**：台灣食藥署建議**每週至少使用一次，也可每天使用**（部分國際指引傾向每天浸泡，可依個人口腔狀況與產品說明決定）。但無論每天或每週泡，**清潔錠都不能取代每天手刷**，研究顯示「刷洗＋清潔錠」清除生物膜的效果優於單獨刷洗。",
+              "**能否泡整晚**：**只有該產品說明書或牙醫師明確寫明可以過夜浸泡時才行**；若未標示可過夜，請依規定時間取出沖淨，勿自行延長浸泡一整晚。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "過敏反應與防誤食安全警語",
+        "blocks": [
+          {
+            "items": [
+              "**過硫酸鹽過敏**：部分清潔錠含過硫酸鹽（persulfate），可能引發過敏（即使已使用多年才突然發生），症狀包括口腔刺激、起疹、蕁麻疹、牙齦變軟，嚴重時可能呼吸困難或低血壓。出現疑似過敏應取下假牙、停用並儘快就醫；若呼吸困難、臉部或喉嚨腫脹，立即撥打 119。",
+              "**嚴防誤吞、誤嚼或拿來漱口**：清潔錠外型類似發泡錠或口服藥，**務必與日常口服藥品、糖果分開存放**，視力不良或失智長輩應由照顧者保管與操作。萬一誤食或喝到浸泡液，可能傷及食道或引發呼吸、血壓異常，**不要自行處理，請帶著產品包裝立即就醫**；若出現呼吸困難或意識改變，立即撥打 119。",
+              "若使用醫療器材發生不良反應，亦可撥打食藥署全國藥物不良反應通報專線 02-2396-0100。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "泡完清潔錠如果不馬上戴，要怎麼放？",
+        "answer": "一樣要先倒掉浸泡液，並用清水徹底沖乾淨，再依「睡前保存」原則放入乾淨冷水中（或依牙醫師指示存放），不要讓假牙一直泡在已超過建議時間的清潔液裡。"
+      },
+      {
+        "question": "用了清潔錠還需要用牙刷刷假牙嗎？",
+        "answer": "需要。清潔錠能幫助除菌、去異味與減少部分污垢，但無法完全替代機械刷洗；「每天手刷＋搭配清潔錠」才是最完整的保養方式。"
+      }
+    ],
+    "altText": "活動假牙日常照護衛教圖卡第 3 張：假牙清潔錠怎麼用？要泡多久、多久用一次、能否泡整晚與防誤食提醒",
+    "keywords": "假牙清潔錠、假牙清潔錠用法、假牙清潔錠要泡多久、假牙清潔錠多久用一次、假牙清潔錠泡整晚、假牙清潔錠泡太久、不小心喝到假牙清潔錠水、局部假牙清潔錠",
+    "updatedAt": "2026-12-27",
+    "sourceCheckedAt": "2026-12-27",
+    "revisionCredit": "藥局衛教助手製作者（Antigravity 起草與修訂 v2）",
+    "references": [
+      {
+        "title": "衛福部食藥署：正確使用假牙清潔錠",
+        "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=t623024"
+      },
+      {
+        "title": "衛生福利部：含過硫酸鹽假牙清潔劑警訊（2008-02-29）",
+        "url": "https://mohw.gov.tw/cp-2704-28727-1.html"
+      },
+      {
+        "title": "衛福部《老年人及慢性病患者之口腔保健》教材",
+        "url": "https://www.mohw.gov.tw/dl-79829-d96981dc-c916-458a-8a59-6a4c1fea1203.html"
+      },
+      {
+        "title": "Martinez 2024，假牙清潔錠系統性回顧與統合分析",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36870893/"
+      },
+      {
+        "title": "ACP 2011 全口假牙照護指引",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21324026/"
+      },
+      {
+        "title": "鈷鉻合金浸泡清潔劑研究（PMC3984194）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3984194/"
+      },
+      {
+        "title": "清潔劑對聚醯胺、樹脂的變色與粗糙度（PMID 28216847）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28216847/"
+      },
+      {
+        "title": "曼徹斯特牙科醫院 UDH-122（複審日 2020，已逾期）",
+        "url": "https://mft.nhs.uk/app/uploads/sites/3/2018/09/UDH-122.pdf"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "denture_daily_care",
+    "image": "img/denture_sleep_and_storage.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/denture_sleep_and_storage.html",
+    "title": "活動假牙睡覺要拿下來嗎？洗完要泡水還是乾放？",
+    "summary": "多數活動假牙使用者睡前應取下假牙，讓口腔黏膜休息並減少發炎風險。關於洗淨後該泡冷水還是乾放，各國說法略有不同；本頁整理台灣預設做法、特殊例外與防遺失收納重點。",
+    "sections": [
+      {
+        "heading": "睡覺為什麼建議取下活動假牙？",
+        "blocks": [
+          "衛福部、各大醫院與國際指引**多數建議睡前取下活動假牙**，讓受壓一整天的牙齦與口腔黏膜休息（衛福部教材建議每日至少休息 6–8 小時），可降低假牙性口炎與睡眠中脫落哽塞的風險。",
+          {
+            "items": [
+              "日本一項追蹤 85 歲以上長者的觀察性研究發現，夜間戴著假牙睡覺與較高的肺炎風險有關聯（屬觀察性關聯，並非戴著睡就一定會引起肺炎，但更顯示夜間取下清潔的重要性）。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "哪些情況是例外？",
+        "blocks": [
+          {
+            "items": [
+              "**拔牙當天裝戴的「立即假牙」**：手術牙醫師在最初 24 小時內常會要求**不要取下**（因傷口腫脹，取下後可能戴不回去），之後再依醫囑改為夜間取下。",
+              "**牙醫師基於咬合或個別狀況另有指示者**：請遵照原牙醫師的交代（註：衛福部教材同頁也寫到，沒有牙周或牙齦發炎問題者可配戴入睡；本頁採多數建議，個人情況請問牙醫師）。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "洗完要泡水還是乾放？",
+        "blocks": [
+          {
+            "items": [
+              "**先徹底刷洗乾淨，比爭論泡水或乾放更重要。**",
+              "**台灣常見預設做法**：刷洗乾淨後，放入裝有**乾淨冷水（或冷開水）**的附蓋假牙盒中，且**每天更換新水**。請注意「清水只是保存，不是消毒水」，不能取代刷洗或清潔錠。",
+              "**為什麼有些牙醫說可以乾放？**：部分國外指引（如南澳牙科與部分歐洲老年牙醫學會）認為洗淨後乾燥存放有助減少白色念珠菌滋生，且系統性回顧顯示短期乾放的尺寸變化在臨床上不明顯。若您的牙醫師針對假牙材質（例如**短期軟襯**）明確指示乾放，請照醫囑辦理；否則在台灣一般建議泡於乾淨冷水中。",
+              "**區分清水保存與清潔液浸泡**：不要在未看說明書的情況下，整晚泡在清潔錠溶液中。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "防遺失與收納安全",
+        "blocks": [
+          {
+            "items": [
+              "假牙取下後應立刻放進**附蓋、並標示姓名的專用假牙盒**，每天清洗假牙盒並晾乾。",
+              "**絕不要用衛生紙包著**放在餐桌、床頭或口袋，極容易被家人或自己當成垃圾丟掉。",
+              "家中有養狗或其他寵物時，假牙盒務必蓋緊並放在寵物碰不到的高處（假牙氣味容易吸引寵物啃咬）。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "忘記泡水，假牙乾掉放了一整晚怎麼辦？",
+        "answer": "先用冷水沖洗並檢查有無裂痕或變形，再試著用手輕輕配戴。若覺得變緊、戴不上或壓痛，切勿硬壓或用熱水泡軟，請聯絡牙科檢查。"
+      },
+      {
+        "question": "假牙很久沒有戴，現在想重新戴可以嗎？",
+        "answer": "長時間未配戴時，口腔牙床骨與牙齦形狀可能已改變，硬戴可能刮傷黏膜或戴不上去。建議先帶假牙回牙科請醫師檢查與調整密合度。"
+      }
+    ],
+    "altText": "活動假牙日常照護衛教圖卡第 4 張：活動假牙睡覺要拿下來嗎？洗完要泡水還是乾放？",
+    "keywords": "假牙可以戴著睡覺嗎、活動假牙可以戴著睡覺嗎、假牙晚上睡覺要拿下來嗎、活動假牙一天戴多久、假牙為什麼要泡水、假牙要泡水嗎、假牙保存方式、假牙收納、假牙盒",
+    "updatedAt": "2026-12-27",
+    "sourceCheckedAt": "2026-12-27",
+    "revisionCredit": "藥局衛教助手製作者（Antigravity 起草與修訂 v2）",
+    "references": [
+      {
+        "title": "衛福部《老年人及慢性病患者之口腔保健》教材",
+        "url": "https://www.mohw.gov.tw/dl-79829-d96981dc-c916-458a-8a59-6a4c1fea1203.html"
+      },
+      {
+        "title": "英國 NHS：Dentures",
+        "url": "https://www.nhs.uk/tests-and-treatments/dentures/"
+      },
+      {
+        "title": "臺北醫學大學附設醫院贋復牙科單張",
+        "url": "https://www.tmuh.org.tw/UploadFile/HE/T004.pdf"
+      },
+      {
+        "title": "臺北榮總贋復牙科：局部活動假牙說明書",
+        "url": "https://wd.vghtpe.gov.tw/dent/files/Prostho/2%E8%87%BA%E5%8C%97%E6%A6%AE%E6%B0%91%E7%B8%BD%E9%86%AB%E9%99%A2%E8%B4%8B%E5%BE%A9%E7%89%99%E7%A7%91RPD%E6%B4%BB%E5%8B%95%E5%81%87%E7%89%99%E8%AA%AA%E6%98%8E%E6%9B%B8.pdf"
+      },
+      {
+        "title": "南澳牙科服務：Care of dentures",
+        "url": "https://www.dental.sa.gov.au/assets/downloads/Care-for-older-people-toolkit/BBOHC-Care-of-dentures-web.pdf"
+      },
+      {
+        "title": "Bristol 牙科醫院：立即假牙",
+        "url": "https://www.bristol.ac.uk/dental/treatment/patient-information/immediatedentures/"
+      },
+      {
+        "title": "Bristol 牙科醫院：假牙照護",
+        "url": "https://bristol.ac.uk/dental/treatment/patient-information/denture-care"
+      },
+      {
+        "title": "Oral Health Foundation 全口假牙清潔白皮書（刊於 Haleon 專業網站）",
+        "url": "https://www.haleonhealthpartner.com/content/dam/cf-consumer-healthcare/health-professionals/en_US/pdf/SM12378+OHF+Cleaning+Guideline+-+White+Paper+-+Refresh+-+Print+Version+4+RGB.pdf"
+      },
+      {
+        "title": "Iinuma 2015，夜間配戴假牙與高齡肺炎觀察性研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4541085/"
+      },
+      {
+        "title": "Verhaeghe 2020，假牙過夜保存系統性回顧",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31787270/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "denture_daily_care",
+    "image": "img/denture_insert_guide.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/denture_insert_guide.html",
+    "title": "活動假牙怎麼戴？先分清能不能自己拿，避免硬咬壓壞鉤環",
+    "summary": "配戴與清潔前，務必先確認是可自行取下的活動式假牙，避免誤拔固定牙冠或牙橋。本頁整理全口與局部活動假牙的戴入準備、手指輕壓定位原則，以及戴不上去時的停手界線。",
+    "sections": [
+      {
+        "heading": "第一步：先分清楚「能不能自己拿下來」",
+        "blocks": [
+          {
+            "items": [
+              "**可以自行取下**：全口活動假牙、局部活動假牙（含金屬鉤或彈性牙床）、部分植體支持式可摘活動假牙。通常牙醫師在交件時會教您每天取下清潔。",
+              "**不可以自行取下**：固定牙冠（牙套）、牙橋、單顆植牙。若不確定家中長輩口中的是哪一種，**絕對不要硬拔**，先向原牙科診所確認。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "戴入假牙的通用原則（禁止用咬的）",
+        "blocks": [
+          {
+            "items": [
+              "戴前先洗手、在洗手台放水或鋪毛巾防摔；看清上下排與前後方向，檢查有無裂痕或鉤環變形。",
+              "**全口活動假牙**：從側邊角度進入口內轉正，對準牙床後，用**兩側手指輕壓到定位**，確定就位後才輕輕咬合。",
+              "**局部活動假牙**：對準鉤環與自然牙的位置，沿著牙醫師示範的方向用**手指輕壓就位**。",
+              "**絕對禁止用牙齒硬咬到位**：咬合力量過大容易使金屬鉤環彎曲、斷裂，或壓傷牙床與鄰牙。",
+              "**先戴上排還是下排？**：不同醫院單張的建議順序並不一致，無須硬背單一順序，請依您的牙醫師示範習慣為主。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "戴不上怎麼辦？",
+        "blocks": [
+          "**立刻停手**，檢查方向是否裝反、有無異物卡住或鉤環變形；**切勿用力咬、敲、撬，也不可自行磨修或加熱軟化**。若許久未戴或嘗試後仍戴不上，請聯絡牙科檢查。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "怎麼知道我的活動假牙是什麼材質（金屬、彈性或軟襯）？",
+        "answer": "可先看假牙有無金屬支架或鉤子、牙床是否柔軟可彎、內側是否有一層軟墊。外觀有時不易百分百確認，若不確定材質，先只用清水沖洗，並向原製作診所確認適合的清潔方式。"
+      }
+    ],
+    "altText": "活動假牙日常照護衛教圖卡第 5 張：活動假牙怎麼戴？先分清能不能自己拿，避免硬咬壓壞鉤環",
+    "keywords": "活動假牙怎麼戴、假牙怎麼裝、假牙戴不上去、固定假牙活動假牙差別、假牙種類辨識",
+    "updatedAt": "2026-12-27",
+    "sourceCheckedAt": "2026-12-27",
+    "revisionCredit": "藥局衛教助手製作者（Antigravity 起草與修訂 v3）",
+    "references": [
+      {
+        "title": "美國牙醫學會（ADA）MouthHealthy：Partial dentures",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/dentures-partial"
+      },
+      {
+        "title": "美國牙醫學會（ADA）MouthHealthy：Bridges",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/bridges"
+      },
+      {
+        "title": "南澳牙科服務：Care of dentures",
+        "url": "https://www.dental.sa.gov.au/assets/downloads/Care-for-older-people-toolkit/BBOHC-Care-of-dentures-web.pdf"
+      },
+      {
+        "title": "臺北醫學大學附設醫院贋復牙科單張",
+        "url": "https://www.tmuh.org.tw/UploadFile/HE/T004.pdf"
+      },
+      {
+        "title": "英國 NHS：Dentures",
+        "url": "https://www.nhs.uk/tests-and-treatments/dentures/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "denture_daily_care",
+    "image": "img/denture_remove_and_troubleshoot.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/denture_remove_and_troubleshoot.html",
+    "title": "活動假牙怎麼拿？卡住拿不下、斷裂或鉤環變形怎麼辦？",
+    "summary": "全口下排、全口上排與局部活動假牙的取下施力點各不相同，硬扯或扳彎鉤環容易弄壞假牙。本頁整理三類假牙的取下原則，以及卡住拿不下或斷裂時的安全處置。",
+    "sections": [
+      {
+        "heading": "取下假牙的通用原則",
+        "blocks": [
+          {
+            "items": [
+              "**全口下排**：以拇指與食指輕握前牙區，慢慢往上提起。",
+              "**全口上排**：手指輕往下帶；若吸附得較緊，**口乾時可先喝一口水**，再左右輕輕搖動以破除吸附力，不要用力硬扯前牙。",
+              "**局部活動假牙**：**照牙醫師示範的方向**，指尖放在鉤環下方輕輕施力推開，或握住塑膠牙床區沿原路徑取下；**不要直接用力扳開金屬鉤環**，以免變形鬆脫。",
+              "若屬局部假牙特殊旋轉路徑或**植體扣件式活動假牙**，施力點因設計而異，務必請牙醫師現場示範。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "卡住拿不下怎麼辦？",
+        "blocks": [
+          "**立刻停手**，檢查方向、有無異物卡住或鉤環變形；**切勿用力硬扯或使用鉗子等工具硬撬**。若伴隨牙齦腫脹、疼痛流血，或嘗試後仍無法取下，請聯絡牙醫師處理。"
+        ]
+      },
+      {
+        "heading": "假牙斷裂、裂痕或鉤環變形怎麼辦？",
+        "blocks": [
+          {
+            "items": [
+              "立刻停戴並收好**所有碎片**帶去牙科評估。",
+              "**絕不可使用快乾膠、三秒膠或市售 DIY 修補包自行黏貼**，也不可自行磨修或用熱水軟化，以免傷害口腔黏膜並增加修復困難。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "固定假牙（牙冠）或臨時假牙突然掉了，可以先買活動假牙黏著劑黏回去嗎？",
+        "answer": "不建議自行用活動假牙黏著劑處理固定牙冠脫落，更不可使用快乾膠。請先將脫落的牙冠洗淨收好，避免用該側咀嚼，並儘快聯絡牙科評估重新黏著。"
+      }
+    ],
+    "altText": "活動假牙日常照護衛教圖卡第 6 張：活動假牙怎麼拿？卡住拿不下、斷裂或鉤環變形怎麼辦？",
+    "keywords": "活動假牙怎麼拿、假牙怎麼拔、假牙拿不下來、假牙斷掉怎麼辦、假牙斷掉可以補嗎、假牙掉了可以自己黏嗎",
+    "updatedAt": "2026-12-27",
+    "sourceCheckedAt": "2026-12-27",
+    "revisionCredit": "藥局衛教助手製作者（Antigravity 起草與修訂 v3）",
+    "references": [
+      {
+        "title": "美國牙醫學會（ADA）MouthHealthy：Partial dentures",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/dentures-partial"
+      },
+      {
+        "title": "南澳牙科服務：Care of dentures",
+        "url": "https://www.dental.sa.gov.au/assets/downloads/Care-for-older-people-toolkit/BBOHC-Care-of-dentures-web.pdf"
+      },
+      {
+        "title": "英國 Guy's & St Thomas' 醫院：Dentures",
+        "url": "https://guysandstthomas.nhs.uk/health-information/dentures"
+      },
+      {
+        "title": "臺北醫學大學附設醫院贋復牙科單張",
+        "url": "https://www.tmuh.org.tw/UploadFile/HE/T004.pdf"
+      },
+      {
+        "title": "英國 NHS：Dentures",
+        "url": "https://www.nhs.uk/tests-and-treatments/dentures/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "denture_daily_care",
+    "image": "img/denture_pain_and_adjustment.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/denture_pain_and_adjustment.html",
+    "title": "剛戴假牙磨痛、吃不下、講話含糊正常嗎？適應期技巧與回診警訊",
+    "summary": "剛裝活動假牙出現異物感、口水變多或發音不順很常見，但磨到破皮或痛到吃不下不該硬忍。本頁對照初期正常適應現象與必須回診的紅旗訊號，並教家屬如何記錄痛點幫助牙醫精準調整。",
+    "sections": [
+      {
+        "heading": "初期常見、通常會逐漸改善的反應",
+        "blocks": [
+          {
+            "items": [
+              "**異物感與口水變多**：口腔需要時間適應新裝置，多數人會隨配戴時間慢慢減輕。",
+              "**講話含糊或咬字不清**：可透過放慢語速、在家朗讀報紙練習，通常在數週內逐步進步。",
+              "**進食練習**：初期從**軟食、切小塊**開始，小口慢嚼，盡量用**兩側後牙同時咀嚼**以保持平衡；避免用前牙直接啃咬，並暫時避開太硬、太黏或細小顆粒的食物（如花生、芝麻、火龍果籽等）。",
+              "**適應需要多久？**：個人差異很大，從數週到數月都有可能，**沒有固定的「忍耐天數」**；重點是觀察有沒有越來越順，而不是硬撐疼痛。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "不要硬忍！這些狀況請儘快回診牙科",
+        "blocks": [
+          {
+            "items": [
+              "**壓痛、磨破皮、紅腫或流血**：初戴 24–48 小時常會出現局部壓點，需要牙醫師微調邊緣，切勿自行用指甲剪或砂紙打磨。",
+              "**持續作嘔或痛到無法咀嚼、吃不下**：不可因此長期閒置假牙或只靠剪碎食物硬撐，長期營養不足會影響健康，應回診檢查假牙邊緣與咬合高度。",
+              "**口腔出現紅斑、白斑，或潰瘍超過 2 週未癒合**：可能是假牙性口炎、念珠菌感染，也無法自行排除口腔黏膜病變，應至牙科檢查；**不要自行長期購買抗黴菌藥或口內膏塗抹後繼續硬戴**（特別提醒：正在服用抗凝血藥 warfarin 者，使用部分抗黴菌藥前務必先問醫師藥師）。",
+              "**原本合適的假牙突然變鬆、一直掉**：牙床骨會隨時間變化，不要只靠越塗越多的黏著劑硬撐，應回診評估是否需要墊底調整。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "回診更有效率的 2 個實用技巧",
+        "blocks": [
+          {
+            "items": [
+              "**回診當天戴上假牙**：若疼痛嚴重到無法配戴，平時可先取下休息並盡快約診；但**回診當天（或看診前數小時）建議先戴上**，讓口腔留有壓痕，方便牙醫師一眼找出真正需要修整的壓點（拔牙後的立即假牙若有劇痛，請先致電原診所詢問再決定是否取下）。",
+              "**幫長輩記下 3 件事**：寫下「**哪個位置痛**（上／下、左／右）、**什麼時候痛**（剛戴上、咬東西或說話時）、**現在能吃什麼食物**」，帶去門診溝通，能大幅減少反覆調整的挫折。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "定期檢查不能省",
+        "blocks": [
+          "即使全口沒有自然牙，仍建議**每半年至一年回牙科定期檢查**一次，檢查黏膜健康、假牙密合度與有無磨損。假牙沒有固定「滿幾年就必換」的期限，密合良好可持續使用，但超過 5 年通常建議由牙醫師定期評估狀況。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "假牙磨破皮可以先去藥局買口內膏擦嗎？",
+        "answer": "口內膏只能暫時舒緩表面不適，無法解決假牙壓迫的根本原因。若繼續戴著會磨的假牙，傷口只會反覆破皮；正確做法是先取下休息、保持口腔清潔，並儘快回牙科調整假牙。若潰瘍超過 2 週未癒合，務必就醫檢查。"
+      },
+      {
+        "question": "戴假牙一直覺得口乾，怎麼辦？",
+        "answer": "口乾會讓全口假牙較難吸附、也更容易摩擦不適。平時可小口多次喝水（限水疾病者照醫囑），必要時選用無酒精漱口水，並請藥師協助檢視目前長期用藥（部分抗過敏、利尿、精神科或泌尿科藥品可能引起口乾，切勿自行停藥）。"
+      }
+    ],
+    "altText": "活動假牙日常照護衛教圖卡第 7 張：剛戴假牙磨痛、吃不下、講話含糊正常嗎？適應期技巧與回診警訊",
+    "keywords": "假牙適應期、假牙痛怎麼辦、假牙磨破皮、戴假牙吃東西會痛、假牙痛原因、假牙發炎、假牙咬不動、假牙一直掉怎麼辦",
+    "updatedAt": "2026-12-27",
+    "sourceCheckedAt": "2026-12-27",
+    "revisionCredit": "藥局衛教助手製作者（Antigravity 起草與修訂 v2）",
+    "references": [
+      {
+        "title": "美國牙醫學會（ADA）MouthHealthy：Dentures",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/dentures"
+      },
+      {
+        "title": "中心綜合醫院：活動假牙的自我照顧",
+        "url": "https://www.clinic.org.tw/attachments/editor/image/%E8%A1%9B%E6%95%99%E6%8C%87%E5%B0%8E/1805_%E6%B4%BB%E5%8B%95%E5%81%87%E7%89%99%E7%9A%84%E8%87%AA%E6%88%91%E7%85%A7%E9%A1%A7.pdf"
+      },
+      {
+        "title": "台南市衛生局：全口假牙裝戴單張",
+        "url": "https://health.tainan.gov.tw/warehouse/4AE844FA-243B-4559-A18B-57857E909594/F_1684822604577e.pdf"
+      },
+      {
+        "title": "英國曼徹斯特牙科醫院 UDH-123：全口假牙",
+        "url": "https://mft.nhs.uk/app/uploads/sites/3/2018/09/UDH-123.pdf"
+      },
+      {
+        "title": "劍橋大學醫院：Denture care",
+        "url": "https://cuh.nhs.uk/patient-information/denture-care-looking-after-your-dentures"
+      },
+      {
+        "title": "衛福部《老年人及慢性病患者之口腔保健》教材",
+        "url": "https://www.mohw.gov.tw/dl-79829-d96981dc-c916-458a-8a59-6a4c1fea1203.html"
+      },
+      {
+        "title": "假牙性口炎文獻回顧",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9967389/"
+      },
+      {
+        "title": "英國 NHS：Dry mouth",
+        "url": "https://www.nhs.uk/conditions/dry-mouth/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "denture_daily_care",
+    "image": "img/denture_living_alone_tips.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/denture_living_alone_tips.html",
+    "title": "獨居長輩洗假牙怎麼不忘記？固定動線與手抖無力好拿 3 招",
+    "summary": "獨居長輩常因忘記、手抖無力或視力不好而跳過洗假牙。本頁整理 3 個好執行的洗手台環境設定、單手吸盤刷與加粗握把輔具，以及視力不良者使用清潔錠的安全提醒。",
+    "sections": [
+      {
+        "heading": "獨居長輩防忘與好操作的 3 個環境設定",
+        "blocks": [
+          {
+            "items": [
+              "**用品集中放同一個盤子**：把假牙刷、溫和清潔用品、附蓋並貼上姓名的假牙盒放在洗手台同一個防滑托盤上，減少找東西的阻力。",
+              "**綁定每天固定動作**：把洗假牙接在「晚餐收拾後」或「睡前關燈前」，搭配手機鬧鐘、鏡子旁大字便條或每日打勾表；記得固定順序為**取下 → 沖殘渣 → 刷洗 → 沖淨 → 清口腔 → 收盒保存**。",
+              "**手抖、無力或單手操作**：改用**坐著、低位**在有水或毛巾的水槽前操作；可使用**加粗握把**的牙刷，或**底部帶吸盤的固定式假牙刷**（將刷子吸在洗手台，單手拿假牙在刷毛上轉動刷洗）。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "視力不佳的安全提醒",
+        "blocks": [
+          "清潔錠外型類似口服藥，**視力不佳者切勿自行操作清潔錠**，應與日常藥品分開存放，由家人探訪時協助投放與檢查。"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "長輩不肯在假牙盒貼名字，或常把假牙包在衛生紙裡怎麼辦？",
+        "answer": "可選一個顏色醒目、好開蓋的專用假牙盒放在餐桌與洗手台固定位置，取代隨手拿衛生紙的習慣。若日後有機會新做假牙或入住機構，也可在取得本人同意下，請牙科協助於假牙上做姓名標記。"
+      }
+    ],
+    "altText": "活動假牙日常照護衛教圖卡第 8 張：獨居長輩洗假牙怎麼不忘記？固定動線與手抖無力好拿 3 招",
+    "keywords": "老人假牙清潔、長輩忘記拔假牙睡覺、獨居長輩假牙、老人活動假牙、老人假牙、吸盤假牙刷",
+    "updatedAt": "2026-12-27",
+    "sourceCheckedAt": "2026-12-27",
+    "revisionCredit": "藥局衛教助手製作者（Antigravity 起草與修訂 v3）",
+    "references": [
+      {
+        "title": "英國 Alzheimer's Society：Dentures",
+        "url": "https://www.alzheimers.org.uk/get-support/daily-living/dentures"
+      },
+      {
+        "title": "衛福部長照口腔照護手冊（一）",
+        "url": "https://www.mohw.gov.tw/dl-79610-b7d136bd-8747-4f3c-aa61-7d360583e198.html"
+      },
+      {
+        "title": "衛福部長照口腔照護手冊（二）",
+        "url": "https://www.mohw.gov.tw/dl-79611-c9184e83-80db-4088-b46b-88122f583619.html"
+      },
+      {
+        "title": "衛生福利部：含過硫酸鹽假牙清潔劑警訊（2008-02-29）",
+        "url": "https://mohw.gov.tw/cp-2704-28727-1.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "denture_daily_care",
+    "image": "img/denture_family_care_guide.webp",
+    "url": "https://liaoweihung.github.io/pteduimg/cards/denture_family_care_guide.html",
+    "title": "爸媽常忘了洗假牙？家屬觀察 3 種卡關與失智、臥床照護安全界線",
+    "summary": "長輩沒洗假牙或不愛戴，不一定只是怕麻煩，可能是忘了、握不穩、看不清，或戴起來會痛。本頁教家屬先觀察分辨卡關原因，並整理失智抗拒、防誤吞、臥床吞嚥困難與到宅牙醫詢問管道。",
+    "sections": [
+      {
+        "heading": "家人先看長輩自己做一次，分辨卡關的 3 種原因",
+        "blocks": [
+          "**忘了做**：協助建立固定動線、貼大字提醒、睡前電話或探訪時順口關心假牙盒有沒有裝好；多位子女或照服員輪班照顧時，可在洗手台旁放一張簡易打勾表交接。",
+          {
+            "items": [
+              "**握不穩或看不清**：由家人幫忙加亮燈光、準備深色托盤增加對比；**視力不佳者切勿自行操作清潔錠**，應由家屬保管並協助投放，並定期幫忙徹底刷洗貼牙齦面與鉤環內側。",
+              "**戴了會痛或不舒服**：許多長輩不是懶惰，而是怕痛或不好意思說。幫長輩看看口腔有無紅腫破皮，記錄痛點並陪診請牙醫師調整。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "失智、臥床與吞嚥困難的安全界線（勿硬來）",
+        "blocks": [
+          {
+            "items": [
+              "**失智長輩忘記取下或抗拒**：在固定時間以簡單一句話加上動作示範引導；若長輩拒絕配合，**先停一下、晚點再試**，並留意是否因為口腔疼痛才抗拒，**絕對不要強拉假牙或硬扳嘴巴**。",
+              "**防誤吞與防遺失**：失智長輩可能無法清楚表達假牙掉了。若突然找不到假牙，先檢查口中、床單、衛生紙與垃圾桶；若懷疑可能誤吞，或長輩出現流口水、吞嚥困難、咳嗽、喘鳴，應立即就醫（即使沒有明顯症狀，只要懷疑吞下仍應當天急診，且 X 光未見也不能完全排除）。",
+              "**臥床、吞嚥困難或鼻胃管長輩**：清潔口腔前務必先檢查並取下活動假牙；具體的頭部姿勢、少量水分控制、抽吸或海綿棒使用，**應先由護理師或語言治療師現場指導**。即使使用鼻胃管未由口進食，每天仍須清潔口腔。",
+              "**行動不便的專業資源**：若長輩難以出門看牙，可向健保署（0800-030-598）、當地牙醫師公會或衛生局詢問**到宅牙醫醫療**或**特殊需求者牙科**的申請資格與服務地點。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "照顧者可以自己幫長輩磨掉假牙刮嘴的地方嗎？",
+        "answer": "不可以。家屬可協助清潔、檢查口腔與保管清潔錠，但假牙結構修整、調整鉤環或黏補斷裂都必須交由牙醫師處理，自行打磨反而會破壞密合度或造成更嚴重的傷口。"
+      }
+    ],
+    "altText": "活動假牙日常照護衛教圖卡第 9 張：爸媽常忘了洗假牙？家屬觀察 3 種卡關與失智、臥床照護安全界線",
+    "keywords": "幫長輩洗假牙、失智假牙、臥床病人口腔清潔、到宅牙醫醫療、特殊需求者牙科",
+    "updatedAt": "2026-12-27",
+    "sourceCheckedAt": "2026-12-27",
+    "revisionCredit": "藥局衛教助手製作者（Antigravity 起草與修訂 v3）",
+    "references": [
+      {
+        "title": "英國 Alzheimer's Society：Dentures",
+        "url": "https://www.alzheimers.org.uk/get-support/daily-living/dentures"
+      },
+      {
+        "title": "英國 NICE NG48：照護機構成人口腔健康指引",
+        "url": "https://www.nice.org.uk/guidance/ng48/chapter/Recommendations"
+      },
+      {
+        "title": "衛福部長照口腔照護手冊（一）",
+        "url": "https://www.mohw.gov.tw/dl-79610-b7d136bd-8747-4f3c-aa61-7d360583e198.html"
+      },
+      {
+        "title": "衛福部長照口腔照護手冊（二）",
+        "url": "https://www.mohw.gov.tw/dl-79611-c9184e83-80db-4088-b46b-88122f583619.html"
+      },
+      {
+        "title": "台南市衛生局：機構與居家口腔照護手冊",
+        "url": "https://health.tainan.gov.tw/warehouse/DAF20043-C99F-4FF6-AB01-0B3E04361C17/F_1693899861998e.pdf"
+      },
+      {
+        "title": "衛生福利部：含過硫酸鹽假牙清潔劑警訊（2008-02-29）",
+        "url": "https://mohw.gov.tw/cp-2704-28727-1.html"
+      },
+      {
+        "title": "假牙誤吞病例系列研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8422795/"
+      },
+      {
+        "title": "衛生福利部：從齒無礙，健保到宅牙醫服務 解身障朋友之苦",
+        "url": "https://www.mohw.gov.tw/cp-5016-59559-1.html"
+      },
+      {
+        "title": "衛生福利部口腔健康司：特殊需求者牙科補助計畫",
+        "url": "https://dep.mohw.gov.tw/DOOH/lp-6546-124.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
   }
 ]

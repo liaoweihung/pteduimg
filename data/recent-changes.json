@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-231",
+    "completed_at": "2026-12-27",
+    "request_type": "新增系列",
+    "series_id": "denture_daily_care",
+    "series_title": "活動假牙日常照護",
+    "card_count": 9,
+    "first_page_id": "denture_daily_brushing",
+    "first_step_index": 0,
+    "first_image": "img/denture_daily_brushing.webp"
+  },
+  {
     "request_id": "CR-2026-230",
     "completed_at": "2026-12-26",
     "request_type": "新增系列",

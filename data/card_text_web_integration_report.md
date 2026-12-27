@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：489
-- 失敗頁數：141
+- 失敗頁數：150
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -635,3 +635,12 @@
 | laparoscopic_surgery_care | 腹腔鏡／微創手術後止痛藥怎麼吃？沒藥還痛、過敏怎麼辦 | https://liaoweihung.github.io/pteduimg/cards/laparoscopic_surgery_pain_medicine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | laparoscopic_surgery_care | 腹腔鏡／微創手術後多久能提重物、上班、騎機車？束腹帶要用嗎 | https://liaoweihung.github.io/pteduimg/cards/laparoscopic_surgery_activity_lifting.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | laparoscopic_surgery_care | 腹腔鏡／微創手術後哪些症狀要就醫？發燒、紅腫、肚臍滲液警訊 | https://liaoweihung.github.io/pteduimg/cards/laparoscopic_surgery_warning_signs.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| denture_daily_care | 活動假牙每天怎麼洗？防摔拿法、最易漏刷部位與口腔清潔步驟 | https://liaoweihung.github.io/pteduimg/cards/denture_daily_brushing.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| denture_daily_care | 假牙可以用牙膏、洗碗精、肥皂或熱水洗嗎？清潔用品紅綠燈總整理 | https://liaoweihung.github.io/pteduimg/cards/denture_cleaning_agents.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| denture_daily_care | 假牙清潔錠怎麼用？要泡多久、多久用一次、能否泡整晚與防誤食提醒 | https://liaoweihung.github.io/pteduimg/cards/denture_cleanser_tablet.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| denture_daily_care | 活動假牙睡覺要拿下來嗎？洗完要泡水還是乾放？ | https://liaoweihung.github.io/pteduimg/cards/denture_sleep_and_storage.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| denture_daily_care | 活動假牙怎麼戴？先分清能不能自己拿，避免硬咬壓壞鉤環 | https://liaoweihung.github.io/pteduimg/cards/denture_insert_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| denture_daily_care | 活動假牙怎麼拿？卡住拿不下、斷裂或鉤環變形怎麼辦？ | https://liaoweihung.github.io/pteduimg/cards/denture_remove_and_troubleshoot.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| denture_daily_care | 剛戴假牙磨痛、吃不下、講話含糊正常嗎？適應期技巧與回診警訊 | https://liaoweihung.github.io/pteduimg/cards/denture_pain_and_adjustment.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| denture_daily_care | 獨居長輩洗假牙怎麼不忘記？固定動線與手抖無力好拿 3 招 | https://liaoweihung.github.io/pteduimg/cards/denture_living_alone_tips.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| denture_daily_care | 爸媽常忘了洗假牙？家屬觀察 3 種卡關與失智、臥床照護安全界線 | https://liaoweihung.github.io/pteduimg/cards/denture_family_care_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
