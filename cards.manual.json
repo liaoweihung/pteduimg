@@ -669,7 +669,8 @@
       "dentistry"
     ],
     "related_series": [
-      "denture_daily_care"
+      "denture_daily_care",
+      "denture_adhesive"
     ]
   },
   "bugspray": {
@@ -6824,6 +6825,40 @@
       "img/denture_family_care_guide.webp"
     ],
     "related_series": [
+      "oral_hygiene",
+      "denture_adhesive"
+    ]
+  },
+  "denture_adhesive": {
+    "title": "假牙黏著劑怎麼用",
+    "category": "public_education",
+    "topics": [
+      "oral_health",
+      "elderly_care"
+    ],
+    "departments": [
+      "dentistry",
+      "pharmacy_general"
+    ],
+    "order": 27.2,
+    "hidden": false,
+    "icon": "🦷",
+    "tags": [
+      "假牙黏著劑",
+      "假牙固定劑",
+      "假牙膠",
+      "活動假牙",
+      "老人假牙"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/denture_adhesive_apply.webp",
+      "img/denture_adhesive_remove.webp",
+      "img/denture_adhesive_not_holding.webp",
+      "img/denture_adhesive_safety.webp"
+    ],
+    "related_series": [
+      "denture_daily_care",
       "oral_hygiene"
     ]
   }

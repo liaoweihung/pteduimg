@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v5c10be28267d2504092a8bf9';
+const CACHE_NAME = 'pwa-cache-vf15eebe2ea8d6a911d275a19';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -315,6 +315,10 @@ const urlsToCache = [
   "./img/cough_suppressant_or_expectorant.webp",
   "./img/cough_what_to_eat.webp",
   "./img/cough_without_cold.webp",
+  "./img/denture_adhesive_apply.webp",
+  "./img/denture_adhesive_not_holding.webp",
+  "./img/denture_adhesive_remove.webp",
+  "./img/denture_adhesive_safety.webp",
   "./img/denture_cleaning_agents.webp",
   "./img/denture_cleanser_tablet.webp",
   "./img/denture_daily_brushing.webp",
@@ -1535,6 +1539,10 @@ const urlsToCache = [
   "./cards/denture_pain_and_adjustment.html",
   "./cards/denture_living_alone_tips.html",
   "./cards/denture_family_care_guide.html",
+  "./cards/denture_adhesive_apply.html",
+  "./cards/denture_adhesive_remove.html",
+  "./cards/denture_adhesive_not_holding.html",
+  "./cards/denture_adhesive_safety.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -1831,6 +1839,10 @@ const imageVersions = {
   "./img/cough_suppressant_or_expectorant.webp": "29dcf10987c32b4fde8046280d523d39057790105642723cccec61925c361a42",
   "./img/cough_what_to_eat.webp": "fcbb0528c5fcb588d1bfaf694924c8d6bb641d909d88f8355eb06ad8c77df207",
   "./img/cough_without_cold.webp": "57c2b1708b5651a5134b8ff803074f4700129e649fbe88e5d82fd638031a1207",
+  "./img/denture_adhesive_apply.webp": "9cc43bc05201e3407237cac412a83ff908df0c759ffc4504344e8c4c777f3e29",
+  "./img/denture_adhesive_not_holding.webp": "1b5e8e100b5807674cca19cd25d7da33c3460d6658e3e9ec4ba442ba31d44633",
+  "./img/denture_adhesive_remove.webp": "f2774edb9921ec3bbc210490249dbb3427c172e91ea2e6328a9b0a421e6c9467",
+  "./img/denture_adhesive_safety.webp": "afe6c53d00983b5fc6a093ce5249782f32110dcda51e22241013be0f77e57c46",
   "./img/denture_cleaning_agents.webp": "d69633efd219d01f0b6cb6d4571e47b0ada2ccbf00d7399dcaec30ea2f5e6d99",
   "./img/denture_cleanser_tablet.webp": "7f6c8e2b512af27655ebbe689ab274dc2e0b4f090d57cdc36aef559dbb2b76ae",
   "./img/denture_daily_brushing.webp": "96e8e08cd7b5be9fa03972fb31f2f0cefb3e738a48e98944105a753ccdcc4110",

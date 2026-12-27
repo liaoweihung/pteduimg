@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：489
+- 成功加入文字頁數：493
 - 失敗頁數：150
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -644,3 +644,7 @@
 | denture_daily_care | 剛戴假牙磨痛、吃不下、講話含糊正常嗎？適應期技巧與回診警訊 | https://rxaid.tw/cards/denture_pain_and_adjustment.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | denture_daily_care | 獨居長輩洗假牙怎麼不忘記？固定動線與手抖無力好拿 3 招 | https://rxaid.tw/cards/denture_living_alone_tips.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | denture_daily_care | 爸媽常忘了洗假牙？家屬觀察 3 種卡關與失智、臥床照護安全界線 | https://rxaid.tw/cards/denture_family_care_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| denture_adhesive | 假牙黏著劑怎麼用？塗多少、塗哪裡，膏狀使用步驟 | https://rxaid.tw/cards/denture_adhesive_apply.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_adhesive | 假牙黏著劑殘膠怎麼清？取下假牙與清潔牙齦步驟 | https://rxaid.tw/cards/denture_adhesive_remove.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_adhesive | 假牙黏著劑為什麼吃一餐就掉？黏不住的原因與回診時機 | https://rxaid.tw/cards/denture_adhesive_not_holding.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_adhesive | 假牙黏著劑可以每天用嗎？吞下去、含鋅與副作用 | https://rxaid.tw/cards/denture_adhesive_safety.html | 是 | 是 | 是 | 是 | 是 | 無 |
