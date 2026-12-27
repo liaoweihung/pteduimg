@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T11:43:04+08:00",
-  "baseline": "03a98e96b94f3d01f30157c9d201357eec47a756",
-  "scope": "網站來源快照；版本 03a98e96",
+  "generatedAt": "2026-12-27T13:49:14+08:00",
+  "baseline": "62a4a0a9b20085055734c947f52b0337e324083c",
+  "scope": "網站來源快照；版本 62a4a0a9",
   "counts": {
     "cards": 732,
     "series": 135,
@@ -4950,7 +4950,7 @@
   },
   "sync": {
     "pages": 736,
-    "fields": 767,
+    "fields": 736,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -5447,16 +5447,12 @@
       {
         "page": "add_to_desktop_android",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "add_to_desktop_ios",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7371,14 +7367,12 @@
       {
         "page": "ibuprofen_sol",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "idofen_suspension",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7781,7 +7775,6 @@
       {
         "page": "macsafe_suspension",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -7956,7 +7949,6 @@
       {
         "page": "notice_ped_fever_reducer",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8185,98 +8177,84 @@
       {
         "page": "ped_asthma_meptin_liquid",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_butamirate",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cetirizine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cough_mixture",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_cypromin",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_exdila_liquid",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_guaphen_syrup",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_koko_sou_syrup",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_levocetirizine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_loratadine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_mintapp_syrup",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_muco",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_musco_solution",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_nocough_syrup",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8289,28 +8267,24 @@
       {
         "page": "ped_cold_secorine",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_soltan",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_sortuss",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "ped_cold_triprolidine_pse",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8683,16 +8657,12 @@
       {
         "page": "site_instruction_01",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
       {
         "page": "site_instruction_02",
         "fields": [
-          "footer_status",
-          "source_sha256",
           "rules_sha256"
         ]
       },
@@ -8813,7 +8783,6 @@
       {
         "page": "spiz_01",
         "fields": [
-          "source_sha256",
           "rules_sha256"
         ]
       },
