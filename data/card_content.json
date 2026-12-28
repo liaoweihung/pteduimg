@@ -51215,7 +51215,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "tcm_tonic_metabolic",
@@ -51418,7 +51418,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "tcm_tonic_metabolic",
@@ -51564,7 +51564,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   },
   {
     "cardId": "tcm_tonic_metabolic",
@@ -51806,6 +51806,6 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": false
   }
 ]
