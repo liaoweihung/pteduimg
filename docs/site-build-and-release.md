@@ -265,7 +265,7 @@ If commit/push is requested, perform it within the authorized scope; otherwise t
 
 The old PWA auto-build and scheduled-publication workflows were retired on 2026-10-25. Full/incremental local builds own the website outputs and `sw.js`; GitHub no longer rebuilds cards or commits a replacement worker after a push. Prepare and verify all affected outputs before publication.
 
-GitHub retains the read-only project-management link check and `dashboard-publish.yml`. The dashboard workflow runs on relevant site/management inputs or manual dispatch, commits only its two dashboard outputs, and requests a Pages build. General Markdown documentation, test-only edits and dashboard-only output changes do not trigger it; see [Dashboard maintenance](project-management/dashboard.md). Management verification and Pages deployment remain independent; this cleanup does not introduce a deployment gate.
+The read-only project-management link check runs independently of Pages deployment. The [Dashboard](project-management/dashboard.md) is a manual snapshot. Its automation no longer commits to main or requests an extra Pages build.
 
 Do not include Python cache files. `.gitignore` already ignores:
 
