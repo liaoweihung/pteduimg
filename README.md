@@ -1,88 +1,69 @@
-# pteduimg
+# RxAid 藥局衛教助手
 
-這是靜態 GitHub Pages 專案，包含藥師與民眾教育工具。
+為台灣藥師與民眾打造的藥學衛教與臨床實務工具平台。
 
-## 圖卡退出與改版紀錄
+🌐 **官方網站：[https://rxaid.tw](https://rxaid.tw/)**
 
-- [退出圖卡紀錄網頁](https://liaoweihung.github.io/pteduimg/retired-cards.html)：搜尋舊網址、退出原因與替代圖卡。
-- 退出資料維護於 `cards.retired.json`，再執行 `python build.py` 產生紀錄頁及原網址的歷史頁面。
-- [青春痘系列重整與待補圖卡清單](docs/acne-series-maintenance.md)。
+## 專案理念
 
-## 台灣局部眼用藥品資料庫
+希望透過數位工具，讓藥師在繁忙的工作環境中，能夠更有效率地進行衛教，也讓民眾更容易理解疾病、藥物與日常照護資訊。
 
-藥師版查詢頁：
+以實際藥局工作情境為出發點，持續開發實用、直覺、適合行動裝置操作的藥學工具。
 
-- `eye-meds.html`
-- 網站資料：`data/eye_meds/site_data.json`
-- 清理後資料庫：`data/eye_meds/clean_products.json`
-- 交接包：`research/work_handoff/2026-07-10_v01/`
-- 匯入報告：`research/work_handoff/IMPORT_REPORT.md`
-- 資料稽核：`DATA_AUDIT.md`
+## 主要功能
 
-## 資料更新流程
+### 藥局衛教圖卡
 
-1. 從 Work 交接包取得 `HANDOFF_MANIFEST.json` 狀態為 `ready` 的最新版。
-2. 將整包資料 materialize 到 `research/work_handoff/<version>/`。
-3. 執行：
+- 常見疾病與症狀衛教
+- 藥物使用方法及注意事項
+- 特殊劑型操作教學
+- 日常照護與健康管理
+- 多國語言衛教
+- 圖卡搜尋、收藏與分享
 
-```powershell
-python scripts/build_eye_meds_site.py
-```
+### 藥師專業工具
 
-這會驗證 manifest、檔名、大小、SHA-256、CSV 可讀性與欄位，並重新產生：
+- 臨床常用計算工具
+- 藥品及相關資料查詢
+- 藥局日常工作輔助工具
+- 主題式衛教資源整合
 
-- `research/work_handoff/IMPORT_REPORT.md`
-- `DATA_AUDIT.md`
-- `data/eye_meds/clean_products.json`
-- `data/eye_meds/site_data.json`
-- `data/eye_meds/active_ingredient_analysis.json`
-- `data/eye_meds/preservative_analysis.json`
-- `data/eye_meds/excipient_analysis.json`
-- `data/eye_meds/summary.json`
+## 網站入口
 
-人工修正規則不得直接寫入輸出 JSON；請更新交接包中的 `normalization_rules.csv` 或新增可檢查的對照表後再重建。
+| 功能 | 網址 |
+|---|---|
+| 藥師版 | [前往網站](https://rxaid.tw/) |
+| 民眾版 | [前往網站](https://rxaid.tw/public.html) |
+| 相關應用程式 | [前往網站](https://rxaid.tw/hub/) |
+| 藥局工作用工具 | [前往網站](https://rxaid.tw/hub/pharmacy-tools.html) |
+| 意見回饋 | [提供建議](https://rxaid.tw/hub/feedback.html) |
 
-## 本機啟動
+## 設計原則
 
-靜態頁需要透過本機伺服器載入 JSON：
+- **實務導向**：從藥局與臨床工作現場的需求出發。
+- **容易理解**：以圖像化及生活化的方式傳達專業資訊。
+- **快速操作**：減少查找資料與進行衛教所需的時間。
+- **行動優先**：適合手機、平板及電腦使用。
+- **持續更新**：依據使用經驗、專業建議及最新資訊持續改善。
 
-```powershell
-python -m http.server 8000
-```
+## 使用聲明
 
-開啟：
+本站提供藥學教育、健康資訊與專業工作輔助工具，僅供衛教及參考使用，無法取代個別化的醫療診斷、治療與專業諮詢。
 
-```text
-http://localhost:8000/eye-meds.html
-```
+藥品使用請依照醫師處方、藥師指示及最新核准仿單。專業人員使用相關計算與查詢工具時，仍應依實際臨床情況進行判斷。
 
-## 測試
+## 著作權聲明
 
-資料與網站基本檢查：
+本站原創圖卡、文字、程式及設計之相關權利由原作者保留。第三方素材及引用資料之權利歸各原權利人所有。
 
-```powershell
-python scripts/check_eye_meds_site.py
-```
+歡迎分享本站正式網頁連結。如有其他授權或合作需求，請透過意見回饋與作者聯繫。
 
-既有卡片網站回歸檢查：
+## 開發與維護
 
-```powershell
-python scripts/check_site.py
-```
+💎 **DiamondL 藥師**
 
-瀏覽器互動測試需要本機 Chrome 與 Playwright 套件：
+持續探索藥學專業、數位科技與人工智慧在醫療衛教及藥事實務上的應用。
 
-```powershell
-node scripts/smoke_eye_meds_browser.mjs http://127.0.0.1:8000/eye-meds.html
-```
+---
 
-JSON 檢查：
-
-```powershell
-python -m json.tool data/eye_meds/site_data.json
-python -m json.tool data/eye_meds/clean_products.json
-```
-
-## 專業聲明
-
-本資料庫供藥師專業查詢與教育參考。資料來源以衛福部食藥署開放資料與交接包列示來源為主；臨床決策仍須以最新仿單、藥證公告、院內規範與病人狀況為準。
+© 2026 DiamondL 藥師
