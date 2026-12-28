@@ -14,5 +14,6 @@ Hub 於 2026-12-28 整合進本 repo 的 `hub/` 資料夾，網址為 `https://r
 - 工具的返回連結指向 `hub/pharmacy-tools.html`。HTML 頁面用相對路徑；共用 JavaScript 用 `/hub/` 開頭，因為 `web/` 子資料夾的頁面也會載入。`calc.html` 的工具目錄連結一併檢查。
 - 檢查 Hub 首頁入口、完整工具目錄、各工具連結與返回導覽。工具修改不需動 Hub 時，回報已檢查且一致。
 - 舊網址 `https://liaoweihung.github.io/hub/` 由 `https://github.com/liaoweihung/hub.git` 提供轉址，並清除舊 `/pteduimg/` 快取。該 repo 不再放內容，本機工作副本在 `output/hub/`，不可提交到本 repo。
-- `ped_abx` 與 `note` 仍使用 GitHub Pages 網址，屬核准例外。
+- `ped_abx` 與 `note` 各自保有獨立 repo，由 Cloudflare Worker 以 `https://rxaid.tw/ped_abx/`、`https://rxaid.tw/note/` 提供。Hub 用 `../ped_abx/`、`../note/` 連結。本 repo 的 `ped_abx/`、`note/` 只是備援頁，不可放計算器或劑量副本。部署、快取與回復見 [infra/cloudflare/rxaid-paths/README.md](../infra/cloudflare/rxaid-paths/README.md)。
+- 使用者看得到的 GitHub 網址只剩兩個核准例外：「找回舊版收藏」視窗，以及 Worker 停用時的備援頁。
 - Changes to tool navigation must preserve the existing cache-first strategy and user-initiated update experience. Run `python scripts/check_site.py` after changes to tool navigation or shared tool shells.

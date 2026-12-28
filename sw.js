@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-va91569cd87f1f3d5b8c48f7a';
+const CACHE_NAME = 'pwa-cache-v349401cacab77bd897a9aa10';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -2382,6 +2382,16 @@ function isBrandAsset(url) {
       || [base + 'apple-touch-icon.png', base + 'favicon.ico'].includes(url.pathname));
 }
 
+// /ped_abx/ and /note/ are separate projects served on this origin by a
+// Cloudflare Worker. This worker must never answer or store their requests:
+// a cached copy could show an outdated dose. See infra/cloudflare/rxaid-paths/.
+const EXTERNAL_PROJECTS = ['ped_abx', 'note'];
+function isExternalProject(url) {
+  const base = new URL(self.registration.scope).pathname;
+  return url.origin === self.location.origin && EXTERNAL_PROJECTS.some(name =>
+    url.pathname === base + name || url.pathname.startsWith(base + name + '/'));
+}
+
 self.addEventListener('install', (e) => {
   self.skipWaiting();
   e.waitUntil(
@@ -2402,8 +2412,12 @@ self.addEventListener('activate', (e) => {
       .map(name => caches.delete(name))
   )));
   // Brand files keep stable URLs, so drop only their old runtime copies.
+  // Also drop separate-project files stored before they were excluded.
   e.waitUntil(caches.open(RUNTIME_CACHE).then(async cache => {
-    const stale = (await cache.keys()).filter(request => isBrandAsset(new URL(request.url)));
+    const stale = (await cache.keys()).filter(request => {
+      const url = new URL(request.url);
+      return isBrandAsset(url) || isExternalProject(url);
+    });
     await Promise.all(stale.map(request => cache.delete(request)));
   }).catch(() => {}));
 });
@@ -2411,6 +2425,7 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const request = e.request;
   if (request.method !== 'GET') return;
+  if (isExternalProject(new URL(request.url))) return;
 
   const hash = imageHashes.get(request.url);
   if (hash) {

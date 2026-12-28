@@ -1,0 +1,13 @@
+{
+  // 只負責兩個路徑，其他 rxaid.tw 網址不經過 Worker。
+  "name": "rxaid-paths",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "rxaid.tw/ped_abx*", "zone_name": "rxaid.tw" },
+    { "pattern": "rxaid.tw/note*", "zone_name": "rxaid.tw" }
+  ]
+  // UPSTREAM_ORIGIN 用 secret 設定，不可寫在這裡，否則會覆蓋並刪除 secret。
+}

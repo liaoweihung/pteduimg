@@ -4,3 +4,6 @@ __pycache__/
 outputs/
 node_modules/
 .pnpm-store/
+
+# Cloudflare Worker 本機暫存
+.wrangler/
