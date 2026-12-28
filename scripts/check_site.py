@@ -457,42 +457,14 @@ def check_medicine_data_regression(failures: list[str]) -> None:
         check(len(products) == count and len(classes) == class_count, f"{label} data keeps {count} products / {class_count} classes", f"{label} product or class baseline changed", failures)
 
 
-def check_tcm_formula_explorer(failures: list[str]) -> None:
-    data_dir = ROOT / "data" / "tcm_formula_explorer"
-    required = [
-        ROOT / "tcm_formula_explorer.html",
-        ROOT / "css" / "tcm-formula-explorer.css",
-        ROOT / "js" / "tcm-formula-explorer.js",
-        data_dir / "index.json",
-        data_dir / "formulas.json",
-        data_dir / "relationship_analysis.json",
-    ]
-    check(all(path.exists() for path in required), "TCM formula explorer assets exist", "TCM formula explorer assets are missing", failures)
-    if not all(path.exists() for path in required):
-        return
-    index = load_json(data_dir / "index.json")
-    formulas = load_json(data_dir / "formulas.json")
-    chunks = sorted(data_dir.glob("products-*.json"))
-    check(index.get("productCount") == 21196 and len(index.get("products", [])) == 21196, "TCM index keeps 21,196 products", "TCM index product count is wrong", failures)
-    check(len(formulas.get("formulas", {})) == 204, "TCM formula table keeps 204 formulas", "TCM formula table count is wrong", failures)
-    check(len(chunks) == 32, "TCM explorer keeps 32 detail chunks", "TCM explorer detail chunk count is wrong", failures)
-    js = read_text(ROOT / "js" / "tcm-formula-explorer.js")
-    sw = read_text(ROOT / "sw.js")
-    check("products-${String(chunk).padStart(2, '0')}.json" in js and "state.chunks" in js, "TCM details load on demand", "TCM detail chunks are not lazy loaded", failures)
-    tcm_cache_paths = (
-        "tcm_formula_explorer.html",
-        "tcm-formula-explorer.css",
-        "tcm-formula-explorer.js",
-        "data/tcm_formula_explorer/",
-    )
-    check(not any(path in sw for path in tcm_cache_paths), "TCM explorer is excluded from offline cache", "TCM explorer remains in offline cache", failures)
-    calc = read_text(ROOT / "calc.html")
-    nav = read_text(ROOT / "js" / "medicine-explorer-config.js")
-    readme = read_text(ROOT / "README.md")
-    check("tcm_formula_explorer.html" not in calc, "health tools omit the TCM explorer", "health tools still link to the TCM explorer", failures)
-    check("'tcm'" not in nav and "tcm_formula_explorer.html" not in nav, "medicine navigation omits the TCM explorer", "medicine navigation still links to the TCM explorer", failures)
-    check("中成藥母方查詢" not in readme, "README omits the TCM explorer", "README still documents the TCM explorer", failures)
-    check("非歷史源流或製造商聲明" in js, "TCM AI inference notice is present", "TCM AI inference notice is missing", failures)
+def check_removed_explorers(failures: list[str]) -> None:
+    for name in ("tcm_formula_explorer", "tcm_external_patch_explorer", "tcm_external_formula_patterns"):
+        page = name + ".html"
+        check(not (ROOT / page).exists(), f"{page} removed", f"{page} restored unexpectedly", failures)
+        for path in ("hub/pharmacy-tools.html", "js/medicine-explorer-config.js",
+                     "data/favorite-pages.json", "sw.js", "sitemap.xml", "sitemap-main.xml"):
+            check(page not in read_text(ROOT / path), f"{path} omits {page}",
+                  f"{path} still references {page}", failures)
 
 
 def check_retired_cards(cards: dict, manual: dict, failures: list[str]) -> None:
@@ -691,7 +663,7 @@ def main() -> int:
         check_oral_liquid_explorer(failures)
         check_medicine_shell(failures)
         check_medicine_data_regression(failures)
-        check_tcm_formula_explorer(failures)
+        check_removed_explorers(failures)
         check_topic_navigation(cards, _manual, failures)
         check_brand_identity(failures)
         for page in ['index.html', 'public.html', 'favorites.html']:

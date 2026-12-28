@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v6188bedc4f4e99433815423b';
+const CACHE_NAME = 'pwa-cache-v24ace85df05dc4546ca676ff';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -17,8 +17,6 @@ const urlsToCache = [
   "./suppository_medicine_explorer.html",
   "./oral_liquid_medicine_explorer.html",
   "./inhaler_medicine_explorer.html",
-  "./tcm_external_patch_explorer.html",
-  "./tcm_external_formula_patterns.html",
   "./css/spray-medicine-explorer.css",
   "./js/spray-medicine-explorer.js",
   "./data/spray_meds_rebuild_20260714/final/spray_meds_final.json",
@@ -31,12 +29,6 @@ const urlsToCache = [
   "./css/inhaler-medicine-explorer.css",
   "./js/inhaler-medicine-explorer.js",
   "./data/inhaler_meds_20260716/taiwan_inhalers.json",
-  "./css/tcm-external-patch-explorer.css",
-  "./js/tcm-external-patch-explorer.js",
-  "./data/tcm_external_patch_rx_20260730.json",
-  "./css/tcm-external-formula-patterns.css",
-  "./js/tcm-external-formula-patterns.js",
-  "./data/tcm_external_formula_patterns_20260730/external_formula_pattern_analysis.json",
   "./web/taiwan_medicinal_patch_database_v2.html",
   "./health-check-calculator.html",
   "./cancer-marker-calculator.html",
@@ -2438,11 +2430,25 @@ self.addEventListener('activate', (e) => {
   // Brand files keep stable URLs, so drop only their old runtime copies.
   // Also drop separate-project files stored before they were excluded.
   e.waitUntil(caches.open(RUNTIME_CACHE).then(async cache => {
+    // One-time migration of main-site runtime entries, including query variants.
+    const scope = self.registration.scope;
+    const marker = new URL('.pages-migration-20261228', scope).href;
+    const migrate = !(await cache.match(marker));
     const stale = (await cache.keys()).filter(request => {
       const url = new URL(request.url);
-      return isBrandAsset(url) || isExternalProject(url);
+      if (isBrandAsset(url) || isExternalProject(url)) return true;
+      if (!migrate || !url.href.startsWith(scope)) return false;
+      const path = url.href.slice(scope.length).split(/[?#]/)[0];
+      return /^(docs|dashboard|scripts|templates|tests|infra|output|config|\.github)\//.test(path)
+        || /^(admin|manual|tool|css\/test|ga4-search-console-secorine-case-study)\.html$/.test(path)
+        || /^(?:[^/]+\.(?:md|py)|cards\.(?:manual|retired)\.json)$/.test(path)
+        || /^(?:assets\/brand\/og\/|css\/|js\/)?tcm[_-](external|formula)/.test(path)
+        || /^(hub\/(index\.html|pharmacy-tools\.html)?|js\/medicine-explorer-config\.js|data\/favorite-pages\.json)$/.test(path)
+        || (path.startsWith('data/') && !urlsToCache.includes('./' + path)
+            && path !== 'data/eye_meds_rebuild_20260711/final/eye_meds_final.json');
     });
     await Promise.all(stale.map(request => cache.delete(request)));
+    if (migrate) await cache.put(marker, new Response('done'));
   }).catch(() => {}));
 });
 

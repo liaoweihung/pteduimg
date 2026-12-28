@@ -1,0 +1,48 @@
+name: Verify and publish RxAid
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -B scripts/check_site.py
+      - run: node --test infra/cloudflare/rxaid-paths/worker.test.mjs
+      - run: python -B scripts/package_pages.py --output _site
+      - run: python -B scripts/check_pages_artifact.py _site
+      - uses: actions/upload-pages-artifact@v5.0.1
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.RXAID_PAGES_ENABLED == 'true'
+        with:
+          path: _site
+          include-hidden-files: true
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.RXAID_PAGES_ENABLED == 'true'
+    needs: package
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy verified files
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1
