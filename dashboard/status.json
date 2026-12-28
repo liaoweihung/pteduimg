@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T18:48:29+08:00",
-  "baseline": "3fcfe2c3981252f8ad274890e6473c48b46349b9",
-  "scope": "網站來源快照；版本 3fcfe2c3",
+  "generatedAt": "2026-12-28T19:10:18+08:00",
+  "baseline": "b1488e2ae88e1010bea75545719b0cb8a6bd0c1c",
+  "scope": "網站來源快照；版本 b1488e2a",
   "counts": {
-    "cards": 736,
-    "series": 136,
-    "allSeries": 140,
+    "cards": 740,
+    "series": 137,
+    "allSeries": 141,
     "hidden": 4,
     "retired": 16,
     "areas": 20,
@@ -25,7 +25,7 @@
     "gastrointestinal": 16,
     "oral_health": 8,
     "insect_repellent": 3,
-    "medication_basics": 12,
+    "medication_basics": 13,
     "smoking_cessation": 3,
     "chronic_conditions": 11,
     "intimate_health": 6,
@@ -1847,6 +1847,19 @@
       "departments": [
         "dentistry",
         "pharmacy_general"
+      ]
+    },
+    {
+      "id": "tcm_tonic_metabolic",
+      "title": "補養與代謝中成藥複方",
+      "count": 4,
+      "hidden": false,
+      "areas": [
+        "medication_basics"
+      ],
+      "departments": [
+        "chinese_medicine",
+        "family_medicine"
       ]
     }
   ],
@@ -4413,6 +4426,14 @@
       ]
     },
     {
+      "title": "八味地黃丸含附子安全嗎？成分、適應症與高血壓禁忌提醒",
+      "path": "cards/tcm_bawei_dihuangwan_guide.html",
+      "series": "tcm_tonic_metabolic",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "川芎茶調散成分與適應症：偏正頭痛用法、清茶送服與急症警訊",
       "path": "cards/tcm_chuanxiong_chatiaosan_guide.html",
       "series": "tcm_cold_allergy",
@@ -4429,9 +4450,33 @@
       ]
     },
     {
+      "title": "防風通聖散可以減肥嗎？能天天吃嗎？成分、副作用與懷孕哺乳禁忌",
+      "path": "cards/tcm_fangfeng_tongshengsan_guide.html",
+      "series": "tcm_tonic_metabolic",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
       "title": "葛根湯成分與適應症：用法用量、含麻黃禁忌與臨床研究整理",
       "path": "cards/tcm_gegentang_guide.html",
       "series": "tcm_cold_allergy",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "六味地黃丸可以護腎、天天吃嗎？成分、適應症與禁忌",
+      "path": "cards/tcm_liuwei_dihuangwan_guide.html",
+      "series": "tcm_tonic_metabolic",
+      "issues": [
+        "text_status"
+      ]
+    },
+    {
+      "title": "六味地黃丸、八味地黃丸、防風通聖散怎麼分？補腎與減重迷思一次看",
+      "path": "cards/tcm_tonic_metabolic_overview.html",
+      "series": "tcm_tonic_metabolic",
       "issues": [
         "text_status"
       ]
@@ -4943,28 +4988,28 @@
     "text_status": {
       "machine_pass": 487,
       "missing": 93,
-      "partial": 156
+      "partial": 160
     },
     "reference_status": {
-      "machine_pass": 538,
+      "machine_pass": 542,
       "missing": 158,
       "partial": 40
     },
     "date_status": {
-      "machine_pass": 504,
+      "machine_pass": 508,
       "missing": 157,
       "partial": 75
     },
     "footer_status": {
-      "machine_pass": 736
+      "machine_pass": 740
     },
     "jsonld_status": {
-      "machine_pass": 736
+      "machine_pass": 740
     }
   },
   "sync": {
-    "pages": 740,
-    "fields": 740,
+    "pages": 744,
+    "fields": 744,
     "differences": [
       {
         "page": "01_can_i_bring_medicine",
@@ -8939,6 +8984,12 @@
         ]
       },
       {
+        "page": "tcm_bawei_dihuangwan_guide",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "tcm_chuanxiong_chatiaosan_guide",
         "fields": [
           "rules_sha256"
@@ -8951,7 +9002,25 @@
         ]
       },
       {
+        "page": "tcm_fangfeng_tongshengsan_guide",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
         "page": "tcm_gegentang_guide",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "tcm_liuwei_dihuangwan_guide",
+        "fields": [
+          "rules_sha256"
+        ]
+      },
+      {
+        "page": "tcm_tonic_metabolic_overview",
         "fields": [
           "rules_sha256"
         ]
