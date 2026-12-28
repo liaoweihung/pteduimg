@@ -395,6 +395,34 @@ def check_oral_liquid_explorer(failures: list[str]) -> None:
     check("oral_liquid_medicine_explorer.html" in sw and "oral_liquid_meds_final.json" in sw, "service worker includes oral-liquid assets", "service worker misses oral-liquid assets", failures)
 
 
+# 沒有宣告網站圖示的頁面：轉址頁、內部工具、搜尋驗證檔與 DiamondL 跨產品頁。
+BRAND_ICON_EXEMPT = {"feedback.html", "admin.html", "manual.html", "tool.html", "googled148888cf62a1dda.html"}
+
+
+def check_brand_identity(failures: list[str]) -> None:
+    """規格見 docs/brand/site-identity.md。"""
+    pages = [*ROOT.glob("*.html"), *(ROOT / "topics").glob("*.html"), *(ROOT / "cards").glob("*.html"),
+             *(ROOT / "web").glob("*.html")]
+    missing = [rel(p) for p in pages if p.name not in BRAND_ICON_EXEMPT
+               and not all(f"assets/brand/favicon-mono-{size}.png" in read_text(p) for size in (32, 192))]
+    check(not missing, "public pages use the shared brand favicon",
+          f"pages without the shared brand favicon: {missing[:10]}", failures)
+    icons = [icon["src"].split("?")[0] for icon in json.loads(read_text(ROOT / "manifest.json"))["icons"]]
+    files = icons + ["favicon.ico", "apple-touch-icon.png"]
+    absent = [name for name in files if not (ROOT / name).is_file()]
+    check(not absent, "brand icon files exist", f"brand icon files missing: {absent}", failures)
+    homes = [read_text(ROOT / name) for name in ("index.html", "public.html", "favorites.html")]
+    styles = {re.search(r"css/brand-header\.css\?v=\d+", home)[0] for home in homes
+              if re.search(r"css/brand-header\.css\?v=\d+", home)}
+    check(len(styles) == 1 and all(next(iter(styles)) in home for home in homes),
+          "home pages share one brand header stylesheet version",
+          "home pages link different brand-header.css versions", failures)
+    worker = read_text(ROOT / "sw.js")
+    logos = {match for home in homes for match in re.findall(r"assets/brand/logo-mono-\w+\.png\?v=\d+", home)}
+    check(bool(logos) and all(logo in worker for logo in logos), "service worker caches the header logos in use",
+          "sw.js header logo versions differ from the home pages", failures)
+
+
 def check_medicine_shell(failures: list[str]) -> None:
     shell = read_text(ROOT / "js" / "medicine-explorer-shell.js")
     css = read_text(ROOT / "css" / "medicine-explorer-theme.css")
@@ -665,7 +693,8 @@ def main() -> int:
         check_medicine_data_regression(failures)
         check_tcm_formula_explorer(failures)
         check_topic_navigation(cards, _manual, failures)
-        for page in ['index.html', 'public.html']:
+        check_brand_identity(failures)
+        for page in ['index.html', 'public.html', 'favorites.html']:
             check(sync_footer(ROOT, page=page), f"{page} footer matches shared source",
                   f"{page} footer differs from templates/site-footer.html", failures)
     finally:

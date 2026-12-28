@@ -77,8 +77,9 @@ def analytics_script(title, page):
   </script>'''
 
 
-def document(title, description, page, content, base_url, prefix='', noindex=False, include_analytics=False):
+def document(title, description, page, content, base_url, prefix='', noindex=False, include_analytics=False, og_image=None):
     analytics = analytics_script(title, page) if include_analytics else ''
+    image_url = og_image or (base_url + 'assets/brand/og/default.png')
     return f'''<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
@@ -92,7 +93,11 @@ def document(title, description, page, content, base_url, prefix='', noindex=Fal
   <meta property="og:title" content="{esc(title)}｜藥局衛教助手">
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:url" content="{esc(base_url + page)}">
-  <meta property="og:image" content="{esc(base_url)}icon.png">
+  <meta property="og:image" content="{esc(image_url)}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{esc(image_url)}">
   <link rel="icon" type="image/png" sizes="32x32" href="{prefix}assets/brand/favicon-mono-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="{prefix}assets/brand/favicon-mono-192.png">
   <link rel="stylesheet" href="{prefix}css/card-archive.css">{analytics}
@@ -154,4 +159,16 @@ def write_retired_pages(root, records, base_url):
 <p id="archive-count" role="status">共 {len(records)} 筆退出紀錄</p></section>
 <div class="archive-records">{''.join(blocks)}</div><p id="no-results" hidden>找不到符合的紀錄，請換個關鍵字或清除搜尋。</p>
 <noscript><p>目前列出全部紀錄，可使用瀏覽器的「在頁面中尋找」。</p></noscript>'''
-    (root / 'retired-cards.html').write_text(document('退出圖卡紀錄', '查找已退出主要目錄的圖卡、舊網址、退出原因與新版閱讀入口。', 'retired-cards.html', content, base_url, include_analytics=True), encoding='utf-8', newline='\n')
+    (root / 'retired-cards.html').write_text(
+        document(
+            '退出圖卡紀錄',
+            '查找已退出主要目錄的圖卡、舊網址、退出原因與新版閱讀入口。',
+            'retired-cards.html',
+            content,
+            base_url,
+            include_analytics=True,
+            og_image=base_url + 'assets/brand/og/retired-cards.png',
+        ),
+        encoding='utf-8',
+        newline='\n',
+    )

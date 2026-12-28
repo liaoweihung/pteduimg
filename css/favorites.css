@@ -7,17 +7,6 @@ body.favorites-page {
     padding-bottom: 96px;
 }
 
-/* Pale yellow brand header bar with dark monochrome logo (pharmacist approved) */
-body.favorites-page .brand-header {
-    background: #fef3c7;
-    color: #203b48;
-    border-bottom: 1px solid #fde68a;
-}
-
-body.favorites-page .brand-edition {
-    color: #78350f;
-}
-
 main.fav-shell {
     max-width: 900px;
     margin: 0 auto;

@@ -1,13 +1,4 @@
-/* 民眾疾病衛教頁專屬樣式：保留白底，只讓上方識別色變淡 */
-body.public-page header {
-    background: #e0f2fe;
-    color: #1e3a8a;
-}
-
-body.public-page header span {
-    color: #1e3a8a;
-}
-
+/* 民眾疾病衛教頁專屬樣式：保留白底，只讓上方識別色變淡。頁首尺寸與配色見 brand-header.css */
 body.public-page .top-nav a.active {
     background: #dbeafe;
     color: #1e3a8a;
@@ -129,10 +120,6 @@ body.public-page .top-nav a.active {
 
 /* Mobile discovery: search, topics, then compact series directories. */
 body.public-page { background: #f7fafb; color: #203b48; }
-body.public-page header { background: #fff; justify-content: flex-start; font-size: 1rem; padding: 12px 20px; }
-body.public-page header .header-logo,
-body.public-page .header-logo { height: 38px; width: auto; }
-body.public-page .top-nav { margin: 0; padding: 4px 16px 10px; background: #fff; }
 #public-content { max-width: 760px; margin: auto; padding: 0 16px 24px; }
 body.public-page .card-search-wrap { padding: 0; margin: 24px 0 12px; }
 .card-search-wrap h1 { font-size: 1.4rem; line-height: 1.45; margin: 0 0 16px; }

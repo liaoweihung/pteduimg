@@ -1715,6 +1715,8 @@ def render_404_page():
   <title>找不到圖卡｜{SITE_TITLE}</title>
   <meta name="description" content="找不到這張衛教圖卡，請返回首頁重新選擇。">
   <link rel="canonical" href="{BASE_URL}404.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="{BASE_URL}assets/brand/favicon-mono-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="{BASE_URL}assets/brand/favicon-mono-192.png">
   <meta name="robots" content="noindex">
   <style>
     body {{ margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif; background: #fff; color: #263238; }}
@@ -1796,6 +1798,17 @@ def render_all_cards_page(cards, seo_index):
   <title>完整圖卡目錄｜{SITE_TITLE}</title>
   <meta name=\"description\" content=\"收錄藥局衛教助手所有已上架衛教圖卡系列與單張頁面，方便瀏覽與搜尋完整用藥與疾病照護指引。\">
   <link rel=\"canonical\" href=\"{esc(abs_url('all-cards.html'))}\">
+  <meta property=\"og:type\" content=\"website\">
+  <meta property=\"og:title\" content=\"完整圖卡目錄｜{SITE_TITLE}\">
+  <meta property=\"og:description\" content=\"收錄藥局衛教助手所有已上架衛教圖卡系列與單張頁面，方便瀏覽與搜尋完整用藥與疾病照護指引。\">
+  <meta property=\"og:url\" content=\"{esc(abs_url('all-cards.html'))}\">
+  <meta property=\"og:image\" content=\"{esc(abs_url('assets/brand/og/all-cards.png'))}\">
+  <meta property=\"og:image:width\" content=\"1200\">
+  <meta property=\"og:image:height\" content=\"630\">
+  <meta name=\"twitter:card\" content=\"summary_large_image\">
+  <meta name=\"twitter:image\" content=\"{esc(abs_url('assets/brand/og/all-cards.png'))}\">
+  <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"assets/brand/favicon-mono-32.png\">
+  <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"assets/brand/favicon-mono-192.png\">
   <script>
     var GA_MEASUREMENT_ID = '{GA_MEASUREMENT_ID}';
     var urlParams = new URLSearchParams(window.location.search);
@@ -2080,6 +2093,14 @@ def _page_css_ref(name, page="index.html"):
     return match.group(0)
 
 
+# 頁首 Logo 的版本須與三個主頁引用的網址相同，離線時才找得到。
+BRAND_CACHE_ITEMS = (
+    "./assets/brand/logo-mono-white.png?v=2",
+    "./assets/brand/logo-mono-black.png?v=2",
+    "./assets/brand/favicon-mono-32.png",
+)
+
+
 def update_service_worker(cards, generated_pages, retired_pages=(), source_root=None):
     sw_path = ROOT / "sw.js"
     if not sw_path.exists():
@@ -2175,7 +2196,8 @@ def update_service_worker(cards, generated_pages, retired_pages=(), source_root=
         "./data/favorite-pages.json",
         "./qrious.min.js",
         _page_css_ref("base.css"),
-        "./css/brand-header.css",
+        _page_css_ref("brand-header.css"),
+        *BRAND_CACHE_ITEMS,
         _page_css_ref("favorites.css", "favorites.html"),
         _page_css_ref("pharmacist.css"),
         _page_css_ref("public.css", "public.html"),
@@ -2384,7 +2406,7 @@ def main(argv=None):
         warn_forbidden_seo_words(card_content_index, target_image_ids=only_image_ids)
         print(f"Generated {len(generated_pages)} selected static card pages.")
         return
-    for homepage in ('index.html', 'public.html'):
+    for homepage in ('index.html', 'public.html', 'favorites.html'):
         sync_footer(ROOT, write=True, page=homepage)
     write_retired_pages(ROOT, retired, BASE_URL)
     write_if_changed(ROOT / "all-cards.html", render_all_cards_page(cards, seo_index), preserve_index_date=True)

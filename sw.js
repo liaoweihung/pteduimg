@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-vb1e3378f68101ea60124a5ed';
+const CACHE_NAME = 'pwa-cache-va91569cd87f1f3d5b8c48f7a';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -9,7 +9,7 @@ const urlsToCache = [
   "./favorites.html",
   "./all-cards.html",
   "./calc.html",
-  "./css/favorites.css?v=3",
+  "./css/favorites.css?v=4",
   "./js/favorites-core.js",
   "./js/favorite-button.js",
   "./data/favorite-pages.json",
@@ -1578,10 +1578,13 @@ const coreUrlsToCache = [
   "./data/favorite-pages.json",
   "./qrious.min.js",
   "./css/base.css?v=7",
-  "./css/brand-header.css",
-  "./css/favorites.css?v=3",
-  "./css/pharmacist.css?v=2",
-  "./css/public.css?v=3",
+  "./css/brand-header.css?v=2",
+  "./assets/brand/logo-mono-white.png?v=2",
+  "./assets/brand/logo-mono-black.png?v=2",
+  "./assets/brand/favicon-mono-32.png",
+  "./css/favorites.css?v=4",
+  "./css/pharmacist.css?v=3",
+  "./css/public.css?v=4",
   "./icon.png"
 ];
 
@@ -2371,6 +2374,14 @@ async function cardImage(url, expected) {
   }
 }
 
+// Logos and icons: serve the cached copy, then refresh it like HTML and CSS.
+function isBrandAsset(url) {
+  const base = new URL(self.registration.scope).pathname;
+  return url.origin === self.location.origin
+    && (url.pathname.startsWith(base + 'assets/brand/')
+      || [base + 'apple-touch-icon.png', base + 'favicon.ico'].includes(url.pathname));
+}
+
 self.addEventListener('install', (e) => {
   self.skipWaiting();
   e.waitUntil(
@@ -2390,6 +2401,11 @@ self.addEventListener('activate', (e) => {
     names.filter(name => name !== CACHE_NAME && /^pwa-cache-v[0-9a-f]{24}$/.test(name))
       .map(name => caches.delete(name))
   )));
+  // Brand files keep stable URLs, so drop only their old runtime copies.
+  e.waitUntil(caches.open(RUNTIME_CACHE).then(async cache => {
+    const stale = (await cache.keys()).filter(request => isBrandAsset(new URL(request.url)));
+    await Promise.all(stale.map(request => cache.delete(request)));
+  }).catch(() => {}));
 });
 
 self.addEventListener('fetch', (e) => {
@@ -2403,7 +2419,8 @@ self.addEventListener('fetch', (e) => {
   }
 
   const url = new URL(request.url);
-  const isFreshAsset = request.mode === 'navigate' || /\.(html|css|js|json)$/i.test(url.pathname);
+  const isFreshAsset = request.mode === 'navigate' || /\.(html|css|js|json)$/i.test(url.pathname)
+    || isBrandAsset(url);
 
   if (isFreshAsset) {
     e.respondWith(

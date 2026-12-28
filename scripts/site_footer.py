@@ -18,6 +18,7 @@ FOOTER = re.compile(r'<footer class="site-footer">.*?</footer>', re.S)
 NOTICES = {
     'index.html': '本工具圖文僅供藥師衛教參考，非專業人士務必諮詢藥師建議。',
     'public.html': '圖卡提供一般衛教資訊；個人用藥與照護問題，請諮詢醫師或藥師。',
+    'favorites.html': '本工具圖文僅供藥師衛教參考，非專業人士務必諮詢藥師建議。',
 }
 
 

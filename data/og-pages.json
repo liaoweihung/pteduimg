@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "pteduimg-og-pages/1.0",
+  "siteUrl": "https://rxaid.tw/",
+  "outputDir": "assets/brand/og",
+  "defaultImage": {
+    "slug": "default",
+    "subtitle": "實用用藥指導與照護圖卡"
+  },
+  "excludeDirs": [
+    ".git",
+    ".agents",
+    ".codex-attachments",
+    ".codex-oseltamivir-adult-01-stage",
+    "Claude outputs",
+    "cards",
+    "dashboard",
+    "docs",
+    "hub",
+    "material-output",
+    "node_modules",
+    "output",
+    "templates"
+  ],
+  "excludePaths": [
+    "404.html",
+    "admin.html",
+    "css/test.html",
+    "feedback.html",
+    "googled148888cf62a1dda.html",
+    "manual.html",
+    "tool.html",
+    "web/taiwan_medicinal_patch_database.html"
+  ],
+  "subtitleOverrides": {
+    "index.html": "藥師首頁：用藥指導與照護圖卡",
+    "public.html": "民眾首頁：民眾自我照護圖卡",
+    "favorites.html": "常用清單：個人收藏圖卡與工具",
+    "all-cards.html": "完整衛教圖卡目錄",
+    "calc.html": "醫藥計算器總覽",
+    "about.html": "關於藥局衛教助手",
+    "author.html": "作者資訊與審閱團隊",
+    "editorial-policy.html": "編輯與資料來源政策",
+    "retired-cards.html": "退出圖卡版本紀錄"
+  }
+}
