@@ -435,3 +435,27 @@
 | 14 | `cards/child_cough_persistent.html` | 已找到，目前尚未建立索引 | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
 
 「受理」以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 11 頁；受理不等於完成收錄。另有 2 頁已收錄，未送出。尿道炎、撒隆巴斯與低劑量阿斯匹靈系列已處理完。下次從 `cards/child_cough_persistent.html` 接續。12/27 新發布的活動假牙日常照護 9 頁與假牙黏著劑 4 頁已排到清單最後。
+
+<a id="day-2026-12-28-evening"></a>
+
+## 2026-12-28 Search Console 索引要求續作（傍晚）
+
+資源：`rxaid.tw`。台灣時間約 17:15–17:22。依原清單接續；`voren_suppositories_12_5_50mg` 先查狀態，後於 `voltaren_sr_diclofenac_sodium` 之後才送出。逐頁精確時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://rxaid.tw/`） | 檢查時狀態 | 結果 |
+|---:|---|---|---|
+| 1 | `cards/child_cough_persistent.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 2 | `cards/infant_phlegm_chest_percussion.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 3 | `cards/child_night_cough.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 4 | `cards/child_cough_medicine_combination.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 5 | `cards/voren_k_tablets_25_50mg.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 6 | `cards/voren_enteric_tablets_capsules.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 7 | `cards/voren_sr_100mg_tablet.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 8 | `cards/voren_patch_60mg.html` | 已找到，目前尚未建立索引 | 受理 |
+| 9 | `cards/voren_gel_10mg_g.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 10 | `cards/voren_injection_25mg_ml.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 11 | `cards/voltaren_sr_diclofenac_sodium.html` | Google 無法辨識的網址 | 受理 |
+| 12 | `cards/voren_suppositories_12_5_50mg.html` | Google 無法辨識的網址 | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止送件 |
+| 13 | `cards/urate_lowering_medicines_safety.html` | 網頁已編入索引 | 已收錄，跳過 |
+
+「受理」以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 2 頁；受理不等於完成收錄。另有 10 頁已收錄，未送出。距凌晨一輪約 17 小時，只受理 2 頁即額滿。下次從 `cards/voren_suppositories_12_5_50mg.html` 接續。

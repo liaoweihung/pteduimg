@@ -53,7 +53,7 @@ GSC 手動送件紀錄按月彙整。同月續送時，在當月檔案末尾追�
 
 2026-12-23 使用者指定：第三批其餘 6 頁（從 `cards/colchicine_use_and_safety.html` 起）送完後，單日配額若有剩，接著送最近完成的頁面。以下為截至當日已發布、尚無受理紀錄的圖卡，由新到舊排列，同系列依卡片順序。2026-12-25 使用者改定：舊的頁面優先，之後新建置的頁面排在清單最後。
 
-進度（2026-12-28 凌晨）：網站已轉移至 `rxaid.tw`，自本次起改用 Search Console 資源 `rxaid.tw`，網址為 `https://rxaid.tw/cards/…`。第三批已全數受理；下列原清單（12/23 至 12/17）45 頁已受理 26 頁、2 頁已收錄跳過，尚餘 17 頁。下次從 `cards/child_cough_persistent.html` 接續，原清單送完後再送 12/25 的 8 頁、12/26 的 13 頁與 12/27 的 13 頁，合計待送 51 頁。詳見[送件紀錄](evidence/indexing-continuation-2026-12.md#day-2026-12-28)。
+進度（2026-12-28 傍晚）：網站已轉移至 `rxaid.tw`，送件改用 Search Console 資源 `rxaid.tw`，網址為 `https://rxaid.tw/cards/…`。第三批已全數受理；下列原清單（12/23 至 12/17）45 頁已受理 28 頁、12 頁已收錄跳過，尚餘 5 頁：`cards/voren_suppositories_12_5_50mg.html` 與痛風 4 頁（`cards/gout_urate_lowering_long_term.html` 起）。下次從 `cards/voren_suppositories_12_5_50mg.html` 接續，原清單送完後再送 12/25 的 8 頁、12/26 的 13 頁與 12/27 的 13 頁，合計待處理 39 頁。詳見[送件紀錄](evidence/indexing-continuation-2026-12.md#day-2026-12-28-evening)。
 
 - 12/23 私密處搔癢（6 頁）：`cards/vulvar_itch_causes.html`、`cards/vulvar_itch_discharge_when_to_see_doctor.html`、`cards/vulvar_itch_creams.html`、`cards/vulvar_itch_otc_vaginal_tablet.html`、`cards/vulvar_itch_recurrent.html`、`cards/vulvar_itch_cleaning.html`
 - 12/22 小孩皮膚癢（7 頁）：`cards/child_skin_itch.html`、`cards/topical_cream_comparison.html`、`cards/child_topical_steroid.html`、`cards/household_itch_remedies.html`、`cards/mosquito_bite_itch_medicines.html`、`cards/mycomb_cream.html`、`cards/gentasone_cream.html`
