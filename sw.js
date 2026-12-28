@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v15af372819931ff59bc86196';
+const CACHE_NAME = 'pwa-cache-v6188bedc4f4e99433815423b';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -725,12 +725,16 @@ const urlsToCache = [
   "./img/stomach_pain_what_to_do.webp",
   "./img/strepsils_dry_cough.webp",
   "./img/stretch_marks.webp",
+  "./img/tcm_anzhongsan_guide.webp",
   "./img/tcm_bawei_dihuangwan_guide.webp",
   "./img/tcm_chuanxiong_chatiaosan_guide.webp",
   "./img/tcm_cold_allergy_overview.webp",
   "./img/tcm_fangfeng_tongshengsan_guide.webp",
   "./img/tcm_gegentang_guide.webp",
+  "./img/tcm_gi_travel_overview.webp",
+  "./img/tcm_huoxiang_zhengqisan_guide.webp",
   "./img/tcm_liuwei_dihuangwan_guide.webp",
+  "./img/tcm_pingweisan_guide.webp",
   "./img/tcm_tonic_metabolic_overview.webp",
   "./img/tcm_xiaoqinglongtang_guide.webp",
   "./img/tcm_xinyisan_guide.webp",
@@ -1551,6 +1555,10 @@ const urlsToCache = [
   "./cards/tcm_liuwei_dihuangwan_guide.html",
   "./cards/tcm_bawei_dihuangwan_guide.html",
   "./cards/tcm_fangfeng_tongshengsan_guide.html",
+  "./cards/tcm_gi_travel_overview.html",
+  "./cards/tcm_pingweisan_guide.html",
+  "./cards/tcm_anzhongsan_guide.html",
+  "./cards/tcm_huoxiang_zhengqisan_guide.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -2260,12 +2268,16 @@ const imageVersions = {
   "./img/stomach_pain_what_to_do.webp": "b1a6061fb7aeb3ac6fb5deed6cdaf55a193e9ff3b8348820fb3dcc9ab6a2f588",
   "./img/strepsils_dry_cough.webp": "35cbfe11676b4a18b5af55fedcdea41e62d6d7db54cfc9772e81e66ebce277d7",
   "./img/stretch_marks.webp": "9d1f4caf5abbf4d0dfe22c40035f00ab49dd7f6cdb6be88a173f8e335a3b5acc",
+  "./img/tcm_anzhongsan_guide.webp": "eea470612e08a326b62c32982eacfb461491f6da6d7fbfc716102d719310552c",
   "./img/tcm_bawei_dihuangwan_guide.webp": "b4fea045f374b41b0a520774c6fd72f6f925d4c460b5330ed270144670261295",
   "./img/tcm_chuanxiong_chatiaosan_guide.webp": "dea077fb1ac918a6e2d3ef9037220371cb2d384dc78d79000e195339d8a2ee6a",
   "./img/tcm_cold_allergy_overview.webp": "0028f1528a3639ad179f861abc90ab754358c6c78d4f679db6af5db33db176d8",
   "./img/tcm_fangfeng_tongshengsan_guide.webp": "658cea3cf7c0d1f0b2842437c9af5597cebc23afdddde5189ac956bdec5c7d2e",
   "./img/tcm_gegentang_guide.webp": "eb9431b0db288cc959beaff77dc1da33065b1a5819156713f76099083aa87922",
+  "./img/tcm_gi_travel_overview.webp": "ff10059debea29fb171feb08d4a28a87b8ff4291340098ed283a1f726eb2dc46",
+  "./img/tcm_huoxiang_zhengqisan_guide.webp": "ef87f21f2ffe1b71361d088ccaf0a3205fc598482ea6d0c914ec73178487b175",
   "./img/tcm_liuwei_dihuangwan_guide.webp": "7282dcd5c6dd3c5fc8fedba35aabcf67c0f17d046add7bdf51a0dc2904843bd1",
+  "./img/tcm_pingweisan_guide.webp": "b49de0b7756f8e74f89c21098a7d29b2cdd92c3619401543165aeb38c9a587dc",
   "./img/tcm_tonic_metabolic_overview.webp": "26251423d515ec61258c4ae05361584ed76782a279cdb5989d54731b86739569",
   "./img/tcm_xiaoqinglongtang_guide.webp": "df22368e73247f06c3d114bd73a0418a2e121f97e20390cd26a94aae58fc54f0",
   "./img/tcm_xinyisan_guide.webp": "d32feb3faeee50dbddaa044274e565c6809a09397e3d2d449b48e6c9f87a4044",

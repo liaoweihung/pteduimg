@@ -6896,5 +6896,43 @@
       "img/tcm_bawei_dihuangwan_guide.webp",
       "img/tcm_fangfeng_tongshengsan_guide.webp"
     ]
+  },
+  "tcm_gi_travel": {
+    "title": "腸胃與旅遊中成藥複方",
+    "category": "public_education",
+    "topics": [
+      "gastrointestinal",
+      "medication_basics"
+    ],
+    "departments": [
+      "chinese_medicine",
+      "gastroenterology",
+      "family_medicine"
+    ],
+    "order": 137,
+    "hidden": false,
+    "icon": "🌿",
+    "tags": [
+      "中成藥",
+      "腸胃中藥",
+      "平胃散",
+      "安中散",
+      "藿香正氣散",
+      "藿香正氣水",
+      "消化不良",
+      "脹氣",
+      "胃痛",
+      "水土不服",
+      "旅遊備藥",
+      "甘草",
+      "中西藥交互作用"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/tcm_gi_travel_overview.webp",
+      "img/tcm_pingweisan_guide.webp",
+      "img/tcm_anzhongsan_guide.webp",
+      "img/tcm_huoxiang_zhengqisan_guide.webp"
+    ]
   }
 }

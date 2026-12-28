@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-243",
+    "completed_at": "2026-12-28",
+    "request_type": "新增系列",
+    "series_id": "tcm_gi_travel",
+    "series_title": "腸胃與旅遊中成藥複方",
+    "card_count": 4,
+    "first_page_id": "tcm_gi_travel_overview",
+    "first_step_index": 0,
+    "first_image": "img/tcm_gi_travel_overview.webp"
+  },
+  {
     "request_id": "CR-2026-238",
     "completed_at": "2026-12-28",
     "request_type": "新增系列",

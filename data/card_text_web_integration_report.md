@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：493
-- 失敗頁數：154
+- 失敗頁數：158
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -652,3 +652,7 @@
 | tcm_tonic_metabolic | 六味地黃丸可以護腎、天天吃嗎？成分、適應症與禁忌 | https://rxaid.tw/cards/tcm_liuwei_dihuangwan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | tcm_tonic_metabolic | 八味地黃丸含附子安全嗎？成分、適應症與高血壓禁忌提醒 | https://rxaid.tw/cards/tcm_bawei_dihuangwan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | tcm_tonic_metabolic | 防風通聖散可以減肥嗎？能天天吃嗎？成分、副作用與懷孕哺乳禁忌 | https://rxaid.tw/cards/tcm_fangfeng_tongshengsan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_gi_travel | 平胃散、安中散、藿香正氣散怎麼分？脹氣、胃痛、旅遊水土不服一次看 | https://rxaid.tw/cards/tcm_gi_travel_overview.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_gi_travel | 平胃散可以天天吃嗎？成分、適應症、香砂平胃散差別與禁忌 | https://rxaid.tw/cards/tcm_pingweisan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_gi_travel | 安中散是什麼？日本大正、太田漢方胃腸藥也有，可以天天吃嗎？ | https://rxaid.tw/cards/tcm_anzhongsan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_gi_travel | 藿香正氣散和藿香正氣水差在哪？酒精、抗生素與旅遊吐瀉用藥提醒 | https://rxaid.tw/cards/tcm_huoxiang_zhengqisan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
