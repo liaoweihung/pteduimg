@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：493
-- 失敗頁數：150
+- 失敗頁數：154
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -648,3 +648,7 @@
 | denture_adhesive | 假牙黏著劑殘膠怎麼清？取下假牙與清潔牙齦步驟 | https://rxaid.tw/cards/denture_adhesive_remove.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | denture_adhesive | 假牙黏著劑為什麼吃一餐就掉？黏不住的原因與回診時機 | https://rxaid.tw/cards/denture_adhesive_not_holding.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | denture_adhesive | 假牙黏著劑可以每天用嗎？吞下去、含鋅與副作用 | https://rxaid.tw/cards/denture_adhesive_safety.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_tonic_metabolic | 六味地黃丸、八味地黃丸、防風通聖散怎麼分？補腎與減重迷思一次看 | https://rxaid.tw/cards/tcm_tonic_metabolic_overview.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_tonic_metabolic | 六味地黃丸可以護腎、天天吃嗎？成分、適應症與禁忌 | https://rxaid.tw/cards/tcm_liuwei_dihuangwan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_tonic_metabolic | 八味地黃丸含附子安全嗎？成分、適應症與高血壓禁忌提醒 | https://rxaid.tw/cards/tcm_bawei_dihuangwan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_tonic_metabolic | 防風通聖散可以減肥嗎？能天天吃嗎？成分、副作用與懷孕哺乳禁忌 | https://rxaid.tw/cards/tcm_fangfeng_tongshengsan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

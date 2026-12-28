@@ -6986,5 +6986,40 @@
       "denture_daily_care",
       "oral_hygiene"
     ]
+  },
+  "tcm_tonic_metabolic": {
+    "title": "補養與代謝中成藥複方",
+    "category": "public_education",
+    "topics": [
+      "medication_basics"
+    ],
+    "departments": [
+      "chinese_medicine",
+      "family_medicine"
+    ],
+    "order": 136,
+    "hidden": false,
+    "icon": "🌿",
+    "tags": [
+      "中成藥",
+      "補腎中藥",
+      "六味地黃丸",
+      "八味地黃丸",
+      "防風通聖散",
+      "便秘",
+      "減重迷思",
+      "附子",
+      "麻黃",
+      "大黃",
+      "甘草",
+      "中西藥交互作用"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/tcm_tonic_metabolic_overview.webp",
+      "img/tcm_liuwei_dihuangwan_guide.webp",
+      "img/tcm_bawei_dihuangwan_guide.webp",
+      "img/tcm_fangfeng_tongshengsan_guide.webp"
+    ]
   }
 }
