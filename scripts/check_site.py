@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from collections import defaultdict
+from difflib import SequenceMatcher
 import datetime as dt
 import hashlib
 import html as html_module
@@ -308,6 +309,48 @@ def check_card_content_fields(failures: list[str]) -> None:
         "card_content.json uses only fields the site reads",
         f"card_content.json has fields the site never reads (typo, or needs code support first): {unknown[:8]}"
         + (f" (+{len(unknown) - 8} more)" if len(unknown) > 8 else ""),
+        failures,
+    )
+
+
+def _norm_compare_text(value: object) -> str:
+    return re.sub(r"[\s，。！？、；：（）()「」『』《》【】\[\],.!?;:'\"\-–—～~]+", "", str(value or "")).lower()
+
+
+def check_section_faq_duplicates(failures: list[str], threshold: float = 0.90) -> None:
+    """Fail when a card duplicates sections and faq entries above the similarity threshold."""
+    records = load_json(ROOT / "data" / "card_content.json")
+    hits: list[str] = []
+    for record in records if isinstance(records, list) else []:
+        if not isinstance(record, dict):
+            continue
+        sections = record.get("sections") or []
+        faqs = record.get("faq") or []
+        if not sections or not faqs:
+            continue
+        image = record.get("image") or record.get("cardId") or "?"
+        for section in sections:
+            if not isinstance(section, dict):
+                continue
+            sh = _norm_compare_text(section.get("heading"))
+            st = _norm_compare_text(section.get("text"))
+            for faq in faqs:
+                if not isinstance(faq, dict):
+                    continue
+                fq = _norm_compare_text(faq.get("question"))
+                fa = _norm_compare_text(faq.get("answer"))
+                h_sim = SequenceMatcher(None, sh, fq).ratio() if (len(sh) >= 4 and len(fq) >= 4) else 0.0
+                t_sim = SequenceMatcher(None, st, fa).ratio() if (len(st) >= 12 and len(fa) >= 12) else 0.0
+                if h_sim > threshold or t_sim > threshold:
+                    hits.append(
+                        f"{image} (h={h_sim:.0%}, t={t_sim:.0%}): "
+                        f"「{section.get('heading', '')}」 vs 「{faq.get('question', '')}」"
+                    )
+    check(
+        not hits,
+        f"sections and faq have no > {threshold:.0%} duplicates",
+        f"sections/faq duplicate check (> {threshold:.0%}) found {len(hits)} hit(s): " + "; ".join(hits[:8])
+        + (f" (+{len(hits) - 8} more)" if len(hits) > 8 else ""),
         failures,
     )
 
@@ -678,6 +721,7 @@ def main() -> int:
         check_static_card_template(pages, failures)
         check_static_card_text_content(cards, failures)
         check_card_content_fields(failures)
+        check_section_faq_duplicates(failures)
         check_analytics_guards(failures)
         check_service_worker(cards, failures)
         check_oral_liquid_explorer(failures)
