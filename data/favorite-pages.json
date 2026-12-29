@@ -142,16 +142,6 @@
       "matchPaths": ["inhaler_medicine_explorer.html"]
     },
     {
-      "key": "explorer:tcm-external",
-      "type": "explorer",
-      "title": "中藥外用貼布查詢",
-      "subtitle": "藥品查詢",
-      "description": "查詢中藥外用貼布與處方外用藥資料。",
-      "icon": "🩹",
-      "href": "./tcm_external_patch_explorer.html",
-      "matchPaths": ["tcm_external_patch_explorer.html"]
-    },
-    {
       "key": "tool:rx-refillable-date",
       "type": "calc",
       "title": "慢箋領藥日期計算",

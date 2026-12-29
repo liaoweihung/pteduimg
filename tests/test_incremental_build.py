@@ -26,7 +26,7 @@ class IncrementalTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory(prefix="pteduimg-test-", dir=REPO / "outputs")
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
-        for name in inc.RULES + ("sw.js", "index.html", "public.html"):
+        for name in inc.RULES + ("sw.js", "index.html", "public.html", "favorites.html"):
             (self.root / name).parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(REPO / name, self.root / name)
         self.cards = {"six": {"title": "Test six", "category": "public_education", "topics": ["test"],
@@ -63,8 +63,15 @@ class IncrementalTests(unittest.TestCase):
         return {p.relative_to(self.root).as_posix(): (inc.digest(p.read_bytes()), p.stat().st_mtime_ns)
                 for p in self.root.rglob("*") if p.is_file() and "outputs" not in p.relative_to(self.root).parts}
 
+    def add_page_keywords(self, *ids):
+        # New pages in multi-card series require per-page keywords after the initial build.
+        for page in ids:
+            self.records.append({"image": f"img/{page}.webp", "matchConfidence": "high",
+                                 "keywords": [f"fixture {page}"]})
+
     def append(self):
         self.cards["six"]["steps"].append("img/a6.webp")
+        self.add_page_keywords("a6")
         self.sources()
 
     def test_topic_questions_follow_series_data_without_special_ids(self):
@@ -324,6 +331,7 @@ class IncrementalTests(unittest.TestCase):
         self.assertEqual(inc_hashes, full_hashes)
 
     def test_next_reads_cross_series_title_updates_last_step_and_matches_full_build(self):
+        self.add_page_keywords("c0", "c1", "k0", "k1")
         self.cards["compression"] = {
             "title": "Compression Old",
             "category": "public_education",
@@ -366,6 +374,7 @@ class IncrementalTests(unittest.TestCase):
         self.assert_matches_full_build()
 
     def test_next_reads_conflict_on_cross_series_last_page_is_atomic(self):
+        self.add_page_keywords("c0", "c1", "k0", "k1")
         self.cards["compression"] = {
             "title": "Compression Old",
             "category": "public_education",
@@ -393,6 +402,7 @@ class IncrementalTests(unittest.TestCase):
         self.assertEqual(before, self.state())
 
     def test_manual_cards_only_rendering_and_non_rendering_boundaries(self):
+        self.add_page_keywords("p0", "p1")
         self.cards["peer"] = {
             "title": "Peer Public",
             "category": "public_education",

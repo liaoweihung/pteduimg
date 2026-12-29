@@ -571,3 +571,7 @@
 - 使用者提供四張重繪圖卡並確認文字；bruising_care_1、2、4 新增逐頁靜態文字、直接來源與雙日期，bruising_care_3 文字不變僅換圖並補 imageUpdatedAt。
 - AUD-007 原257頁版本由Git 359c13c保存；本次隔離完整建置後現行報告為260成功、0失敗。保留原conflict及已知問題，不視為醫療簽核。
 - 新頁 `needsMedicalReview: true`，清冊人工欄位維持原值（unknown）；詳見[本次證據](evidence/bruising-care-revision-2026-11-04.md)。
+
+## 2026-12-28 中藥試作工具下架（CR-2026-242）
+
+AUD-017、031、032 改登記[下架存證](evidence/CR-2026-242-tcm-archive.md)。原始版本、路徑與雜湊保留於 previous_versions，三份原報告已與 Git 及本機備份逐一核對。CR-2026-013、014 的證據連結一併更新，原審查狀態不變。

@@ -549,7 +549,7 @@
     },
     {
       "audit_id": "AUD-017",
-      "path": "docs/tcm_formula_explorer_handover.md",
+      "path": "docs/project-management/evidence/CR-2026-242-tcm-archive.md",
       "audit_date": "unknown",
       "date_basis": "unknown",
       "kind": "maintenance",
@@ -559,12 +559,22 @@
       "followup_commits": [
         "1b064456e3edc2d0d24dacc407759f17c0d4aad5"
       ],
-      "validity": "current_structural",
-      "current_interpretation": "保留頁面不等於允許重上公開入口",
-      "last_report_commit": "1b064456e3edc2d0d24dacc407759f17c0d4aad5",
-      "last_report_commit_date": "2026-07-27T23:52:52+08:00",
-      "working_tree_state": "tracked",
-      "sha256": "bc76fa164cbfc423add65efeabbab069754bdaf0256b44ac053057785bab2fe4"
+      "validity": "historical_only",
+      "current_interpretation": "CR-2026-242 已移除試作工具。現行證據為下架存證，原報告見 previous_versions。",
+      "last_report_commit": "same_commit",
+      "last_report_commit_date": "unknown",
+      "working_tree_state": "uncommitted",
+      "sha256": "d73dec56bc123f9889919b1afeda5c23cb9f5d5587f2daa547464c6eb75fdbb5",
+      "previous_versions": [
+        {
+          "path": "docs/tcm_formula_explorer_handover.md",
+          "sha256": "bc76fa164cbfc423add65efeabbab069754bdaf0256b44ac053057785bab2fe4",
+          "last_report_commit": "1b064456e3edc2d0d24dacc407759f17c0d4aad5",
+          "last_report_commit_date": "2026-07-27T23:52:52+08:00",
+          "current_interpretation": "保留頁面不等於允許重上公開入口",
+          "validity": "current_structural"
+        }
+      ]
     },
     {
       "audit_id": "AUD-018",
@@ -1062,7 +1072,7 @@
     },
     {
       "audit_id": "AUD-031",
-      "path": "data_quality_report_tcm_external_patch_rx.md",
+      "path": "docs/project-management/evidence/CR-2026-242-tcm-archive.md",
       "audit_date": "unknown",
       "date_basis": "unknown",
       "kind": "audit",
@@ -1073,15 +1083,25 @@
         "2649b7abeec10e4067c9c5c5428de052960b137f"
       ],
       "validity": "historical_only",
-      "current_interpretation": "引用現有資料集，未重抓來源",
-      "last_report_commit": "2649b7abeec10e4067c9c5c5428de052960b137f",
-      "last_report_commit_date": "2026-07-30T19:00:14+08:00",
-      "working_tree_state": "tracked",
-      "sha256": "79b981c868bdc91c5d52fabdec855ab4c4a7dc678fdaceaa2263051bc65e7966"
+      "current_interpretation": "CR-2026-242 已移除試作工具。現行證據為下架存證，原報告見 previous_versions。",
+      "last_report_commit": "same_commit",
+      "last_report_commit_date": "unknown",
+      "working_tree_state": "uncommitted",
+      "sha256": "d73dec56bc123f9889919b1afeda5c23cb9f5d5587f2daa547464c6eb75fdbb5",
+      "previous_versions": [
+        {
+          "path": "data_quality_report_tcm_external_patch_rx.md",
+          "sha256": "79b981c868bdc91c5d52fabdec855ab4c4a7dc678fdaceaa2263051bc65e7966",
+          "last_report_commit": "2649b7abeec10e4067c9c5c5428de052960b137f",
+          "last_report_commit_date": "2026-07-30T19:00:14+08:00",
+          "current_interpretation": "引用現有資料集，未重抓來源",
+          "validity": "historical_only"
+        }
+      ]
     },
     {
       "audit_id": "AUD-032",
-      "path": "data/tcm_external_formula_patterns_20260730/data_quality_report.md",
+      "path": "docs/project-management/evidence/CR-2026-242-tcm-archive.md",
       "audit_date": "unknown",
       "date_basis": "unknown",
       "kind": "audit",
@@ -1092,11 +1112,21 @@
         "75920a861982780a88cf352469fa0520adfe52b9"
       ],
       "validity": "historical_only",
-      "current_interpretation": "持續引用 material_normalization_review_queue.csv",
-      "last_report_commit": "e514cb8e6c23888f8fb17983d88053a9950e40d9",
-      "last_report_commit_date": "2026-07-30T19:55:34+08:00",
-      "working_tree_state": "tracked",
-      "sha256": "74a5aa7cf6c25523d1bd01110ee93e7fda311b5b2ef5e0ef18f69f146b033cea"
+      "current_interpretation": "CR-2026-242 已移除試作工具。現行證據為下架存證，原報告見 previous_versions。",
+      "last_report_commit": "same_commit",
+      "last_report_commit_date": "unknown",
+      "working_tree_state": "uncommitted",
+      "sha256": "d73dec56bc123f9889919b1afeda5c23cb9f5d5587f2daa547464c6eb75fdbb5",
+      "previous_versions": [
+        {
+          "path": "data/tcm_external_formula_patterns_20260730/data_quality_report.md",
+          "sha256": "74a5aa7cf6c25523d1bd01110ee93e7fda311b5b2ef5e0ef18f69f146b033cea",
+          "last_report_commit": "e514cb8e6c23888f8fb17983d88053a9950e40d9",
+          "last_report_commit_date": "2026-07-30T19:55:34+08:00",
+          "current_interpretation": "持續引用 material_normalization_review_queue.csv",
+          "validity": "historical_only"
+        }
+      ]
     },
     {
       "audit_id": "AUD-033",

@@ -123,7 +123,7 @@ class SitemapDatesTest(unittest.TestCase):
         static_entries = {
             "", "index.html", "public.html", "about.html", "author.html",
             "editorial-policy.html", "topics/acne.html", "topics/mom.html",
-            "topics/pediatric-medicine.html", "all-cards.html",
+            "topics/pediatric-medicine.html", "topics/gastrointestinal.html", "all-cards.html",
             "retired-cards.html", "calc.html", "health-check-calculator.html",
             "cancer-marker-calculator.html", "growth-calculator.html",
             "menstrual-calculator.html", "pregnancy-weight-calculator.html",
