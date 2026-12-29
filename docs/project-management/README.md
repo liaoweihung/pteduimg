@@ -165,7 +165,8 @@ python -B scripts/test_project_change_tracker.py
 函式以 AST（不含位置與註解）追蹤傳遞相依；未解析的匯入保留 import 宣告，
 外部本機模組按上述領域另行納入。新增外部相依或動態載入時必須擴充領域及負向測試，
 不得只刷新 hash。全域規則變更仍會產生 domain drift 錯誤，並要求全域產物技術重驗。
-新頁需在 manifest 的歷史映射登記 `not_applicable:new-v2-page`，不得捏造 v1 hash。
+manifest 的歷史映射固定為遷移當時的頁面，缺少任何一頁都會報錯。之後新增的頁不需登記，
+清冊的 `rules_v1_sha256` 一律為 `unknown`，不得捏造 v1 hash。
 
 只有完成相應技術重驗才可更新領域值與適用頁指紋；不改人工簽核、醫療日期、
 content_sha256、source_sha256 或已知問題。更新全域值前須驗證索引、兩份 sitemap、

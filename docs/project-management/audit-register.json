@@ -24,7 +24,7 @@
     },
     {
       "audit_id": "AUD-002",
-      "path": "data/card_content_match_summary.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "unknown",
       "date_basis": "unknown",
       "kind": "audit",
@@ -37,11 +37,22 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "untracked",
-      "sha256": "e1f0a2c7eda8e1a2defd8bc264e5549bedaba9392ce8c283ad937d7adae93b81"
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
+      "previous_versions": [
+        {
+          "path": "data/card_content_match_summary.md",
+          "sha256": "e1f0a2c7eda8e1a2defd8bc264e5549bedaba9392ce8c283ad937d7adae93b81",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "後續復原與現行 card_content 已取代數量",
+          "validity": "historical_only"
+        }
+      ],
+      "sha256_normalization": "lf"
     },
     {
       "audit_id": "AUD-003",
-      "path": "data/card_content_recovery_report.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "unknown",
       "date_basis": "unknown",
       "kind": "audit",
@@ -54,11 +65,22 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "untracked",
-      "sha256": "32423301baabac444fc9db73250fe285f933b5cf1abcf3f982febbeccacdf1f5"
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
+      "previous_versions": [
+        {
+          "path": "data/card_content_recovery_report.md",
+          "sha256": "32423301baabac444fc9db73250fe285f933b5cf1abcf3f982febbeccacdf1f5",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "後續批次已變更配對數；保留原始版本",
+          "validity": "historical_only"
+        }
+      ],
+      "sha256_normalization": "lf"
     },
     {
       "audit_id": "AUD-004",
-      "path": "data/medium_review_report.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "unknown",
       "date_basis": "unknown",
       "kind": "audit",
@@ -73,11 +95,22 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "untracked",
-      "sha256": "e0928b23ac6fffdb65313c43ce1a05f37d4c1a4fe36379da7b6b17ae3b35045a"
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
+      "previous_versions": [
+        {
+          "path": "data/medium_review_report.md",
+          "sha256": "e0928b23ac6fffdb65313c43ce1a05f37d4c1a4fe36379da7b6b17ae3b35045a",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "傷口後續改版已取代舊換藥問題；其他個別結果須按圖片 ID 查",
+          "validity": "partially_superseded"
+        }
+      ],
+      "sha256_normalization": "lf"
     },
     {
       "audit_id": "AUD-005",
-      "path": "data/card_text_batch2_report.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "unknown",
       "date_basis": "unknown",
       "kind": "audit",
@@ -92,11 +125,22 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "untracked",
-      "sha256": "7324c992d0632f8ccd29672427da1bc9bf20adccd131577f6564e4869e406cd8"
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
+      "previous_versions": [
+        {
+          "path": "data/card_text_batch2_report.md",
+          "sha256": "7324c992d0632f8ccd29672427da1bc9bf20adccd131577f6564e4869e406cd8",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "傷口改版；眼藥資料庫紀錄不能冒充眼藥膏圖卡文字",
+          "validity": "partially_superseded"
+        }
+      ],
+      "sha256_normalization": "lf"
     },
     {
       "audit_id": "AUD-006",
-      "path": "data/card_text_recovery_round3_report.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "unknown",
       "date_basis": "unknown",
       "kind": "audit",
@@ -109,11 +153,22 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "untracked",
-      "sha256": "3c9eec8f0891bdf2df5cb5dc9310ddfe7157ee3b84293fa97e7c348ce8b15907"
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
+      "previous_versions": [
+        {
+          "path": "data/card_text_recovery_round3_report.md",
+          "sha256": "3c9eec8f0891bdf2df5cb5dc9310ddfe7157ee3b84293fa97e7c348ce8b15907",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "現行 179 筆原始文字紀錄，含退出資料；舊總數已過時",
+          "validity": "historical_only"
+        }
+      ],
+      "sha256_normalization": "lf"
     },
     {
       "audit_id": "AUD-007",
-      "path": "data/card_text_web_integration_report.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "2026-11-04",
       "date_basis": "CR-2026-067 瘀青藥膏系列隔離完整建置後實際核對生成報告",
       "kind": "generated_report",
@@ -128,7 +183,7 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "tracked",
-      "sha256": "47435472006e42b5133d5b937b4cfdb551379dffabf19e10683c5369dd145904",
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
       "previous_versions": [
         {
           "audit_id": "AUD-007",
@@ -340,6 +395,15 @@
           "working_tree_state": "modified",
           "sha256": "65188d8fca7f104f4aa479c158e323fff1e29758423502d96c757b9bc63b0d91",
           "preserved_snapshot": "docs/project-management/evidence/report-versions/AUD-007-registered.raw"
+        },
+        {
+          "path": "data/card_text_web_integration_report.md",
+          "sha256": "47435472006e42b5133d5b937b4cfdb551379dffabf19e10683c5369dd145904",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "CR-2026-067 新增 bruising_care_1、2、4 三頁靜態文字、來源與雙日期（共260頁）；保留既有 conflict 與已知問題，機械整合不是醫療簽核。前一版257頁報告由Git 359c13c保存於 previous_versions。",
+          "validity": "conflict",
+          "sha256_normalization": "lf"
         }
       ],
       "sha256_normalization": "lf"
@@ -471,7 +535,7 @@
     },
     {
       "audit_id": "AUD-013",
-      "path": "docs/acne-mobile-card-rollout.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "2026-10-10",
       "date_basis": "report_text",
       "kind": "maintenance",
@@ -486,7 +550,18 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "untracked",
-      "sha256": "914bbeda05931b01569b5cb06a6670aa1a443cebc66b2896cc6e1d863898e2ce"
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
+      "previous_versions": [
+        {
+          "path": "docs/acne-mobile-card-rollout.md",
+          "sha256": "914bbeda05931b01569b5cb06a6670aa1a443cebc66b2896cc6e1d863898e2ce",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "對應實作已提交；頁面存在不能证明 Pages 部署",
+          "validity": "partially_superseded"
+        }
+      ],
+      "sha256_normalization": "lf"
     },
     {
       "audit_id": "AUD-014",
@@ -1130,7 +1205,7 @@
     },
     {
       "audit_id": "AUD-033",
-      "path": "data/tcm_syndrome_poc_20260819/data_quality_report.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "2026-08-19",
       "date_basis": "report_text",
       "kind": "audit",
@@ -1143,11 +1218,22 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "untracked",
-      "sha256": "7e6ace27f2604474659ac39cc3525e723dee119f6c4cacf211e803c37a37aec5"
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
+      "previous_versions": [
+        {
+          "path": "data/tcm_syndrome_poc_20260819/data_quality_report.md",
+          "sha256": "7e6ace27f2604474659ac39cc3525e723dee119f6c4cacf211e803c37a37aec5",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "不可採信80/80為完成；與壓力測試方法衝突保留待專家決策",
+          "validity": "conflict"
+        }
+      ],
+      "sha256_normalization": "lf"
     },
     {
       "audit_id": "AUD-034",
-      "path": "data/tcm_syndrome_poc_20260819/stress_test_20260819/validation_report.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "unknown",
       "date_basis": "unknown",
       "kind": "audit",
@@ -1160,11 +1246,22 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "untracked",
-      "sha256": "f330c18ed2e8e3dcf32c4ecb00479e48539c6074275af7cb92982dc58b7665bb"
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
+      "previous_versions": [
+        {
+          "path": "data/tcm_syndrome_poc_20260819/stress_test_20260819/validation_report.md",
+          "sha256": "f330c18ed2e8e3dcf32c4ecb00479e48539c6074275af7cb92982dc58b7665bb",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "否定沿用formulaId為ground truth；未有臨床簽核",
+          "validity": "conflict"
+        }
+      ],
+      "sha256_normalization": "lf"
     },
     {
       "audit_id": "AUD-035",
-      "path": "data/cough_poc_test_report.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "2026-08-27",
       "date_basis": "report_text",
       "kind": "audit",
@@ -1177,11 +1274,22 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "untracked",
-      "sha256": "82ba46d5e6a9d8ba93739155a42832859b2742069ff3977f99b4a8276a8b01d5"
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
+      "previous_versions": [
+        {
+          "path": "data/cough_poc_test_report.md",
+          "sha256": "82ba46d5e6a9d8ba93739155a42832859b2742069ff3977f99b4a8276a8b01d5",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "下一輪50邊界案例；正式真實案例仍0",
+          "validity": "historical_only"
+        }
+      ],
+      "sha256_normalization": "lf"
     },
     {
       "audit_id": "AUD-036",
-      "path": "data/cough_adversarial_test_report.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "2026-08-27",
       "date_basis": "report_text",
       "kind": "audit",
@@ -1194,11 +1302,22 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "untracked",
-      "sha256": "6cb3733fa3acfa72ed6ec601368eacc3771342f1f290f18b1d53b2c4573fb704"
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
+      "previous_versions": [
+        {
+          "path": "data/cough_adversarial_test_report.md",
+          "sha256": "6cb3733fa3acfa72ed6ec601368eacc3771342f1f290f18b1d53b2c4573fb704",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "下一階段真實案例gate未評估",
+          "validity": "historical_only"
+        }
+      ],
+      "sha256_normalization": "lf"
     },
     {
       "audit_id": "AUD-037",
-      "path": "data/cough_real_case_validation_report.md",
+      "path": "docs/project-management/evidence/CR-2026-247-report-archive.md",
       "audit_date": "2026-08-27",
       "date_basis": "report_text",
       "kind": "audit",
@@ -1211,7 +1330,18 @@
       "last_report_commit": "unknown",
       "last_report_commit_date": "unknown",
       "working_tree_state": "untracked",
-      "sha256": "fbce3034df690711194b0b4f07aaf43c6df93bb8255d8bd0c6f1fce9c3c7199b"
+      "sha256": "f0cadd10e894c109271202d58d221e538a08ddc7e6c0c542eb298a78b1481124",
+      "previous_versions": [
+        {
+          "path": "data/cough_real_case_validation_report.md",
+          "sha256": "fbce3034df690711194b0b4f07aaf43c6df93bb8255d8bd0c6f1fce9c3c7199b",
+          "last_report_commit": "unknown",
+          "last_report_commit_date": "unknown",
+          "current_interpretation": "框架已存在；病例驗證未完成",
+          "validity": "current_structural"
+        }
+      ],
+      "sha256_normalization": "lf"
     }
   ]
 }

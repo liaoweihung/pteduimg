@@ -530,7 +530,7 @@ def validate(root, model, live):
     if (root / rules_v2.MANIFEST).is_file():
         registry = read_json(root, rules_v2.MANIFEST)
         demand(registry.get("version") == 2, "rules-v2: invalid version")
-        demand(set(registry["v1_by_page"]) == set(stored), "rules-v2: historical page IDs differ")
+        demand(set(registry["v1_by_page"]) <= set(stored), "rules-v2: historical page IDs differ")
         demand(digest(registry["v1_by_page"]) == registry["v1_mapping_sha256"], "rules-v2: historical mapping changed")
         for domain, value in rules_v2.domains(root).items():
             demand(registry["domains"].get(domain) == value, f"rules-v2: domain drift: {domain}")

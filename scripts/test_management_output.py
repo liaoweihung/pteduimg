@@ -68,22 +68,27 @@ class ManagementOutputTests(unittest.TestCase):
         self.assertEqual(len(full_errors), report["error_count"])
         self.assertEqual(full_errors, report["errors"])
         self.assertEqual(sum(item["count"] for item in report["diagnostics"]), report["error_count"])
-        self.assertLess(len(summary.stdout), len(full.stdout) // 5)
+        # Compression is measured on fixed input, so it also holds when the repo is clean.
+        many = [f"sim_page_{i}: machine field drift: source_sha256" for i in range(400)]
+        buffer = io.StringIO()
+        with contextlib.redirect_stdout(buffer):
+            pm.print_summary(many, [], pm.diagnostics_from_errors(many), None, None)
+        self.assertLess(len(buffer.getvalue()), len("\n".join("ERROR: " + e for e in many)) // 5)
         self.assertNotIn("ERROR: ", summary.stdout)
         self.assertIn("new and resolved errors cannot be determined", summary.stdout)
         self.assertIn("new=0", baseline.stdout)
         self.assertIn("resolved=0", baseline.stdout)
 
         # A three-card import can introduce issues while the total stays fixed.
-        old = report["errors"]
-        self.assertGreaterEqual(len(old), 3)
+        old = report["errors"] + [f"sim_old_{i}: machine field drift: source_sha256" for i in range(3)]
+        old_diagnostics = pm.diagnostics_from_errors(old)
         added = [f"sim_card_{i}: machine field drift: source_sha256" for i in range(1, 4)]
-        simulated = old[3:] + added
+        simulated = old[:-3] + added
         self.assertEqual(len(simulated), len(old))
-        delta = pm.compare_diagnostics(pm.diagnostics_from_errors(simulated), report["diagnostics"])
+        delta = pm.compare_diagnostics(pm.diagnostics_from_errors(simulated), old_diagnostics)
         self.assertEqual(len(delta["new"]), 3)
         self.assertEqual(len(delta["resolved"]), 3)
-        self.assertEqual(len(delta["persistent"]), len(report["diagnostics"]) - 3)
+        self.assertEqual(len(delta["persistent"]), len(old_diagnostics) - 3)
 
         # Exercise the real validator against three in-memory card inventory changes.
         model = pm.load_model(ROOT)
