@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-244",
+    "completed_at": "2026-12-29",
+    "request_type": "新增系列",
+    "series_id": "headache_migraine",
+    "series_title": "頭痛與偏頭痛用藥",
+    "card_count": 8,
+    "first_page_id": "headache_otc_paracetamol_vs_ibuprofen",
+    "first_step_index": 0,
+    "first_image": "img/headache_otc_paracetamol_vs_ibuprofen.webp"
+  },
+  {
     "request_id": "CR-2026-243",
     "completed_at": "2026-12-28",
     "request_type": "新增系列",

@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
 - 成功加入文字頁數：493
-- 失敗頁數：158
+- 失敗頁數：166
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -656,3 +656,11 @@
 | tcm_gi_travel | 平胃散可以天天吃嗎？成分、適應症、香砂平胃散差別與禁忌 | https://rxaid.tw/cards/tcm_pingweisan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | tcm_gi_travel | 安中散是什麼？日本大正、太田漢方胃腸藥也有，可以天天吃嗎？ | https://rxaid.tw/cards/tcm_anzhongsan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
 | tcm_gi_travel | 藿香正氣散和藿香正氣水差在哪？酒精、抗生素與旅遊吐瀉用藥提醒 | https://rxaid.tw/cards/tcm_huoxiang_zhengqisan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| headache_migraine | 頭痛藥怎麼選？普拿疼、安舒疼差在哪、劑量上限與禁忌一次看 | https://rxaid.tw/cards/headache_otc_paracetamol_vs_ibuprofen.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| headache_migraine | 普拿疼加強錠能常吃嗎？含咖啡因禁用族群與止痛藥安全守則 | https://rxaid.tw/cards/headache_extra_and_safe_dosing.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| headache_migraine | 止痛藥吃太多天，頭痛反而更常發作？認識藥物過度使用頭痛（MOH） | https://rxaid.tw/cards/medication_overuse_headache.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| headache_migraine | 偏頭痛發作處方藥：英明格怎麼吃？速溶錠、鼻噴劑劑量上限與補藥紅線 | https://rxaid.tw/cards/migraine_acute_imigran.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| headache_migraine | 偏頭痛發作處方藥：羅莎疼怎麼吃？劑量、上限與英得來交互作用 | https://rxaid.tw/cards/migraine_acute_rizatan.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| headache_migraine | 吃英明格、羅莎疼前必看：心血管禁忌、不可併用藥品與胸悶警訊 | https://rxaid.tw/cards/migraine_triptan_safety_warnings.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| headache_migraine | 偏頭痛口服預防藥：多久見效？英得來、妥泰、舒腦禁忌與立即就醫警訊 | https://rxaid.tw/cards/migraine_preventive_oral_meds.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| headache_migraine | 偏頭痛 CGRP 針劑與口服新藥：用法、常見副作用與過敏警訊 | https://rxaid.tw/cards/migraine_cgrp_and_red_flags.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |

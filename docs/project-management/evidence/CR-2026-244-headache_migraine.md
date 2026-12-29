@@ -1,0 +1,6 @@
+# CR-2026-244 證據紀錄：頭痛與偏頭痛用藥系列（`headache_migraine`，8 張新卡＋4 既有頁擴充）
+
+- **範圍**：新增民眾系列 `headache_migraine`（8 張：`headache_otc_paracetamol_vs_ibuprofen`、`headache_extra_and_safe_dosing`、`medication_overuse_headache`、`migraine_acute_imigran`、`migraine_acute_rizatan`、`migraine_triptan_safety_warnings`、`migraine_preventive_oral_meds`、`migraine_cgrp_and_red_flags`）；連帶變更既有頁：`dizziness_headache_nausea`（擴充網頁文字、警訊、FAQ 與互連）、`contraceptive_pills_how_to_take`（R25）、`pregnancy_minor_fever_pain` 與 `breastfeeding_minor_fever_pain`（R26，後者由已複核改回待藥師重新複核）。
+- **基準檔名**：`outputs/mgmt-before-20261229-1051.json`
+- **素材來源**：`AI_doc_exchange_v3/20261225_headache_migraine/03_media/cards_v6/`（8 張 1086×1448 無 Logo PNG，卡 1 採 `headache_otc_paracetamol_vs_ibuprofen_cartoon.png`）；網頁文字對應 `02_content/web_text_v5.md`（2026-12-28 藥師確認定稿，系列 icon 改 `😣`，2026-12-29 授權整合上架且頁面維持待藥師複核）。
+- **檢查結果**：增量建置 27 頁（`migraine_cgrp_and_red_flags` 拆出純文字節後重跑增量建置 1 頁）；清冊 `--propose` 零差異；`check_site.py` 通過（含 659 高信心靜態頁與 756 張 `sw.js` 圖檔版本）；`project_change_tracker.py --check --range HEAD..HEAD` 通過；基準比對 `new=0、worsened=0`；14 個 TFDA 仿單連結實測 HTTP 200 且字號相符；375 px 本機預覽 8 頁圖片、1/8～8/8 導覽、日期與「藥局衛教助手製作者」顯示正常。連帶變更既有頁：`dizziness_headache_nausea`、`contraceptive_pills_how_to_take`、`pregnancy_minor_fever_pain`、`breastfeeding_minor_fever_pain`（由已複核改回 `pending_pharmacist`），以及 `nausea_adult`、`japan_meds_myths` 互設 `related_series`。

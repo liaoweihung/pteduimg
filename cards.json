@@ -5992,7 +5992,8 @@
       "travel_medication",
       "adult_bloating",
       "stomach_medicine",
-      "probiotic_powder"
+      "probiotic_powder",
+      "headache_migraine"
     ],
     "steps": [
       "img/japan_meds_more_effective.webp",
@@ -6366,7 +6367,8 @@
       "gastroenteritis",
       "stomach_pain_reflux",
       "stomach_medicine",
-      "motion_sickness_meds"
+      "motion_sickness_meds",
+      "headache_migraine"
     ],
     "steps": [
       "img/nausea_causes_what_to_do.webp",
@@ -7058,6 +7060,50 @@
       "img/tcm_pingweisan_guide.webp",
       "img/tcm_anzhongsan_guide.webp",
       "img/tcm_huoxiang_zhengqisan_guide.webp"
+    ]
+  },
+  "headache_migraine": {
+    "title": "頭痛與偏頭痛用藥",
+    "category": "public_education",
+    "topics": [
+      "medication_basics"
+    ],
+    "departments": [
+      "family_medicine",
+      "pharmacy_general"
+    ],
+    "order": 138,
+    "hidden": false,
+    "icon": "😣",
+    "tags": [
+      "頭痛",
+      "偏頭痛",
+      "頭痛藥",
+      "止痛藥",
+      "普拿疼",
+      "安舒疼",
+      "布洛芬",
+      "加強錠",
+      "英明格",
+      "羅莎疼",
+      "偏頭痛預防藥",
+      "CGRP針劑",
+      "藥物過度使用頭痛"
+    ],
+    "related_series": [
+      "nausea_adult",
+      "japan_meds_myths"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/headache_otc_paracetamol_vs_ibuprofen.webp",
+      "img/headache_extra_and_safe_dosing.webp",
+      "img/medication_overuse_headache.webp",
+      "img/migraine_acute_imigran.webp",
+      "img/migraine_acute_rizatan.webp",
+      "img/migraine_triptan_safety_warnings.webp",
+      "img/migraine_preventive_oral_meds.webp",
+      "img/migraine_cgrp_and_red_flags.webp"
     ]
   }
 }

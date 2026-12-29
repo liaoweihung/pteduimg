@@ -4098,7 +4098,22 @@
         "title": "產後哺乳期間怎麼用藥？看哺乳版",
         "url": "../cards/breastfeeding_minor_fever_pain.html"
       }
-    ]
+    ],
+    "faq": [
+      {
+        "question": "懷孕或哺乳時頭痛，可以吃普拿疼止痛加強錠嗎？",
+        "answer": "仿單列為請勿使用。普拿疼止痛加強錠（衛部藥輸字第026245號）每錠另含 65 毫克咖啡因，仿單 3.1.2 明確將「孕婦、可能懷孕婦女及哺乳婦」列在「請勿使用」（若醫師依個別病情評估開立則依醫囑）。提醒：單方乙醯胺酚（不含咖啡因的一般普拿疼）是另一種藥，請見本頁說明，懷孕或哺乳期間需要止痛藥前，請先諮詢婦產科醫師或藥師。"
+      }
+    ],
+    "references": [
+      {
+        "title": "普拿疼止痛加強錠仿單（衛部藥輸字第026245號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC026245%E8%99%9F"
+      }
+    ],
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "藥局衛教助手製作者"
   },
   {
     "cardId": "pregnancy_minor_ailments",
@@ -11709,9 +11724,9 @@
       }
     ],
     "altText": "事前避孕藥開始時間、21 顆與 28 顆包裝的服用示意圖。",
-    "updatedAt": "2026-10-31",
-    "sourceCheckedAt": "2026-10-31",
-    "revisionCredit": "AI 整理，待藥師複核",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "藥局衛教助手製作者",
     "references": [
       {
         "title": "英國 NHS｜How to take the combined pill（2024-02-15 審閱）",
@@ -11720,6 +11735,10 @@
       {
         "title": "美國 CDC｜U.S. SPR 2024：Combined Hormonal Contraceptives（2024-11-19）",
         "url": "https://www.cdc.gov/contraception/hcp/usspr/combined-hormonal-contraceptives.html"
+      },
+      {
+        "title": "CDC U.S. Medical Eligibility Criteria for Contraceptive Use, 2024 (MMWR Recomm Rep 2024;73(RR-4):1–126)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11315372/"
       }
     ],
     "matchConfidence": "high",
@@ -11732,6 +11751,12 @@
       {
         "title": "吃事前避孕藥，可以吃維他命 C 嗎？",
         "url": "../cards/contraceptive_pill_vitamin_c.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "有偏頭痛可以吃事前避孕藥嗎？",
+        "answer": "需先區分是否為「有預兆偏頭痛」（例如頭痛前會出現閃光、鋸齒狀亮線、視野缺損或單側麻木）。依美國 CDC《2024 避孕醫療適用準則（U.S. MEC）》，有預兆偏頭痛者禁用含雌激素的複方荷爾蒙避孕方式（複方口服事前避孕藥、避孕貼片、避孕環，列為 Category 4），因會顯著增加缺血性中風風險；不含雌激素的純黃體素避孕藥或子宮內避孕器（列為 Category 1）通常是較安全的選項。若為無預兆偏頭痛（列為 Category 2），則請婦產科醫師綜合年齡、抽菸史與血管風險評估。"
       }
     ]
   },
@@ -15046,9 +15071,9 @@
     "altText": "哺乳期間頭痛發燒用藥衛教圖卡：可選 Acetaminophen、Ibuprofen，不建議自行吃 Aspirin，產後劇烈頭痛、視力模糊、上腹痛或血壓升高要立即就醫",
     "sourceType": "source_checked_revision",
     "matchConfidence": "high",
-    "needsMedicalReview": false,
-    "updatedAt": "2026-11-12",
-    "sourceCheckedAt": "2026-11-12",
+    "needsMedicalReview": true,
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
     "references": [
       {
         "title": "LactMed（NIH Drugs and Lactation Database）",
@@ -15061,9 +15086,13 @@
       {
         "title": "Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum (2022)",
         "url": "https://www.bfmed.org/protocols"
+      },
+      {
+        "title": "普拿疼止痛加強錠仿單（衛部藥輸字第026245號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC026245%E8%99%9F"
       }
     ],
-    "revisionCredit": "藥師審閱；使用者提供衛教文字與SEO",
+    "revisionCredit": "藥局衛教助手製作者",
     "related_links": [
       {
         "title": "懷孕期間也有同樣困擾？看孕期版",
@@ -15072,6 +15101,12 @@
       {
         "title": "乳房紅腫發燒？看塞奶與乳腺炎",
         "url": "../cards/breastfeeding_minor_engorgement.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "懷孕或哺乳時頭痛，可以吃普拿疼止痛加強錠嗎？",
+        "answer": "仿單列為請勿使用。普拿疼止痛加強錠（衛部藥輸字第026245號）每錠另含 65 毫克咖啡因，仿單 3.1.2 明確將「孕婦、可能懷孕婦女及哺乳婦」列在「請勿使用」（若醫師依個別病情評估開立則依醫囑）。提醒：單方乙醯胺酚（不含咖啡因的一般普拿疼）是另一種藥，請見本頁說明，懷孕或哺乳期間需要止痛藥前，請先諮詢婦產科醫師或藥師。"
       }
     ]
   },
@@ -35877,6 +35912,10 @@
         ]
       },
       {
+        "heading": "檢查都正常，為什麼還是常常頭痛？",
+        "text": "不少人因反覆頭痛做完電腦斷層（CT）或核磁共振（MRI）都顯示正常，卻依然痛到影響生活。其實偏頭痛與緊縮型頭痛屬於「原發性頭痛」，影像檢查正常代表多數危險病因的可能性較低，但不代表沒有偏頭痛，若症狀型態改變仍須回診。若頭痛反覆發作、伴隨怕光怕吵或噁心，請帶著「頭痛日記」（記下每月痛幾天、痛多久、吃了幾次什麼藥）回神經內科追蹤與調整用藥。"
+      },
+      {
         "heading": "藥師提醒：暈眩藥和止吐藥不要自己疊著吃",
         "text": "常見止暈藥（如第一代抗組織胺、Diphenidol 敵芬尼朵）與部分處方止吐藥都有中樞鎮靜作用，會讓人想睡、口乾、視力模糊與反應變慢。自己同時疊吃更容易過度嗜睡與頭昏，大幅增加跌倒風險（尤其長輩）。服藥期間請勿開車、勿飲酒。"
       },
@@ -35893,6 +35932,17 @@
             ]
           }
         ]
+      },
+      {
+        "heading": "就醫警訊分級：立刻掛急診 vs 儘快門診就醫",
+        "blocks": [
+          {
+            "items": [
+              "立刻掛急診（除 FAST 中風警訊與前所未有爆炸性頭痛外）：5 分鐘內達到最劇烈的突發頭痛（雷擊式頭痛）；頭痛合併發燒、頸部僵硬或意識／神經異常；近 3 個月曾頭部外傷後出現新頭痛。",
+              "儘快門診就醫評估（安排神經內科進一步檢查）：咳嗽、打噴嚏或用力時引發或明顯加劇的頭痛；原本熟悉的頭痛型態突然明顯改變。"
+            ]
+          }
+        ]
       }
     ],
     "faq": [
@@ -35903,12 +35953,16 @@
       {
         "question": "已經吃了診所開的止暈藥，還能再吃藥局買的暈車藥嗎？",
         "answer": "不建議自行疊加。暈車藥多含第一代抗組織胺，與診所止暈藥或止吐藥並用會疊加嗜睡與頭昏副作用，建議帶著藥袋先問醫師或藥師。"
+      },
+      {
+        "question": "反覆頭痛但腦部檢查都正常，還要再看醫生嗎？看哪一科？",
+        "answer": "需要，建議掛神經內科（或大型醫院的頭痛門診）。腦部影像正常代表腫瘤、出血等多數危險病因的可能性較低，但偏頭痛、緊縮型頭痛等原發性頭痛本來就不會在檢查上顯示異常，仍需醫師依頭痛日記評估急性與預防治療；若頭痛型態改變也務必回診。"
       }
     ],
     "altText": "頭暈或頭痛又想吐怎麼辦衛教圖卡：當下先坐下躺下防跌倒；30 秒分方向天旋地轉耳鳴看耳鼻喉科、單側搏動頭痛怕光看神經內科、起身發黑冒冷汗高溫曝曬先補水陰涼休息持續看家醫科急診意識不清體溫很高立刻 119；止暈藥如抗組織胺 Diphenidol 敵芬尼朵與止吐藥別自己疊吃防嗜睡跌倒；FAST 急診警訊臉歪手無力說話含糊雙影劇烈爆炸性頭痛",
-    "updatedAt": "2026-12-12",
-    "sourceCheckedAt": "2026-12-12",
-    "revisionCredit": "",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "藥局衛教助手製作者",
     "references": [
       {
         "title": "NHS UK — Stroke symptoms (FAST)",
@@ -35921,6 +35975,14 @@
       {
         "title": "Drugs.com — Diphenidol (Oral)",
         "url": "https://www.drugs.com/cons/diphenidol.html"
+      },
+      {
+        "title": "NICE Guideline CG150 (1.1.1)",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations"
+      },
+      {
+        "title": "NHS UK — Headaches",
+        "url": "https://www.nhs.uk/symptoms/headaches/"
       }
     ],
     "related_links": [
@@ -35939,10 +36001,43 @@
       {
         "title": "暈車藥出發前多久吃？短效、長效、複方錠劑差別與不能一起吃的藥",
         "url": "../cards/motion_sickness_meds_1.html"
+      },
+      {
+        "title": "頭痛藥怎麼選？普拿疼、安舒疼差在哪、劑量上限與禁忌一次看",
+        "url": "../cards/headache_otc_paracetamol_vs_ibuprofen.html"
+      },
+      {
+        "title": "普拿疼加強錠能常吃嗎？含咖啡因禁用族群與止痛藥安全守則",
+        "url": "../cards/headache_extra_and_safe_dosing.html"
+      },
+      {
+        "title": "止痛藥吃太多天，頭痛反而更常發作？認識藥物過度使用頭痛（MOH）",
+        "url": "../cards/medication_overuse_headache.html"
+      },
+      {
+        "title": "偏頭痛發作處方藥：英明格怎麼吃？速溶錠、鼻噴劑劑量上限與補藥紅線",
+        "url": "../cards/migraine_acute_imigran.html"
+      },
+      {
+        "title": "偏頭痛發作處方藥：羅莎疼怎麼吃？劑量、上限與英得來交互作用",
+        "url": "../cards/migraine_acute_rizatan.html"
+      },
+      {
+        "title": "吃英明格、羅莎疼前必看：心血管禁忌、不可併用藥品與胸悶警訊",
+        "url": "../cards/migraine_triptan_safety_warnings.html"
+      },
+      {
+        "title": "偏頭痛口服預防藥：多久見效？英得來、妥泰、舒腦禁忌與立即就醫警訊",
+        "url": "../cards/migraine_preventive_oral_meds.html"
+      },
+      {
+        "title": "偏頭痛 CGRP 針劑與口服新藥：用法、常見副作用與過敏警訊",
+        "url": "../cards/migraine_cgrp_and_red_flags.html"
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "keywords": "偏頭痛看哪科、檢查正常還是頭痛、頭痛警訊、頭痛日記、偏頭痛急診"
   },
   {
     "cardId": "nausea_adult",
@@ -52761,5 +52856,585 @@
     ],
     "matchConfidence": "high",
     "needsMedicalReview": false
+  },
+  {
+    "cardId": "headache_migraine",
+    "image": "img/headache_otc_paracetamol_vs_ibuprofen.webp",
+    "url": "https://rxaid.tw/cards/headache_otc_paracetamol_vs_ibuprofen.html",
+    "title": "頭痛藥怎麼選？普拿疼、安舒疼差在哪、劑量上限與禁忌一次看",
+    "summary": "藥局常見單方頭痛藥分兩大類：單方乙醯胺酚（如普拿疼膜衣錠 500 毫克，不刺激胃）與單方布洛芬 NSAIDs（如安舒疼止痛速溶軟膠囊 200 毫克，具止痛、消炎、解熱作用）。兩者間隔都至少 4 小時，不可併服酒精，各有胃潰瘍、心肝腎疾病、抗凝血劑與懷孕週數禁忌。",
+    "sections": [
+      {
+        "heading": "1. 單方乙醯胺酚（例：普拿疼膜衣錠 500 毫克）",
+        "blocks": [
+          {
+            "items": [
+              "用法：成人及 12 歲以上每次 1–2 錠，每 4–6 小時可重複，兩次間隔至少 4 小時，24 小時最多 4 次、每日上限 8 錠（4000 毫克）。",
+              "提醒：勿併服其他含乙醯胺酚藥品與酒精（急性肝衰竭風險）；肝臟疾病、經常飲酒或正使用 warfarin 等抗凝血劑者先洽醫師；成人連續服用超過 7 天未緩解應就醫。"
+            ]
+          }
+        ],
+        "text": "特色：不刺激胃，腸胃敏感者較適合。"
+      },
+      {
+        "heading": "2. 單方布洛芬 NSAIDs（例：安舒疼止痛速溶軟膠囊 200 毫克）",
+        "blocks": [
+          {
+            "items": [
+              "特色：具止痛、消炎、解熱作用，核准適應症含暫時性解除頭痛；未滿 12 歲勿自行使用。",
+              "用法：成人及 12 歲以上每 4–6 小時 1 顆，未改善可服 2 顆，兩次間隔至少 4 小時，24 小時最多 6 顆（1200 毫克），止痛勿超過 5 天（退燒勿超過 3 天），整顆配水吞服。",
+              "禁忌與提醒：曾有或目前有消化性潰瘍／出血／穿孔、嚴重出血傾向、肝或腎衰竭、嚴重心臟衰竭、NSAIDs／阿斯匹靈過敏氣喘、冠狀動脈繞道術後 14 天內、懷孕 28 週以上禁用；懷孕 20 週後勿自行使用（仿單警語：30 週以上應避免，20–30 週須經醫師確認必要，未滿 20 週及哺乳婦先洽醫師）；65 歲以上、高血壓、心肝腎病史、氣喘或正服抗凝血劑／抗血小板藥／阿斯匹靈／鋰鹽者先洽醫師；不得併服酒精（胃出血風險）。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "頭痛藥可以空腹吃嗎？",
+        "answer": "單方乙醯胺酚不刺激胃，空腹或飯後皆可；布洛芬（如安舒疼）屬 NSAIDs，仿單建議若服藥時有胃不適或心灼熱，可併服食物或牛奶。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "EVE 止痛藥為什麼比較有效？成分與台灣布洛芬比較",
+        "url": "../cards/eve_vs_taiwan_ibuprofen.html"
+      }
+    ],
+    "altText": "頭痛與偏頭痛用藥衛教圖卡第 1 張：頭痛藥怎麼選？普拿疼、安舒疼差在哪",
+    "keywords": "頭痛藥、頭痛藥怎麼選、普拿疼、安舒疼、布洛芬、普拿疼安舒疼差別、頭痛藥間隔幾小時",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "藥局衛教助手製作者",
+    "references": [
+      {
+        "title": "普拿疼膜衣錠 500 毫克（衛署藥輸字第023624號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC023624%E8%99%9F"
+      },
+      {
+        "title": "安舒疼止痛速溶軟膠囊 200 毫克（衛署藥輸字第025339號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC025339%E8%99%9F"
+      },
+      {
+        "title": "台灣頭痛學會《2022 偏頭痛急性治療準則》（PubMed）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36153693/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "headache_migraine",
+    "image": "img/headache_extra_and_safe_dosing.webp",
+    "url": "https://rxaid.tw/cards/headache_extra_and_safe_dosing.html",
+    "title": "普拿疼加強錠能常吃嗎？含咖啡因禁用族群與止痛藥安全守則",
+    "summary": "普拿疼止痛加強錠每錠含乙醯胺酚 500 毫克＋咖啡因 65 毫克，咖啡因可加強止痛；12 歲以上每次 1–2 錠，間隔至少 4 小時，24 小時最多 4 次、上限 8 錠。但孕婦、可能懷孕、哺乳婦、未滿 12 歲及服用鋰鹽者請勿使用，亦勿併服其他含乙醯胺酚藥品與酒精。吃了沒效不要提早補吃，同一種藥兩次至少隔 4 小時，也不要自行換另一種接著吃。",
+    "sections": [
+      {
+        "heading": "1. 含咖啡因複方（例：普拿疼止痛加強錠）",
+        "blocks": [
+          {
+            "items": [
+              "請勿使用：孕婦、可能懷孕婦女、哺乳婦、未滿 12 歲、正在服用鋰鹽（Lithium）者，以及正服用其他含乙醯胺酚藥品（含一般普拿疼、綜合感冒藥或含乙醯胺酚處方止痛藥）者。",
+              "重要警語：不得併服酒精（急性肝衰竭風險）；肝臟或腎臟問題、經常飲酒、使用 warfarin 等抗凝血劑者使用前先洽醫師；服藥期間避免再喝濃茶或咖啡，也不宜長期常吃（ICHD-3 列為複方止痛藥，每月 ≥10 天即達過度使用診斷門檻）。"
+            ]
+          }
+        ],
+        "text": "成分與用法：每錠含乙醯胺酚 500 毫克＋咖啡因 65 毫克，咖啡因可加強止痛。成人及 12 歲以上每次 1–2 錠，兩次間隔至少 4 小時，24 小時最多 4 次、每日上限 8 錠；成人連用超過 7 天未緩解應就醫。"
+      },
+      {
+        "heading": "2. 用藥安全守則",
+        "blocks": [
+          {
+            "items": [
+              "吃了沒效，也不要提早補吃；同一種藥兩次至少隔 4 小時，也不要自行換另一種接著吃。",
+              "若一般指示藥反覆壓不住，或急性止痛藥一週需要吃超過 2 天，建議就醫評估是否為偏頭痛。",
+              "處方止痛藥（例如含 tramadol 37.5 毫克與乙醯胺酚 325 毫克的安保舒痛錠）常藏同成分，併用前先請藥師核對。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "吃普拿疼沒用、只有加強錠有效，那吃一般普拿疼配咖啡一樣嗎？",
+        "answer": "加強錠中的 65 毫克咖啡因用來加強止痛，但含咖啡因止痛藥屬複方止痛藥，較易誘發藥物過度使用頭痛（每月 ≥10 天達門檻），仿單也提醒避免再併用含咖啡因飲品且不可長期使用。若常靠加強錠才有效，建議看神經內科評估。"
+      },
+      {
+        "question": "已經吃了醫師開的安保舒痛錠，還能再吃普拿疼嗎？",
+        "answer": "不行。安保舒痛錠每錠含乙醯胺酚 325 毫克，仿單明載不可與其他含乙醯胺酚藥品併用，以免劑量疊加傷肝。"
+      }
+    ],
+    "altText": "頭痛與偏頭痛用藥衛教圖卡第 2 張：普拿疼加強錠能常吃嗎？沒效別提早補吃或混吃",
+    "keywords": "普拿疼加強錠、普拿疼止痛加強錠、止痛藥可以混吃嗎、頭痛吃普拿疼沒用、安保舒痛普拿疼",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "藥局衛教助手製作者",
+    "references": [
+      {
+        "title": "普拿疼止痛加強錠（衛部藥輸字第026245號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC026245%E8%99%9F"
+      },
+      {
+        "title": "安保舒痛錠（衛署藥輸字第025452號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC025452%E8%99%9F"
+      },
+      {
+        "title": "台灣頭痛學會《2022 偏頭痛急性治療準則》（PubMed）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36153693/"
+      },
+      {
+        "title": "ICHD-3 8.2 Medication-overuse headache",
+        "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "headache_migraine",
+    "image": "img/medication_overuse_headache.webp",
+    "url": "https://rxaid.tw/cards/medication_overuse_headache.html",
+    "title": "止痛藥吃太多天，頭痛反而更常發作？認識藥物過度使用頭痛（MOH）",
+    "summary": "止痛藥不是「一天只吃一顆」就安全！連續超過 3 個月，若複方、偏頭痛處方藥或含 tramadol 止痛藥每月吃 ≥10 天，或單方止痛藥每月吃 ≥15 天（不同止痛藥天數要加起來算，同一天吃兩種算 1 天，合計 ≥10 天也算），可能誘發藥物過度使用頭痛。預防原則是急性止痛藥每週最多 2 天；超標請帶頭痛紀錄找神經內科評估。",
+    "sections": [
+      {
+        "heading": "1. 重點算「天數」，不只算「顆數」",
+        "text": "每天只吃 1 顆，只要服藥天數累積過多，中樞痛覺系統仍可能變得過度敏感，進而誘發反彈頭痛。"
+      },
+      {
+        "heading": "2. 安全原則 vs 診斷門檻（別搞混）",
+        "blocks": [
+          {
+            "items": [
+              "預防目標（給民眾的安全原則）：急性止痛藥每週最多 2 天（台灣頭痛學會 2022 急性治療準則）。",
+              "國際診斷門檻（ICHD-3 8.2，非安全上限）：原有頭痛者每月頭痛 ≥ 15 天，且連續超過 3 個月規律過度用藥：",
+              "每月 ≥ 10 天：加強錠、EVE 等含咖啡因複方、英明格／羅莎疼等翠普坦類、麥角胺類、含 tramadol 等鴉片類止痛藥。",
+              "每月 ≥ 15 天：單方乙醯胺酚（普拿疼）、單方布洛芬等 NSAIDs（安舒疼）、單方阿斯匹靈。",
+              "合併計算（ICHD-3 8.2.6）：不同類急性止痛藥的天數要加起來算（同一天吃兩種，算 1 天），合計每月 ≥ 10 天（連續超過 3 個月）也算過度使用。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "3. 吃太頻繁怎麼停藥？",
+        "blocks": [
+          {
+            "items": [
+              "先別自己硬撐。儘快找神經內科，由醫師依藥品種類決定哪些藥直接停、哪些要慢慢減，並安排預防治療。依 NICE CG150，過度使用的急性藥通常需停用至少 1 個月（強效鴉片類、共病或多次停藥失敗者需專科評估）；停藥初期頭痛可能暫時變重，有醫師追蹤支持最安全。",
+              "行動建議：記錄「每月痛幾天、吃幾天藥（標記藥名）」，帶著紀錄看神經內科。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "醫生開的英明格或羅莎疼，吃太多天也會造成反彈頭痛嗎？",
+        "answer": "會。翠普坦類過度使用門檻為每月 ≥ 10 天（連續超過 3 個月），英明格仿單也明載過度使用可能導致頭痛惡化。"
+      },
+      {
+        "question": "同一天早上吃普拿疼、下午又吃安舒疼，算 1 天還是 2 天？",
+        "answer": "算 1 天，但不同類止痛藥的天數要合併計算，且同一天內不要自行混吃或換藥接著吃。只要經常一週超過 2 天，就帶著紀錄看神經內科。"
+      }
+    ],
+    "altText": "頭痛與偏頭痛用藥衛教圖卡第 3 張：止痛藥吃太多天，頭痛反而更常發作？",
+    "keywords": "止痛藥吃太多、藥物過度使用頭痛、反彈頭痛、止痛藥越吃越痛、頭痛藥一個月吃幾天、EVE天天吃、英明格吃太多",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "藥局衛教助手製作者",
+    "references": [
+      {
+        "title": "英明格速溶錠 50 毫克（衛署藥輸字第024380號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024380%E8%99%9F"
+      },
+      {
+        "title": "ICHD-3 8.2（含 8.2.1–8.2.6）",
+        "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/"
+      },
+      {
+        "title": "NICE Guideline CG150 (1.2.7, 1.3.43–1.3.47)",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations"
+      },
+      {
+        "title": "台灣頭痛學會《2022 偏頭痛急性治療準則》（PubMed）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36153693/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "headache_migraine",
+    "image": "img/migraine_acute_imigran.webp",
+    "url": "https://rxaid.tw/cards/migraine_acute_imigran.html",
+    "title": "偏頭痛發作處方藥：英明格怎麼吃？速溶錠、鼻噴劑劑量上限與補藥紅線",
+    "summary": "英明格（Sumatriptan）僅用於醫師診斷的偏頭痛急性發作，不能當預防藥。速溶錠須整顆配水吞服（非口溶錠），有效後復發至少隔 2 小時再追加，24 小時上限 300 毫克；鼻噴劑 24 小時最多 2 次。若第一劑完全沒效，同一次發作不可再用第二劑。心臟病、中風病史或高血壓者用前務必看禁忌並問醫師。",
+    "sections": [
+      {
+        "heading": "1. 使用原則",
+        "text": "僅用於經醫師診斷的偏頭痛急性發作，不可作預防用；依台灣頭痛學會 2022 急性準則，發作初期及早使用效果較佳（英明格仿單亦建議儘早給予，並指出在任何階段給予均具療效）。"
+      },
+      {
+        "heading": "2. 兩種劑型用法與上限",
+        "blocks": [
+          {
+            "items": [
+              "速溶錠 50 毫克（粉紅三角形）：雖名「速溶錠」，但不是口溶錠，須整顆配水吞服。成人一般單次 50 毫克（部分人依醫囑 100 毫克）；第一劑有效後若復發，至少隔 2 小時再追加，24 小時上限 300 毫克。",
+              "鼻用噴液劑 20 毫克：每次 20 毫克單劑使用；第一劑有效後若復發，至少隔 2 小時再追加，24 小時最多 2 次。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "3. 2 個必守紅線",
+        "blocks": [
+          {
+            "items": [
+              "第一劑完全沒效，同一次發作不可再用第二劑（兩劑型仿單規定皆同）。",
+              "心臟病、中風病史或高血壓者，請先看禁忌與警訊並問醫師（詳見本系列第 6 頁）。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "吃了一顆英明格完全沒效，可以隔兩小時再吃第二顆嗎？",
+        "answer": "不行。英明格速溶錠與鼻噴劑仿單皆明載，第一劑無效時同一次發作不可再用第二劑；僅在第一劑有效、之後又復發的情況下才可至少隔 2 小時追加。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "吃英明格、羅莎疼前必看：禁忌、交互作用與警訊",
+        "url": "../cards/migraine_triptan_safety_warnings.html"
+      }
+    ],
+    "altText": "頭痛與偏頭痛用藥衛教圖卡第 4 張：偏頭痛發作處方藥：英明格怎麼吃",
+    "keywords": "英明格、英明格怎麼吃、英明格速溶錠、英明格鼻噴劑、英明格沒效可以再吃嗎、Sumatriptan",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "藥局衛教助手製作者",
+    "references": [
+      {
+        "title": "英明格速溶錠 50 毫克（衛署藥輸字第024380號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024380%E8%99%9F"
+      },
+      {
+        "title": "英明格鼻用噴液劑 20 毫克（衛署藥輸字第023741號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC023741%E8%99%9F"
+      },
+      {
+        "title": "台灣頭痛學會《2022 偏頭痛急性治療準則》（PubMed）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36153693/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "headache_migraine",
+    "image": "img/migraine_acute_rizatan.webp",
+    "url": "https://rxaid.tw/cards/migraine_acute_rizatan.html",
+    "title": "偏頭痛發作處方藥：羅莎疼怎麼吃？劑量、上限與英得來交互作用",
+    "summary": "羅莎疼（Rizatriptan 5 毫克）僅用於偏頭痛急性發作，不能當預防藥。成人每次 5 或 10 毫克，復發至少隔 2 小時再追加，24 小時上限 30 毫克；若同時吃預防藥 propranolol（英得來），成人每次限 5 毫克、24 小時最多 3 次。心臟病、中風病史或高血壓者用前務必看禁忌並問醫師。",
+    "sections": [
+      {
+        "heading": "1. 使用原則",
+        "text": "僅用於經醫師診斷的偏頭痛急性發作，不可作預防用；依台灣頭痛學會 2022 急性準則，發作初期及早使用。"
+      },
+      {
+        "heading": "2. 羅莎疼 5 毫克用法與上限",
+        "blocks": [
+          {
+            "items": [
+              "成人：每次 5 或 10 毫克，復發至少隔 2 小時再追加，24 小時上限 30 毫克。",
+              "6 至 17 歲兒童與青少年：請依醫師指示劑量使用。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "3. 重要交互作用與提醒",
+        "blocks": [
+          {
+            "items": [
+              "併用 propranolol（如英得來）：propranolol 會提高羅莎疼體內濃度，成人每次限 5 毫克、24 小時最多 3 次（6–17 歲且 ≥40 公斤者 24 小時最多 5 毫克，未滿 40 公斤不可併用）。",
+              "第一劑無效時：第二劑在同次發作之療效未確立，請回診與醫師討論。",
+              "心臟病、中風病史或高血壓者，請先看禁忌與警訊並問醫師（詳見本系列第 6 頁）。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "我有在吃英得來（propranolol），吃羅莎疼要注意什麼？",
+        "answer": "成人併用時羅莎疼每次限 5 毫克、24 小時最多 3 次（兒少另有限制，依醫囑），領藥時務必主動告知目前所有用藥。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "吃英明格、羅莎疼前必看：禁忌、交互作用與警訊",
+        "url": "../cards/migraine_triptan_safety_warnings.html"
+      }
+    ],
+    "altText": "頭痛與偏頭痛用藥衛教圖卡第 5 張：偏頭痛發作處方藥：羅莎疼怎麼吃",
+    "keywords": "羅莎疼、羅莎疼怎麼吃、Rizatriptan、羅莎疼英得來交互作用、偏頭痛處方藥",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "藥局衛教助手製作者",
+    "references": [
+      {
+        "title": "羅莎疼錠 5 毫克（衛署藥製字第052537號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC052537%E8%99%9F"
+      },
+      {
+        "title": "台灣頭痛學會《2022 偏頭痛急性治療準則》（PubMed）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36153693/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "headache_migraine",
+    "image": "img/migraine_triptan_safety_warnings.webp",
+    "url": "https://rxaid.tw/cards/migraine_triptan_safety_warnings.html",
+    "title": "吃英明格、羅莎疼前必看：心血管禁忌、不可併用藥品與胸悶警訊",
+    "summary": "翠普坦類（英明格、羅莎疼）禁用於未控制高血壓與缺血性心臟病，英明格另禁用於中風／小中風病史、周邊血管疾病與嚴重肝功能受損；不可與 MAOI、麥角胺類或另一種翠普坦併用。用藥後若出現胸痛、胸悶或喉嚨緊，請立刻就醫且不要再用下一劑。",
+    "sections": [
+      {
+        "heading": "1. 心血管與器官禁用族群",
+        "blocks": [
+          {
+            "items": [
+              "英明格仿單另列明：中風或短暫性腦缺血（小中風）病史、周邊血管疾病、嚴重肝功能受損者禁用，且不建議用於 65 歲以上。"
+            ]
+          }
+        ],
+        "text": "未受控制的高血壓、缺血性心臟病禁用（兩藥皆同）。"
+      },
+      {
+        "heading": "2. 不可併用的藥品與交互作用",
+        "blocks": [
+          {
+            "items": [
+              "正在服用 MAOI 類藥物或停藥 2 週內禁用（兩藥皆同）。",
+              "英明格不可與麥角胺類併用；羅莎疼與麥角胺類須間隔至少 6 小時；兩種翠普坦類不可併用。",
+              "併用 SSRI／SNRI 抗憂鬱藥有血清素症候群通報，領藥時請主動告知所有用藥。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "3. 立即就醫警訊與日常安全",
+        "blocks": [
+          {
+            "items": [
+              "立即就醫：用藥後若出現胸痛、胸悶或喉嚨緊縮感，請立刻就醫評估，不要再用下一劑。",
+              "記下服藥時間：避免頭痛昏沉忘記吃過沒；不確定先問藥師，勿盲目補吃。",
+              "急性止痛藥每週不超過 2 天：若有心血管禁忌或不適合翠普坦類，可與醫師討論其他處方選項（如 CGRP 口服急性藥紐舒泰口溶錠 75 毫克，需要時每日最多 75 毫克）。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "聽說英明格很傷身或會成癮，痛起來都不敢吃怎麼辦？",
+        "answer": "經醫師評估適合者，可依醫囑在發作初期使用，能減少硬忍或亂吞成藥的風險；真正要注意的是遵守心血管禁忌，並將急性止痛藥控制在每週不超過 2 天。"
+      }
+    ],
+    "altText": "頭痛與偏頭痛用藥衛教圖卡第 6 張：吃英明格、羅莎疼前必看：禁忌、交互作用與警訊",
+    "keywords": "英明格禁忌、英明格副作用、英明格胸悶、羅莎疼禁忌、翠普坦交互作用、紐舒泰",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "藥局衛教助手製作者",
+    "references": [
+      {
+        "title": "英明格速溶錠 50 毫克（衛署藥輸字第024380號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC024380%E8%99%9F"
+      },
+      {
+        "title": "英明格鼻用噴液劑 20 毫克（衛署藥輸字第023741號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC023741%E8%99%9F"
+      },
+      {
+        "title": "羅莎疼錠 5 毫克（衛署藥製字第052537號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC052537%E8%99%9F"
+      },
+      {
+        "title": "紐舒泰口溶錠 75 毫克（衛部藥輸字第028633號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028633%E8%99%9F"
+      },
+      {
+        "title": "台灣頭痛學會《2022 偏頭痛急性治療準則》（PubMed）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36153693/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "headache_migraine",
+    "image": "img/migraine_preventive_oral_meds.webp",
+    "url": "https://rxaid.tw/cards/migraine_preventive_oral_meds.html",
+    "title": "偏頭痛口服預防藥：多久見效？英得來、妥泰、舒腦禁忌與立即就醫警訊",
+    "summary": "每月偏頭痛發作 4 天以上或急性藥常超每週 2 天，可與神經內科討論預防藥。口服預防藥不是止痛藥，常需規律服用數週至 2–3 個月才能評估效果；氣喘勿用英得來、孕婦及未採高度有效避孕女性禁用妥泰、憂鬱病史與帕金森氏症禁用舒腦。吃妥泰後視力突然模糊或眼痛、吃英得來後喘不過氣或快昏倒，應立即就醫。",
+    "sections": [
+      {
+        "heading": "1. 何時開始、多久見效？",
+        "blocks": [
+          {
+            "items": [
+              "須每天規律吃，不是止痛藥；依臨床指引（含英國 NHS／NICE 臨床路徑），口服藥常需穩定服用數週至 2–3 個月（約 8–12 週）才能客觀評估效果；依台灣頭痛學會 2022 預防準則，穩定控制一段時間（陣發性約 3–6 個月、慢性約 6–12 個月）後再由醫師評估逐步減量。"
+            ]
+          }
+        ],
+        "text": "每月偏頭痛發作 ≥ 4 天，或急性止痛藥常超過每週 2 天、療效不佳或有禁忌時，可與神經內科討論預防治療。"
+      },
+      {
+        "heading": "2. 3 類常見口服預防藥與禁忌",
+        "blocks": [
+          {
+            "items": [
+              "英得來（Propranolol）：核准適應症含偏頭痛；支氣管氣喘、心臟傳導阻斷、顯著心臟衰竭、竇性心動徐緩者切勿使用。留意心跳變慢或疲倦，不可自行突然停藥。有吃英得來者併用羅莎疼須減量（見本系列第 5 頁）。",
+              "妥泰（Topiramate）：常見手腳或臉部發麻；預防偏頭痛時，孕婦及有生育能力但未採高度有效避孕者禁用。依仿單規定，治療期間及停藥後 4 週內都須採取高度有效避孕；妥泰可能降低荷爾蒙避孕藥效果，使用全身性荷爾蒙避孕藥者應加用阻隔避孕法。",
+              "舒腦（Flunarizine）：常見嗜睡昏沉；台灣核准仿單適應症不含偏頭痛，須由醫師依臨床指引評估使用；有憂鬱病史或帕金森氏症者禁用。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "3. 副作用處理與立即就醫警訊",
+        "blocks": [
+          {
+            "items": [
+              "一般昏沉、手腳麻或覺得沒效：別自行停藥，帶著頭痛日記回診調整劑量或換藥。",
+              "立即就醫警訊：吃妥泰後視力突然模糊或眼痛（罕見急性近視與閉角型青光眼）、吃英得來後喘不過氣、呼吸困難或快昏倒。"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "吃妥泰覺得臉和手腳麻麻的，要立刻停藥嗎？",
+        "answer": "感覺異常是妥泰常見不良反應，請勿自行突然停藥，記錄困擾程度後回診請醫師調整劑量或換藥；但若出現視力突然模糊或眼痛，則應立即就醫。"
+      },
+      {
+        "question": "吃預防藥吃一兩週還是會頭痛，是不是沒效？",
+        "answer": "不一定。口服預防藥通常需穩定服用數週至 2–3 個月才能評估效果，建議持續寫頭痛日記，回診讓醫師客觀判斷。"
+      },
+      {
+        "question": "偏頭痛預防藥要吃一輩子嗎？",
+        "answer": "不一定。依台灣偏頭痛預防治療準則，穩定控制一段時間（陣發性 3–6 個月、慢性 6–12 個月）後，可與醫師討論逐步減量觀察。"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "偏頭痛發作處方藥：羅莎疼怎麼吃？（含英得來交互作用）",
+        "url": "../cards/migraine_acute_rizatan.html"
+      },
+      {
+        "title": "事前避孕藥怎麼吃？（含偏頭痛與避孕藥 FAQ）",
+        "url": "../cards/contraceptive_pills_how_to_take.html"
+      }
+    ],
+    "altText": "頭痛與偏頭痛用藥衛教圖卡第 7 張：偏頭痛口服預防藥：多久見效、禁忌與警訊",
+    "keywords": "偏頭痛預防藥、偏頭痛預防藥吃多久、英得來、妥泰副作用、妥泰手麻、妥泰眼痛、舒腦偏頭痛",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "藥局衛教助手製作者",
+    "references": [
+      {
+        "title": "英得來錠 20 公絲（衛署藥製字第007175號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC007175%E8%99%9F"
+      },
+      {
+        "title": "妥泰膜衣錠 100 毫克（衛署藥輸字第022508號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC022508%E8%99%9F"
+      },
+      {
+        "title": "舒腦膠囊 5 毫克（衛署藥製字第029572號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC029572%E8%99%9F"
+      },
+      {
+        "title": "台灣頭痛學會《2022 偏頭痛預防性治療準則》（PubMed）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36089629/"
+      },
+      {
+        "title": "NICE Guideline CG150",
+        "url": "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "headache_migraine",
+    "image": "img/migraine_cgrp_and_red_flags.webp",
+    "url": "https://rxaid.tw/cards/migraine_cgrp_and_red_flags.html",
+    "title": "偏頭痛 CGRP 針劑與口服新藥：用法、常見副作用與過敏警訊",
+    "summary": "新型 CGRP 偏頭痛預防治療包含皮下注射針劑（艾久維、恩疼停首次 2 針後每月 1 針）與口服新藥（艾妥達 60 毫克每日 1 次、紐舒泰 75 毫克陣發性隔日 1 次）。針劑常見注射處紅痛、艾妥達可能便秘、紐舒泰可能噁心；若出現喘不過氣、臉或喉嚨腫脹或快昏倒等過敏警訊，應立即就醫。",
+    "sections": [
+      {
+        "heading": "1. 新型 CGRP 預防治療（針劑與口服）",
+        "blocks": [
+          {
+            "items": [
+              "口服新藥：艾妥達錠 60 毫克（Atogepant，每日 1 次，適用每月 4 天以上成人偏頭痛預防）；紐舒泰口溶錠 75 毫克（Rimegepant，陣發性偏頭痛預防隔日 1 次）。"
+            ]
+          }
+        ],
+        "text": "皮下注射針劑：艾久維（Fremanezumab，225 毫克每月 1 次或 675 毫克每 3 個月 1 次）；恩疼停（Galcanezumab，首次起始劑量 240 毫克，連續施打 2 針 120 毫克，之後每月 1 針 120 毫克；註：100 mg/mL 劑型係用於叢發性頭痛，兩者不同）。"
+      },
+      {
+        "heading": "費用與健保提醒",
+        "text": "是否有健保給付，依藥品與個人條件而定，可能需要自費，請向神經內科確認。"
+      },
+      {
+        "heading": "2. 常見副作用與過敏立即就醫警訊",
+        "blocks": [
+          {
+            "items": [
+              "常見副作用：針劑常見注射處發紅、疼痛或硬結；艾妥達可能引起便秘或噁心；紐舒泰可能引起噁心。覺得不適或效果不佳，別自行停藥，帶著頭痛日記回診討論。",
+              "仿單上市後提醒：恩疼停仿單記載 CGRP 拮抗劑上市後曾有新發或惡化高血壓、雷諾氏症（手指腳趾遇冷變白變紫）通報；若本身有相關病史或新症狀請告知醫師。",
+              "出現過敏警訊立即就醫：喘不過氣、臉部或喉嚨腫脹、快昏倒（CGRP 類過敏反應可能在用藥後數天才發生，艾久維仿單記載可延遲至用藥後 1 個月內）。"
+            ]
+          }
+        ]
+      }
+    ],
+    "altText": "頭痛與偏頭痛用藥衛教圖卡第 8 張：偏頭痛 CGRP 針劑與口服新藥：用法、副作用與過敏警訊",
+    "keywords": "偏頭痛打針、CGRP針劑、艾久維、恩疼停、艾妥達、紐舒泰、CGRP副作用",
+    "updatedAt": "2026-12-25",
+    "sourceCheckedAt": "2026-12-25",
+    "revisionCredit": "藥局衛教助手製作者",
+    "references": [
+      {
+        "title": "艾久維注射液（衛部菌疫輸字第001138號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%8F%8C%E7%96%AB%E8%BC%B8%E5%AD%97%E7%AC%AC001138%E8%99%9F"
+      },
+      {
+        "title": "恩疼停注射劑（衛部菌疫輸字第001113號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%8F%8C%E7%96%AB%E8%BC%B8%E5%AD%97%E7%AC%AC001113%E8%99%9F"
+      },
+      {
+        "title": "艾妥達錠 60 毫克（衛部藥輸字第028682號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028682%E8%99%9F"
+      },
+      {
+        "title": "紐舒泰口溶錠 75 毫克（衛部藥輸字第028633號）",
+        "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%BC%B8%E5%AD%97%E7%AC%AC028633%E8%99%9F"
+      },
+      {
+        "title": "台灣頭痛學會《2022 偏頭痛預防性治療準則》（PubMed）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36089629/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
   }
 ]
