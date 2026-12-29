@@ -79,6 +79,9 @@
                 font-size: 1.25rem;
                 line-height: 1;
             }
+            .ptedu-top-spacer {
+                flex: 0 0 38px;
+            }
             .ptedu-top-star.active {
                 background: #fff1f2;
                 border-color: #fda4af;
@@ -168,6 +171,7 @@
                 if (ref.origin === global.location.origin) {
                     const p = normalizePathName(ref.pathname);
                     if (p.endsWith('favorites.html')) return { href: `${basePath}favorites.html`, label: '‹ 回到⭐ 常用' };
+                    if (p.endsWith('hub/pharmacy-tools.html') && page.type !== 'explorer') return { href: `${basePath}hub/pharmacy-tools.html`, label: '‹ 返回工具' };
                     if (p === '' || p.endsWith('index.html')) return { href: `${basePath}index.html`, label: '‹ 回藥師衛教' };
                     if (p.endsWith('public.html')) return { href: `${basePath}public.html`, label: '‹ 回民眾衛教' };
                     if (p.endsWith('calc.html')) return { href: `${basePath}calc.html`, label: '‹ 回醫藥計算器' };
@@ -175,9 +179,8 @@
                 }
             }
         } catch (err) {}
-        if (page.type === 'explorer') {
-            return { href: `${basePath}favorites.html`, label: '‹ ⭐ 常用' };
-        }
+        // 查詢工具頁本身已有「返回工具」，不是從常用等頁面進來時不另放返回鈕。
+        if (page.type === 'explorer') return null;
         return { href: `${basePath}calc.html`, label: '‹ 醫藥計算器' };
     }
 
@@ -189,10 +192,16 @@
         bar.className = 'ptedu-top-actions';
 
         const backInfo = getBackLink(page, basePath);
-        const backLink = doc.createElement('a');
-        backLink.className = 'ptedu-top-pill';
-        backLink.href = backInfo.href;
-        backLink.textContent = backInfo.label;
+        const backLink = doc.createElement(backInfo ? 'a' : 'span');
+        if (backInfo) {
+            backLink.className = 'ptedu-top-pill';
+            backLink.href = backInfo.href;
+            backLink.textContent = backInfo.label;
+        } else {
+            // 保留與星號同寬的空位，讓標題維持置中。
+            backLink.className = 'ptedu-top-spacer';
+            backLink.setAttribute('aria-hidden', 'true');
+        }
 
         const titleEl = doc.createElement('div');
         titleEl.className = 'ptedu-top-title';
