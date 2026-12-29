@@ -53,7 +53,7 @@ GSC 手動送件紀錄按月彙整。同月續送時，在當月檔案末尾追�
 
 2026-12-23 使用者指定：第三批其餘 6 頁（從 `cards/colchicine_use_and_safety.html` 起）送完後，單日配額若有剩，接著送最近完成的頁面。以下為截至當日已發布、尚無受理紀錄的圖卡，由新到舊排列，同系列依卡片順序。2026-12-25 使用者改定：舊的頁面優先，之後新建置的頁面排在清單最後。
 
-進度（2026-12-28 深夜）：網站已轉移至 `rxaid.tw`，送件改用 Search Console 資源 `rxaid.tw`，網址為 `https://rxaid.tw/cards/…`。第三批已全數受理；下列原清單（12/23 至 12/17）45 頁，以及 12/25、12/26、12/27 的頁面，均已受理或已收錄。12/28 新發布的 8 頁已處理 4 頁，尚餘腸胃與旅遊中成藥 4 頁，使用者指定：下次先檢查 `https://rxaid.tw/all-cards.html` 是否已收錄，未收錄就優先送出，再從 `cards/tcm_gi_travel_overview.html` 接續。詳見[送件紀錄](evidence/indexing-continuation-2026-12.md#day-2026-12-28-night)。
+進度（2026-12-29 深夜）：網站已轉移至 `rxaid.tw`，送件改用 Search Console 資源 `rxaid.tw`，網址為 `https://rxaid.tw/cards/…`。第三批與下列清單（至 12/29 新發布頁面為止）均已受理或已收錄，目前沒有待送頁面；使用者指定優先的 `https://rxaid.tw/all-cards.html` 也已受理。之後有新發布頁面時接到清單末尾，送件前先查是否已收錄。詳見[送件紀錄](evidence/indexing-continuation-2026-12.md#day-2026-12-29)。
 
 - 12/23 私密處搔癢（6 頁）：`cards/vulvar_itch_causes.html`、`cards/vulvar_itch_discharge_when_to_see_doctor.html`、`cards/vulvar_itch_creams.html`、`cards/vulvar_itch_otc_vaginal_tablet.html`、`cards/vulvar_itch_recurrent.html`、`cards/vulvar_itch_cleaning.html`
 - 12/22 小孩皮膚癢（7 頁）：`cards/child_skin_itch.html`、`cards/topical_cream_comparison.html`、`cards/child_topical_steroid.html`、`cards/household_itch_remedies.html`、`cards/mosquito_bite_itch_medicines.html`、`cards/mycomb_cream.html`、`cards/gentasone_cream.html`
@@ -72,6 +72,7 @@ GSC 手動送件紀錄按月彙整。同月續送時，在當月檔案末尾追�
 - 12/27 假牙黏著劑（4 頁）：`cards/denture_adhesive_apply.html`、`cards/denture_adhesive_remove.html`、`cards/denture_adhesive_not_holding.html`、`cards/denture_adhesive_safety.html`
 - 12/28 補養與代謝中成藥複方（4 頁）：`cards/tcm_tonic_metabolic_overview.html`、`cards/tcm_liuwei_dihuangwan_guide.html`、`cards/tcm_bawei_dihuangwan_guide.html`、`cards/tcm_fangfeng_tongshengsan_guide.html`
 - 12/28 腸胃與旅遊中成藥複方（4 頁）：`cards/tcm_gi_travel_overview.html`、`cards/tcm_pingweisan_guide.html`、`cards/tcm_anzhongsan_guide.html`、`cards/tcm_huoxiang_zhengqisan_guide.html`
+- 12/29 頭痛與偏頭痛用藥（8 頁）：`cards/headache_otc_paracetamol_vs_ibuprofen.html`、`cards/headache_extra_and_safe_dosing.html`、`cards/medication_overuse_headache.html`、`cards/migraine_acute_imigran.html`、`cards/migraine_acute_rizatan.html`、`cards/migraine_triptan_safety_warnings.html`、`cards/migraine_preventive_oral_meds.html`、`cards/migraine_cgrp_and_red_flags.html`
 
 其中 `ohta_isan.html` 曾於 2026-12-13 觀察到已收錄，`gout_flare_first_aid.html` 於 2026-12-21 因單日配額未受理。後續以當下 GSC 檢查結果為準。先前續送及已檢查的腸胃炎頁面，詳見 [12 月送件紀錄](evidence/indexing-continuation-2026-12.md)及[腸胃炎逐頁檢查紀錄](evidence/gastroenteritis-index-check-2026-12-19.md)。
 

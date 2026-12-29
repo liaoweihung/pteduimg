@@ -514,3 +514,27 @@
 | 44 | `cards/tcm_gi_travel_overview.html` | 已找到，目前尚未建立索引 | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
 
 「受理」以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 4 頁；受理不等於完成收錄。另有 39 頁已收錄，未送出。下次從 `cards/tcm_gi_travel_overview.html` 接續；同系列其餘 3 頁尚未檢查。
+
+<a id="day-2026-12-29"></a>
+
+## 2026-12-29 Search Console 索引要求續作（深夜）
+
+資源：`rxaid.tw`。台灣時間約 23:38–23:48。依使用者指定先檢查 `all-cards.html`，再接續清單。逐頁精確時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://rxaid.tw/`） | 檢查時狀態 | 結果 |
+|---:|---|---|---|
+| 1 | `all-cards.html` | 已找到，目前尚未建立索引 | 受理 |
+| 2 | `cards/tcm_gi_travel_overview.html` | 已找到，目前尚未建立索引 | 受理 |
+| 3 | `cards/tcm_pingweisan_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 4 | `cards/tcm_anzhongsan_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 5 | `cards/tcm_huoxiang_zhengqisan_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 6 | `cards/headache_otc_paracetamol_vs_ibuprofen.html` | 已找到，目前尚未建立索引 | 受理 |
+| 7 | `cards/headache_extra_and_safe_dosing.html` | Google 無法辨識的網址 | 受理 |
+| 8 | `cards/medication_overuse_headache.html` | Google 無法辨識的網址 | 受理 |
+| 9 | `cards/migraine_acute_imigran.html` | 已找到，目前尚未建立索引 | 受理 |
+| 10 | `cards/migraine_acute_rizatan.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 11 | `cards/migraine_triptan_safety_warnings.html` | 已找到，目前尚未建立索引 | 受理 |
+| 12 | `cards/migraine_preventive_oral_meds.html` | 已找到，目前尚未建立索引 | 受理 |
+| 13 | `cards/migraine_cgrp_and_red_flags.html` | Google 無法辨識的網址 | 受理 |
+
+「受理」以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 9 頁；受理不等於完成收錄。另有 4 頁已收錄，未送出。本次未出現「超過配額」，清單已全部處理完，沒有待送頁面。
