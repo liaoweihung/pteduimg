@@ -27,8 +27,10 @@ from urllib.parse import quote, urlparse
 
 try:
     from scripts import rule_fingerprints as rules_v2
+    from scripts.card_text_check import text_problems
 except ImportError:
     import rule_fingerprints as rules_v2
+    from card_text_check import text_problems
 
 ROOT = Path(__file__).resolve().parents[1]
 PM = "docs/project-management"
@@ -239,11 +241,9 @@ def _machine_snapshot(root, checked_at, page_ids=None):
         title = unescape(re.sub(r"<[^>]+>", "", h1[1])).strip() if h1 else (
             old["title"] if old else record.get("title") or primary[1]["title"])
         text_present = doc.has_class("article", "card-text-content")
-        text_parts = [record.get("summary", "")] + [s.get("text", "") for s in record.get("sections", [])]
         article = re.search(r'<article\b[^>]*class="card-text-content"[^>]*>(.*?)</article>', decoded, re.S)
         visible_text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", article[1] if article else ""))
-        text_ok = (text_present and bool(record.get("summary")) and bool(record.get("sections"))
-                   and all(t and re.sub(r"\s+", " ", t).strip() in visible_text for t in text_parts))
+        text_ok = text_present and not text_problems(record, source)
         refs = record.get("references", [])
         hrefs = {a.get("href") for a in doc.attrs("a")}
         refs_ok = refs and all(r.get("title") and urlparse(r.get("url", "")).scheme in {"https", "http"}

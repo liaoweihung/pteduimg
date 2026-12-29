@@ -1981,6 +1981,9 @@ def markdown_cell(value):
 
 
 def build_card_text_integration_report(card_content_index, source_root=None):
+    # Imported here: a checker is not a page-rendering rule (see rule_fingerprints.py, page domain).
+    from scripts.card_text_check import text_problems
+
     warn_forbidden_seo_words(card_content_index)
     rows = []
     success_count = 0
@@ -2015,23 +2018,8 @@ def build_card_text_integration_report(card_content_index, source_root=None):
             and html.unescape(h1_matches[0]).strip() == expected_title
         )
         alt_ok = bool(alt_match and expected_alt and html.unescape(alt_match.group(1)) == expected_alt)
-        sections = [section for section in (record.get("sections") or []) if isinstance(section, dict)]
-        html_text_ok = bool(
-            '<article class="card-text-content">' in page_html
-            and re.search(r'<details class="card-text-details"(?: open)?>', page_html)
-            and '<p class="card-summary">' in page_html
-            and expected_summary
-            and esc(expected_summary) in page_html
-            and sections
-            and all(
-                f"<h2>{esc(normalize_text(section.get('heading')))}</h2>" in page_html
-                and (
-                    f"<p>{render_section_text(normalize_text(section.get('text')))}</p>" in page_html
-                    or f"<p><strong>{render_section_text(normalize_text(section.get('text')))}</strong></p>" in page_html
-                )
-                for section in sections
-            )
-        )
+        text_errors = text_problems(record, page_html)
+        html_text_ok = not text_errors
         canonical_ok = bool(
             canonical_match
             and html.unescape(canonical_match.group(1)) == abs_url(page_for_image(image))
@@ -2047,7 +2035,8 @@ def build_card_text_integration_report(card_content_index, source_root=None):
         }
         for label, passed in checks.items():
             if not passed:
-                errors.append(f"{label} 未完成")
+                detail = f"（{'；'.join(text_errors)}）" if label == "HTML text" else ""
+                errors.append(f"{label} 未完成{detail}")
         if not page_path.exists():
             errors.insert(0, "頁面不存在")
         if not errors:

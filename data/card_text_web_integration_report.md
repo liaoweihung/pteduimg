@@ -1,7 +1,7 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：493
-- 失敗頁數：166
+- 成功加入文字頁數：659
+- 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -327,7 +327,7 @@
 | insomnia_medication | 利瑞卡（Pregabalin）吃了會想睡？神經痛藥與睡眠 | https://rxaid.tw/cards/insomnia_card10.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | insomnia_medication | 思樂康（Quetiapine）低劑量助眠？長期吃要注意什麼 | https://rxaid.tw/cards/insomnia_card11.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | insomnia_medication | 美妥平（Mirtazapine）吃了很想睡、胃口變好？用藥重點 | https://rxaid.tw/cards/insomnia_card12.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| insomnia_medication | 肌肉鬆弛劑會讓人想睡？舒肉筋、鬆得樂注意事項 | https://rxaid.tw/cards/insomnia_card13.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| insomnia_medication | 肌肉鬆弛劑會讓人想睡？舒肉筋、鬆得樂注意事項 | https://rxaid.tw/cards/insomnia_card13.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | insomnia_medication | 感冒糖漿、暈車藥可以當安眠藥嗎？佩你安也不適合 | https://rxaid.tw/cards/insomnia_card14.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | oral_patch_use | 口內貼片怎麼貼？正確使用步驟與脫落處理 | https://rxaid.tw/cards/oral_patch_use.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | oral_patch_use | 口內貼片種類、正反面與使用注意事項 | https://rxaid.tw/cards/oral_patch_use_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -338,9 +338,9 @@
 | ear | 耳藥水滴幾滴？懸空滴入，瓶口不要碰到耳朵 | https://rxaid.tw/cards/ear_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | ear | 點完耳藥水要按耳珠？輕壓幾下，幫助藥水流進耳道 | https://rxaid.tw/cards/ear_5.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | ear | 點完耳藥水要躺多久？保持姿勢約 5 分鐘，兩耳要分開點 | https://rxaid.tw/cards/ear_6.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| pediatric_cold_syrup | 舒痰液（Soltan）怎麼喝？兒童化痰藥水使用指南 | https://rxaid.tw/cards/ped_cold_soltan.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| pediatric_cold_syrup | 莫喀糖漿（Muco）怎麼喝？兒童化痰糖漿使用指南 | https://rxaid.tw/cards/ped_cold_muco.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| pediatric_cold_syrup | 息咳液（Sortuss）怎麼喝？兒童鎮咳祛痰藥水使用指南 | https://rxaid.tw/cards/ped_cold_sortuss.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| pediatric_cold_syrup | 舒痰液（Soltan）怎麼喝？兒童化痰藥水使用指南 | https://rxaid.tw/cards/ped_cold_soltan.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_cold_syrup | 莫喀糖漿（Muco）怎麼喝？兒童化痰糖漿使用指南 | https://rxaid.tw/cards/ped_cold_muco.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_cold_syrup | 息咳液（Sortuss）怎麼喝？兒童鎮咳祛痰藥水使用指南 | https://rxaid.tw/cards/ped_cold_sortuss.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | drug_weight_gain | 吃藥會讓我變胖嗎？抗憂鬱藥、精神科用藥、神經痛藥要注意 | https://rxaid.tw/cards/drug_weight_gain_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | drug_weight_gain | 類固醇、胰島素、避孕藥會讓人變胖嗎？5 類可能增重的藥物 | https://rxaid.tw/cards/drug_weight_gain_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | drug_weight_gain | 吃藥變胖可以換藥嗎？和醫師討論調整用藥的方向 | https://rxaid.tw/cards/drug_weight_gain_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -384,16 +384,16 @@
 | allergic_rhinitis | 口服抗組織胺能改善什麼？ | https://rxaid.tw/cards/allergic_rhinitis_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | allergic_rhinitis | 去鼻塞噴劑，只能短期用 | https://rxaid.tw/cards/allergic_rhinitis_05.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | allergic_rhinitis | 洗鼻用什麼水？何時要就醫？ | https://rxaid.tw/cards/allergic_rhinitis_06.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| ped_abx | 安莫西林／萬博黴素兒童藥水怎麼泡？要冰幾天？Amoxicillin 用法與起疹警訊 | https://rxaid.tw/cards/ped_abx_01.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| ped_abx | 優力黴素藥粉怎麼泡？幾 cc、要冰幾天？Cephalexin 兒童抗生素重點 | https://rxaid.tw/cards/ped_abx_02.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| ped_abx | 日舒／菌巴達兒童藥水怎麼泡？加水 9 mL、不用冰保存與劑量重點 | https://rxaid.tw/cards/ped_abx_03.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| ped_abx | 沙法克寧懸液劑怎麼喝？蠶豆症、未滿 2 個月禁忌與多喝水防曬重點 | https://rxaid.tw/cards/ped_abx_04.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| ped_abx | 滅菌靈懸液用粉劑怎麼泡、怎麼滴？嬰兒鵝口瘡劑量、喝奶間隔與保存重點 | https://rxaid.tw/cards/ped_abx_05.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| pediatric_cold_syrup | 停咳喜液／米瑞液怎麼喝？兒童止咳藥水濃度對照、劑量與注意事項 | https://rxaid.tw/cards/ped_cold_butamirate.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| pediatric_cold_syrup | 亞涕液／鼻福／通鼻液怎麼喝？兒童鼻塞藥水年齡限制、防重複用藥與睡前注意 | https://rxaid.tw/cards/ped_cold_triprolidine_pse.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| pediatric_cold_syrup | 舒安敏／喜驅敏內服液怎麼喝？與勝克敏濃度差一半別喝錯！兒童劑量與注意事項 | https://rxaid.tw/cards/ped_cold_levocetirizine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| pediatric_cold_syrup | 利達敏寧／宜敏靜／敏福糖漿怎麼喝？體重 30 公斤分界、不嗜睡與停藥檢驗重點 | https://rxaid.tw/cards/ped_cold_loratadine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| pediatric_gi_syrup | 兒童止吐藥水 Domperidone 怎麼喝？吐必止、平吐寧、胃利空的劑量原則與警訊 | https://rxaid.tw/cards/ped_gi_domperidone.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| ped_abx | 安莫西林／萬博黴素兒童藥水怎麼泡？要冰幾天？Amoxicillin 用法與起疹警訊 | https://rxaid.tw/cards/ped_abx_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| ped_abx | 優力黴素藥粉怎麼泡？幾 cc、要冰幾天？Cephalexin 兒童抗生素重點 | https://rxaid.tw/cards/ped_abx_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| ped_abx | 日舒／菌巴達兒童藥水怎麼泡？加水 9 mL、不用冰保存與劑量重點 | https://rxaid.tw/cards/ped_abx_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| ped_abx | 沙法克寧懸液劑怎麼喝？蠶豆症、未滿 2 個月禁忌與多喝水防曬重點 | https://rxaid.tw/cards/ped_abx_04.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| ped_abx | 滅菌靈懸液用粉劑怎麼泡、怎麼滴？嬰兒鵝口瘡劑量、喝奶間隔與保存重點 | https://rxaid.tw/cards/ped_abx_05.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_cold_syrup | 停咳喜液／米瑞液怎麼喝？兒童止咳藥水濃度對照、劑量與注意事項 | https://rxaid.tw/cards/ped_cold_butamirate.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_cold_syrup | 亞涕液／鼻福／通鼻液怎麼喝？兒童鼻塞藥水年齡限制、防重複用藥與睡前注意 | https://rxaid.tw/cards/ped_cold_triprolidine_pse.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_cold_syrup | 舒安敏／喜驅敏內服液怎麼喝？與勝克敏濃度差一半別喝錯！兒童劑量與注意事項 | https://rxaid.tw/cards/ped_cold_levocetirizine.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_cold_syrup | 利達敏寧／宜敏靜／敏福糖漿怎麼喝？體重 30 公斤分界、不嗜睡與停藥檢驗重點 | https://rxaid.tw/cards/ped_cold_loratadine.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pediatric_gi_syrup | 兒童止吐藥水 Domperidone 怎麼喝？吐必止、平吐寧、胃利空的劑量原則與警訊 | https://rxaid.tw/cards/ped_gi_domperidone.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | flu_oseltamivir | 成人得流感，克流感怎麼吃？ | https://rxaid.tw/cards/flu_oseltamivir_01.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | flu_oseltamivir | 孩子得流感，克流感吃多少？ | https://rxaid.tw/cards/flu_oseltamivir_02.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | flu_oseltamivir | 克流感居家泡製：整瓶配至 50 mL、每次喝 5 mL | https://rxaid.tw/cards/flu_oseltamivir_03.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -433,94 +433,94 @@
 | adult_cold_brands | 歐治鼻噴鼻液 0.1%：通鼻噴劑只能短期用 | https://rxaid.tw/cards/adult_cold_brands_08.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | allergic_rhinitis | 鼻噴劑分兩種：救急 vs 每天用 | https://rxaid.tw/cards/allergic_rhinitis_07.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | supplement_drug_qa | 保健品寫「服用抗凝血藥物者勿服」，我吃的降血壓藥算嗎？ | https://rxaid.tw/cards/bp_meds_anticoagulant_label.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| supplement_drug_qa | 吃抗生素可以吃益生菌嗎？要等藥吃完嗎？ | https://rxaid.tw/cards/antibiotic_probiotic_timing.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| supplement_drug_qa | 吃脈優可以吃鈣片嗎？ | https://rxaid.tw/cards/amlodipine_calcium_supplement.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| supplement_drug_qa | 吃抗生素可以吃益生菌嗎？要等藥吃完嗎？ | https://rxaid.tw/cards/antibiotic_probiotic_timing.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| supplement_drug_qa | 吃脈優可以吃鈣片嗎？ | https://rxaid.tw/cards/amlodipine_calcium_supplement.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | supplement_drug_qa | 吃胃藥可以吃益生菌嗎？ | https://rxaid.tw/cards/stomach_meds_probiotic.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | supplement_drug_qa | 長期吃胃藥（耐適恩），可以吃 B 群嗎？ | https://rxaid.tw/cards/ppi_vitamin_b.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| supplement_drug_qa | 吃降血壓藥，纖維粉要隔多久？ | https://rxaid.tw/cards/bp_meds_fiber_timing.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| supplement_drug_qa | 減安眠藥還是睡不好，可以加鎂、GABA、色胺酸嗎？ | https://rxaid.tw/cards/sleep_med_taper_supplements.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| supplement_drug_qa | 吃事前避孕藥，可以吃維他命 C 嗎？ | https://rxaid.tw/cards/contraceptive_pill_vitamin_c.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| supplement_drug_qa | 吃降血壓藥，纖維粉要隔多久？ | https://rxaid.tw/cards/bp_meds_fiber_timing.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| supplement_drug_qa | 減安眠藥還是睡不好，可以加鎂、GABA、色胺酸嗎？ | https://rxaid.tw/cards/sleep_med_taper_supplements.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| supplement_drug_qa | 吃事前避孕藥，可以吃維他命 C 嗎？ | https://rxaid.tw/cards/contraceptive_pill_vitamin_c.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | japan_meds_myths | 日本買的藥真的比較有效嗎？分 3 種情況看 | https://rxaid.tw/cards/japan_meds_more_effective.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| japan_meds_myths | 日本感冒藥吃了比較快好？差在 Dihydrocodeine 這個成分 | https://rxaid.tw/cards/japan_cold_medicine_dihydrocodeine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| japan_meds_myths | EVE 比台灣止痛藥有效？成分拆開來看 | https://rxaid.tw/cards/eve_vs_taiwan_ibuprofen.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| japan_meds_myths | 日本感冒藥吃了比較快好？差在 Dihydrocodeine 這個成分 | https://rxaid.tw/cards/japan_cold_medicine_dihydrocodeine.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| japan_meds_myths | EVE 比台灣止痛藥有效？成分拆開來看 | https://rxaid.tw/cards/eve_vs_taiwan_ibuprofen.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | japan_meds_myths | 台灣和日本的合利他命一樣嗎？強效錠、金強效錠都是日本輸入 | https://rxaid.tw/cards/alinamin_taiwan_vs_japan.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | japan_meds_myths | 從日本買藥回來，吃之前先看這 4 點 | https://rxaid.tw/cards/japan_meds_before_taking.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| adult_bloating | 為什麼容易脹氣？怎麼辦？什麼時候要看醫生 | https://rxaid.tw/cards/bloating_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| adult_bloating | 為什麼容易脹氣？怎麼辦？什麼時候要看醫生 | https://rxaid.tw/cards/bloating_what_to_do.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_bloating | 脹氣吃什麼藥？飯前還是飯後吃？消脹氣藥、胃藥、益生菌差在哪 | https://rxaid.tw/cards/bloating_medicines.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_bloating | 脹氣時，下一餐吃什麼？哪些食物容易脹氣 | https://rxaid.tw/cards/bloating_food.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| adult_bloating | 吃藥後開始脹氣，要停藥嗎？先問藥師 | https://rxaid.tw/cards/bloating_from_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| adult_bloating | 常脹氣，可以每天吃太田胃散嗎？空腹能吃嗎、誰要先問醫師 | https://rxaid.tw/cards/ohta_isan.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| hemorrhoids | 痔瘡怎麼辦？會自己好嗎？ | https://rxaid.tw/cards/hemorrhoids_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| hemorrhoids | 痔瘡流血要看醫生嗎？看什麼科？ | https://rxaid.tw/cards/hemorrhoids_bleeding.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| adult_bloating | 吃藥後開始脹氣，要停藥嗎？先問藥師 | https://rxaid.tw/cards/bloating_from_medicines.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| adult_bloating | 常脹氣，可以每天吃太田胃散嗎？空腹能吃嗎、誰要先問醫師 | https://rxaid.tw/cards/ohta_isan.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| hemorrhoids | 痔瘡怎麼辦？會自己好嗎？ | https://rxaid.tw/cards/hemorrhoids_what_to_do.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| hemorrhoids | 痔瘡流血要看醫生嗎？看什麼科？ | https://rxaid.tw/cards/hemorrhoids_bleeding.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | hemorrhoids | 痔瘡會變成癌症嗎？ | https://rxaid.tw/cards/hemorrhoids_cancer_worry.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| hemorrhoids | 痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪 | https://rxaid.tw/cards/hemorrhoids_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| hemorrhoids | 痔瘡藥膏怎麼擦？一天幾次、可以擦多久 | https://rxaid.tw/cards/hemorrhoids_ointment_how_to.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| hemorrhoids | 痔瘡塞劑怎麼用？成人塞約 2.5 公分深 | https://rxaid.tw/cards/hemorrhoids_suppository_how_to.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 痔瘡藥怎麼選？藥膏、塞劑、口服藥差在哪 | https://rxaid.tw/cards/hemorrhoids_medicines.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| hemorrhoids | 痔瘡藥膏怎麼擦？一天幾次、可以擦多久 | https://rxaid.tw/cards/hemorrhoids_ointment_how_to.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| hemorrhoids | 痔瘡塞劑怎麼用？成人塞約 2.5 公分深 | https://rxaid.tw/cards/hemorrhoids_suppository_how_to.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | gastroenteritis | 腸胃炎吃什麼？可以吃香蕉、喝豆漿嗎？ | https://rxaid.tw/cards/gastroenteritis_what_to_eat.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| gastroenteritis | 腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？ | https://rxaid.tw/cards/gastroenteritis_vomiting_cant_drink.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gastroenteritis | 腸胃炎（腸胃型感冒）多久會好？會發燒嗎？ | https://rxaid.tw/cards/gastroenteritis_how_long.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gastroenteritis | 腸胃炎要吃什麼藥？藥局可以買嗎？ | https://rxaid.tw/cards/gastroenteritis_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gastroenteritis | 腸胃炎會傳染嗎？要請假幾天？ | https://rxaid.tw/cards/gastroenteritis_contagious.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gastroenteritis | 得了諾羅病毒怎麼辦？傳染多久、漂白水怎麼消毒？ | https://rxaid.tw/cards/norovirus_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gastroenteritis | 腸胃炎要看醫生嗎？什麼時候要掛急診？ | https://rxaid.tw/cards/gastroenteritis_see_doctor.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_drugs | 愛克痰（小鳥粉）：化痰藥怎麼吃、顆粒／發泡錠差別與睡前／感冒藥注意 | https://rxaid.tw/cards/actein_acetylcysteine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_drugs | 龍角散：含在嘴裡、不用配水，舒緩咳嗽、痰卡喉嚨 | https://rxaid.tw/cards/ryukakusan_cough.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_drugs | 川貝枇杷膏：有藥證的是中藥成藥，看包裝上的「衛署成製」字號 | https://rxaid.tw/cards/chuanbei_pipa_gao.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_drugs | 鼻福錠：不是止咳藥，是改善鼻水鼻塞——鼻涕倒流引起的咳嗽會跟著改善 | https://rxaid.tw/cards/peace_tablets_adult.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_drugs | 甘草止咳水會上癮嗎？照醫師開的量短期喝，不要自己加量或長期喝 | https://rxaid.tw/cards/brown_mixture.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_drugs | 舒立效咳消配方：止乾咳的口含錠，有痰的咳嗽不適合 | https://rxaid.tw/cards/strepsils_dry_cough.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_symptoms | 咳嗽有痰、黃痰怎麼辦？黃痰不一定要吃抗生素 | https://rxaid.tw/cards/cough_phlegm_yellow_sputum.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_symptoms | 喉嚨癢一直乾咳怎麼辦？先潤喉，咳到睡不著再用止咳藥 | https://rxaid.tw/cards/cough_dry_itchy_throat.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_symptoms | 止咳藥 vs 化痰藥怎麼選？有痰先化痰，兩種可以一起吃但不要重複 | https://rxaid.tw/cards/cough_suppressant_or_expectorant.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_symptoms | 一直咳好不了？感冒後咳 2～3 週很常見，超過 3 週要看醫生 | https://rxaid.tw/cards/cough_persistent_see_doctor.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_symptoms | 晚上躺下就咳？常見是鼻涕倒流，先把上半身墊高 | https://rxaid.tw/cards/cough_at_night.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_symptoms | 咳嗽吃什麼？橘子、水梨可以吃，蜂蜜水、牛奶也可以喝 | https://rxaid.tw/cards/cough_what_to_eat.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| cough_symptoms | 沒感冒也一直咳？常見是過敏、鼻涕倒流、胃食道逆流或氣喘，要找原因 | https://rxaid.tw/cards/cough_without_cold.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_medicine | 胃藥怎麼選？先看成分，不看名氣 | https://rxaid.tw/cards/stomach_medicine_popular_brands.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_medicine | 胃散可以常常吃嗎？含小蘇打的胃藥注意 4 件事 | https://rxaid.tw/cards/stomach_medicine_baking_soda_caution.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_medicine | 克潰精（高麗菜精）是藥，不是保健食品 | https://rxaid.tw/cards/cabagin_kowa.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| probiotic_powder | 若元錠（強效若元錠／Wakamoto）：消化酵素＋乳酸菌胃腸藥，功效、一天吃幾顆與副作用 | https://rxaid.tw/cards/wakamoto_strong.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| probiotic_powder | 若元益生菌錠（白色包裝）：比菲德氏菌＋乳酸菌，與強效若元錠差別一次看 | https://rxaid.tw/cards/wakamoto_probiotic.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_pain_reflux | 胃食道逆流有哪些症狀？不只火燒心，喉嚨卡卡、久咳也可能是 | https://rxaid.tw/cards/gerd_symptoms.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_pain_reflux | 胃食道逆流怎麼辦？會自己好嗎？先調整這 5 件事 | https://rxaid.tw/cards/gerd_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_pain_reflux | 胃食道逆流吃什麼藥？偶爾發作藥局買，常常發作看醫生 | https://rxaid.tw/cards/gerd_medicines.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_pain_reflux | 胃食道逆流吃什麼？咖啡、牛奶不一定要全戒，先找出讓你發作的 | https://rxaid.tw/cards/gerd_food.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_pain_reflux | 胃痛怎麼辦？先看痛的位置和方式，這些情況要馬上就醫 | https://rxaid.tw/cards/stomach_pain_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_pain_reflux | 胃痛吃什麼？香蕉可以，牛奶不能顧胃 | https://rxaid.tw/cards/stomach_pain_food.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_pain_reflux | 胃痛、胃食道逆流要照胃鏡嗎？看什麼科？ | https://rxaid.tw/cards/stomach_endoscopy_when.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_medicine | 胃藥（PPI）可以長期吃嗎？停藥會反彈嗎？ | https://rxaid.tw/cards/ppi_long_term_stop.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_medicine | 得喜胃通 vs 耐適恩比較：差在哪、什麼時候吃？含福星定 | https://rxaid.tw/cards/ppi_brands_difference.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_medicine | 吃止痛藥、類固醇一定要配胃藥嗎？多數人短期吃不用，這些人要 | https://rxaid.tw/cards/painkiller_need_stomach_medicine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| pregnancy_minor_ailments | 懷孕胃酸逆流、胃痛可以吃什麼？先選這 2 類胃藥 | https://rxaid.tw/cards/pregnancy_minor_reflux.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| Hpylori_exam | 幽門桿菌檢查前要停胃藥嗎？吹氣、驗糞便前停 2 週 | https://rxaid.tw/cards/h_pylori_test_before.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| Hpylori_exam | 幽門桿菌除菌藥怎麼吃？胃藥和抗生素一起吃，連續吃完 | https://rxaid.tw/cards/h_pylori_treatment_how_to_take.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gastroenteritis | 腸胃炎吃什麼吐什麼，連水都喝不下怎麼辦？ | https://rxaid.tw/cards/gastroenteritis_vomiting_cant_drink.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gastroenteritis | 腸胃炎（腸胃型感冒）多久會好？會發燒嗎？ | https://rxaid.tw/cards/gastroenteritis_how_long.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gastroenteritis | 腸胃炎要吃什麼藥？藥局可以買嗎？ | https://rxaid.tw/cards/gastroenteritis_medicines.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gastroenteritis | 腸胃炎會傳染嗎？要請假幾天？ | https://rxaid.tw/cards/gastroenteritis_contagious.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gastroenteritis | 得了諾羅病毒怎麼辦？傳染多久、漂白水怎麼消毒？ | https://rxaid.tw/cards/norovirus_what_to_do.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gastroenteritis | 腸胃炎要看醫生嗎？什麼時候要掛急診？ | https://rxaid.tw/cards/gastroenteritis_see_doctor.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_drugs | 愛克痰（小鳥粉）：化痰藥怎麼吃、顆粒／發泡錠差別與睡前／感冒藥注意 | https://rxaid.tw/cards/actein_acetylcysteine.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_drugs | 龍角散：含在嘴裡、不用配水，舒緩咳嗽、痰卡喉嚨 | https://rxaid.tw/cards/ryukakusan_cough.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_drugs | 川貝枇杷膏：有藥證的是中藥成藥，看包裝上的「衛署成製」字號 | https://rxaid.tw/cards/chuanbei_pipa_gao.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_drugs | 鼻福錠：不是止咳藥，是改善鼻水鼻塞——鼻涕倒流引起的咳嗽會跟著改善 | https://rxaid.tw/cards/peace_tablets_adult.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_drugs | 甘草止咳水會上癮嗎？照醫師開的量短期喝，不要自己加量或長期喝 | https://rxaid.tw/cards/brown_mixture.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_drugs | 舒立效咳消配方：止乾咳的口含錠，有痰的咳嗽不適合 | https://rxaid.tw/cards/strepsils_dry_cough.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_symptoms | 咳嗽有痰、黃痰怎麼辦？黃痰不一定要吃抗生素 | https://rxaid.tw/cards/cough_phlegm_yellow_sputum.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_symptoms | 喉嚨癢一直乾咳怎麼辦？先潤喉，咳到睡不著再用止咳藥 | https://rxaid.tw/cards/cough_dry_itchy_throat.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_symptoms | 止咳藥 vs 化痰藥怎麼選？有痰先化痰，兩種可以一起吃但不要重複 | https://rxaid.tw/cards/cough_suppressant_or_expectorant.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_symptoms | 一直咳好不了？感冒後咳 2～3 週很常見，超過 3 週要看醫生 | https://rxaid.tw/cards/cough_persistent_see_doctor.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_symptoms | 晚上躺下就咳？常見是鼻涕倒流，先把上半身墊高 | https://rxaid.tw/cards/cough_at_night.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_symptoms | 咳嗽吃什麼？橘子、水梨可以吃，蜂蜜水、牛奶也可以喝 | https://rxaid.tw/cards/cough_what_to_eat.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| cough_symptoms | 沒感冒也一直咳？常見是過敏、鼻涕倒流、胃食道逆流或氣喘，要找原因 | https://rxaid.tw/cards/cough_without_cold.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_medicine | 胃藥怎麼選？先看成分，不看名氣 | https://rxaid.tw/cards/stomach_medicine_popular_brands.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_medicine | 胃散可以常常吃嗎？含小蘇打的胃藥注意 4 件事 | https://rxaid.tw/cards/stomach_medicine_baking_soda_caution.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_medicine | 克潰精（高麗菜精）是藥，不是保健食品 | https://rxaid.tw/cards/cabagin_kowa.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| probiotic_powder | 若元錠（強效若元錠／Wakamoto）：消化酵素＋乳酸菌胃腸藥，功效、一天吃幾顆與副作用 | https://rxaid.tw/cards/wakamoto_strong.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| probiotic_powder | 若元益生菌錠（白色包裝）：比菲德氏菌＋乳酸菌，與強效若元錠差別一次看 | https://rxaid.tw/cards/wakamoto_probiotic.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_pain_reflux | 胃食道逆流有哪些症狀？不只火燒心，喉嚨卡卡、久咳也可能是 | https://rxaid.tw/cards/gerd_symptoms.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_pain_reflux | 胃食道逆流怎麼辦？會自己好嗎？先調整這 5 件事 | https://rxaid.tw/cards/gerd_what_to_do.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_pain_reflux | 胃食道逆流吃什麼藥？偶爾發作藥局買，常常發作看醫生 | https://rxaid.tw/cards/gerd_medicines.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_pain_reflux | 胃食道逆流吃什麼？咖啡、牛奶不一定要全戒，先找出讓你發作的 | https://rxaid.tw/cards/gerd_food.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_pain_reflux | 胃痛怎麼辦？先看痛的位置和方式，這些情況要馬上就醫 | https://rxaid.tw/cards/stomach_pain_what_to_do.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_pain_reflux | 胃痛吃什麼？香蕉可以，牛奶不能顧胃 | https://rxaid.tw/cards/stomach_pain_food.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_pain_reflux | 胃痛、胃食道逆流要照胃鏡嗎？看什麼科？ | https://rxaid.tw/cards/stomach_endoscopy_when.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_medicine | 胃藥（PPI）可以長期吃嗎？停藥會反彈嗎？ | https://rxaid.tw/cards/ppi_long_term_stop.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_medicine | 得喜胃通 vs 耐適恩比較：差在哪、什麼時候吃？含福星定 | https://rxaid.tw/cards/ppi_brands_difference.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_medicine | 吃止痛藥、類固醇一定要配胃藥嗎？多數人短期吃不用，這些人要 | https://rxaid.tw/cards/painkiller_need_stomach_medicine.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| pregnancy_minor_ailments | 懷孕胃酸逆流、胃痛可以吃什麼？先選這 2 類胃藥 | https://rxaid.tw/cards/pregnancy_minor_reflux.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| Hpylori_exam | 幽門桿菌檢查前要停胃藥嗎？吹氣、驗糞便前停 2 週 | https://rxaid.tw/cards/h_pylori_test_before.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| Hpylori_exam | 幽門桿菌除菌藥怎麼吃？胃藥和抗生素一起吃，連續吃完 | https://rxaid.tw/cards/h_pylori_treatment_how_to_take.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | Hpylori_exam | 誰需要檢查胃幽門螺旋桿菌？ | https://rxaid.tw/cards/Exame_Hpylore.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | Hpylori_exam | 保胃五招 | https://rxaid.tw/cards/5_ways_stomatch.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | Hpylori_exam | 胃幽門螺旋桿菌檢查原理 | https://rxaid.tw/cards/methodology_of_exam_Hp.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | Hpylori_exam | 胃幽門螺旋桿菌治療方式 | https://rxaid.tw/cards/treatment_of_Hpylore.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| nausea_adult | 突然噁心想吐怎麼辦？先查近期新吃藥與 4 大常見原因 | https://rxaid.tw/cards/nausea_causes_what_to_do.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| nausea_adult | 一直想吐卻吐不出來、早上刷牙乾嘔？常見原因、安全舒緩與為什麼別自己催吐 | https://rxaid.tw/cards/dry_heaving_morning_nausea.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| nausea_adult | 一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準 | https://rxaid.tw/cards/vomiting_which_doctor_red_flags.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| nausea_adult | 頭暈或頭痛又想吐怎麼辦？先分天旋地轉還是偏頭痛再就醫 | https://rxaid.tw/cards/dizziness_headache_nausea.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| nausea_adult | 想吐可以吃表飛鳴、太田胃散或正露丸嗎？先看這幾類常見腸胃藥誰才對症 | https://rxaid.tw/cards/nausea_otc_gi_meds_comparison.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| nausea_adult | 想吐藥局買得到止吐藥嗎？口服藥、止吐針與塞劑差別一次看 | https://rxaid.tw/cards/antiemetics_pharmacy_vs_prescription.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| nausea_adult | 想吐可以吃什麼、喝什麼？先別急著吃酸梅、喝可樂或直接灌舒跑 | https://rxaid.tw/cards/nausea_what_to_eat_drink.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| nausea_adult | 吃太飽、胃痛胃脹或胃食道逆流一直想吐？空腹與飯後緩解及用藥時機 | https://rxaid.tw/cards/stomach_pain_bloating_gerd_nausea.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| nausea_adult | 胃鏡正常卻天天想吐？自律神經失調、焦慮反胃怎麼分辨與就醫科別 | https://rxaid.tw/cards/anxiety_autonomic_nausea_normal_endoscopy.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| nausea_adult | 吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則 | https://rxaid.tw/cards/medication_induced_nausea_stop_or_not.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| nausea_adult | 打瘦瘦針（猛健樂、週纖達）噁心想吐、胃脹氣怎麼辦？飲食與腸胃藥搭配提醒 | https://rxaid.tw/cards/glp1_mounjaro_wegovy_nausea.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| fall_wound | OK繃怎麼貼才對？清潔擦乾再貼，每天至少換 1 次 | https://rxaid.tw/cards/ok_bandage_how_to_apply.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| fall_wound | 關節＆防水 OK繃怎麼貼？剪開貼法不卡卡，防水 4 訣竅 | https://rxaid.tw/cards/ok_bandage_joint_waterproof.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| colonoscopy_prep | 大腸鏡前 3 天到當天怎麼準備？一張時間軸看懂 | https://rxaid.tw/cards/colonoscopy_prep_timeline.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| colonoscopy_prep | 低渣飲食前 3 天吃什麼？外食、超商直接選 | https://rxaid.tw/cards/colonoscopy_low_residue_diet.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| colonoscopy_prep | 低渣飲食可以喝咖啡、豆漿、吃香蕉嗎？ | https://rxaid.tw/cards/colonoscopy_food_traffic_light.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| colonoscopy_prep | 保可淨、耐福力散等清腸劑怎麼喝？ | https://rxaid.tw/cards/colonoscopy_bowel_prep_meds.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| colonoscopy_prep | 清腸劑多久會拉？拉出清水還要喝第 2 劑嗎？ | https://rxaid.tw/cards/colonoscopy_prep_troubleshoot.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| colonoscopy_prep | 無痛大腸鏡一定要人陪嗎？麻醉與卸甲提醒 | https://rxaid.tw/cards/colonoscopy_sedation_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| colonoscopy_prep | 做大腸鏡前哪些藥要停？帶藥袋先問醫師 | https://rxaid.tw/cards/colonoscopy_stop_meds.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| colonoscopy_prep | 生理期或有痔瘡，可以做大腸鏡嗎？ | https://rxaid.tw/cards/colonoscopy_period_hemorrhoids.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| colonoscopy_prep | 糞便潛血陽性一定要做大腸鏡嗎？ | https://rxaid.tw/cards/colonoscopy_fobt_positive.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| colonoscopy_prep | 大腸鏡切息肉後吃什麼？這些警訊快急診 | https://rxaid.tw/cards/colonoscopy_post_polypectomy.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| nausea_adult | 突然噁心想吐怎麼辦？先查近期新吃藥與 4 大常見原因 | https://rxaid.tw/cards/nausea_causes_what_to_do.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nausea_adult | 一直想吐卻吐不出來、早上刷牙乾嘔？常見原因、安全舒緩與為什麼別自己催吐 | https://rxaid.tw/cards/dry_heaving_morning_nausea.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nausea_adult | 一直吐或吐出苦水該看哪一科？看吐出物顏色與決定門診或急診的標準 | https://rxaid.tw/cards/vomiting_which_doctor_red_flags.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nausea_adult | 頭暈或頭痛又想吐怎麼辦？先分天旋地轉還是偏頭痛再就醫 | https://rxaid.tw/cards/dizziness_headache_nausea.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nausea_adult | 想吐可以吃表飛鳴、太田胃散或正露丸嗎？先看這幾類常見腸胃藥誰才對症 | https://rxaid.tw/cards/nausea_otc_gi_meds_comparison.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nausea_adult | 想吐藥局買得到止吐藥嗎？口服藥、止吐針與塞劑差別一次看 | https://rxaid.tw/cards/antiemetics_pharmacy_vs_prescription.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nausea_adult | 想吐可以吃什麼、喝什麼？先別急著吃酸梅、喝可樂或直接灌舒跑 | https://rxaid.tw/cards/nausea_what_to_eat_drink.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nausea_adult | 吃太飽、胃痛胃脹或胃食道逆流一直想吐？空腹與飯後緩解及用藥時機 | https://rxaid.tw/cards/stomach_pain_bloating_gerd_nausea.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nausea_adult | 胃鏡正常卻天天想吐？自律神經失調、焦慮反胃怎麼分辨與就醫科別 | https://rxaid.tw/cards/anxiety_autonomic_nausea_normal_endoscopy.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nausea_adult | 吃藥後一直噁心想吐，可以先自己停藥嗎？抗生素、身心科藥與常見用藥處理原則 | https://rxaid.tw/cards/medication_induced_nausea_stop_or_not.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| nausea_adult | 打瘦瘦針（猛健樂、週纖達）噁心想吐、胃脹氣怎麼辦？飲食與腸胃藥搭配提醒 | https://rxaid.tw/cards/glp1_mounjaro_wegovy_nausea.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| fall_wound | OK繃怎麼貼才對？清潔擦乾再貼，每天至少換 1 次 | https://rxaid.tw/cards/ok_bandage_how_to_apply.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| fall_wound | 關節＆防水 OK繃怎麼貼？剪開貼法不卡卡，防水 4 訣竅 | https://rxaid.tw/cards/ok_bandage_joint_waterproof.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| colonoscopy_prep | 大腸鏡前 3 天到當天怎麼準備？一張時間軸看懂 | https://rxaid.tw/cards/colonoscopy_prep_timeline.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| colonoscopy_prep | 低渣飲食前 3 天吃什麼？外食、超商直接選 | https://rxaid.tw/cards/colonoscopy_low_residue_diet.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| colonoscopy_prep | 低渣飲食可以喝咖啡、豆漿、吃香蕉嗎？ | https://rxaid.tw/cards/colonoscopy_food_traffic_light.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| colonoscopy_prep | 保可淨、耐福力散等清腸劑怎麼喝？ | https://rxaid.tw/cards/colonoscopy_bowel_prep_meds.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| colonoscopy_prep | 清腸劑多久會拉？拉出清水還要喝第 2 劑嗎？ | https://rxaid.tw/cards/colonoscopy_prep_troubleshoot.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| colonoscopy_prep | 無痛大腸鏡一定要人陪嗎？麻醉與卸甲提醒 | https://rxaid.tw/cards/colonoscopy_sedation_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| colonoscopy_prep | 做大腸鏡前哪些藥要停？帶藥袋先問醫師 | https://rxaid.tw/cards/colonoscopy_stop_meds.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| colonoscopy_prep | 生理期或有痔瘡，可以做大腸鏡嗎？ | https://rxaid.tw/cards/colonoscopy_period_hemorrhoids.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| colonoscopy_prep | 糞便潛血陽性一定要做大腸鏡嗎？ | https://rxaid.tw/cards/colonoscopy_fobt_positive.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| colonoscopy_prep | 大腸鏡切息肉後吃什麼？這些警訊快急診 | https://rxaid.tw/cards/colonoscopy_post_polypectomy.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pinworm_anal_itch | 小孩半夜一直抓屁股，是蟯蟲嗎？ | https://rxaid.tw/cards/pinworm_at_night.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pinworm_anal_itch | 大便有白白一條，是蟯蟲還是食物纖維？ | https://rxaid.tw/cards/white_thread_in_stool.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pinworm_anal_itch | 蟯蟲會自己好嗎？為什麼好了又癢？ | https://rxaid.tw/cards/pinworm_reinfection.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -535,46 +535,46 @@
 | pinworm_anal_itch | 屁股癢是大腸癌嗎？肛門出血、腫塊該看哪一科？ | https://rxaid.tw/cards/anal_itch_when_to_seek_care.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | travel_medication | 胰島素、針頭和保冷袋怎麼帶？ | https://rxaid.tw/cards/travel_insulin_cold_storage.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | travel_medication | 去韓國帶管制藥，什麼時候要申請？ | https://rxaid.tw/cards/korea_controlled_medicine_permit.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| stomach_medicine | 張國周強胃散可以天天吃嗎？吃久胃壁會變薄嗎？ | https://rxaid.tw/cards/chang_kuo_chou_stomach_powder.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_medicine | 金十字胃腸藥可以每天吃嗎？不會讓胃壁變薄，但別連吃超過 14 天 | https://rxaid.tw/cards/golden_cross_stomach_powder.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_medicine | 張國周強胃散可以天天吃嗎？吃久胃壁會變薄嗎？ | https://rxaid.tw/cards/chang_kuo_chou_stomach_powder.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_medicine | 金十字胃腸藥可以每天吃嗎？不會讓胃壁變薄，但別連吃超過 14 天 | https://rxaid.tw/cards/golden_cross_stomach_powder.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | stomach_medicine | 張國周強胃散 vs 金十字胃腸藥差在哪？怎麼選比較溫和？ | https://rxaid.tw/cards/chang_kuo_chou_vs_golden_cross.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | stomach_medicine | 艾胃逆服怎麼吃？飯後嚼碎吃，每次 2 錠、一天 3 次 | https://rxaid.tw/cards/alginos_chewable.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| stomach_medicine | 碳酸鈣怎麼吃？制酸胃藥與補鈣兩種用途一次看懂 | https://rxaid.tw/cards/calcium_carbonate_antacid.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| stomach_medicine | 寧適錠怎麼吃？飯後、飯間或睡前嚼碎吞服 | https://rxaid.tw/cards/ningshih_tablets.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| stomach_medicine | 碳酸鈣怎麼吃？制酸胃藥與補鈣兩種用途一次看懂 | https://rxaid.tw/cards/calcium_carbonate_antacid.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_medicine | 寧適錠怎麼吃？飯後、飯間或睡前嚼碎吞服 | https://rxaid.tw/cards/ningshih_tablets.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_bloating | 加斯克兒錠怎麼吃？飯前還是飯後、一次幾顆、是胃藥嗎 | https://rxaid.tw/cards/kascoal_tablets.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| adult_bloating | 消脹氣藥加斯克兒、加斯朗、氣通、胃爾康是同一種藥嗎？ | https://rxaid.tw/cards/dimethicone_simethicone_brands.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| probiotic_powder | 阿德比膠囊怎麼吃？小孩與成人用量、嬰兒先就醫與注意事項 | https://rxaid.tw/cards/antibiophilus_capsules.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| probiotic_powder | 欣表飛鳴錠可以天天吃嗎？怎麼吃、吃多久與「表飛鳴－樂散」差別 | https://rxaid.tw/cards/shin_biofermin_s.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| probiotic_powder | 若元錠、欣表飛鳴、表飛鳴－樂散怎麼選？能天天吃或一起吃嗎？ | https://rxaid.tw/cards/wakamoto_vs_biofermin.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| adult_bloating | 消脹氣藥加斯克兒、加斯朗、氣通、胃爾康是同一種藥嗎？ | https://rxaid.tw/cards/dimethicone_simethicone_brands.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| probiotic_powder | 阿德比膠囊怎麼吃？小孩與成人用量、嬰兒先就醫與注意事項 | https://rxaid.tw/cards/antibiophilus_capsules.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| probiotic_powder | 欣表飛鳴錠可以天天吃嗎？怎麼吃、吃多久與「表飛鳴－樂散」差別 | https://rxaid.tw/cards/shin_biofermin_s.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| probiotic_powder | 若元錠、欣表飛鳴、表飛鳴－樂散怎麼選？能天天吃或一起吃嗎？ | https://rxaid.tw/cards/wakamoto_vs_biofermin.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | diarrhea_drugs | 正露丸怎麼吃？喇叭牌用法、年齡限制與常見爭議一次看 | https://rxaid.tw/cards/seirogan_pills.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| constipation_medicines | 氧化鎂怎麼吃？飯前還飯後、能長期吃嗎與藥物間隔 | https://rxaid.tw/cards/magnesium_oxide_constipation.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| supplement_drug_qa | 鳳梨酵素是消炎消腫還是助消化？藥品和保健品差在這 | https://rxaid.tw/cards/bromelain_enzyme.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gout_uric_acid | 痛風是怎麼來的？尿酸太高結晶卡在關節，喝酒、脫水、斷食都會誘發 | https://rxaid.tw/cards/gout_causes_uric_acid_crystals.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| constipation_medicines | 氧化鎂怎麼吃？飯前還飯後、能長期吃嗎與藥物間隔 | https://rxaid.tw/cards/magnesium_oxide_constipation.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| supplement_drug_qa | 鳳梨酵素是消炎消腫還是助消化？藥品和保健品差在這 | https://rxaid.tw/cards/bromelain_enzyme.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_uric_acid | 痛風是怎麼來的？尿酸太高結晶卡在關節，喝酒、脫水、斷食都會誘發 | https://rxaid.tw/cards/gout_causes_uric_acid_crystals.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | gout_uric_acid | 怎麼知道是痛風？半夜突然關節紅腫劇痛，大腳趾最常見 | https://rxaid.tw/cards/gout_symptoms_and_diagnosis.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| gout_uric_acid | 尿酸多少算高？超過 7.0 mg/dL 是高尿酸，痛風要降到 6.0 以下 | https://rxaid.tw/cards/gout_uric_acid_levels.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gout_uric_acid | 痛風發作怎麼辦？儘早就醫、冰敷多喝水，已在吃的降尿酸藥不要停 | https://rxaid.tw/cards/gout_flare_first_aid.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gout_uric_acid | 秋水仙素怎麼吃？發作時第一天最多 1.5 mg，預防時每天最多 1 mg | https://rxaid.tw/cards/colchicine_use_and_safety.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gout_uric_acid | 降尿酸藥有哪些？allopurinol、febuxostat、benzbromarone 副作用與會不會傷肝腎 | https://rxaid.tw/cards/urate_lowering_medicines_safety.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gout_uric_acid | 降尿酸藥要吃一輩子嗎？通常要長期吃，剛開始吃反而容易發作 | https://rxaid.tw/cards/gout_urate_lowering_long_term.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gout_uric_acid | 痛風飲食禁忌表：內臟、酒、含糖飲料要避免，蛋、奶、蔬果可以吃 | https://rxaid.tw/cards/gout_diet_food_choices.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gout_uric_acid | 痛風可以吃什麼魚、肉、豆、水果？豆漿適量、香蕉柿子都可以 | https://rxaid.tw/cards/gout_diet_fish_meat_soy_fruit.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| gout_uric_acid | 尿酸怎麼降？每天喝水 2000 c.c.、避開酒和含糖飲料，保健品沒有推薦 | https://rxaid.tw/cards/gout_lifestyle_uric_acid.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| gout_uric_acid | 尿酸多少算高？超過 7.0 mg/dL 是高尿酸，痛風要降到 6.0 以下 | https://rxaid.tw/cards/gout_uric_acid_levels.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_uric_acid | 痛風發作怎麼辦？儘早就醫、冰敷多喝水，已在吃的降尿酸藥不要停 | https://rxaid.tw/cards/gout_flare_first_aid.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_uric_acid | 秋水仙素怎麼吃？發作時第一天最多 1.5 mg，預防時每天最多 1 mg | https://rxaid.tw/cards/colchicine_use_and_safety.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_uric_acid | 降尿酸藥有哪些？allopurinol、febuxostat、benzbromarone 副作用與會不會傷肝腎 | https://rxaid.tw/cards/urate_lowering_medicines_safety.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_uric_acid | 降尿酸藥要吃一輩子嗎？通常要長期吃，剛開始吃反而容易發作 | https://rxaid.tw/cards/gout_urate_lowering_long_term.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_uric_acid | 痛風飲食禁忌表：內臟、酒、含糖飲料要避免，蛋、奶、蔬果可以吃 | https://rxaid.tw/cards/gout_diet_food_choices.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_uric_acid | 痛風可以吃什麼魚、肉、豆、水果？豆漿適量、香蕉柿子都可以 | https://rxaid.tw/cards/gout_diet_fish_meat_soy_fruit.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| gout_uric_acid | 尿酸怎麼降？每天喝水 2000 c.c.、避開酒和含糖飲料，保健品沒有推薦 | https://rxaid.tw/cards/gout_lifestyle_uric_acid.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | gout_drugs | Colchicine（秋水仙素）怎麼用？發作與預防劑量、副作用與交互作用 | https://rxaid.tw/cards/gout_drug_colchicine.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | gout_drugs | Allopurinol 怎麼吃？降尿酸機轉、HLA-B*5801 基因與皮膚過敏警訊 | https://rxaid.tw/cards/gout_drug_allopurinol.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | gout_drugs | Febuxostat（福避痛）怎麼用？劑量、心血管與肝功能警語、禁用藥物 | https://rxaid.tw/cards/gout_drug_febuxostat.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | gout_drugs | Benzbromarone（優力康）怎麼用？肝功能監測、多喝水防結石與五大禁忌 | https://rxaid.tw/cards/gout_drug_benzbromarone.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | adult_cold_brands | 布洛芬（Ibuprofen）比較不傷胃怎麼吃？200 mg、400 mg 用法與傷腎提醒 | https://rxaid.tw/cards/ibuprofen_painkiller_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| rx_nsaid_meds | 克他服寧、待可服寧是什麼藥？Diclofenac potassium用法與注意事項 | https://rxaid.tw/cards/cataflam_diclofenac_oral.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| rx_nsaid_meds | 希樂葆（Celecoxib）比較不傷胃，但不是零風險：用法與注意事項 | https://rxaid.tw/cards/celebrex_celecoxib.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| rx_nsaid_meds | 萬克適、伊托、息樂炎是同一種藥嗎？Etoricoxib 用法與注意事項 | https://rxaid.tw/cards/arcoxia_etoricoxib_generics.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| rx_nsaid_meds | 服他寧 75 毫克長效錠（Voltaren SR）一天吃幾顆？用法與注意事項 | https://rxaid.tw/cards/voltaren_sr_diclofenac_sodium.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| voren_diclofenac | 非炎鉀糖衣錠 25／50 毫克（Voren-K）飯前還是飯後吃？用法、上限與注意事項 | https://rxaid.tw/cards/voren_k_tablets_25_50mg.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| voren_diclofenac | 非炎腸溶錠 25／50 毫克與腸溶微粒膠囊 50 毫克：可以剝半磨粉嗎？用法與注意事項 | https://rxaid.tw/cards/voren_enteric_tablets_capsules.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| voren_diclofenac | 非炎徐放膜衣錠 100 毫克（Voren SR）一天吃幾顆？可以剝半嗎？用法與注意事項 | https://rxaid.tw/cards/voren_sr_100mg_tablet.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| voren_diclofenac | 非炎酸痛水性貼布（Voren Patch）一天可以貼幾片？用法、禁忌與口服併用提醒 | https://rxaid.tw/cards/voren_patch_60mg.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| voren_diclofenac | 非炎凝膠（Voren-G Gel）一天擦幾次、擦多少？用法、洗手提醒與注意事項 | https://rxaid.tw/cards/voren_gel_10mg_g.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| voren_diclofenac | 非炎栓劑 12.5／50 毫克怎麼用？兒童與成人劑量、保存與重複用藥提醒 | https://rxaid.tw/cards/voren_suppositories_12_5_50mg.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| voren_diclofenac | 非炎注射液（止痛針）是什麼？院所施打限制、打針後為何不可再吃止痛藥 | https://rxaid.tw/cards/voren_injection_25mg_ml.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| rx_nsaid_meds | 克他服寧、待可服寧是什麼藥？Diclofenac potassium用法與注意事項 | https://rxaid.tw/cards/cataflam_diclofenac_oral.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| rx_nsaid_meds | 希樂葆（Celecoxib）比較不傷胃，但不是零風險：用法與注意事項 | https://rxaid.tw/cards/celebrex_celecoxib.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| rx_nsaid_meds | 萬克適、伊托、息樂炎是同一種藥嗎？Etoricoxib 用法與注意事項 | https://rxaid.tw/cards/arcoxia_etoricoxib_generics.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| rx_nsaid_meds | 服他寧 75 毫克長效錠（Voltaren SR）一天吃幾顆？用法與注意事項 | https://rxaid.tw/cards/voltaren_sr_diclofenac_sodium.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| voren_diclofenac | 非炎鉀糖衣錠 25／50 毫克（Voren-K）飯前還是飯後吃？用法、上限與注意事項 | https://rxaid.tw/cards/voren_k_tablets_25_50mg.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| voren_diclofenac | 非炎腸溶錠 25／50 毫克與腸溶微粒膠囊 50 毫克：可以剝半磨粉嗎？用法與注意事項 | https://rxaid.tw/cards/voren_enteric_tablets_capsules.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| voren_diclofenac | 非炎徐放膜衣錠 100 毫克（Voren SR）一天吃幾顆？可以剝半嗎？用法與注意事項 | https://rxaid.tw/cards/voren_sr_100mg_tablet.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| voren_diclofenac | 非炎酸痛水性貼布（Voren Patch）一天可以貼幾片？用法、禁忌與口服併用提醒 | https://rxaid.tw/cards/voren_patch_60mg.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| voren_diclofenac | 非炎凝膠（Voren-G Gel）一天擦幾次、擦多少？用法、洗手提醒與注意事項 | https://rxaid.tw/cards/voren_gel_10mg_g.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| voren_diclofenac | 非炎栓劑 12.5／50 毫克怎麼用？兒童與成人劑量、保存與重複用藥提醒 | https://rxaid.tw/cards/voren_suppositories_12_5_50mg.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| voren_diclofenac | 非炎注射液（止痛針）是什麼？院所施打限制、打針後為何不可再吃止痛藥 | https://rxaid.tw/cards/voren_injection_25mg_ml.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_cough | 孩子一直咳，要去急診還是先觀察？ | https://rxaid.tw/cards/child_cough_urgent_care.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_cough | 小孩咳兩週還沒好，多久該回診、看哪一科？ | https://rxaid.tw/cards/child_cough_persistent.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_cough | 寶寶喉嚨有痰音，拍不出來怎麼辦？ | https://rxaid.tw/cards/infant_phlegm_chest_percussion.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -587,18 +587,18 @@
 | nasal | 噴鼻劑要朝哪裡？用對側手，讓噴頭朝外 | https://rxaid.tw/cards/nasal_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | nasal | 鼻噴劑噴完可以馬上擤鼻涕嗎？開封後能放多久？ | https://rxaid.tw/cards/nasal_5.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | nasal | 兒童鼻噴劑幾歲能用？長期使用會影響長高嗎？ | https://rxaid.tw/cards/nasal_spray_children.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| low_dose_aspirin | 伯基、安心平（低劑量阿斯匹靈）怎麼吃？飯前吃、忘記吃、拔牙要停嗎 | https://rxaid.tw/cards/low_dose_aspirin_bokey_espin.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| low_dose_aspirin | 伯基、安心平（低劑量阿斯匹靈）怎麼吃？飯前吃、忘記吃、拔牙要停嗎 | https://rxaid.tw/cards/low_dose_aspirin_bokey_espin.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | salonpas_series | 撒隆巴斯經典貼布怎麼貼？最久貼幾小時、蠶豆症與針眼偏方一次看 | https://rxaid.tw/cards/salonpas_classic_patch.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | salonpas_series | 撒隆巴斯舒適貼用法與上限：一天最多幾片、不含樟腦蠶豆症能貼嗎？ | https://rxaid.tw/cards/salonpas_pain_relief_patch.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | salonpas_series | 撒隆巴斯酸痛噴劑怎麼噴？距離秒數、孕婦能否使用與高壓瓶安全須知 | https://rxaid.tw/cards/salonpas_jet_spray.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | salonpas_series | 撒隆適布肌兒帕奇貼片怎麼用？水性貼片與油性撒隆巴斯差別、易掉與禁忌整理 | https://rxaid.tw/cards/salonsip_gel_patch.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | urethritis | 尿道炎是什麼？為什麼會得？ | https://rxaid.tw/cards/urethritis_what_and_causes.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | urethritis | 泌尿道感染就是尿道炎嗎？ | https://rxaid.tw/cards/urethritis_vs_uti.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| urethritis | 尿尿刺痛又有分泌物，要驗什麼？ | https://rxaid.tw/cards/urethritis_tests.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| urethritis | 尿尿刺痛又有分泌物，要驗什麼？ | https://rxaid.tw/cards/urethritis_tests.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | urethritis | 尿道炎怎麼治療？ | https://rxaid.tw/cards/urethritis_treatment.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | urethritis | 症狀好了能停藥嗎？吃完還不舒服呢？ | https://rxaid.tw/cards/urethritis_finish_and_follow_up.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | urethritis | 只有一個伴侶，也會得尿道炎嗎？ | https://rxaid.tw/cards/urethritis_partner.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| urethritis | 如何避免尿道炎復發？ | https://rxaid.tw/cards/urethritis_prevent_recurrence.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| urethritis | 如何避免尿道炎復發？ | https://rxaid.tw/cards/urethritis_prevent_recurrence.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_skin_itch | 小孩一直抓，該擦乳液、止癢藥膏，還是先看醫師？ | https://rxaid.tw/cards/child_skin_itch.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_skin_itch | 美康、甘德松、健特膚、頓安膚有什麼不同？從藥袋辨認四種外用藥 | https://rxaid.tw/cards/topical_cream_comparison.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_skin_itch | 小孩擦類固醇藥膏安全嗎？強弱怎麼分、擦多久算久？ | https://rxaid.tw/cards/child_topical_steroid.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -606,61 +606,61 @@
 | pediatric_skin_itch | 吉舒、曼秀雷敦止癢消炎乳膏（AD）、粉紅洗液，幾歲可以擦？ | https://rxaid.tw/cards/mosquito_bite_itch_medicines.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_skin_itch | 杏輝美康乳膏 My Comb Cream｜寶寶能擦臉嗎？原味和清涼型怎麼認？ | https://rxaid.tw/cards/mycomb_cream.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | pediatric_skin_itch | 甘德松親水性軟膏 Gentasone Cream｜小兒科開給孩子，怎麼擦？ | https://rxaid.tw/cards/gentasone_cream.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| vulvar_itch | 私密處癢，一定是念珠菌感染嗎？ | https://rxaid.tw/cards/vulvar_itch_causes.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| vulvar_itch | 分泌物變了又很癢，要看醫師嗎？ | https://rxaid.tw/cards/vulvar_itch_discharge_when_to_see_doctor.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| vulvar_itch | 私密處癢，一定是念珠菌感染嗎？ | https://rxaid.tw/cards/vulvar_itch_causes.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| vulvar_itch | 分泌物變了又很癢，要看醫師嗎？ | https://rxaid.tw/cards/vulvar_itch_discharge_when_to_see_doctor.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | vulvar_itch | 強力施美、美康可以擦私密處嗎？ | https://rxaid.tw/cards/vulvar_itch_creams.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| vulvar_itch | 可以自己到藥局買陰道塞劑嗎？ | https://rxaid.tw/cards/vulvar_itch_otc_vaginal_tablet.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| vulvar_itch | 念珠菌為什麼一直復發？ | https://rxaid.tw/cards/vulvar_itch_recurrent.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| vulvar_itch | 可以自己到藥局買陰道塞劑嗎？ | https://rxaid.tw/cards/vulvar_itch_otc_vaginal_tablet.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| vulvar_itch | 念珠菌為什麼一直復發？ | https://rxaid.tw/cards/vulvar_itch_recurrent.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | vulvar_itch | 私密處越洗越癢？怎麼清潔才對 | https://rxaid.tw/cards/vulvar_itch_cleaning.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| vag_oint | 陰道藥膏要用多久？月經來可以用嗎？ | https://rxaid.tw/cards/vag_oint_6.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| vag_oint | 陰道藥膏要用多久？月經來可以用嗎？ | https://rxaid.tw/cards/vag_oint_6.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | vag_oint | 陰道藥膏要用什麼姿勢放？ | https://rxaid.tw/cards/vag_oint_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | vag_oint | 陰道藥膏投藥器要放多深？ | https://rxaid.tw/cards/vag_oint_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | hemorrhoids | 樂癒痔軟膏怎麼擦？ | https://rxaid.tw/cards/hemorrhoids_leyuzhi.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | hemorrhoids | 喜癒痔軟膏怎麼擦？ | https://rxaid.tw/cards/hemorrhoids_xylmol.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| hemorrhoids | 樂癒痔、喜癒痔差在哪？ | https://rxaid.tw/cards/hemorrhoids_ointment_compare.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| hemorrhoids | 達促朗怎麼吃？ | https://rxaid.tw/cards/hemorrhoids_daflon.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 樂癒痔、喜癒痔差在哪？ | https://rxaid.tw/cards/hemorrhoids_ointment_compare.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| hemorrhoids | 達促朗怎麼吃？ | https://rxaid.tw/cards/hemorrhoids_daflon.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | hemorrhoids | 艾歐復隆怎麼吃？ | https://rxaid.tw/cards/hemorrhoids_alvolon.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| hemorrhoids | 艾歐復隆和達促朗差在哪？ | https://rxaid.tw/cards/hemorrhoids_oral_compare.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| DM_damage | 長期高血糖的危害 | https://rxaid.tw/cards/DM_damage.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_cold_allergy | 感冒、鼻塞、咳嗽中成藥怎麼分？6 大經典複方成分、適應症與用藥提醒 | https://rxaid.tw/cards/tcm_cold_allergy_overview.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_cold_allergy | 葛根湯成分與適應症：用法用量、含麻黃禁忌與臨床研究整理 | https://rxaid.tw/cards/tcm_gegentang_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_cold_allergy | 小青龍湯成分、適應症與鼻過敏研究：含麻黃禁忌與用藥提醒 | https://rxaid.tw/cards/tcm_xiaoqinglongtang_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_cold_allergy | 銀翹散成分與適應症：喉嚨痛用法、純中藥辨識與維C銀翹片區分 | https://rxaid.tw/cards/tcm_yinqiaosan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_cold_allergy | 辛夷散成分與適應症：鼻塞、肥厚性鼻炎用法、合法選購與相似品區分 | https://rxaid.tw/cards/tcm_xinyisan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_cold_allergy | 川芎茶調散成分與適應症：偏正頭痛用法、清茶送服與急症警訊 | https://rxaid.tw/cards/tcm_chuanxiong_chatiaosan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_cold_allergy | 止嗽散成分與適應症：外感咳嗽用法、陰虛勞嗽禁忌與久咳警訊 | https://rxaid.tw/cards/tcm_zhisousan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| hemorrhoids | 艾歐復隆和達促朗差在哪？ | https://rxaid.tw/cards/hemorrhoids_oral_compare.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| DM_damage | 長期高血糖的危害 | https://rxaid.tw/cards/DM_damage.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_cold_allergy | 感冒、鼻塞、咳嗽中成藥怎麼分？6 大經典複方成分、適應症與用藥提醒 | https://rxaid.tw/cards/tcm_cold_allergy_overview.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_cold_allergy | 葛根湯成分與適應症：用法用量、含麻黃禁忌與臨床研究整理 | https://rxaid.tw/cards/tcm_gegentang_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_cold_allergy | 小青龍湯成分、適應症與鼻過敏研究：含麻黃禁忌與用藥提醒 | https://rxaid.tw/cards/tcm_xiaoqinglongtang_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_cold_allergy | 銀翹散成分與適應症：喉嚨痛用法、純中藥辨識與維C銀翹片區分 | https://rxaid.tw/cards/tcm_yinqiaosan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_cold_allergy | 辛夷散成分與適應症：鼻塞、肥厚性鼻炎用法、合法選購與相似品區分 | https://rxaid.tw/cards/tcm_xinyisan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_cold_allergy | 川芎茶調散成分與適應症：偏正頭痛用法、清茶送服與急症警訊 | https://rxaid.tw/cards/tcm_chuanxiong_chatiaosan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_cold_allergy | 止嗽散成分與適應症：外感咳嗽用法、陰虛勞嗽禁忌與久咳警訊 | https://rxaid.tw/cards/tcm_zhisousan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | laparoscopic_surgery_care | 腹腔鏡／微創手術後回家，先確認這 4 件事 | https://rxaid.tw/cards/laparoscopic_surgery_discharge_checklist.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | laparoscopic_surgery_care | 腹腔鏡／微創手術後可以洗澡嗎？美容膠、防水敷料與肚臍傷口 | https://rxaid.tw/cards/laparoscopic_wound_shower_dressing.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | laparoscopic_surgery_care | 腹腔鏡手術後，為什麼肩膀會痛？ | https://rxaid.tw/cards/laparoscopic_shoulder_pain.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| laparoscopic_surgery_care | 腹腔鏡／微創手術後止痛藥怎麼吃？沒藥還痛、過敏怎麼辦 | https://rxaid.tw/cards/laparoscopic_surgery_pain_medicine.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| laparoscopic_surgery_care | 腹腔鏡／微創手術後多久能提重物、上班、騎機車？束腹帶要用嗎 | https://rxaid.tw/cards/laparoscopic_surgery_activity_lifting.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| laparoscopic_surgery_care | 腹腔鏡／微創手術後哪些症狀要就醫？發燒、紅腫、肚臍滲液警訊 | https://rxaid.tw/cards/laparoscopic_surgery_warning_signs.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| denture_daily_care | 活動假牙每天怎麼洗？防摔拿法、最易漏刷部位與口腔清潔步驟 | https://rxaid.tw/cards/denture_daily_brushing.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| denture_daily_care | 假牙可以用牙膏、洗碗精、肥皂或熱水洗嗎？清潔用品紅綠燈總整理 | https://rxaid.tw/cards/denture_cleaning_agents.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| denture_daily_care | 假牙清潔錠怎麼用？要泡多久、多久用一次、能否泡整晚與防誤食提醒 | https://rxaid.tw/cards/denture_cleanser_tablet.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| denture_daily_care | 活動假牙睡覺要拿下來嗎？洗完要泡水還是乾放？ | https://rxaid.tw/cards/denture_sleep_and_storage.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| denture_daily_care | 活動假牙怎麼戴？先分清能不能自己拿，避免硬咬壓壞鉤環 | https://rxaid.tw/cards/denture_insert_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| denture_daily_care | 活動假牙怎麼拿？卡住拿不下、斷裂或鉤環變形怎麼辦？ | https://rxaid.tw/cards/denture_remove_and_troubleshoot.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| denture_daily_care | 剛戴假牙磨痛、吃不下、講話含糊正常嗎？適應期技巧與回診警訊 | https://rxaid.tw/cards/denture_pain_and_adjustment.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| denture_daily_care | 獨居長輩洗假牙怎麼不忘記？固定動線與手抖無力好拿 3 招 | https://rxaid.tw/cards/denture_living_alone_tips.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| denture_daily_care | 爸媽常忘了洗假牙？家屬觀察 3 種卡關與失智、臥床照護安全界線 | https://rxaid.tw/cards/denture_family_care_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| laparoscopic_surgery_care | 腹腔鏡／微創手術後止痛藥怎麼吃？沒藥還痛、過敏怎麼辦 | https://rxaid.tw/cards/laparoscopic_surgery_pain_medicine.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| laparoscopic_surgery_care | 腹腔鏡／微創手術後多久能提重物、上班、騎機車？束腹帶要用嗎 | https://rxaid.tw/cards/laparoscopic_surgery_activity_lifting.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| laparoscopic_surgery_care | 腹腔鏡／微創手術後哪些症狀要就醫？發燒、紅腫、肚臍滲液警訊 | https://rxaid.tw/cards/laparoscopic_surgery_warning_signs.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_daily_care | 活動假牙每天怎麼洗？防摔拿法、最易漏刷部位與口腔清潔步驟 | https://rxaid.tw/cards/denture_daily_brushing.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_daily_care | 假牙可以用牙膏、洗碗精、肥皂或熱水洗嗎？清潔用品紅綠燈總整理 | https://rxaid.tw/cards/denture_cleaning_agents.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_daily_care | 假牙清潔錠怎麼用？要泡多久、多久用一次、能否泡整晚與防誤食提醒 | https://rxaid.tw/cards/denture_cleanser_tablet.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_daily_care | 活動假牙睡覺要拿下來嗎？洗完要泡水還是乾放？ | https://rxaid.tw/cards/denture_sleep_and_storage.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_daily_care | 活動假牙怎麼戴？先分清能不能自己拿，避免硬咬壓壞鉤環 | https://rxaid.tw/cards/denture_insert_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_daily_care | 活動假牙怎麼拿？卡住拿不下、斷裂或鉤環變形怎麼辦？ | https://rxaid.tw/cards/denture_remove_and_troubleshoot.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_daily_care | 剛戴假牙磨痛、吃不下、講話含糊正常嗎？適應期技巧與回診警訊 | https://rxaid.tw/cards/denture_pain_and_adjustment.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_daily_care | 獨居長輩洗假牙怎麼不忘記？固定動線與手抖無力好拿 3 招 | https://rxaid.tw/cards/denture_living_alone_tips.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| denture_daily_care | 爸媽常忘了洗假牙？家屬觀察 3 種卡關與失智、臥床照護安全界線 | https://rxaid.tw/cards/denture_family_care_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | denture_adhesive | 假牙黏著劑怎麼用？塗多少、塗哪裡，膏狀使用步驟 | https://rxaid.tw/cards/denture_adhesive_apply.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | denture_adhesive | 假牙黏著劑殘膠怎麼清？取下假牙與清潔牙齦步驟 | https://rxaid.tw/cards/denture_adhesive_remove.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | denture_adhesive | 假牙黏著劑為什麼吃一餐就掉？黏不住的原因與回診時機 | https://rxaid.tw/cards/denture_adhesive_not_holding.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | denture_adhesive | 假牙黏著劑可以每天用嗎？吞下去、含鋅與副作用 | https://rxaid.tw/cards/denture_adhesive_safety.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| tcm_tonic_metabolic | 六味地黃丸、八味地黃丸、防風通聖散怎麼分？補腎與減重迷思一次看 | https://rxaid.tw/cards/tcm_tonic_metabolic_overview.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_tonic_metabolic | 六味地黃丸可以護腎、天天吃嗎？成分、適應症與禁忌 | https://rxaid.tw/cards/tcm_liuwei_dihuangwan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_tonic_metabolic | 八味地黃丸含附子安全嗎？成分、適應症與高血壓禁忌提醒 | https://rxaid.tw/cards/tcm_bawei_dihuangwan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_tonic_metabolic | 防風通聖散可以減肥嗎？能天天吃嗎？成分、副作用與懷孕哺乳禁忌 | https://rxaid.tw/cards/tcm_fangfeng_tongshengsan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_gi_travel | 平胃散、安中散、藿香正氣散怎麼分？脹氣、胃痛、旅遊水土不服一次看 | https://rxaid.tw/cards/tcm_gi_travel_overview.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_gi_travel | 平胃散可以天天吃嗎？成分、適應症、香砂平胃散差別與禁忌 | https://rxaid.tw/cards/tcm_pingweisan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_gi_travel | 安中散是什麼？日本大正、太田漢方胃腸藥也有，可以天天吃嗎？ | https://rxaid.tw/cards/tcm_anzhongsan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| tcm_gi_travel | 藿香正氣散和藿香正氣水差在哪？酒精、抗生素與旅遊吐瀉用藥提醒 | https://rxaid.tw/cards/tcm_huoxiang_zhengqisan_guide.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| headache_migraine | 頭痛藥怎麼選？普拿疼、安舒疼差在哪、劑量上限與禁忌一次看 | https://rxaid.tw/cards/headache_otc_paracetamol_vs_ibuprofen.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| headache_migraine | 普拿疼加強錠能常吃嗎？含咖啡因禁用族群與止痛藥安全守則 | https://rxaid.tw/cards/headache_extra_and_safe_dosing.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| headache_migraine | 止痛藥吃太多天，頭痛反而更常發作？認識藥物過度使用頭痛（MOH） | https://rxaid.tw/cards/medication_overuse_headache.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| headache_migraine | 偏頭痛發作處方藥：英明格怎麼吃？速溶錠、鼻噴劑劑量上限與補藥紅線 | https://rxaid.tw/cards/migraine_acute_imigran.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| headache_migraine | 偏頭痛發作處方藥：羅莎疼怎麼吃？劑量、上限與英得來交互作用 | https://rxaid.tw/cards/migraine_acute_rizatan.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| headache_migraine | 吃英明格、羅莎疼前必看：心血管禁忌、不可併用藥品與胸悶警訊 | https://rxaid.tw/cards/migraine_triptan_safety_warnings.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| headache_migraine | 偏頭痛口服預防藥：多久見效？英得來、妥泰、舒腦禁忌與立即就醫警訊 | https://rxaid.tw/cards/migraine_preventive_oral_meds.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
-| headache_migraine | 偏頭痛 CGRP 針劑與口服新藥：用法、常見副作用與過敏警訊 | https://rxaid.tw/cards/migraine_cgrp_and_red_flags.html | 是 | 是 | 是 | 是 | 否 | HTML text 未完成 |
+| tcm_tonic_metabolic | 六味地黃丸、八味地黃丸、防風通聖散怎麼分？補腎與減重迷思一次看 | https://rxaid.tw/cards/tcm_tonic_metabolic_overview.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_tonic_metabolic | 六味地黃丸可以護腎、天天吃嗎？成分、適應症與禁忌 | https://rxaid.tw/cards/tcm_liuwei_dihuangwan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_tonic_metabolic | 八味地黃丸含附子安全嗎？成分、適應症與高血壓禁忌提醒 | https://rxaid.tw/cards/tcm_bawei_dihuangwan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_tonic_metabolic | 防風通聖散可以減肥嗎？能天天吃嗎？成分、副作用與懷孕哺乳禁忌 | https://rxaid.tw/cards/tcm_fangfeng_tongshengsan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_gi_travel | 平胃散、安中散、藿香正氣散怎麼分？脹氣、胃痛、旅遊水土不服一次看 | https://rxaid.tw/cards/tcm_gi_travel_overview.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_gi_travel | 平胃散可以天天吃嗎？成分、適應症、香砂平胃散差別與禁忌 | https://rxaid.tw/cards/tcm_pingweisan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_gi_travel | 安中散是什麼？日本大正、太田漢方胃腸藥也有，可以天天吃嗎？ | https://rxaid.tw/cards/tcm_anzhongsan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_gi_travel | 藿香正氣散和藿香正氣水差在哪？酒精、抗生素與旅遊吐瀉用藥提醒 | https://rxaid.tw/cards/tcm_huoxiang_zhengqisan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| headache_migraine | 頭痛藥怎麼選？普拿疼、安舒疼差在哪、劑量上限與禁忌一次看 | https://rxaid.tw/cards/headache_otc_paracetamol_vs_ibuprofen.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| headache_migraine | 普拿疼加強錠能常吃嗎？含咖啡因禁用族群與止痛藥安全守則 | https://rxaid.tw/cards/headache_extra_and_safe_dosing.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| headache_migraine | 止痛藥吃太多天，頭痛反而更常發作？認識藥物過度使用頭痛（MOH） | https://rxaid.tw/cards/medication_overuse_headache.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| headache_migraine | 偏頭痛發作處方藥：英明格怎麼吃？速溶錠、鼻噴劑劑量上限與補藥紅線 | https://rxaid.tw/cards/migraine_acute_imigran.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| headache_migraine | 偏頭痛發作處方藥：羅莎疼怎麼吃？劑量、上限與英得來交互作用 | https://rxaid.tw/cards/migraine_acute_rizatan.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| headache_migraine | 吃英明格、羅莎疼前必看：心血管禁忌、不可併用藥品與胸悶警訊 | https://rxaid.tw/cards/migraine_triptan_safety_warnings.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| headache_migraine | 偏頭痛口服預防藥：多久見效？英得來、妥泰、舒腦禁忌與立即就醫警訊 | https://rxaid.tw/cards/migraine_preventive_oral_meds.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| headache_migraine | 偏頭痛 CGRP 針劑與口服新藥：用法、常見副作用與過敏警訊 | https://rxaid.tw/cards/migraine_cgrp_and_red_flags.html | 是 | 是 | 是 | 是 | 是 | 無 |
