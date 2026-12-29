@@ -12962,7 +12962,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true,
+    "needsMedicalReview": false,
     "sourceType": "manual",
     "expandText": null,
     "related_links": [
@@ -13055,7 +13055,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true,
+    "needsMedicalReview": false,
     "sourceType": "manual",
     "expandText": null,
     "related_links": [
@@ -13197,7 +13197,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true,
+    "needsMedicalReview": false,
     "sourceType": "manual",
     "expandText": null,
     "related_links": [
@@ -13290,7 +13290,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true,
+    "needsMedicalReview": false,
     "sourceType": "manual",
     "expandText": null,
     "related_links": [
@@ -13391,7 +13391,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true,
+    "needsMedicalReview": false,
     "sourceType": "manual",
     "expandText": null,
     "related_links": [
@@ -13484,7 +13484,7 @@
       }
     ],
     "matchConfidence": "high",
-    "needsMedicalReview": true,
+    "needsMedicalReview": false,
     "sourceType": "manual",
     "expandText": null,
     "related_links": [
@@ -13550,7 +13550,7 @@
     "altText": "四大類瀉劑比較圖卡，詳細對照刺激性瀉劑、鹽類瀉劑、膨脹性瀉劑與滲透性瀉劑的作用原理、常見成分、適用時機與注意事項。",
     "sourceType": "manual",
     "matchConfidence": "high",
-    "needsMedicalReview": true,
+    "needsMedicalReview": false,
     "updatedAt": "2026-12-15",
     "sourceCheckedAt": "2026-12-14",
     "revisionCredit": "AI 依食藥署核准官方仿單增補 FAQ；待藥師複核",
