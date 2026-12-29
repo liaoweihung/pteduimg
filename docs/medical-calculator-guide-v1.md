@@ -131,7 +131,7 @@
 **新增計算器**
 
 1. 在 `calc.html` 加入工具卡（民眾健康計算器）。藥師工作用工具改依 [工具與 Hub 維護](pharmacy-tools-maintenance.md) 加入 Hub 工具目錄；需要時另加 `index.html` 入口。
-2. 修改 `build.py`：把頁面與其 CSS／JS／資料檔加入 `update_service_worker` 的 `cache_items`，把頁面加入 `update_sitemap` 的靜態頁清單；需要時把頁面加入 `scripts/check_site.py` 的 GA 保護檢查清單。這屬於 `build.py` 與檢查腳本變更，依 AGENTS 執行 `python -B scripts/check_site.py` 與相關測試。
+2. 修改 `build.py`：把頁面與其 CSS／JS／資料檔加入 `update_service_worker` 的 `cache_items`，把頁面加入 `update_sitemap` 的靜態頁清單；需要時把頁面加入 `scripts/check_site.py` 的 GA 保護檢查清單。把頁面與它用到的 CSS／JS／圖片／資料檔列入 `config/pages-allowlist.json`，沒列入就不會發布到正式站。這屬於 `build.py` 與檢查腳本變更，依 AGENTS 執行 `python -B scripts/check_site.py` 與相關測試。
 3. 依 [網站建置與發布](site-build-and-release.md) 執行建置，並確認 `sw.js`、兩份 sitemap 有新頁面且沒有非預期的變更。
 
 **修改既有計算器**

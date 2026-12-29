@@ -119,13 +119,37 @@ class ProjectChangeTrackerTests(unittest.TestCase):
                 self.assertTrue((ROOT / path).is_file(), f"listed shared asset is missing: {path}")
                 self.assertTrue(tracker.is_site_path(path))
 
+    def test_shared_scripts_and_site_programs_require_cr(self):
+        for path in ["js/search.js", "js/favorites-core.js", "qrious.min.js",
+                     "scripts/incremental_build.py", "scripts/package_pages.py"]:
+            with self.subTest(path=path):
+                self.assertTrue((ROOT / path).is_file())
+                self.assertTrue(tracker.is_site_path(path))
+        for path in ["js/favorite-button.js", "js/favorites-transfer.js", "css/favorites.css", "favorites.html",
+                     "taiwan_child_growth_data.js", "config/pages-allowlist.json", ".gitignore",
+                     "scripts/check_site.py", "scripts/check_pages_artifact.py", "tests/test_build_dates.py"]:
+            with self.subTest(path=path):
+                self.assertFalse(tracker.is_site_path(path))
+
+    def test_shared_script_change_without_cr_is_reported(self):
+        for path, coverage in (("js/search.js", "缺少管理連結"), ("js/favorite-button.js", "沒有未提交網站變更")):
+            def fake_git(_root, *args, **kwargs):
+                return path + "\n" if args in (("diff", "--name-only"), ("ls-files",)) else ""
+            with self.subTest(path=path), patch.object(tracker, "git", side_effect=fake_git), \
+                    patch.object(tracker, "json_worktree", return_value=None), \
+                    patch.object(tracker, "requests_worktree", return_value={}):
+                self.assertEqual(tracker.current_worktree(ROOT)["coverage"], coverage)
+
     def test_card_side_pages_only_use_listed_shared_assets(self):
         import re
         pages = [ROOT / name for name in sorted(tracker.SITE_FILES) if name.endswith(".html")]
         pages += sorted((ROOT / "cards").glob("*.html")) + sorted((ROOT / "templates").rglob("*.html"))
         pages += [ROOT / "scripts/site_footer.py", ROOT / "scripts/site_header.py",
                   ROOT / "scripts/card_archive.py"]
-        pattern = re.compile(r"(?:href|src)=[\"'](?:\.{1,2}/|/)*((?:css|js)/[\w./-]+?\.(?:css|js))")
+        # Any local css/js file, including the repository root; "//host/..." is external.
+        pattern = re.compile(r"(?:href|src)=[\"'](?!//)(?:\.{1,2}/|/)*(\w[\w./-]*?\.(?:css|js))(?=[?#\"'])")
+        self.assertEqual(pattern.findall('src="../root.min.js" href="./css/a.css?v=2" src="//x.tw/b.js" src="https://x.tw/c.js"'),
+                         ["root.min.js", "css/a.css"])
         unlisted = {}
         for page in pages:
             if not page.is_file():

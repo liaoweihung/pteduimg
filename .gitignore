@@ -5,5 +5,15 @@ outputs/
 node_modules/
 .pnpm-store/
 
+# AI 工具的附件、試作圖與本機輸出（只列明確的暫存位置；正式的 .agents/、.codex/ 不可忽略）
+Claude outputs/
+/.codex-attachments/
+/.codex-remote-attachments/
+/.codex-*-stage/
+/debug.log
+
+# 本機發布封裝
+/_site/
+
 # Cloudflare Worker 本機暫存
 .wrangler/

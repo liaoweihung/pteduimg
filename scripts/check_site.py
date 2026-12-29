@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from collections import defaultdict
+import datetime as dt
 import hashlib
 import html as html_module
 import json
@@ -9,6 +10,7 @@ import sys
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
+from publish_scheduled_cards import parse_datetime
 from site_footer import sync_footer
 
 
@@ -52,6 +54,16 @@ def is_scheduled_hidden(card: dict) -> bool:
     return isinstance(card, dict) and card.get("hidden") is True and bool(card.get("publish_at"))
 
 
+def is_awaiting_publication(card: dict, now: dt.datetime | None = None) -> bool:
+    """A scheduled card may lack its page only until publish_at; an unreadable time is no excuse."""
+    if not is_scheduled_hidden(card):
+        return False
+    try:
+        return parse_datetime(card["publish_at"]) > (now or dt.datetime.now(dt.timezone.utc))
+    except ValueError:
+        return False
+
+
 def check(condition: bool, ok: str, fail: str, failures: list[str]) -> None:
     if condition:
         print(f"OK   {ok}")
@@ -87,23 +99,24 @@ def check_json_files(failures: list[str]) -> tuple[dict, dict]:
     return cards, manual
 
 
-def check_card_pages(cards: dict, failures: list[str]) -> list[Path]:
+def check_card_pages(cards: dict, failures: list[str], now: dt.datetime | None = None) -> list[Path]:
     pages: list[Path] = []
     missing_pages: list[str] = []
     missing_images: list[str] = []
 
     for card in cards.values():
-        skip_pages = is_scheduled_hidden(card)
+        scheduled = is_scheduled_hidden(card)
+        may_be_missing = is_awaiting_publication(card, now)
         for step in card.get("steps", []):
             if not isinstance(step, str) or not step.startswith("img/"):
                 continue
             image_path = ROOT / step
             page_path = page_for_image(step)
-            if not skip_pages:
+            if not scheduled:
                 pages.append(page_path)
             if not image_path.exists():
                 missing_images.append(step)
-            if not skip_pages and not page_path.exists():
+            if not may_be_missing and not page_path.exists():
                 missing_pages.append(rel(page_path))
 
     check(not missing_images, "all referenced images exist", f"missing images: {missing_images[:5]}", failures)
@@ -194,7 +207,7 @@ def check_static_card_template(pages: list[Path], failures: list[str]) -> None:
     )
 
 
-def check_static_card_text_content(cards: dict, failures: list[str]) -> None:
+def check_static_card_text_content(cards: dict, failures: list[str], now: dt.datetime | None = None) -> None:
     content_records = load_json(ROOT / "data" / "card_content.json")
     retired_images = {item['image'] for item in load_json(ROOT / 'cards.retired.json')}
     high_records = [
@@ -202,6 +215,13 @@ def check_static_card_text_content(cards: dict, failures: list[str]) -> None:
         if isinstance(record, dict) and record.get("matchConfidence") == "high" and record.get('image') not in retired_images
     ]
     high_images = {record.get("image") for record in high_records if record.get("image")}
+    # Pages of not-yet-due scheduled cards are not generated, unless another series shows the image.
+    awaiting: set[str] = set()
+    expected: set[str] = set()
+    for card in cards.values():
+        (awaiting if is_awaiting_publication(card, now) else expected).update(card.get("steps", []))
+    awaiting -= expected
+    high_records = [record for record in high_records if record.get("image") not in awaiting]
     content_errors: list[str] = []
 
     for record in high_records:

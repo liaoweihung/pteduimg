@@ -21,7 +21,12 @@ git status --short
 
 ### 3. 更新 CR 並確認同步後仍然正確
 - **本次工作有 CR 時**：確認 CR 的 `git_commit` 是 `same_commit`（作業卡在建立 CR 時已填；若仍是 `unknown`，**在加入檔案前**改好）。不需要 CR 的工作（例如計算器、主題頁）跳過這一項。
-- 第 1 步同步下來的遠端提交，如果改到 `cards.json`、`cards.manual.json`、`data/`、`build.py`、`templates/`、`scripts/`（自動更新的 `dashboard/` 不算），先依原本那張作業卡重新建置、重跑檢查（作業卡 0 第 6 步，含基準比對），並更新 CR 的 `validation_result`，通過後再繼續。
+- 第 1 步同步下來的遠端提交，如果改到 `cards.json`、`cards.manual.json`、`data/`、`build.py`、`templates/`、`scripts/`，先依原本那張作業卡重新建置、重跑檢查（作業卡 0 第 6 步，含基準比對），並更新 CR 的 `validation_result`，通過後再繼續。
+- **新增圖卡以外的頁面、CSS、JS、圖片或資料檔時**：正式站只發布 `config/pages-allowlist.json` 列出的檔案。確認新檔和它用到的檔案都已列入，並在第 4 步加入檔案後執行下列檢查，兩個指令都要成功（`<新資料夾>` 每次換新名稱）。圖卡頁和圖卡圖片會依 `cards.json` 自動納入，不必列。
+  ```powershell
+  python -B scripts/package_pages.py --output outputs/<新資料夾>
+  python -B scripts/check_pages_artifact.py outputs/<新資料夾>
+  ```
 
 ### 4. 只加入指定的檔案
 ```powershell
@@ -42,8 +47,20 @@ git push
 推送被拒絕時，停下回報，**不要強制推送**（`--force`）。
 
 ### 7. 回報
+推送到 `main` 後，GitHub Actions 的「Verify and publish RxAid」會自動檢查、封裝並部署，不必另外提交 Dashboard 或要求 Pages 建置。分開回報做到哪一階段，沒查證的寫「未確認」：
+
+| 階段 | 完成的依據 |
+|---|---|
+| 本機建置與檢查成功 | 作業卡的建置與檢查指令通過 |
+| Commit 完成 | 有 commit 編號 |
+| Push 完成 | `git push` 成功 |
+| Actions 檢查成功 | 該 commit 的 `package` 與「Verify project management links」都成功 |
+| Pages 部署成功 | 該 commit 的 `deploy` 成功 |
+| 正式站驗證成功 | 已在 https://rxaid.tw/ 看到這次的變更 |
+
+同時回報：
 - commit 編號與訊息
 - 提交的檔案數量
 - `git status` 是否乾淨
 
-推送成功不代表網站已經更新。GitHub Pages 通常需要幾分鐘部署，上線後由藥師用手機檢查。
+前一階段成功不代表後一階段也成功。`package` 或 `deploy` 失敗時，正式站維持舊版；管理連結檢查失敗不會擋下部署，但仍要處理。失敗時停下，把失敗的步驟回報藥師。上線後由藥師用手機檢查。

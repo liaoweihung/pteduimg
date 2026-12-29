@@ -23,6 +23,9 @@ jobs:
         with:
           python-version: "3.x"
 
+      - name: Check shared files used by card pages are tracked
+        run: python -B scripts/test_project_change_tracker.py -k card_side_pages -k require_cr -k need_no_cr
+
       - name: Check website changes have management links
         env:
           BASE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}

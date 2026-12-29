@@ -12,7 +12,7 @@
 - [排程](#scheduled-card-publishing)
 - [頁面操作驗證](#local-testing)
 - [離線快取與更新體驗](#offline-cache-and-update-experience)
-- [回歸檢查與 pending 限制](#regression-check)
+- [回歸檢查與排程圖卡](#regression-check)
 - [Git 與發布清單](#git--publishing)
 
 ## Static Card Pages
@@ -168,7 +168,7 @@ Rules:
 - After an actual visibility change, run the required full build, inspect its complete output diff, synchronize the affected management records and CR, and run the source/site/management checks. Commit and Push still require explicit authorization and must include all affected outputs from the publishing checklist.
 - If no scheduled cards are due, the publisher changes nothing. Do not run a full build merely to replace the retired workflow.
 
-The existing pending-card checker limitation remains; retiring the workflow does not fix or waive it.
+`scripts/check_site.py` accepts a missing page only before `publish_at`. Once the time has passed, a card that is still hidden and has no page fails the check, which also blocks the GitHub publish job. Publish it or change its schedule.
 
 Manual local test:
 
@@ -235,7 +235,7 @@ This checks key site invariants, including:
 
 These checks do not certify medical accuracy or universally require sources/update dates for new cards. Explicitly verify the new-card checklist in [docs/sop/01-new-series.md](sop/01-new-series.md) as well.
 
-Current pending-card limitation: `check_static_card_text_content` includes all non-retired `matchConfidence: "high"` records, even for scheduled hidden cards whose pages are intentionally not generated. This can cause a missing-page failure; other pending records may also affect the integration report. Diagnose and report this separately from actual published-page failures. Do not lower matching confidence, remove required text, or publish early to make a check pass. Fix the check when that work is in scope; otherwise report the unresolved limitation and targeted checks performed, not an all-pass result.
+Pending cards: a scheduled card that is not yet due is excluded from the page and text checks, unless another series also shows the same image. Overdue cards, unreadable `publish_at` values and ordinary cards still fail when their page is missing. Pending records may still affect the integration report. Do not lower matching confidence, remove required text, or publish early to make a check pass.
 
 ## Git / Publishing
 
@@ -265,14 +265,11 @@ If commit/push is requested, perform it within the authorized scope; otherwise t
 
 The old PWA auto-build and scheduled-publication workflows were retired on 2026-10-25. Full/incremental local builds own the website outputs and `sw.js`; GitHub no longer rebuilds cards or commits a replacement worker after a push. Prepare and verify all affected outputs before publication.
 
+`.github/workflows/deploy-pages.yml` publishes the site after a push to `main`. It runs the site checks, copies only allowed files with `scripts/package_pages.py`, checks the result with `scripts/check_pages_artifact.py`, then deploys. Card pages and images come from `cards.json` and `cards.retired.json`. Every other public page, style, script, image or data file must be listed in `config/pages-allowlist.json`. Files left out are not published. Follow [SOP 6](sop/06-publish.md) to report each stage.
+
 The read-only project-management link check runs independently of Pages deployment. The [Dashboard](project-management/dashboard.md) is a manual snapshot. Its automation no longer commits to main or requests an extra Pages build.
 
-Do not include Python cache files. `.gitignore` already ignores:
-
-```text
-__pycache__/
-.codex_index_*
-```
+Do not include Python cache files, AI attachments or local output. See `.gitignore` for the ignored locations.
 
 ## Important Rule
 

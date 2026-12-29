@@ -31,3 +31,7 @@
 - `python -B scripts/project_change_tracker.py --check --range HEAD..HEAD --limit 0`：exit 0，正確列出本次兩個刪除與一個修改的 workflow，全部連結 CR-2026-022。
 - 完整歷史 `--check --limit 2`：exit 1，仍只有 7c201523 的既有歷史缺連結；本機三個 workflow 變更已正確受檢。
 - `git diff --check` 通過。未執行 build.py、未修改衛教網頁、未 Commit／Push。上方初次診斷的 `.github` 漏判已由這次補修解除。
+
+## 2026-12-29 結案
+
+提交 4316b7ee 已在 main，舊工作流程已不在 GitHub Actions 清單。Dashboard 工作流程後來由 CR-2026-241 移除。剩餘的 pending 檢查限制由 CR-2026-245 修正，見[驗證紀錄](CR-2026-245-management-gaps.md)。
