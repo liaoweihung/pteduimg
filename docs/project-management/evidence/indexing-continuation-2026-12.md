@@ -459,3 +459,58 @@
 | 13 | `cards/urate_lowering_medicines_safety.html` | 網頁已編入索引 | 已收錄，跳過 |
 
 「受理」以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 2 頁；受理不等於完成收錄。另有 10 頁已收錄，未送出。距凌晨一輪約 17 小時，只受理 2 頁即額滿。下次從 `cards/voren_suppositories_12_5_50mg.html` 接續。
+
+<a id="day-2026-12-28-night"></a>
+
+## 2026-12-28 Search Console 索引要求續作（深夜）
+
+資源：`rxaid.tw`。台灣時間約 23:38–23:53。依原清單接續，清單處理完後接著處理當日新發布頁面。逐頁精確時間未記錄。
+
+| 次序 | 頁面路徑（前綴 `https://rxaid.tw/`） | 檢查時狀態 | 結果 |
+|---:|---|---|---|
+| 1 | `cards/voren_suppositories_12_5_50mg.html` | Google 無法辨識的網址 | 受理 |
+| 2 | `cards/gout_urate_lowering_long_term.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 3 | `cards/gout_diet_food_choices.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 4 | `cards/gout_diet_fish_meat_soy_fruit.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 5 | `cards/gout_lifestyle_uric_acid.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 6 | `cards/hemorrhoids_xylmol.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 7 | `cards/hemorrhoids_ointment_compare.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 8 | `cards/hemorrhoids_daflon.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 9 | `cards/hemorrhoids_alvolon.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 10 | `cards/hemorrhoids_oral_compare.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 11 | `cards/vag_oint_6.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 12 | `cards/vag_oint_3.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 13 | `cards/vag_oint_4.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 14 | `cards/tcm_cold_allergy_overview.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 15 | `cards/tcm_gegentang_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 16 | `cards/tcm_xiaoqinglongtang_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 17 | `cards/tcm_yinqiaosan_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 18 | `cards/tcm_xinyisan_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 19 | `cards/tcm_chuanxiong_chatiaosan_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 20 | `cards/tcm_zhisousan_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 21 | `cards/laparoscopic_surgery_discharge_checklist.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 22 | `cards/laparoscopic_wound_shower_dressing.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 23 | `cards/laparoscopic_shoulder_pain.html` | Google 無法辨識的網址 | 受理 |
+| 24 | `cards/laparoscopic_surgery_pain_medicine.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 25 | `cards/laparoscopic_surgery_activity_lifting.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 26 | `cards/laparoscopic_surgery_warning_signs.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 27 | `cards/denture_daily_brushing.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 28 | `cards/denture_cleaning_agents.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 29 | `cards/denture_cleanser_tablet.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 30 | `cards/denture_sleep_and_storage.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 31 | `cards/denture_insert_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 32 | `cards/denture_remove_and_troubleshoot.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 33 | `cards/denture_pain_and_adjustment.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 34 | `cards/denture_living_alone_tips.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 35 | `cards/denture_family_care_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 36 | `cards/denture_adhesive_apply.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 37 | `cards/denture_adhesive_remove.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 38 | `cards/denture_adhesive_not_holding.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 39 | `cards/denture_adhesive_safety.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 40 | `cards/tcm_tonic_metabolic_overview.html` | Google 無法辨識的網址 | 受理 |
+| 41 | `cards/tcm_liuwei_dihuangwan_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 42 | `cards/tcm_bawei_dihuangwan_guide.html` | 網頁已編入索引 | 已收錄，跳過 |
+| 43 | `cards/tcm_fangfeng_tongshengsan_guide.html` | 已找到，目前尚未建立索引 | 受理 |
+| 44 | `cards/tcm_gi_travel_overview.html` | 已找到，目前尚未建立索引 | 顯示「超過配額／提交的網址數量已超過單日配額」，未受理；停止 |
+
+「受理」以 Search Console 顯示「已要求建立索引，已將網址加入優先檢索佇列」為準，共 4 頁；受理不等於完成收錄。另有 39 頁已收錄，未送出。下次從 `cards/tcm_gi_travel_overview.html` 接續；同系列其餘 3 頁尚未檢查。
