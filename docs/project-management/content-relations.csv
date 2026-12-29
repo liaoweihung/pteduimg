@@ -846,3 +846,9 @@ REL-2418a7324fdc41fe,series:headache_migraine,has_card,page:migraine_acute_rizat
 REL-513f40f0aa8fe092,series:headache_migraine,has_card,page:migraine_triptan_safety_warnings,source_observed,series_membership,cards.json,CR-2026-244
 REL-730264b0e7cd7a4a,series:headache_migraine,has_card,page:migraine_preventive_oral_meds,source_observed,series_membership,cards.json,CR-2026-244
 REL-c2ab8b072b20da32,series:headache_migraine,has_card,page:migraine_cgrp_and_red_flags,source_observed,series_membership,cards.json,CR-2026-244
+REL-a79d149007a34a32,series:toothache,has_card,page:toothache_before_dentist,source_observed,series_membership,cards.json,CR-2026-253
+REL-9bce36669e3da9f9,series:toothache,has_card,page:toothache_painkillers,source_observed,series_membership,cards.json,CR-2026-253
+REL-357cb8d098909186,series:toothache,has_card,page:toothache_drops_powder,source_observed,series_membership,cards.json,CR-2026-253
+REL-1bb9bea651ff39f0,series:toothache,has_card,page:gum_swelling_medicine,source_observed,series_membership,cards.json,CR-2026-253
+REL-5271af2f7f8482a1,series:toothache,has_card,page:toothache_facial_swelling,source_observed,series_membership,cards.json,CR-2026-253
+REL-5b2b4e603f8c294c,series:toothache,has_card,page:pain_after_filling_root_canal,source_observed,series_membership,cards.json,CR-2026-253

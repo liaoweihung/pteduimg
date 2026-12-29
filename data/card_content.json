@@ -2915,7 +2915,13 @@
     "matchConfidence": "high",
     "needsMedicalReview": true,
     "image": "img/oral_hygiene_03.webp",
-    "url": "https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_03.html"
+    "url": "https://liaoweihung.github.io/pteduimg/cards/oral_hygiene_03.html",
+    "related_links": [
+      {
+        "title": "牙齦腫痛吃什麼藥？止痛藥、消炎藥、抗生素差在哪",
+        "url": "../cards/gum_swelling_medicine.html"
+      }
+    ]
   },
   {
     "cardId": "oral_hygiene",
@@ -4157,6 +4163,10 @@
       {
         "title": "產後哺乳期間怎麼用藥？看哺乳版",
         "url": "../cards/breastfeeding_minor_fever_pain.html"
+      },
+      {
+        "title": "牙齒痛怎麼辦？半夜、連假看到牙醫前先這樣做",
+        "url": "../cards/toothache_before_dentist.html"
       }
     ],
     "faq": [
@@ -4884,6 +4894,10 @@
       {
         "title": "鳳梨酵素是消炎消腫還是助消化？藥品和保健品差在這",
         "url": "../cards/bromelain_enzyme.html"
+      },
+      {
+        "title": "牙痛止痛藥怎麼選？布洛芬、普拿疼差別，吃了沒效怎麼辦",
+        "url": "../cards/toothache_painkillers.html"
       }
     ]
   },
@@ -4918,7 +4932,13 @@
     "altText": "拔牙後抗生素正確服用與注意事項衛教圖卡",
     "sourceType": "user_provided",
     "matchConfidence": "high",
-    "needsMedicalReview": true
+    "needsMedicalReview": true,
+    "related_links": [
+      {
+        "title": "牙齦腫痛吃什麼藥？止痛藥、消炎藥、抗生素差在哪",
+        "url": "../cards/gum_swelling_medicine.html"
+      }
+    ]
   },
   {
     "cardId": "tooth_extraction_daily_changes",
@@ -43465,6 +43485,10 @@
       {
         "title": "克他服寧、待可服寧是什麼藥？Diclofenac potassium用法與注意事項",
         "url": "../cards/cataflam_diclofenac_oral.html"
+      },
+      {
+        "title": "牙痛止痛藥怎麼選？布洛芬、普拿疼差別，吃了沒效怎麼辦",
+        "url": "../cards/toothache_painkillers.html"
       }
     ],
     "matchConfidence": "high",
@@ -52923,6 +52947,10 @@
       {
         "title": "EVE 止痛藥為什麼比較有效？成分與台灣布洛芬比較",
         "url": "../cards/eve_vs_taiwan_ibuprofen.html"
+      },
+      {
+        "title": "牙痛止痛藥怎麼選？布洛芬、普拿疼差別，吃了沒效怎麼辦",
+        "url": "../cards/toothache_painkillers.html"
       }
     ],
     "altText": "頭痛與偏頭痛用藥衛教圖卡第 1 張：頭痛藥怎麼選？普拿疼、安舒疼差在哪",
@@ -53456,6 +53484,627 @@
       {
         "title": "台灣頭痛學會《2022 偏頭痛預防性治療準則》（PubMed）",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36089629/"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "toothache",
+    "image": "img/toothache_before_dentist.webp",
+    "url": "https://rxaid.tw/cards/toothache_before_dentist.html",
+    "title": "牙齒痛怎麼辦？半夜、連假看到牙醫前先這樣做",
+    "seoTitle": "牙齒痛怎麼辦？半夜、連假看到牙醫前先這樣做｜藥局衛教助手",
+    "metaDescription": "半夜、連假牙齒痛，約不到牙醫怎麼辦？毛巾包冰袋敷臉頰、溫鹽水漱口可暫時舒緩，不要熱敷。整理假日牙醫查詢方法，以及哪些情況要去急診。",
+    "summary": "約不到牙醫時，可以冰敷臉頰、用溫鹽水漱口、把枕頭墊高。這些只能暫時舒緩，牙痛超過 2 天或吃藥壓不住，要盡快看牙醫。",
+    "sections": [
+      {
+        "heading": "溫鹽水漱口有用嗎？比例多少？",
+        "text": "可以暫時舒緩和清潔。英國 NHS 的做法是半茶匙鹽加一杯溫水，漱完吐掉，不要吞。小孩容易誤吞，不建議使用。"
+      },
+      {
+        "heading": "可以含冰水或咬冰塊嗎？",
+        "text": "不建議。太冰可能讓牙齒更痛，咬冰塊還可能讓牙齒裂開。先吃軟的食物，也避開太燙、太甜的。"
+      },
+      {
+        "heading": "大蒜、花椒、按穴道有用嗎？",
+        "text": "大蒜不要敷，有人因此灼傷牙齦。花椒和按穴道沒有足夠的研究證明能治牙痛，不要因此延後看牙醫。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "牙痛可以掛急診嗎？",
+        "answer": "單純牙痛，急診通常只能先開止痛藥，還是要回牙科治療。如果喘不過氣、吞不下、嘴巴張不開，或眼睛周圍、脖子腫起來，就要馬上去急診。"
+      },
+      {
+        "question": "半夜、假日牙痛，去哪裡找牙醫？",
+        "answer": "- 健保署網站的「健保特約醫事機構查詢」，可以選縣市和類別。 衛福部的「醫院牙醫急診提供一覽表」，連假會另外公布名單。 出門前先打電話。不是每家醫院都有 24 小時牙科急診，有些只在門診時段看診。"
+      },
+      {
+        "question": "牙痛要冰敷還是熱敷？",
+        "answer": "冰敷。用毛巾包住冰袋，短暫敷在臉頰外側。不要熱敷，臉已經腫的時候，熱敷可能更腫。"
+      },
+      {
+        "question": "為什麼晚上牙齒比較痛？",
+        "answer": "躺平時，牙齒裡的壓力可能增加，所以更痛。睡覺可以多墊一個枕頭，把頭抬高。"
+      }
+    ],
+    "altText": "牙痛怎麼辦衛教圖卡第 1 張：牙齒痛怎麼辦？半夜、連假看到牙醫前先這樣做",
+    "keywords": "牙齒痛、牙痛、牙齒痛怎麼辦、牙痛怎麼辦、半夜牙痛、半夜牙痛可以掛急診嗎、牙痛睡不著、牙痛冰敷還是熱敷、牙痛鹽水、牙痛快速止痛、假日牙醫、牙醫急診",
+    "updatedAt": "2026-12-30",
+    "sourceCheckedAt": "2026-12-30",
+    "revisionCredit": "藥師規劃與選題，AI 協助資料查核與文字撰寫",
+    "references": [
+      {
+        "title": "NHS（英國），Toothache",
+        "url": "https://www.nhs.uk/symptoms/toothache/"
+      },
+      {
+        "title": "ADA MouthHealthy（美國），Dental Emergencies",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/dental-emergencies"
+      },
+      {
+        "title": "Wirral Community Health and Care NHS Foundation Trust（英國），Self care advice and patient information",
+        "url": "https://www.wchc.nhs.uk/services/specialised-dental/self-care-advice/"
+      },
+      {
+        "title": "NHS（英國），Dental abscess",
+        "url": "https://www.nhs.uk/conditions/dental-abscess/"
+      },
+      {
+        "title": "臺大醫院牙科部林俊彬醫師／臺大校友雙月刊（台灣），牙科保健漫談",
+        "url": "https://ntualumnibm.ntu.edu.tw/bm.bimonthly.article/detail/sn/1599"
+      },
+      {
+        "title": "Int J Oral Health Dent（Patil & Ruchika），Allium sativum: Oral mucosal burn",
+        "url": "https://ijohd.org/archive/volume/4/issue/4/article/12035"
+      },
+      {
+        "title": "衛生福利部中央健康保險署（台灣），健保特約醫事機構查詢",
+        "url": "https://info.nhi.gov.tw/INAE1000/INAE1000S01"
+      },
+      {
+        "title": "衛生福利部口腔健康司（台灣），醫院牙醫急診提供一覽表",
+        "url": "https://dep.mohw.gov.tw/DOOH/cp-6495-1929-124.html"
+      },
+      {
+        "title": "衛生福利部／中華民國醫院牙科協會（台灣），平時牙醫急診提供一覽表（114/03/03）",
+        "url": "https://www.mohw.gov.tw/dl-93862-a464bf2b-1105-4988-9c25-dbc078a06760.html"
+      },
+      {
+        "title": "馬偕紀念醫院口腔顎面外科，急診牙科衛教單（Form: OPD 牙10）",
+        "url": "https://www.mmh.org.tw/upload/doc/47/OPD%E7%89%9910_%E6%80%A5%E8%A8%BA%E7%89%99%E7%A7%91%E8%A1%9B%E6%95%99%E5%96%AE_202011.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "牙痛止痛藥怎麼選？布洛芬、普拿疼差別，吃了沒效怎麼辦",
+        "url": "../cards/toothache_painkillers.html"
+      },
+      {
+        "title": "牙痛藥水和止痛散怎麼用？齒治水、治痛丹散買之前先看",
+        "url": "../cards/toothache_drops_powder.html"
+      },
+      {
+        "title": "牙痛臉腫怎麼辦？哪些要馬上去急診，哪些先看牙醫",
+        "url": "../cards/toothache_facial_swelling.html"
+      },
+      {
+        "title": "補牙、根管治療後還在痛正常嗎？多久會好、何時回診",
+        "url": "../cards/pain_after_filling_root_canal.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "toothache",
+    "image": "img/toothache_painkillers.webp",
+    "url": "https://rxaid.tw/cards/toothache_painkillers.html",
+    "title": "牙痛止痛藥怎麼選？布洛芬、普拿疼差別，吃了沒效怎麼辦",
+    "seoTitle": "牙痛止痛藥怎麼選？布洛芬、普拿疼差別，吃了沒效怎麼辦｜藥局衛教助手",
+    "metaDescription": "牙痛止痛藥怎麼選？比較布洛芬和普拿疼的用法、每日上限與不能吃的人。說明為什麼吃了還是痛，以及沒效時為何不要加量，要快看牙醫。",
+    "summary": "牙痛常用布洛芬或乙醯胺酚。藥只能暫時壓住痛，治不了蛀牙或化膿。沒效時不要加量或提早吃，要盡快看牙醫。",
+    "sections": [
+      {
+        "heading": "布洛芬怎麼吃？（例：安舒疼 200 毫克）",
+        "text": "成人和 12 歲以上，一次 1 顆，沒改善可以吃 2 顆。每 4～6 小時一次，至少隔 4 小時，24 小時最多 6 顆。胃不舒服時，可以配食物或牛奶。止痛不要超過 5 天。"
+      },
+      {
+        "heading": "哪些人不要自己買布洛芬？",
+        "blocks": [
+          {
+            "items": [
+              "不能吃：有或曾有胃潰瘍、消化道出血，嚴重出血傾向，肝或腎衰竭，嚴重心臟衰竭，吃阿斯匹靈或同類藥會氣喘、過敏，心臟繞道手術後 14 天內，懷孕 28 週以上。",
+              "先問醫師：65 歲以上、未滿 12 歲、懷孕、備孕或哺乳、肝腎或心臟病、高血壓、氣喘，或正在吃抗凝血藥。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "普拿疼怎麼吃？（例：普拿疼膜衣錠 500 毫克）",
+        "text": "成人和 12 歲以上，一次 1～2 錠。每 4～6 小時一次，至少隔 4 小時，24 小時最多 4 次、8 錠。肝病、腎臟問題、常喝酒，或正在吃 warfarin 的人，先問醫師。吃了 3 天還沒改善，請停藥就醫。不要同時吃其他含乙醯胺酚的感冒藥或止痛藥。未滿 12 歲用量不同，先問醫師或藥師。"
+      },
+      {
+        "heading": "吃止痛藥可以喝酒嗎？",
+        "text": "不可以。布洛芬配酒可能造成胃出血，乙醯胺酚配酒可能傷肝。"
+      },
+      {
+        "heading": "可以吃小孩的藥水，或別人的止痛藥嗎？",
+        "text": "不要自己拿來吃。藥水的濃度和用量不同，別人的處方藥也不一定適合你。請把藥拿給藥師看。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "牙痛吃布洛芬還是普拿疼？",
+        "answer": "布洛芬止痛又消炎，美國牙醫學會建議優先考慮這一類藥，不過這項建議的證據還不算很強。不能吃布洛芬的人，可以改用乙醯胺酚，例如普拿疼。"
+      },
+      {
+        "question": "為什麼吃了止痛藥還是痛？",
+        "answer": "牙齒外殼很硬，裡面發炎、化膿時，壓力散不掉，所以特別痛。止痛藥只能暫時壓住痛，不能清掉細菌，也不能把膿排出來。就算不痛了，也不代表好了。"
+      },
+      {
+        "question": "止痛藥沒效，可以多吃一顆嗎？",
+        "answer": "不要超過藥盒上的用量，也不要提早吃。吃更多不一定更有效，還可能傷肝、傷胃或傷腎。壓不住就是該看牙醫的訊號。"
+      },
+      {
+        "question": "布洛芬和普拿疼可以一起吃嗎？",
+        "answer": "國外指引說，兩種都能吃的成人可以一起用，但要先試一種夠不夠。先問藥師，確認你適合，也沒有重複吃到感冒藥裡的相同成分。不要自己排輪流吃的時間表。"
+      }
+    ],
+    "altText": "牙痛怎麼辦衛教圖卡第 2 張：牙痛止痛藥怎麼選？布洛芬、普拿疼差別，吃了沒效怎麼辦",
+    "keywords": "牙痛止痛藥、牙痛藥、牙痛吃什麼藥、牙痛止痛藥推薦、牙痛普拿疼、牙痛布洛芬、牙痛止痛藥沒效、牙痛可以一直吃止痛藥嗎、牙痛止痛藥多久吃一次",
+    "updatedAt": "2026-12-30",
+    "sourceCheckedAt": "2026-12-30",
+    "revisionCredit": "藥師規劃與選題，AI 協助資料查核與文字撰寫",
+    "references": [
+      {
+        "title": "NHS（英國），Toothache",
+        "url": "https://www.nhs.uk/symptoms/toothache/"
+      },
+      {
+        "title": "NHS（英國），Dental abscess",
+        "url": "https://www.nhs.uk/conditions/dental-abscess/"
+      },
+      {
+        "title": "American Dental Association (ADA) / JADA (via PMC)，Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10919895/"
+      },
+      {
+        "title": "NHS (UK)，Paracetamol for adults",
+        "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/"
+      },
+      {
+        "title": "衛生福利部食品藥物管理署（TFDA），聽說吃退燒藥會傷肝，這是真的嗎？（食藥闢謠專區）",
+        "url": "https://www.fda.gov.tw/TC/newsContent.aspx?id=22396"
+      },
+      {
+        "title": "U.S. National Library of Medicine (MedlinePlus)，Tooth abscess",
+        "url": "https://medlineplus.gov/ency/article/001060.htm"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "牙痛臉腫怎麼辦？哪些要馬上去急診，哪些先看牙醫",
+        "url": "../cards/toothache_facial_swelling.html"
+      },
+      {
+        "title": "牙齒痛怎麼辦？半夜、連假看到牙醫前先這樣做",
+        "url": "../cards/toothache_before_dentist.html"
+      },
+      {
+        "title": "布洛芬（Ibuprofen）比較不傷胃怎麼吃？200 mg、400 mg 用法與傷腎提醒",
+        "url": "../cards/ibuprofen_painkiller_guide.html"
+      },
+      {
+        "title": "頭痛藥怎麼選？普拿疼、安舒疼差在哪、劑量上限與禁忌一次看",
+        "url": "../cards/headache_otc_paracetamol_vs_ibuprofen.html"
+      },
+      {
+        "title": "補牙、根管治療後還在痛正常嗎？多久會好、何時回診",
+        "url": "../cards/pain_after_filling_root_canal.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "toothache",
+    "image": "img/toothache_drops_powder.webp",
+    "url": "https://rxaid.tw/cards/toothache_drops_powder.html",
+    "title": "牙痛藥水和止痛散怎麼用？齒治水、治痛丹散買之前先看",
+    "seoTitle": "牙痛藥水和止痛散怎麼用？齒治水、治痛丹散買之前先看｜藥局衛教助手",
+    "metaDescription": "齒治水怎麼用、可以吞嗎？治痛丹散能不能和普拿疼一起吃？整理牙痛藥水與止痛散的用法、年齡限制、不適合的人，以及要停用就醫的情況。",
+    "summary": "齒治水是塗的，治痛丹散是吃的，兩種都只能暫時止痛。用之前先看年齡、疾病和正在吃的藥。",
+    "sections": [
+      {
+        "heading": "齒治水怎麼用？",
+        "text": "拿豆粒大的棉花沾藥水，壓在痛的地方。用量越少越好。仿單沒有寫一天可以用幾次，如果需要一直補，就該看牙醫了。"
+      },
+      {
+        "heading": "用了齒治水，什麼情況要馬上就醫？",
+        "text": "它的成分苯佐卡因（benzocaine），可能造成罕見但嚴重的副作用，讓血液不容易帶氧。如果皮膚變得蒼白、灰或藍，或覺得虛弱、頭痛、意識混亂、呼吸困難，請停用並立刻就醫。"
+      },
+      {
+        "heading": "治痛丹散裡面有什麼？",
+        "text": "每包有四種成分：ethenzamide 350 毫克、乙醯胺酚 200 毫克、bromvalerylurea 200 毫克、咖啡因 50 毫克。乙醯胺酚就是普拿疼的成分。"
+      },
+      {
+        "heading": "治痛丹散怎麼吃？",
+        "text": "成人一次 1 包，一天 3 次，飯後吃。不要超過建議用量，也不要長期吃。小孩牙痛請先問醫師，不要自己分包。吃了 3 天還沒改善，請停藥就醫。"
+      },
+      {
+        "heading": "哪些人不適合治痛丹散？",
+        "blocks": [
+          {
+            "items": [
+              "不能吃：對成分過敏、蠶豆症、懷孕 28 週以上，以及 18 歲以下得了水痘或流感的人。",
+              "先問醫師：12 歲以下、有胃潰瘍或十二指腸潰瘍、正在吃抗凝血藥、有肝病、懷孕 20 週以上。",
+              "先問醫師或藥師：懷孕未滿 20 週、可能懷孕、哺乳中、以前有過潰瘍。",
+              "不要配酒，也避開咖啡、茶、提神飲料和其他含咖啡因的藥。"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "什麼時候要看牙醫或急診？",
+        "text": "牙痛超過 2 天、吃止痛藥沒效，請看牙醫。喘不過氣、吞不下、嘴巴張不開，請馬上去急診。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "齒治水可以吞嗎？小孩可以用嗎？",
+        "answer": "不能吞。2 歲以下不能用；超過 2 歲、未滿 12 歲，先問醫師。孕婦和哺乳中的媽媽，先問醫師或藥師。"
+      },
+      {
+        "question": "可以和普拿疼、感冒藥一起吃嗎？",
+        "answer": "不要自己加。很多止痛藥和感冒藥也有乙醯胺酚，一天總量超過 4,000 毫克會傷肝。請把正在吃的藥拿給藥師看。"
+      },
+      {
+        "question": "吃了會想睡嗎？",
+        "answer": "有可能。bromvalerylurea 是鎮靜類成分。治痛丹散的仿單沒有寫嗜睡，但其他含這個成分的止痛藥，仿單有提醒可能嗜睡、不要開車。建議吃了也不要開車或操作危險機械。"
+      }
+    ],
+    "altText": "牙痛怎麼辦衛教圖卡第 3 張：牙痛藥水和止痛散怎麼用？齒治水、治痛丹散買之前先看",
+    "keywords": "牙痛藥水、齒治水、齒治水怎麼用、齒治水可以吞嗎、齒治水副作用、齒治水孕婦、治痛丹、治痛丹散、牙痛止痛散、藥局牙痛藥",
+    "updatedAt": "2026-12-30",
+    "sourceCheckedAt": "2026-12-30",
+    "revisionCredit": "藥師規劃與選題，AI 協助資料查核與文字撰寫",
+    "references": [
+      {
+        "title": "NHS（英國），Toothache",
+        "url": "https://www.nhs.uk/symptoms/toothache/"
+      },
+      {
+        "title": "NHS（英國），Dental abscess",
+        "url": "https://www.nhs.uk/conditions/dental-abscess/"
+      },
+      {
+        "title": "財團法人藥害救濟基金會（轉載食藥署風險溝通表），Benzocaine 成分藥品安全資訊風險溝通表",
+        "url": "https://www.tdrf.org.tw/wp-content/uploads/2018/06/Benzocaine%E6%88%90%E5%88%86%E8%97%A5%E5%93%81%E5%AE%89%E5%85%A8%E8%B3%87%E8%A8%8A%E9%A2%A8%E9%9A%AA%E6%BA%9D%E9%80%9A%E8%A1%A8_%E5%A5%89%E5%87%86_.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "牙痛止痛藥怎麼選？布洛芬、普拿疼差別，吃了沒效怎麼辦",
+        "url": "../cards/toothache_painkillers.html"
+      },
+      {
+        "title": "牙齒痛怎麼辦？半夜、連假看到牙醫前先這樣做",
+        "url": "../cards/toothache_before_dentist.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "toothache",
+    "image": "img/gum_swelling_medicine.webp",
+    "url": "https://rxaid.tw/cards/gum_swelling_medicine.html",
+    "title": "牙齦腫痛吃什麼藥？止痛藥、消炎藥、抗生素差在哪",
+    "seoTitle": "牙齦腫痛吃什麼藥？止痛藥、消炎藥、抗生素差在哪｜藥局衛教助手",
+    "metaDescription": "牙齦腫痛吃什麼藥？止痛藥、消炎止痛藥和抗生素作用不同。說明「消炎藥」是不是抗生素、哪些情況才需要抗生素，以及何時要看牙醫。",
+    "summary": "消炎止痛藥能減輕發炎，但不能殺菌；抗生素對付細菌，但不是止痛藥。牙齦腫痛多半要牙醫清掉源頭才會好。",
+    "sections": [
+      {
+        "heading": "牙齦腫痛可以吃普拿疼嗎？",
+        "text": "可以暫時止痛，但不太能消腫。布洛芬止痛，也能減輕發炎。兩種都治不了源頭。"
+      },
+      {
+        "heading": "什麼時候要看牙醫？",
+        "text": "腫痛一直沒好、出現膿包、刷牙常流血，或牙齒會搖，請盡快看牙醫。膿包不會自己好，也不要自己戳破。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "「消炎藥」是抗生素嗎？",
+        "answer": "不一定。很多人把消炎止痛藥和抗生素都叫消炎藥。買藥時，請直接說你要止痛，或把藥袋拿給藥師看。抗生素要由醫師開立。"
+      },
+      {
+        "question": "牙齦腫了，要吃抗生素嗎？",
+        "answer": "不一定要。身體健康的成人，如果沒有發燒，腫也沒有擴散，通常由牙醫處理源頭就好。發燒、臉腫、免疫力較差，或暫時沒辦法治療時，再由醫師決定要不要用。只吃抗生素、不處理牙齒，很容易再發作。"
+      },
+      {
+        "question": "可以吃家裡剩的抗生素嗎？",
+        "answer": "不要。剩藥不一定對得上這次的細菌，還可能延誤治療、造成抗藥性，或引起過敏。醫師這次開的抗生素，請照指示吃，不要自己停。"
+      },
+      {
+        "question": "牙齦腫痛是火氣大嗎？",
+        "answer": "常見的原因是牙周病、牙齒或牙齦化膿、智齒周圍發炎。看起來像，也很難自己分辨，要請牙醫檢查。"
+      }
+    ],
+    "altText": "牙痛怎麼辦衛教圖卡第 4 張：牙齦腫痛吃什麼藥？止痛藥、消炎藥、抗生素差在哪",
+    "keywords": "牙齦腫痛、牙齦痛、牙齦腫、牙齦發炎、牙肉腫、牙齦腫痛吃什麼藥、牙齦消炎藥、牙痛消炎藥、牙痛抗生素、牙齦膿包、牙齦腫痛火氣大",
+    "updatedAt": "2026-12-30",
+    "sourceCheckedAt": "2026-12-30",
+    "revisionCredit": "藥師規劃與選題，AI 協助資料查核與文字撰寫",
+    "references": [
+      {
+        "title": "NHS（英國），Dental abscess",
+        "url": "https://www.nhs.uk/conditions/dental-abscess/"
+      },
+      {
+        "title": "NHS（英國），Gum disease",
+        "url": "https://www.nhs.uk/conditions/gum-disease/"
+      },
+      {
+        "title": "ADA MouthHealthy（美國），Abscess",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/abscess"
+      },
+      {
+        "title": "ADA MouthHealthy（美國），Wisdom Teeth",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/wisdom-teeth"
+      },
+      {
+        "title": "ADA / JADA（Lockhart et al.，PMC8270006），Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intra-oral swelling",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270006/"
+      },
+      {
+        "title": "SDCEP / NHS Education for Scotland，Bacterial infections",
+        "url": "https://www.sdcepdentalprescribing.nhs.scot/guidance/bacterial-infections/"
+      },
+      {
+        "title": "衛生福利部疾病管制署（Taiwan CDC），「四不一要，Here we go！」2024年世界抗生素週響應活動開跑",
+        "url": "https://www.cdc.gov.tw/Bulletin/Detail/6NhYstXA0WPZCex8po38mw?typeid=MmgtpeidAR5Ooai4-fgHzQ"
+      },
+      {
+        "title": "亞東紀念醫院（亞東院訊 第164期），打破抗生素的用藥迷思",
+        "url": "https://www.femh.org.tw/magazine/viewmag?ID=5480"
+      },
+      {
+        "title": "CDC（美國），Healthy Habits: Antibiotic Do's and Don'ts",
+        "url": "https://www.cdc.gov/antibiotic-use/about/index.html"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "牙痛臉腫怎麼辦？哪些要馬上去急診，哪些先看牙醫",
+        "url": "../cards/toothache_facial_swelling.html"
+      },
+      {
+        "title": "牙痛止痛藥怎麼選？布洛芬、普拿疼差別，吃了沒效怎麼辦",
+        "url": "../cards/toothache_painkillers.html"
+      },
+      {
+        "title": "刷牙、牙線怎麼用？牙齦流血小心牙周病",
+        "url": "../cards/oral_hygiene_03.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "toothache",
+    "image": "img/toothache_facial_swelling.webp",
+    "url": "https://rxaid.tw/cards/toothache_facial_swelling.html",
+    "title": "牙痛臉腫怎麼辦？哪些要馬上去急診，哪些先看牙醫",
+    "seoTitle": "牙痛臉腫怎麼辦？哪些要馬上去急診，哪些先看牙醫｜藥局衛教助手",
+    "metaDescription": "牙痛臉腫看哪一科？喘不過氣、吞不下、嘴巴張不開，或眼睛周圍、脖子腫，要馬上去急診。牙齦膿包或臉頰有點腫，今天就找牙醫。",
+    "summary": "牙痛加上喘不過氣、吞不下、嘴巴張不開，或眼睛周圍、脖子腫起來，要馬上去急診。牙齦膿包或臉頰有點腫，今天就找牙醫。",
+    "sections": [
+      {
+        "heading": "牙痛臉腫，什麼情況要馬上去急診？",
+        "text": "不要自己開車，請人載你，或叫 119。記得帶正在吃的藥。",
+        "blocks": [
+          {
+            "items": [
+              "喘不過氣、吞不下、講話困難",
+              "嘴巴張不開，或嘴巴裡面腫得很厲害",
+              "眼睛周圍或脖子腫起來，或突然看不清楚",
+              "臉越來越腫，或臉腫又發燒"
+            ]
+          }
+        ],
+        "textAfterBlocks": true
+      },
+      {
+        "heading": "哪些人要更早就醫？",
+        "text": "糖尿病、肝硬化、腎衰竭、年紀大、正在吃類固醇或免疫抑制劑的人，感染可能惡化得比較快，不要等。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "牙痛臉腫要看哪一科？",
+        "answer": "有上面的情況，直接去醫院急診。只有臉頰有點腫或牙齦冒膿包，今天就找牙醫。大醫院可以找牙科或口腔顎面外科。"
+      },
+      {
+        "question": "臉腫可以冰敷嗎？",
+        "answer": "可以用毛巾包冰袋，短暫敷在臉頰外側，讓自己舒服一點，但不能代替看診。不要熱敷，可能更腫。"
+      },
+      {
+        "question": "牙齦膿包會自己消嗎？可以擠嗎？",
+        "answer": "膿包不會自己好，也不要自己擠。有時膿流出來就不痛了，但感染可能還在，仍然要看牙醫。"
+      },
+      {
+        "question": "吃抗生素就會好嗎？",
+        "answer": "通常不夠。牙醫要把膿排掉、做根管治療或拔牙，才能處理源頭。不要吃家裡剩的抗生素。"
+      }
+    ],
+    "altText": "牙痛怎麼辦衛教圖卡第 5 張：牙痛臉腫怎麼辦？哪些要馬上去急診，哪些先看牙醫",
+    "keywords": "牙痛臉腫、牙痛臉腫起來怎麼辦、牙痛臉腫看哪一科、牙齒痛到臉頰、牙痛發燒、牙齦膿包會自己消嗎、牙痛臉腫冰敷、牙痛急診",
+    "updatedAt": "2026-12-30",
+    "sourceCheckedAt": "2026-12-30",
+    "revisionCredit": "藥師規劃與選題，AI 協助資料查核與文字撰寫",
+    "references": [
+      {
+        "title": "NHS（英國），Toothache",
+        "url": "https://www.nhs.uk/symptoms/toothache/"
+      },
+      {
+        "title": "Wirral Community Health and Care NHS Foundation Trust（英國），Self care advice and patient information",
+        "url": "https://www.wchc.nhs.uk/services/specialised-dental/self-care-advice/"
+      },
+      {
+        "title": "NHS（英國），Dental abscess",
+        "url": "https://www.nhs.uk/conditions/dental-abscess/"
+      },
+      {
+        "title": "NHS inform（蘇格蘭），Dental abscess",
+        "url": "https://www.nhsinform.scot/illnesses-and-conditions/mouth/dental-abscess/"
+      },
+      {
+        "title": "U.S. National Library of Medicine (MedlinePlus)，Tooth abscess",
+        "url": "https://medlineplus.gov/ency/article/001060.htm"
+      },
+      {
+        "title": "NHS Lothian / Scottish Antimicrobial Prescribing Group（Right Decisions），Dental Abscess",
+        "url": "https://www.rightdecisions.scot.nhs.uk/antimicrobial-prescribing-nhs-lothian/body-systems/dental-infections/dental-abscess/"
+      },
+      {
+        "title": "MyHealth.Alberta.ca（加拿大亞伯達省衛生廳／Healthwise），Abscessed Tooth: Care Instructions",
+        "url": "https://myhealth.alberta.ca/Health/aftercareinformation/pages/conditions.aspx?hwid=uh3727"
+      },
+      {
+        "title": "馬偕紀念醫院口腔顎面外科，急診牙科衛教單（Form: OPD 牙10）",
+        "url": "https://www.mmh.org.tw/upload/doc/47/OPD%E7%89%9910_%E6%80%A5%E8%A8%BA%E7%89%99%E7%A7%91%E8%A1%9B%E6%95%99%E5%96%AE_202011.pdf"
+      },
+      {
+        "title": "臺北榮民總醫院員山分院，蜂窩組織炎 Cellulitis",
+        "url": "https://org.vghtpe.gov.tw/ysvh/files/files/%E8%9C%82%E7%AA%A9%E7%B5%84%E7%B9%94%E7%82%8E.pdf"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "牙齒痛怎麼辦？半夜、連假看到牙醫前先這樣做",
+        "url": "../cards/toothache_before_dentist.html"
+      },
+      {
+        "title": "牙齦腫痛吃什麼藥？止痛藥、消炎藥、抗生素差在哪",
+        "url": "../cards/gum_swelling_medicine.html"
+      },
+      {
+        "title": "補牙、根管治療後還在痛正常嗎？多久會好、何時回診",
+        "url": "../cards/pain_after_filling_root_canal.html"
+      }
+    ],
+    "matchConfidence": "high",
+    "needsMedicalReview": true
+  },
+  {
+    "cardId": "toothache",
+    "image": "img/pain_after_filling_root_canal.webp",
+    "url": "https://rxaid.tw/cards/pain_after_filling_root_canal.html",
+    "title": "補牙、根管治療後還在痛正常嗎？多久會好、何時回診",
+    "seoTitle": "補牙、根管治療後還在痛正常嗎？多久會好、何時回診｜藥局衛教助手",
+    "metaDescription": "補牙後痛多久正常？根管治療後會痛幾天？整理常見恢復時間、咬到就痛的原因，以及腫起來、越來越痛等需要回診的情況。",
+    "summary": "補牙後對冰熱敏感，多半幾天到幾週慢慢好；根管治療後悶痛，常見幾天到 1～2 週。越來越痛、腫起來或咬到就痛，要回診檢查。",
+    "sections": [
+      {
+        "heading": "根管治療後，哪些情況要回診？",
+        "blocks": [
+          {
+            "items": [
+              "越來越痛，或止痛藥壓不住",
+              "牙齦或臉腫起來",
+              "暫時填的東西整塊掉了",
+              "咬起來高低不平",
+              "原本的症狀又出現"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "什麼情況要馬上去急診？",
+        "text": "發燒又腫、吞不下、喘不過氣或突然看不清楚，請馬上去急診。"
+      },
+      {
+        "heading": "治療中的牙齒要注意什麼？",
+        "text": "還沒做好正式的填補或牙套前，不要用那一邊咬硬的東西。"
+      }
+    ],
+    "faq": [
+      {
+        "question": "補牙後痛多久算正常？",
+        "answer": "碰到冰、熱會酸，多半幾天到幾週慢慢好，各家資料的時間不太一樣。超過 4 週還會酸，或越來越痛，請回診。"
+      },
+      {
+        "question": "補牙後咬東西會痛，怎麼辦？",
+        "answer": "不要一直等，請回去檢查。可能是補得太高、牙齒有裂痕，或裡面發炎。牙醫檢查後才知道是哪一種。"
+      },
+      {
+        "question": "根管治療後會痛幾天？",
+        "answer": "常見幾天到 1～2 週，會覺得悶痛、脹痛或咬起來怪怪的。有些醫院的說明寫到幾週。重點是要慢慢變好，不是越來越痛。"
+      },
+      {
+        "question": "補牙後還痛，一定要抽神經嗎？",
+        "answer": "不一定。要看原因。牙齒裡面的神經發炎或感染，才可能需要根管治療。"
+      }
+    ],
+    "altText": "牙痛怎麼辦衛教圖卡第 6 張：補牙、根管治療後還在痛正常嗎？多久會好、何時回診",
+    "keywords": "抽神經痛、抽神經後痛、根管治療痛、根管治療後痛幾天、根管治療咬到會痛、補牙後痛、補牙後痛多久、補牙咬合痛、補牙後一個月還痛、補牙後敏感",
+    "updatedAt": "2026-12-30",
+    "sourceCheckedAt": "2026-12-30",
+    "revisionCredit": "藥師規劃與選題，AI 協助資料查核與文字撰寫",
+    "references": [
+      {
+        "title": "Sussex Community NHS Foundation Trust（英國），Dental Fillings",
+        "url": "https://www.sussexcommunity.nhs.uk/patients-and-visitors/resources/patient-resources/dental-fillings"
+      },
+      {
+        "title": "Healthdirect Australia（澳洲政府），Dental fillings",
+        "url": "https://www.healthdirect.gov.au/procedures/dental-procedures-and-appliances/dental-fillings"
+      },
+      {
+        "title": "馬偕紀念醫院口腔醫學部（台灣），根管治療後需要注意的事項",
+        "url": "https://www.mmh.org.tw/know_health_view.php?docid=1054"
+      },
+      {
+        "title": "新竹馬偕紀念醫院牙科（台灣），齒內治療須知（PDF）",
+        "url": "https://www.hc.mmh.org.tw/upload/health/1165download.pdf"
+      },
+      {
+        "title": "耕莘醫院牙科部（台灣），根管治療衛教單（PDF，114年02月版）",
+        "url": "https://www.cth.org.tw/public/news/79/4ba45234e3d1c3316a3775ee55d9825a.pdf"
+      },
+      {
+        "title": "NHS（英國），Root canal treatment",
+        "url": "https://www.nhs.uk/tests-and-treatments/root-canal-treatment/"
+      },
+      {
+        "title": "美國牙髓病學會（AAE），Root Canal Post Treatment Care",
+        "url": "https://www.aae.org/patients/your-office-visit/post-treatment-care/"
+      },
+      {
+        "title": "PMC / PEARL Network（Berkowitz et al., 2009），Postoperative Hypersensitivity in Class I Resin-based Composite Restorations: Interim Results",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2743972/"
+      },
+      {
+        "title": "美國牙髓病學會（AAE），Cracked Teeth",
+        "url": "https://www.aae.org/patients/dental-symptoms/cracked-teeth/"
+      }
+    ],
+    "related_links": [
+      {
+        "title": "牙痛止痛藥怎麼選？布洛芬、普拿疼差別，吃了沒效怎麼辦",
+        "url": "../cards/toothache_painkillers.html"
+      },
+      {
+        "title": "牙痛臉腫怎麼辦？哪些要馬上去急診，哪些先看牙醫",
+        "url": "../cards/toothache_facial_swelling.html"
+      },
+      {
+        "title": "拔牙後痛怎麼辦？",
+        "url": "../cards/tooth_extraction_pain_meds.html"
       }
     ],
     "matchConfidence": "high",

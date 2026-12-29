@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-veb0365c2abb19ab073ef75a2';
+const CACHE_NAME = 'pwa-cache-v491c730a6ec8d9778a071be4';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -423,6 +423,7 @@ const urlsToCache = [
   "./img/gout_symptoms_and_diagnosis.webp",
   "./img/gout_urate_lowering_long_term.webp",
   "./img/gout_uric_acid_levels.webp",
+  "./img/gum_swelling_medicine.webp",
   "./img/h_pylori_test_before.webp",
   "./img/h_pylori_treatment_how_to_take.webp",
   "./img/hand_eczema_handwashing_gloves.webp",
@@ -593,6 +594,7 @@ const urlsToCache = [
   "./img/over_one_oint_02.webp",
   "./img/over_one_oint_03.webp",
   "./img/over_one_oint_04.webp",
+  "./img/pain_after_filling_root_canal.webp",
   "./img/painkiller_need_stomach_medicine.webp",
   "./img/paste_prep_1.webp",
   "./img/paste_prep_2.webp",
@@ -759,6 +761,10 @@ const urlsToCache = [
   "./img/tooth_extraction_normal_vs_warning.webp",
   "./img/tooth_extraction_pain_meds.webp",
   "./img/tooth_extraction_weeks_1_2.webp",
+  "./img/toothache_before_dentist.webp",
+  "./img/toothache_drops_powder.webp",
+  "./img/toothache_facial_swelling.webp",
+  "./img/toothache_painkillers.webp",
   "./img/topical_cream_comparison.webp",
   "./img/travel_insulin_cold_storage.webp",
   "./img/treatment_of_Hpylore.webp",
@@ -1567,6 +1573,12 @@ const urlsToCache = [
   "./cards/migraine_triptan_safety_warnings.html",
   "./cards/migraine_preventive_oral_meds.html",
   "./cards/migraine_cgrp_and_red_flags.html",
+  "./cards/toothache_before_dentist.html",
+  "./cards/toothache_painkillers.html",
+  "./cards/toothache_drops_powder.html",
+  "./cards/gum_swelling_medicine.html",
+  "./cards/toothache_facial_swelling.html",
+  "./cards/pain_after_filling_root_canal.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -1982,6 +1994,7 @@ const imageVersions = {
   "./img/gout_symptoms_and_diagnosis.webp": "1930863f0a4eed813c1dc52d8c252fa5d08a00d10fa9ac2ec46dc8669b659395",
   "./img/gout_urate_lowering_long_term.webp": "d4cdbcd7c967ea0e4dab852dfec0180f6ad779ea04e78855af376af0476d2c49",
   "./img/gout_uric_acid_levels.webp": "320d18a882c60de1e43af6ddc94cb9b64b1ff0f4cdac1db82a9e08191f68e115",
+  "./img/gum_swelling_medicine.webp": "dcee38bdd463ea4fc8c67f36205c94673be6c4982bee598021d1b2c63989687d",
   "./img/h_pylori_test_before.webp": "c40042a70120e9612330a95aac772cef8477f2e3e4735486b4c29cbbddc2a36f",
   "./img/h_pylori_treatment_how_to_take.webp": "cbb16f1facd24ad55035c6ce0ccda9625a14d36e6dc7a65196d15ceaabe014eb",
   "./img/hand_eczema_handwashing_gloves.webp": "3b6499123e13f380b8af415664d862d93c0cca45ecb0ec9353d204e24c670a43",
@@ -2152,6 +2165,7 @@ const imageVersions = {
   "./img/over_one_oint_02.webp": "aec55944a3ba57e5519e4216764d33c214f972e70b9359ec3129705d5fe8e6d5",
   "./img/over_one_oint_03.webp": "ab7acbda406340815b9bd5ca19cc937519148affb927d46efc0df1e48221f580",
   "./img/over_one_oint_04.webp": "61011dae5f586e417b62a4ff0634e068df160531a61578f971d67941d4f9ca49",
+  "./img/pain_after_filling_root_canal.webp": "96f6b5db4dbad2ff684be0a1afe1cd52846ec7c16743fc9d8b475b1ac71371c8",
   "./img/painkiller_need_stomach_medicine.webp": "b8c9972401ac0d385fd309d3465e1dfe1635e8c304189309dfa93ba36362b180",
   "./img/paste_prep_1.webp": "2be09d1c05081066b014927793ebd0aebf8699207281944bb96614032fdda57b",
   "./img/paste_prep_2.webp": "690869543d23a141cc3af5bc1a25383d32ad02de21cec329b9288818d98d49a2",
@@ -2318,6 +2332,10 @@ const imageVersions = {
   "./img/tooth_extraction_normal_vs_warning.webp": "2570d9687d65fb2f459f867e26e50c623eb7c06b91d466921eee0c62791da141",
   "./img/tooth_extraction_pain_meds.webp": "8e301ffe31f3a19f6bb8e3b5fa8b2ebff760ad22e25932c4b83e39b0317db239",
   "./img/tooth_extraction_weeks_1_2.webp": "41758d671c6047ac40728d02c38af3d7b906cc1dcbdc767dfb8cb88971a43558",
+  "./img/toothache_before_dentist.webp": "009f137d26610b78ed88bf1f15eb7c6c20d0f89f914e7e8f44ea9c5b0c2245db",
+  "./img/toothache_drops_powder.webp": "e38fb3e67e05f3f008f58f50034bfafcc245a1eb174dd954980b2ed859dfc542",
+  "./img/toothache_facial_swelling.webp": "16fabdc12ffb32de2e631dcb1c5c009ebfa6772524c8b6899bcab4b7e66f0d12",
+  "./img/toothache_painkillers.webp": "a6fab836e23c6f15666a14903450b912a6f341a50601b033b349844f7f0efdd4",
   "./img/topical_cream_comparison.webp": "f67db418736484e03cce84664b4d45faa5e2d3ce3a8fbf435bc0d7aa5a1c4e4b",
   "./img/travel_insulin_cold_storage.webp": "00f627d5017fad3e82ff8a5cbd7a932bdee18d2ba0bd9969616d4d5318d2abc7",
   "./img/treatment_of_Hpylore.webp": "a371aef03a879a46b19bef191c06bd1021355b0dea40fb52ba2bdf09e6dd43db",

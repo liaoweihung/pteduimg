@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：659
+- 成功加入文字頁數：665
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -664,3 +664,9 @@
 | headache_migraine | 吃英明格、羅莎疼前必看：心血管禁忌、不可併用藥品與胸悶警訊 | https://rxaid.tw/cards/migraine_triptan_safety_warnings.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | headache_migraine | 偏頭痛口服預防藥：多久見效？英得來、妥泰、舒腦禁忌與立即就醫警訊 | https://rxaid.tw/cards/migraine_preventive_oral_meds.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | headache_migraine | 偏頭痛 CGRP 針劑與口服新藥：用法、常見副作用與過敏警訊 | https://rxaid.tw/cards/migraine_cgrp_and_red_flags.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| toothache | 牙齒痛怎麼辦？半夜、連假看到牙醫前先這樣做 | https://rxaid.tw/cards/toothache_before_dentist.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| toothache | 牙痛止痛藥怎麼選？布洛芬、普拿疼差別，吃了沒效怎麼辦 | https://rxaid.tw/cards/toothache_painkillers.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| toothache | 牙痛藥水和止痛散怎麼用？齒治水、治痛丹散買之前先看 | https://rxaid.tw/cards/toothache_drops_powder.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| toothache | 牙齦腫痛吃什麼藥？止痛藥、消炎藥、抗生素差在哪 | https://rxaid.tw/cards/gum_swelling_medicine.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| toothache | 牙痛臉腫怎麼辦？哪些要馬上去急診，哪些先看牙醫 | https://rxaid.tw/cards/toothache_facial_swelling.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| toothache | 補牙、根管治療後還在痛正常嗎？多久會好、何時回診 | https://rxaid.tw/cards/pain_after_filling_root_canal.html | 是 | 是 | 是 | 是 | 是 | 無 |

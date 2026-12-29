@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2026-253",
+    "completed_at": "2026-12-30",
+    "request_type": "新增系列",
+    "series_id": "toothache",
+    "series_title": "牙痛怎麼辦",
+    "card_count": 6,
+    "first_page_id": "toothache_before_dentist",
+    "first_step_index": 0,
+    "first_image": "img/toothache_before_dentist.webp"
+  },
+  {
     "request_id": "CR-2026-244",
     "completed_at": "2026-12-29",
     "request_type": "新增系列",

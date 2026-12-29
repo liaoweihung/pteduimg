@@ -6980,5 +6980,36 @@
       "img/migraine_preventive_oral_meds.webp",
       "img/migraine_cgrp_and_red_flags.webp"
     ]
+  },
+  "toothache": {
+    "title": "牙痛怎麼辦",
+    "category": "public_education",
+    "topics": [
+      "oral_health"
+    ],
+    "departments": [
+      "dentistry",
+      "pharmacy_general"
+    ],
+    "order": 10.5,
+    "hidden": false,
+    "icon": "🦷",
+    "tags": [
+      "牙痛",
+      "牙齒痛",
+      "牙痛怎麼辦",
+      "牙痛止痛藥",
+      "牙齦腫痛",
+      "牙痛臉腫"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/toothache_before_dentist.webp",
+      "img/toothache_painkillers.webp",
+      "img/toothache_drops_powder.webp",
+      "img/gum_swelling_medicine.webp",
+      "img/toothache_facial_swelling.webp",
+      "img/pain_after_filling_root_canal.webp"
+    ]
   }
 }
