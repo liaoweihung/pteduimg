@@ -46,8 +46,20 @@ def _bold(value):
     return _split(BOLD_RE, str(value or ""), lambda m: _wrap("strong", ["=" + m[1]]))
 
 
+def _cell_tokens(cell):
+    # Split only table text, including text inside bold runs. Keep every break.
+    for token in _bold(cell):
+        if not token.startswith("="):
+            yield token
+            continue
+        for i, part in enumerate(re.split(r"<br */?>", token[1:], flags=re.IGNORECASE)):
+            if i:
+                yield "<br>"
+            yield "=" + part
+
+
 def _table(table):
-    rows = lambda tag, cells: _wrap("tr", [t for cell in cells for t in _wrap(tag, _bold(cell))])
+    rows = lambda tag, cells: _wrap("tr", [t for cell in cells for t in _wrap(tag, _cell_tokens(cell))])
     inner = _wrap("thead", rows("th", table["headers"])) if table.get("headers") else []
     if table.get("rows"):
         inner += _wrap("tbody", [t for row in table["rows"] for t in rows("td", row)])

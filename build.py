@@ -623,6 +623,11 @@ def render_section_text(text):
     return "".join(parts)
 
 
+def render_table_cell(value):
+    # Restore only attribute-free breaks after escaping the cell's inline text.
+    return re.sub(r"&lt;br */?&gt;", "<br>", render_article_inline(str(value)), flags=re.IGNORECASE)
+
+
 def render_table_block(table):
     if not isinstance(table, dict):
         return ""
@@ -632,11 +637,11 @@ def render_table_block(table):
         return ""
     thead = ""
     if headers:
-        ths = "".join(f"<th>{render_article_inline(str(h))}</th>" for h in headers)
+        ths = "".join(f"<th>{render_table_cell(h)}</th>" for h in headers)
         thead = f"<thead><tr>{ths}</tr></thead>"
     trs = []
     for row in rows:
-        tds = "".join(f"<td>{render_article_inline(str(cell))}</td>" for cell in row)
+        tds = "".join(f"<td>{render_table_cell(cell)}</td>" for cell in row)
         trs.append(f"<tr>{tds}</tr>")
     tbody = f"<tbody>{''.join(trs)}</tbody>" if trs else ""
     return f'<div class="table-wrap"><table>{thead}{tbody}</table></div>'
