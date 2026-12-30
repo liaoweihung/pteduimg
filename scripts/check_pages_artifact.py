@@ -50,7 +50,6 @@ def check_databases(read, files):
     patch = inline("web/taiwan_medicinal_patch_database_v2.html", '<script id="patch-data" type="application/json">')
     counts["topical_ingredients"] = len(topical["ingredients"])
     counts["patch_v2"] = len(patch["products"])
-    counts["patch"] = len(inline("web/taiwan_medicinal_patch_database.html", "const DATA="))
     counts["ped-dose"] = len(json.loads(read("data/ped-dose.json"))["drugs"])
     counts["growth"] = len(json.loads(read("taiwan_child_growth_data.json"))["data"])
     if not all(counts.values()):
