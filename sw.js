@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v491c730a6ec8d9778a071be4';
+const CACHE_NAME = 'pwa-cache-v93fc059fe13b8d547cb73c25';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -2374,7 +2374,7 @@ const imageVersions = {
   "./img/vulvar_itch_recurrent.webp": "720741042d501456900a5d6e401cfdd61e866a3288dde8c7540d0828de03a122",
   "./img/wakamoto_probiotic.webp": "5a74ca1ac626f68bbec6877f7dd7584744872072834746c532f87f9b283d0933",
   "./img/wakamoto_strong.webp": "785241f192154b3fbca30adc7f2652860aa451354daeb032d2ddba8177514b72",
-  "./img/wakamoto_vs_biofermin.webp": "8904640f531962c4c8fce51df05964ec50b112da28a27c799e9694f470562387",
+  "./img/wakamoto_vs_biofermin.webp": "d984c88a6f728343d0efef5061a1ebc0f881896fcd5a06235c210badaeb56ec7",
   "./img/wart.webp": "e67eaaaaa83bdfb1a958faa5d5183317202ae272a5ea4ff39d7ce5cfcb8de5e1",
   "./img/wempty_suspension.webp": "006fb7c3b8057f277572fe20aad47d781399416649593bda7dcc79d4b64d078d",
   "./img/white_thread_in_stool.webp": "82c9adfde9e830acd8831497934c556ee2f050b051daaf3d00036867adfb8334",

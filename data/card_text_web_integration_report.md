@@ -288,7 +288,7 @@
 | diarrhea_care | 兒童腹瀉何時就醫？尿量、精神與危險徵兆 | https://rxaid.tw/cards/diarrhea_care_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | diarrhea_care | 寶寶拉肚子奶要停嗎？母乳、配方奶與副食品照顧 | https://rxaid.tw/cards/diarrhea_care_5.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | diarrhea_care | 嬰兒腹瀉何時就醫？尿布、喝奶與脫水警訊 | https://rxaid.tw/cards/diarrhea_care_6.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| diarrhea_drugs | 常見止瀉藥怎麼選？正露丸、暮帝納斯、高克痢、Loperamide 用法與注意事項 | https://rxaid.tw/cards/diarrhea_drugs_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| diarrhea_drugs | 常見止瀉藥差在哪？正露丸、暮帝納斯、高克痢、Loperamide 成分與注意事項 | https://rxaid.tw/cards/diarrhea_drugs_1.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | diarrhea_drugs | 正露丸、暮帝納斯：熟悉的名字，成分不同 | https://rxaid.tw/cards/diarrhea_drugs_2.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | diarrhea_drugs | 黃連素類複方：看清楚的不只是黃連素 | https://rxaid.tw/cards/diarrhea_drugs_3.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | diarrhea_drugs | 高嶺土＋果膠：高克痢怎麼用？ | https://rxaid.tw/cards/diarrhea_drugs_4.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -537,7 +537,7 @@
 | travel_medication | 去韓國帶管制藥，什麼時候要申請？ | https://rxaid.tw/cards/korea_controlled_medicine_permit.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | stomach_medicine | 張國周強胃散可以天天吃嗎？吃久胃壁會變薄嗎？ | https://rxaid.tw/cards/chang_kuo_chou_stomach_powder.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | stomach_medicine | 金十字胃腸藥可以每天吃嗎？不會讓胃壁變薄，但別連吃超過 14 天 | https://rxaid.tw/cards/golden_cross_stomach_powder.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| stomach_medicine | 張國周強胃散 vs 金十字胃腸藥差在哪？怎麼選比較溫和？ | https://rxaid.tw/cards/chang_kuo_chou_vs_golden_cross.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| stomach_medicine | 張國周強胃散與金十字胃腸藥差在哪？成分、含鈉量與服用注意事項 | https://rxaid.tw/cards/chang_kuo_chou_vs_golden_cross.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | stomach_medicine | 艾胃逆服怎麼吃？飯後嚼碎吃，每次 2 錠、一天 3 次 | https://rxaid.tw/cards/alginos_chewable.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | stomach_medicine | 碳酸鈣怎麼吃？制酸胃藥與補鈣兩種用途一次看懂 | https://rxaid.tw/cards/calcium_carbonate_antacid.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | stomach_medicine | 寧適錠怎麼吃？飯後、飯間或睡前嚼碎吞服 | https://rxaid.tw/cards/ningshih_tablets.html | 是 | 是 | 是 | 是 | 是 | 無 |
@@ -545,7 +545,7 @@
 | adult_bloating | 消脹氣藥加斯克兒、加斯朗、氣通、胃爾康是同一種藥嗎？ | https://rxaid.tw/cards/dimethicone_simethicone_brands.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | probiotic_powder | 阿德比膠囊怎麼吃？小孩與成人用量、嬰兒先就醫與注意事項 | https://rxaid.tw/cards/antibiophilus_capsules.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | probiotic_powder | 欣表飛鳴錠可以天天吃嗎？怎麼吃、吃多久與「表飛鳴－樂散」差別 | https://rxaid.tw/cards/shin_biofermin_s.html | 是 | 是 | 是 | 是 | 是 | 無 |
-| probiotic_powder | 若元錠、欣表飛鳴、表飛鳴－樂散怎麼選？能天天吃或一起吃嗎？ | https://rxaid.tw/cards/wakamoto_vs_biofermin.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| probiotic_powder | 若元錠、欣表飛鳴、表飛鳴－樂散差在哪？能天天吃或一起吃嗎？ | https://rxaid.tw/cards/wakamoto_vs_biofermin.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | diarrhea_drugs | 正露丸怎麼吃？喇叭牌用法、年齡限制與常見爭議一次看 | https://rxaid.tw/cards/seirogan_pills.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | constipation_medicines | 氧化鎂怎麼吃？飯前還飯後、能長期吃嗎與藥物間隔 | https://rxaid.tw/cards/magnesium_oxide_constipation.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | supplement_drug_qa | 鳳梨酵素是消炎消腫還是助消化？藥品和保健品差在這 | https://rxaid.tw/cards/bromelain_enzyme.html | 是 | 是 | 是 | 是 | 是 | 無 |
