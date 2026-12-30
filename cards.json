@@ -7136,5 +7136,46 @@
       "img/toothache_facial_swelling.webp",
       "img/pain_after_filling_root_canal.webp"
     ]
+  },
+  "tcm_women_mood": {
+    "title": "女性與情緒睡眠中成藥複方",
+    "category": "public_education",
+    "topics": [
+      "medication_basics",
+      "intimate_health",
+      "sleep"
+    ],
+    "departments": [
+      "chinese_medicine",
+      "obstetrics_gynecology",
+      "psychiatry",
+      "family_medicine"
+    ],
+    "order": 135.5,
+    "hidden": false,
+    "icon": "🌸",
+    "tags": [
+      "中成藥",
+      "婦科中藥",
+      "四物湯",
+      "加味逍遙散",
+      "中將湯",
+      "抑肝散",
+      "經痛",
+      "月經不順",
+      "更年期",
+      "失眠",
+      "梔子",
+      "甘草",
+      "中西藥交互作用"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/tcm_women_mood_overview.webp",
+      "img/tcm_siwutang_guide.webp",
+      "img/tcm_jiawei_xiaoyaosan_guide.webp",
+      "img/tcm_zhongjiangtang_guide.webp",
+      "img/tcm_yigansan_guide.webp"
+    ]
   }
 }

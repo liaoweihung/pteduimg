@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：665
+- 成功加入文字頁數：670
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -670,3 +670,8 @@
 | toothache | 牙齦腫痛吃什麼藥？止痛藥、消炎藥、抗生素差在哪 | https://rxaid.tw/cards/gum_swelling_medicine.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | toothache | 牙痛臉腫怎麼辦？哪些要馬上去急診，哪些先看牙醫 | https://rxaid.tw/cards/toothache_facial_swelling.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | toothache | 補牙、根管治療後還在痛正常嗎？多久會好、何時回診 | https://rxaid.tw/cards/pain_after_filling_root_canal.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_women_mood | 四物湯、加味逍遙散、中將湯、抑肝散怎麼分？成分、適應症與安全提醒 | https://rxaid.tw/cards/tcm_women_mood_overview.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_women_mood | 四物湯成分與適應症：懷孕、子宮肌瘤、經血過多能喝嗎？ | https://rxaid.tw/cards/tcm_siwutang_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_women_mood | 加味逍遙散成分與適應症：更年期有效嗎？可以助眠或長期吃嗎？ | https://rxaid.tw/cards/tcm_jiawei_xiaoyaosan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_women_mood | 中將湯怎麼喝？一包分 3 次沖泡與煎煮、成分、適應症與禁忌 | https://rxaid.tw/cards/tcm_zhongjiangtang_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| tcm_women_mood | 抑肝散可以取代安眠藥嗎？成分、適應症與低血鉀風險 | https://rxaid.tw/cards/tcm_yigansan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
