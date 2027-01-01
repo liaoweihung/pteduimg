@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v662895d25c26d94242da9b81';
+const CACHE_NAME = 'pwa-cache-vd18ac5644bb1f983f4ce93f5';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
