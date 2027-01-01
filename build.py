@@ -494,11 +494,19 @@ INTERACTIVE_FAQ_SCRIPT = """
         }
       });
       window.addEventListener('hashchange', enter);
+      let trackedOpen = false;
       for (const row of rows) {
         row.querySelector('summary').addEventListener('click', function () {
           // Native summary toggles after click. Update the link without reordering.
+          const opening = !row.open;
           const url = row.open ? location.href.split('#')[0] : '#' + row.id;
           try { history.replaceState(history.state, '', url); } catch (_) {}
+          if (opening && !trackedOpen && typeof shouldTrackAnalytics === 'function' && shouldTrackAnalytics()) {
+            trackedOpen = true;
+            gtag('event', 'interactive_faq_open', {
+              card_title: typeof cardTitle === 'string' ? cardTitle : document.title
+            });
+          }
         });
       }
     })();

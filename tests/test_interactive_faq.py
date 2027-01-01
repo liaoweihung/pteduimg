@@ -68,6 +68,15 @@ class InteractiveFAQTest(unittest.TestCase):
         self.assertIn("FAQPage", page)
         self.assertEqual([], text_problems(record, page))
 
+    def test_low_risk_ga4_event(self):
+        page = render(CONTENT)
+        self.assertIn("gtag('event', 'interactive_faq_open'", page)
+        self.assertIn("if (opening && !trackedOpen && typeof shouldTrackAnalytics === 'function' && shouldTrackAnalytics())", page)
+        gtag_slice = page[page.index("gtag('event', 'interactive_faq_open'"):page.index("gtag('event', 'interactive_faq_open'") + 180]
+        self.assertNotIn("row.id", gtag_slice)
+        self.assertNotIn("location.hash", gtag_slice)
+        self.assertNotIn("question", gtag_slice)
+
     def test_invalid_data_rejected(self):
         for field, value in [('id', 'first'), ('id', 'qr-modal'), ('id', 'a/b'), ('id', '#x'),
                              ('id', '"><script>'), ('question', ' 一般問題?'), ('question', '第一題'),

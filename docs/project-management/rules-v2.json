@@ -416,10 +416,10 @@
   },
   "v1_mapping_sha256": "a700850aadba98a9af90d4f8c075dd82c0f36e0e4193b176d9f7efa1b75048b2",
   "domains": {
-    "page": "aa952ee822015b51d861dae4b4dd8ff3cf6a0abc68238795e41abf1adcd16f51",
+    "page": "72af5b96272bcf0a4339beacbbd4bb4303837e468e1abed999eacfc683bc2926",
     "footer": "5a93d8c950468b227fb9b9332f1f19df8ab98df0640e447021ac78e470afa1f3",
     "retirement": "c2c13217f8dfd1097dfeeae1a2024e0e7650a346edd3f205d1d2e639ef21e922",
-    "global": "37a835b8267060444fd7aee0b4059021f88b3637a138f1e69eb965063c42bda5",
+    "global": "f884afef0c29a070050b9a0232417f3c36b2ea49aeb39df995f9efc578babaee",
     "engine": "2cfb5da1cda5e28a3443a3d7bad89e7b8d30ab5764be788ba3864d3ebc0b2fba"
   },
   "integration_history": [
@@ -957,6 +957,17 @@
         "engine": "2cfb5da1cda5e28a3443a3d7bad89e7b8d30ab5764be788ba3864d3ebc0b2fba"
       },
       "request_id": "CR-2027-002"
+    },
+    {
+      "source_revision": "ced31b0deff8e43fc58d663910d6967d86ad6cc3",
+      "previous_domains": {
+        "page": "aa952ee822015b51d861dae4b4dd8ff3cf6a0abc68238795e41abf1adcd16f51",
+        "footer": "5a93d8c950468b227fb9b9332f1f19df8ab98df0640e447021ac78e470afa1f3",
+        "retirement": "c2c13217f8dfd1097dfeeae1a2024e0e7650a346edd3f205d1d2e639ef21e922",
+        "global": "37a835b8267060444fd7aee0b4059021f88b3637a138f1e69eb965063c42bda5",
+        "engine": "2cfb5da1cda5e28a3443a3d7bad89e7b8d30ab5764be788ba3864d3ebc0b2fba"
+      },
+      "request_id": "CR-2027-006"
     }
   ]
 }
