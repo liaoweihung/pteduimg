@@ -7063,5 +7063,33 @@
       "img/tcm_zhongjiangtang_guide.webp",
       "img/tcm_yigansan_guide.webp"
     ]
+  },
+  "lipid_lowering_meds": {
+    "title": "降血脂處方藥",
+    "category": "public_education",
+    "topics": [
+      "chronic_conditions",
+      "elderly_care"
+    ],
+    "departments": [
+      "cardiology",
+      "metabolism",
+      "family_medicine"
+    ],
+    "order": 139,
+    "hidden": false,
+    "icon": "💊",
+    "tags": [
+      "降血脂藥",
+      "高膽固醇",
+      "血脂異常",
+      "Statin",
+      "膽固醇藥",
+      "心血管預防"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/lipid_livalo_pitavastatin.webp"
+    ]
   }
 }

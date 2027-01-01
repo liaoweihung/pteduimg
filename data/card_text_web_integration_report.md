@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：670
+- 成功加入文字頁數：671
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -675,3 +675,4 @@
 | tcm_women_mood | 加味逍遙散成分與適應症：更年期有效嗎？可以助眠或長期吃嗎？ | https://rxaid.tw/cards/tcm_jiawei_xiaoyaosan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | tcm_women_mood | 中將湯怎麼喝？一包分 3 次沖泡與煎煮、成分、適應症與禁忌 | https://rxaid.tw/cards/tcm_zhongjiangtang_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | tcm_women_mood | 抑肝散可以取代安眠藥嗎？成分、適應症與低血鉀風險 | https://rxaid.tw/cards/tcm_yigansan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| lipid_lowering_meds | 力清之（Livalo）怎麼吃？膜衣錠與口溶錠用法、副作用與用藥須知 | https://rxaid.tw/cards/lipid_livalo_pitavastatin.html | 是 | 是 | 是 | 是 | 是 | 無 |

@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v3a18b186ee38c7a10e1cc4ee';
+const CACHE_NAME = 'pwa-cache-v662895d25c26d94242da9b81';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -529,6 +529,7 @@ const urlsToCache = [
   "./img/laxative_saline.webp",
   "./img/laxative_stimulant.webp",
   "./img/lecotin_solution.webp",
+  "./img/lipid_livalo_pitavastatin.webp",
   "./img/liquid_medicine_storage_01.webp",
   "./img/liquid_medicine_storage_02.webp",
   "./img/low_dose_aspirin_bokey_espin.webp",
@@ -1589,6 +1590,7 @@ const urlsToCache = [
   "./cards/tcm_jiawei_xiaoyaosan_guide.html",
   "./cards/tcm_zhongjiangtang_guide.html",
   "./cards/tcm_yigansan_guide.html",
+  "./cards/lipid_livalo_pitavastatin.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -2110,6 +2112,7 @@ const imageVersions = {
   "./img/laxative_saline.webp": "5d46fa0f3071ede728e7cad56054083ca2114f172fbb695f2d18d5927c692f5b",
   "./img/laxative_stimulant.webp": "9b56819a7566cb2d480d542c4955b687151377e0bfa24368f293b40839373df4",
   "./img/lecotin_solution.webp": "02e6ca64fca690359c5b8f45a507e1651cf23e5bbcfb1338a299af3ad9521cf5",
+  "./img/lipid_livalo_pitavastatin.webp": "ea41b2614b220c2495eb7b53c496ba0e42c904cfc4003d018a3afd7500dc588e",
   "./img/liquid_medicine_storage_01.webp": "537c21f6043c16d5b136c5d337fd7ea224ed05f93bc1b719e828322b6fe3b949",
   "./img/liquid_medicine_storage_02.webp": "f07a4dc76261ad71ecff5dddf23895f24567113e3b7b1fa2718aef59708d7d91",
   "./img/low_dose_aspirin_bokey_espin.webp": "29a35b8d3c4f9192cf93a8159bd5acc9ba53fc5b3791f48835191d43251e17c2",
