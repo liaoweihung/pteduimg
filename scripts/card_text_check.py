@@ -8,6 +8,7 @@ import re
 from html.parser import HTMLParser
 
 SECTION_FIELDS = {"heading", "text", "blocks", "table", "textAfterBlocks", "emphasize"}
+GUIDE_SECTION_FIELDS = SECTION_FIELDS | {"tone", "anchors"}  # "layout": "guide" only
 LINK_RE = re.compile(r"\[([^\[\]]+)\]\(([^()\s]+)\)")
 BOLD_RE = re.compile(r"\*\*(.+?)\*\*")
 INLINE = {"a", "strong"}
@@ -86,20 +87,31 @@ def _expected(record, problems):
     if not record.get("sections"):
         problems.append("資料缺少段落")
     article = record.get("article") or {}
+    guide = record.get("layout") == "guide"
     result = []
+    questions = []
     items = record.get("interactiveFaq")
     if items:
-        result += _wrap("h2", ["=參考問題"])
+        questions += _wrap("h2", ["=其他常見問題" if guide else "=參考問題"])
         for item in items if isinstance(items, list) else []:
             if not isinstance(item, dict):
                 problems.append("參考問題項目格式錯誤")
                 continue
-            result += _wrap("details",
+            questions += _wrap("details",
                             _wrap("summary", ["=" + _squash(item.get("question"))]) +
                             _wrap("p", ["=" + _squash(item.get("answer"))]),
                             f' id={item.get("id")} name=interactive-faq')
-    result += _wrap("p", ["=" + str(record.get("summary") or "")], " class=card-summary")
-    result += _blocks(article.get("intro"))
+    summary = _wrap("p", ["=" + str(record.get("summary") or "")], " class=card-summary")
+    if guide:
+        highlights = article.get("highlights")
+        if highlights:
+            result += _wrap("section", _wrap("h2", ["=" + highlights["heading"]]) + _blocks([{"items": highlights["items"]}]),
+                            " class=guide-highlights")
+        problems += [f"使用指南版面不支援 {name}" for name in ("intro", "reminder") if article.get(name)]
+        if record.get("faq"):
+            problems.append("使用指南版面不支援 faq")
+    else:
+        result += questions + summary + _blocks(article.get("intro"))
     for number, section in enumerate(record.get("sections") or [], 1):
         if not isinstance(section, dict):
             problems.append(f"第 {number} 段格式錯誤")
@@ -109,7 +121,7 @@ def _expected(record, problems):
             problems.append(f"第 {number} 段缺少標題")
         if not (text or section.get("blocks") or section.get("table")):
             problems.append(f"第 {number} 段沒有內容")
-        unknown = set(section) - SECTION_FIELDS
+        unknown = set(section) - (GUIDE_SECTION_FIELDS if guide else SECTION_FIELDS)
         if unknown:
             problems.append(f"第 {number} 段有未支援的欄位：{'、'.join(sorted(unknown))}")
         paragraph = []
@@ -117,7 +129,15 @@ def _expected(record, problems):
             paragraph = _wrap("p", _wrap("strong", _linked(text)) if section.get("emphasize") else _linked(text))
         extra = (_table(section["table"]) if section.get("table") else []) + _blocks(section.get("blocks"))
         body = extra + paragraph if section.get("textAfterBlocks") else paragraph + extra
+        if guide:
+            body = (summary if number == 1 else []) + body
+            anchors = [t for a in section.get("anchors") or [] for t in _wrap("span", [], f" class=guide-anchor id={a}")]
+            result += _wrap("section", anchors + _wrap("h2", ["=" + heading]) + body,
+                            " class=guide-notice" if section.get("tone") == "notice" else "")
+            continue
         result += _wrap("section", _wrap("h2", ["=" + heading]) + body)
+    if guide and questions:
+        result += _wrap("section", questions, " class=interactive-faq")
     if record.get("faq"):
         result += _wrap("section", _wrap("h2", ["=常見問題"]) + [
             t for item in record["faq"]
@@ -130,7 +150,14 @@ def _expected(record, problems):
         if title and url.startswith("https://"):
             references += _wrap("li", _wrap("a", ["=" + title], f" href={url}"))
         # An entry without an https URL is not shown; reference_status reports it as partial.
-    if references:
+    if guide:
+        fields = [("資料查核", "sourceCheckedAt")]
+        if record.get("showEditorialDetails") is not False:
+            fields += [("作者", "author"), ("本次修訂", "revisionCredit"), ("審閱狀態", "reviewStatus")]
+        notes = " ｜ ".join(f"{label}：{_squash(record[field])}" for label, field in fields if _squash(record.get(field)))
+        result += _wrap("section", _wrap("h2", ["=審閱資訊與參考資料"]) + (_wrap("p", ["=" + notes]) if notes else [])
+                        + (_wrap("ul", references) if references else []), " class=card-references")
+    elif references:
         checked = _squash(record.get("sourceCheckedAt"))
         label = ("參考資料" if article else "資料來源") + (f"（資料查核：{checked}）" if checked else "")
         result += _wrap("section", _wrap("h2", ["=" + label]) + _wrap("ul", references), " class=card-references")
@@ -165,7 +192,7 @@ class _Body(HTMLParser):
             mark = "#article"
         elif tag == "details" and "card-text-details" in classes and "#article" in self.path:
             mark = "#details"
-        elif tag == "div" and "card-text-body" in classes and "#details" in self.path:
+        elif tag == "div" and "card-text-body" in classes and ("#details" in self.path or "guide-body" in classes):
             self.bodies += 1
             mark = "#body"
         if tag not in VOID:
@@ -224,7 +251,8 @@ def text_problems(record, page_html):
     problems = []
     expected = _tidy(_expected(record, problems))
     page = _Body(page_html)
-    if page.panels != int(bool(record.get("interactiveFaq"))):
+    # Guide pages keep the questions inside the article body, where the token check covers them.
+    if page.panels != int(bool(record.get("interactiveFaq")) and record.get("layout") != "guide"):
         problems.append("參考問題區塊數量與資料不符")
     if page.articles != 1 or page.bodies != 1:
         return problems + ["網頁沒有唯一的文字版區塊"]

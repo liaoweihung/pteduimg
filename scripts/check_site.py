@@ -18,7 +18,7 @@ from card_text_check import text_problems
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from build import interactive_faq_items
+from build import interactive_faq_items, is_guide_layout
 _TEXT_CACHE: dict[Path, str] | None = None
 _JSON_CACHE: dict[Path, object] | None = None
 
@@ -240,22 +240,24 @@ def check_static_card_text_content(cards: dict, failures: list[str], now: dt.dat
         summary = str(record.get("summary") or "").strip()
         alt_text = str(record.get("altText") or "").strip()
         h1_matches = re.findall(r"<h1>(.*?)</h1>", page_html, flags=re.S)
+        guide = record.get("layout") == "guide"  # Structure is compared in full by text_problems below.
         required = [
             title and re.search(r"<title>[^<]+</title>", page_html),
             summary and f'<meta name="description" content="' in page_html and summary in decoded,
             len(h1_matches) == 1 and title in html_module.unescape(h1_matches[0]),
             alt_text and alt_text in decoded,
             '<article class="card-text-content">' in page_html,
-            bool(re.search(r'<details class="card-text-details"(?: open)?>', page_html)),
+            guide or bool(re.search(r'<details class="card-text-details"(?: open)?>', page_html)),
             '<p class="card-summary">' in page_html,
-            bool(re.search(r"<section>\s*<h2>.+?</h2>\s*<p>.+?</p>\s*</section>", page_html, flags=re.S)),
+            guide or bool(re.search(r"<section>\s*<h2>.+?</h2>\s*<p>.+?</p>\s*</section>", page_html, flags=re.S)),
             f'<link rel="canonical" href="https://rxaid.tw/cards/{Path(image).stem}.html">' in page_html,
         ]
         if not all(required):
             content_errors.append(rel(page))
-        if record.get("interactiveFaq") or 'class="interactive-faq"' in page_html:
+        if guide or record.get("interactiveFaq") or 'class="interactive-faq"' in page_html:
             try:
                 interactive_faq_items(record)
+                is_guide_layout(record)
             except ValueError:
                 continue  # Reported by check_card_content_fields, including unpublished records.
             content_errors.extend(f"{rel(page)}: {error}" for error in text_problems(record, page_html))
@@ -293,13 +295,13 @@ def check_static_card_text_content(cards: dict, failures: list[str], now: dt.dat
 CARD_CONTENT_FIELDS = {
     # rendered by build.py
     "cardId", "image", "url", "title", "seoTitle", "summary", "metaDescription", "altText",
-    "keywords", "sections", "faq", "interactiveFaq", "references", "related_links", "relatedTitle", "article",
+    "keywords", "sections", "faq", "interactiveFaq", "references", "related_links", "relatedTitle", "article", "layout",
     "updatedAt", "imageUpdatedAt", "sourceCheckedAt", "publishedAt", "revisionCredit", "author",
     "reviewStatus", "showEditorialDetails", "expandText", "showFooter", "topic_hub",
     # management / provenance only (not rendered)
     "matchConfidence", "needsMedicalReview", "sourceType", "sourceConversationId", "sourceMessageId",
 }
-CARD_CONTENT_SECTION_FIELDS = {"heading", "text", "blocks", "table", "textAfterBlocks", "emphasize"}
+CARD_CONTENT_SECTION_FIELDS = {"heading", "text", "blocks", "table", "textAfterBlocks", "emphasize", "tone", "anchors"}
 
 
 def check_card_content_fields(failures: list[str]) -> None:
@@ -311,6 +313,7 @@ def check_card_content_fields(failures: list[str]) -> None:
         image = record.get("image", "?")
         try:
             interactive_faq_items(record)
+            is_guide_layout(record)
         except ValueError as error:
             failures.append(str(error))
         unknown += [f"{image}: {key}" for key in record if key not in CARD_CONTENT_FIELDS]

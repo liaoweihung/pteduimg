@@ -416,6 +416,9 @@ def render_json_ld(seo, headline, card_content=None):
     return json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/")
 
 
+RESERVED_PAGE_IDS = {"favorite-button", "favorite-toast", "qr-modal", "qr-canvas", "share-modal", "next-questions-heading"}
+
+
 def interactive_faq_items(record):
     """Validate opt-in rows before writing any pages, including incremental renders."""
     items = record.get("interactiveFaq", [])
@@ -429,7 +432,7 @@ def interactive_faq_items(record):
         return re.sub(r"[\s?？]+", "", text).casefold()
 
     questions = {question_key(item["question"]) for item in record.get("faq") or []}
-    ids = {"favorite-button", "favorite-toast", "qr-modal", "qr-canvas", "share-modal", "next-questions-heading"}
+    ids = set(RESERVED_PAGE_IDS)
     for index, item in enumerate(items):
         where = f"{label}[{index}]"
         if not isinstance(item, dict) or set(item) != {"id", "question", "answer"}:
@@ -466,12 +469,14 @@ INTERACTIVE_FAQ_STYLES = """
 """
 
 
-INTERACTIVE_FAQ_SCRIPT = """
+INTERACTIVE_FAQ_SCRIPT_START = """
   <script>
     (function () {
       const panel = document.querySelector('.interactive-faq');
       const rows = Array.from(panel.querySelectorAll('details'));
-      const heading = panel.querySelector('h2');
+"""
+# Questions under the image: a hash pins that question to the top of the page.
+INTERACTIVE_FAQ_ENTER_PINNED = """      const heading = panel.querySelector('h2');
       panel.classList.add('enhanced');
       function enter() {
         const key = location.hash.slice(1);
@@ -494,7 +499,19 @@ INTERACTIVE_FAQ_SCRIPT = """
         }
       });
       window.addEventListener('hashchange', enter);
-      let trackedOpen = false;
+"""
+# Questions at the end of a guide page: a hash opens that question where it stands.
+INTERACTIVE_FAQ_ENTER_IN_PLACE = """      function enter() {
+        const selected = rows.find(row => row.id === location.hash.slice(1));
+        if (selected) {
+          selected.open = true;
+          selected.scrollIntoView();
+        }
+      }
+      enter();
+      window.addEventListener('hashchange', enter);
+"""
+INTERACTIVE_FAQ_SCRIPT_END = """      let trackedOpen = false;
       for (const row of rows) {
         row.querySelector('summary').addEventListener('click', function () {
           // Native summary toggles after click. Update the link without reordering.
@@ -514,7 +531,11 @@ INTERACTIVE_FAQ_SCRIPT = """
 """
 
 
-def render_interactive_faq(items):
+INTERACTIVE_FAQ_SCRIPT = INTERACTIVE_FAQ_SCRIPT_START + INTERACTIVE_FAQ_ENTER_PINNED + INTERACTIVE_FAQ_SCRIPT_END
+GUIDE_FAQ_SCRIPT = INTERACTIVE_FAQ_SCRIPT_START + INTERACTIVE_FAQ_ENTER_IN_PLACE + INTERACTIVE_FAQ_SCRIPT_END
+
+
+def render_interactive_faq(items, heading="參考問題"):
     if not items:
         return ""
     rows = "".join(
@@ -522,7 +543,8 @@ def render_interactive_faq(items):
         f'<summary>{esc(item["question"])}</summary><p>{esc(item["answer"])}</p></details>\n'
         for item in items
     )
-    return ('      <section class="interactive-faq">\n        <h2>參考問題</h2>\n'
+    return ('      <section class="interactive-faq">\n'
+            f'        <h2>{heading}</h2>\n'
             + rows + '      </section>\n')
 
 
@@ -771,9 +793,98 @@ def render_article_blocks(blocks):
     return "\n".join(parts)
 
 
+# Opt-in page layout, set per page in data/card_content.json:
+#   "layout": "guide"                     highlights, sections, folded questions, sources; nothing else folds
+#   "article": {"highlights": {"heading": "三個重點", "items": ["**小標**　說明"]}}
+#   sections[].tone: "notice"             pale background, for safety reminders
+#   sections[].anchors: ["old-id"]        extra link targets, so shared #links keep working
+# The summary opens the first section. Folded questions come from interactiveFaq; faq,
+# article.intro and article.reminder are rejected so text cannot be dropped silently.
+GUIDE_FAQ_HEADING = "其他常見問題"
+
+
+def is_guide_layout(record):
+    """Validate the opt-in layout before writing any pages."""
+    record = record or {}
+    label = f"{record.get('image', '?')}: layout"
+    sections = [s for s in record.get("sections") or [] if isinstance(s, dict)]
+    if "layout" not in record:
+        if any("tone" in s or "anchors" in s for s in sections) or "highlights" in (record.get("article") or {}):
+            raise ValueError(f"{label} must be \"guide\" to use tone, anchors or highlights")
+        return False
+    if record["layout"] != "guide":
+        raise ValueError(f"{label} must be \"guide\"")
+    article = record.get("article") or {}
+    if record.get("faq") or set(article) - {"highlights"}:
+        raise ValueError(f"{label}: guide uses interactiveFaq and article.highlights only")
+    highlights = article.get("highlights")
+    if highlights is not None and not (
+            isinstance(highlights, dict) and set(highlights) == {"heading", "items"}
+            and isinstance(highlights["heading"], str) and highlights["heading"].strip()
+            and isinstance(highlights["items"], list) and highlights["items"]
+            and all(isinstance(item, str) and item.strip() for item in highlights["items"])):
+        raise ValueError(f"{label}: highlights requires heading and items")
+    if not sections:
+        raise ValueError(f"{label}: guide requires sections")
+    ids = {item["id"] for item in interactive_faq_items(record)}
+    for section in sections:
+        if section.get("tone", "notice") != "notice":
+            raise ValueError(f"{label}: unknown tone {section['tone']!r}")
+        anchors = section.get("anchors", [])
+        if not isinstance(anchors, list):
+            raise ValueError(f"{label}: anchors must be a list")
+        for anchor in anchors:
+            if not isinstance(anchor, str) or not re.fullmatch(r"[a-z][a-z0-9_-]*", anchor) or anchor in ids | RESERVED_PAGE_IDS:
+                raise ValueError(f"{label}: invalid, duplicate or reserved anchor {anchor!r}")
+            ids.add(anchor)
+    return True
+
+
+GUIDE_STYLES = """
+    .card-text-content > h1 { font-size:1.35rem; line-height:1.4; }
+    .guide-body a { color:var(--brand); }
+    .guide-body { padding:0; font-size:1rem; line-height:1.75; overflow-wrap:anywhere; }
+    .guide-body section, .guide-body section + section, .guide-body section:first-of-type { margin:32px 0 0; padding:0; border:0; }
+    .guide-body h2, .guide-body .interactive-faq h2 { margin:0 0 8px; font-size:1.15rem; line-height:1.45; }
+    .guide-body ul, .guide-body ol { margin:8px 0; padding-inline-start:1.3em; }
+    .guide-body .card-summary { margin:0; color:inherit; }
+    .guide-body section.guide-highlights, .guide-body section.guide-notice { padding:16px; border-radius:12px; }
+    .guide-body section.guide-highlights { margin-top:16px; background:#eaf7f6; }
+    .guide-body section.guide-notice { background:#fff6e5; }
+    .guide-body .guide-highlights ul { margin:0; padding:0; list-style:none; }
+    .guide-body .guide-highlights li + li { margin-top:10px; }
+    .guide-body .guide-highlights strong { color:#006e74; }
+    .guide-body .guide-anchor { display:block; scroll-margin-top:calc(var(--top-h, 64px) + 12px); }
+    .guide-body .table-wrap { margin:12px 0; overflow:visible; border:0; border-radius:0; }
+    .guide-body .table-wrap table { width:100%; table-layout:fixed; font-size:.95rem; line-height:1.6; }
+    .guide-body .table-wrap th, .guide-body .table-wrap td { padding:10px 0; border-right:0; white-space:normal; }
+    .guide-body .table-wrap th:first-child, .guide-body .table-wrap td:first-child { width:42%; padding-right:14px; }
+    .guide-body .table-wrap thead th { background:none; color:var(--muted); font-size:.88rem; }
+    .guide-body .table-wrap tr:last-child td { border-bottom:1px solid var(--line); }
+    .guide-body .interactive-faq summary { padding-inline:0; }
+    .guide-body .interactive-faq details[open] { border-radius:0; background:none; }
+    .guide-body .interactive-faq p { padding:0 0 14px; }
+    .guide-body .card-references { color:var(--muted); font-size:.88rem; line-height:1.6; }
+    .guide-body .card-references h2 { font-size:1rem; }
+"""
+
+
+def render_guide_body(card_content, summary, section_html, references):
+    parts = []
+    highlights = (card_content.get("article") or {}).get("highlights")
+    if highlights:
+        parts.append(f'<section class="guide-highlights"><h2>{esc(highlights["heading"])}</h2>\n'
+                     f'{render_article_blocks([{"items": highlights["items"]}])}</section>')
+    parts += section_html
+    parts.append(render_interactive_faq(interactive_faq_items(card_content), GUIDE_FAQ_HEADING))
+    parts.append(references)
+    return '        <div class="card-text-body guide-body">\n' + "\n".join(p for p in parts if p) + "\n        </div>"
+
+
 def render_card_text_content(card_content, h1, category_label, step_number, total, header_link=""):
     if not card_content:
         return ""
+    guide = is_guide_layout(card_content)
     summary = clean_seo_text(card_content.get("summary"))
     article = card_content.get("article") or {}
     section_html = []
@@ -799,7 +910,14 @@ def render_card_text_content(card_content, h1, category_label, step_number, tota
         if extra_parts:
             extra_html = "\n            ".join(extra_parts)
             paragraphs.insert(0 if section.get("textAfterBlocks") else 1, extra_html)
+        if guide and not section_html:
+            paragraphs.insert(0, f'<p class="card-summary">{esc(summary)}</p>')
         section_body = "\n            ".join(paragraphs)
+        if guide:
+            tone = ' class="guide-notice"' if section.get("tone") == "notice" else ""
+            anchors = "".join(f'<span class="guide-anchor" id="{esc(a)}"></span>' for a in section.get("anchors", []))
+            section_html.append(f"          <section{tone}>{anchors}<h2>{esc(heading)}</h2>\n            {section_body}\n          </section>")
+            continue
         section_html.append(
             f"""          <section>
             <h2>{esc(heading)}</h2>
@@ -831,11 +949,19 @@ def render_card_text_content(card_content, h1, category_label, step_number, tota
         reference_heading = "參考資料" if article else "資料來源"
         references = f'<section class="card-references"><h2>{reference_heading}{date_label}</h2><ul>{"".join(reference_links)}</ul></section>'
         sections += "\n" + references
+    if guide:
+        # Update date stays under the H1; who revised it and when sources were checked go with the sources.
+        notes = [("資料查核", "sourceCheckedAt")] + ([] if card_content.get("showEditorialDetails") is False else
+                 [("作者", "author"), ("本次修訂", "revisionCredit"), ("審閱狀態", "reviewStatus")])
+        notes = [f"{label}：{clean_seo_text(card_content.get(field))}" for label, field in notes if clean_seo_text(card_content.get(field))]
+        references = ('<section class="card-references"><h2>審閱資訊與參考資料</h2>'
+                      + (f'<p>{esc(" ｜ ".join(notes))}</p>' if notes else "")
+                      + (f'<ul>{"".join(reference_links)}</ul>' if reference_links else "") + "</section>")
     editorial = ""
     if card_content.get("updatedAt") and card_content.get("revisionCredit"):
         editorial_parts = [f'內容更新：{clean_seo_text(card_content["updatedAt"])}']
         for field, label in (("author", "作者"), ("revisionCredit", "本次修訂"), ("reviewStatus", "審閱狀態")):
-            if card_content.get("showEditorialDetails") is False:
+            if guide or card_content.get("showEditorialDetails") is False:
                 continue
             value = clean_seo_text(card_content.get(field))
             if value:
@@ -856,6 +982,9 @@ def render_card_text_content(card_content, h1, category_label, step_number, tota
             f"          {header_link}\n"
             "        </div>"
         )
+    if guide:
+        return (f'      <article class="card-text-content">\n        {heading}{editorial}\n'
+                + render_guide_body(card_content, summary, section_html, references) + "\n      </article>")
     return f"""      <article class="card-text-content">
         {heading}{editorial}
         <details class="card-text-details"{details_open}>
@@ -1155,6 +1284,7 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
     image_url = seo["og_image"]
     json_ld = render_json_ld(seo, h1, card_content)
     interactive = interactive_faq_items(card_content or {})
+    guide = is_guide_layout(card_content)
     faq_json_ld = render_faq_json_ld(interactive + ((card_content or {}).get("faq") or []))
     faq_json_ld_script = f"""  <script type="application/ld+json">
 {faq_json_ld}
@@ -1725,7 +1855,7 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
       .page-arrow {{ width:46px; height:46px; }}
       .info {{ padding:14px 16px 36px; }}
     }}
-{topic_nav_styles}{mobile_nav_styles}{INTERACTIVE_FAQ_STYLES if interactive else ""}  </style>
+{topic_nav_styles}{mobile_nav_styles}{INTERACTIVE_FAQ_STYLES if interactive else ""}{GUIDE_STYLES if guide else ""}  </style>
 </head>
 <body>
   <main>
@@ -1741,7 +1871,7 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
       <a class="page-arrow" href="{esc(next_url)}" aria-label="下一張">›</a>
     </nav>
     <section class="info">
-{render_interactive_faq(interactive)}{info_heading}
+{"" if guide else render_interactive_faq(interactive)}{info_heading}
 {label_links_html}{question_nav}      <div class="section-title">同系列圖卡</div>
       <ol class="related-list" aria-label="同系列圖卡">
         {related_cards}
@@ -1769,7 +1899,7 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
     </div>
     <div id="favorite-toast" class="favorite-toast" role="status" aria-live="polite"></div>
   </main>
-{INTERACTIVE_FAQ_SCRIPT if interactive else ""}  <script>
+{(GUIDE_FAQ_SCRIPT if guide else INTERACTIVE_FAQ_SCRIPT) if interactive else ""}  <script>
     (function () {{
       var stage = document.querySelector('.image-stage');
       var img = stage && stage.querySelector('.hero-img');

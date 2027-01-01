@@ -54,54 +54,6 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "人工皮多久換一次？要每天換嗎？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "不必固定每天換。請依產品說明和醫護人員指示更換，同一片最長不要超過 7 天。若已漏液、鬆脫或弄髒，應提早更換。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "人工皮什麼時候不用貼？沒有組織液、長新皮了還要貼嗎？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "傷口整面長出新皮、沒有破口，也不再滲液，通常就可以不用貼。只有「沒有組織液」還不夠：仍有破口時還需適當保護，選哪種敷料要看傷口狀況。新皮呈粉紅色很常見，不代表還要一直貼；減少摩擦、適度保濕就好。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "人工皮變白、鼓起來，要馬上換嗎？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "只有中間變白、鼓起，邊緣還貼得緊，不用馬上換，這是吸收滲液後的正常變化。整片變白、白色範圍快碰到邊緣，或邊緣鬆開、漏液，就要換新的。若疼痛加劇、紅腫擴大、滲液突然增加或變色、流膿、出現異味或發燒，不要只換一片繼續貼，請停止使用並立即就醫。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "人工皮裡面白白黃黃的是膿嗎？怎麼看有沒有感染？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "白白、淡黃色的部分可能是人工皮吸收滲液後形成的凝膠。單看顏色無法判斷是否感染。若只是中央局部變白、邊緣密合，沒有漏液或下列警訊，通常不用特地撕下來檢查。若疼痛加劇、紅腫擴大、滲液突然增加或變色、流膿、出現異味或發燒，請停止使用並立即就醫。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "人工皮幾個小時就吸飽、漏出來，還要繼續貼嗎？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "如果每次都在幾小時內吸飽、漏液，請勿反覆貼新片，應請醫護人員評估適合的敷料。若滲液突然增加或出現感染警訊，請停用並立即就醫。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "人工皮邊緣翹起來、進水了怎麼辦？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "換一片新的，不要只壓回去繼續用；邊緣鬆開後，水和髒污可能跑進去。慢慢撕下舊的，用生理食鹽水沖洗傷口，擦乾周圍皮膚再貼。如果常常翹起，檢查三件事：皮膚有沒有擦乾、底下有沒有塗藥膏、四周有沒有比傷口大 2～3 公分。"
-      }
-    },
-    {
-      "@type": "Question",
       "name": "貼人工皮可以洗澡嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -722,6 +674,64 @@
     .interactive-faq details[open] summary::after { content:"−"; }
     .interactive-faq p { margin:0; padding:0 8px 12px; line-height:1.65; }
     .interactive-faq.enhanced details { scroll-margin-top:100vh; }
+
+    .card-text-content > h1 { font-size:1.35rem; line-height:1.4; }
+    .guide-body a { color:var(--brand); }
+    .guide-body { padding:0; font-size:1rem; line-height:1.75; overflow-wrap:anywhere; }
+    .guide-body section, .guide-body section + section, .guide-body section:first-of-type { margin:32px 0 0; padding:0; border:0; }
+    .guide-body h2, .guide-body .interactive-faq h2 { margin:0 0 8px; font-size:1.15rem; line-height:1.45; }
+    .guide-body ul, .guide-body ol { margin:8px 0; padding-inline-start:1.3em; }
+    .guide-body .card-summary { margin:0; color:inherit; }
+    .guide-body section.guide-highlights, .guide-body section.guide-notice { padding:16px; border-radius:12px; }
+    .guide-body section.guide-highlights { margin-top:16px; background:#eaf7f6; }
+    .guide-body section.guide-notice { background:#fff6e5; }
+    .guide-body .guide-highlights ul { margin:0; padding:0; list-style:none; }
+    .guide-body .guide-highlights li + li { margin-top:10px; }
+    .guide-body .guide-highlights strong { color:#006e74; }
+    .guide-body .guide-anchor { display:block; scroll-margin-top:calc(var(--top-h, 64px) + 12px); }
+    .guide-body .table-wrap { margin:12px 0; overflow:visible; border:0; border-radius:0; }
+    .guide-body .table-wrap table { width:100%; table-layout:fixed; font-size:.95rem; line-height:1.6; }
+    .guide-body .table-wrap th, .guide-body .table-wrap td { padding:10px 0; border-right:0; white-space:normal; }
+    .guide-body .table-wrap th:first-child, .guide-body .table-wrap td:first-child { width:42%; padding-right:14px; }
+    .guide-body .table-wrap thead th { background:none; color:var(--muted); font-size:.88rem; }
+    .guide-body .table-wrap tr:last-child td { border-bottom:1px solid var(--line); }
+    .guide-body .interactive-faq summary { padding-inline:0; }
+    .guide-body .interactive-faq details[open] { border-radius:0; background:none; }
+    .guide-body .interactive-faq p { padding:0 0 14px; }
+    .guide-body .card-references { color:var(--muted); font-size:.88rem; line-height:1.6; }
+    .guide-body .card-references h2 { font-size:1rem; }
+    .table-wrap {
+      overflow-x:auto;
+      -webkit-overflow-scrolling:touch;
+      margin:10px 0 14px;
+      border:1px solid var(--line);
+      border-radius:10px;
+      background:#fff;
+    }
+    .table-wrap table {
+      width:max-content;
+      min-width:100%;
+      border-collapse:collapse;
+      font-size:.88rem;
+      line-height:1.5;
+    }
+    .table-wrap th,
+    .table-wrap td {
+      padding:8px 12px;
+      border-bottom:1px solid var(--line);
+      border-right:1px solid var(--line);
+      text-align:left;
+      white-space:nowrap;
+      vertical-align:top;
+    }
+    .table-wrap th:last-child,
+    .table-wrap td:last-child { border-right:0; }
+    .table-wrap tr:last-child td { border-bottom:0; }
+    .table-wrap thead th {
+      background:#f3f6f8;
+      font-weight:700;
+      color:var(--ink);
+    }
 .site-footer {
     text-align: center;
     padding: 30px 20px;
@@ -759,69 +769,48 @@
       <a class="page-arrow" href="../cards/hydrocolloid_apply_steps.html" aria-label="下一張">›</a>
     </nav>
     <section class="info">
-      <section class="interactive-faq">
-        <h2>參考問題</h2>
-        <details id="how-often" name="interactive-faq"><summary>人工皮多久換一次？要每天換嗎？</summary><p>不必固定每天換。請依產品說明和醫護人員指示更換，同一片最長不要超過 7 天。若已漏液、鬆脫或弄髒，應提早更換。</p></details>
-        <details id="when-stop" name="interactive-faq"><summary>人工皮什麼時候不用貼？沒有組織液、長新皮了還要貼嗎？</summary><p>傷口整面長出新皮、沒有破口，也不再滲液，通常就可以不用貼。只有「沒有組織液」還不夠：仍有破口時還需適當保護，選哪種敷料要看傷口狀況。新皮呈粉紅色很常見，不代表還要一直貼；減少摩擦、適度保濕就好。</p></details>
-        <details id="turned-white" name="interactive-faq"><summary>人工皮變白、鼓起來，要馬上換嗎？</summary><p>只有中間變白、鼓起，邊緣還貼得緊，不用馬上換，這是吸收滲液後的正常變化。整片變白、白色範圍快碰到邊緣，或邊緣鬆開、漏液，就要換新的。若疼痛加劇、紅腫擴大、滲液突然增加或變色、流膿、出現異味或發燒，不要只換一片繼續貼，請停止使用並立即就醫。</p></details>
-        <details id="pus" name="interactive-faq"><summary>人工皮裡面白白黃黃的是膿嗎？怎麼看有沒有感染？</summary><p>白白、淡黃色的部分可能是人工皮吸收滲液後形成的凝膠。單看顏色無法判斷是否感染。若只是中央局部變白、邊緣密合，沒有漏液或下列警訊，通常不用特地撕下來檢查。若疼痛加劇、紅腫擴大、滲液突然增加或變色、流膿、出現異味或發燒，請停止使用並立即就醫。</p></details>
-        <details id="soaks-fast" name="interactive-faq"><summary>人工皮幾個小時就吸飽、漏出來，還要繼續貼嗎？</summary><p>如果每次都在幾小時內吸飽、漏液，請勿反覆貼新片，應請醫護人員評估適合的敷料。若滲液突然增加或出現感染警訊，請停用並立即就醫。</p></details>
-        <details id="edge-lifts" name="interactive-faq"><summary>人工皮邊緣翹起來、進水了怎麼辦？</summary><p>換一片新的，不要只壓回去繼續用；邊緣鬆開後，水和髒污可能跑進去。慢慢撕下舊的，用生理食鹽水沖洗傷口，擦乾周圍皮膚再貼。如果常常翹起，檢查三件事：皮膚有沒有擦乾、底下有沒有塗藥膏、四周有沒有比傷口大 2～3 公分。</p></details>
-        <details id="shower" name="interactive-faq"><summary>貼人工皮可以洗澡嗎？</summary><p>可以淋浴。人工皮外層防水，邊緣密合時可以正常洗澡，但不要泡澡、泡溫泉或游泳。洗完檢查一下，邊緣翹起或進水就換一片新的。手術傷口能不能碰水，請照醫師的指示。</p></details>
-      </section>
       <article class="card-text-content">
         <h1>人工皮多久換一次？什麼時候不用貼？</h1>
         <p class="meta">民眾疾病衛教 · 3/7</p>
-        <p class="meta">內容更新：2027-01-01 ｜ 本次修訂：AI 協助整理既有衛教文字</p>
-        <details class="card-text-details" open>
-          <summary>文字版重點</summary>
-          <div class="card-text-body">
+        <p class="meta">內容更新：2027-01-01</p>
+        <div class="card-text-body guide-body">
+<section class="guide-highlights"><h2>三個重點</h2>
+<ul><li><strong>更換時機</strong>　不必固定每天換。漏液、鬆脫或弄髒就提早換，同一片最長不要超過 7 天。</li><li><strong>變白的意義</strong>　中央變白、鼓起，是人工皮正在吸收滲液，不代表一定化膿，也不代表傷口已經好了。</li><li><strong>停止使用</strong>　傷口整面已長新皮、無破口且不再滲液，通常就可以不用貼。</li></ul></section>
+          <section><span class="guide-anchor" id="pus"></span><h2>認識人工皮</h2>
             <p class="card-summary">人工皮（Hydrocolloid dressing）是一種常用於傷口照護的親水性敷料，能吸收傷口滲液、維持適度濕潤的癒合環境，適合經評估後使用於乾淨、較淺且滲液不多的傷口。</p>
-<p><strong>以下適用於一般淺層小傷口。若疼痛加劇、紅腫擴大、滲液突然增加或變色、流膿、出現異味或發燒，請停止使用並立即就醫。</strong></p>
-<p><strong>人工皮不必固定每天換，同一片最長不要超過 7 天。</strong> 食藥署的一般說明是可貼約 2～3 天，再依滲液狀況更換；產品說明或醫護人員另有指示時，照指示做。傷口整面已長新皮、無破口且不再滲液，通常就可以停止使用。</p>
-          <section>
-            <h2>人工皮多久換一次？</h2>
-            <p>不必固定每天換。請依產品說明和醫護人員指示更換，同一片最長不要超過 7 天。若已漏液、鬆脫或弄髒，應提早更換。要動手換時，步驟看<a href="../cards/hydrocolloid_change_steps.html" target="_blank" rel="noopener">人工皮怎麼換</a>。</p>
-            <p>判斷是否需要更換，可以觀察三件事：</p>
-<ul><li><strong>傷口滲液：</strong> 人工皮吸收滲液後，會逐漸變白、膨起；如果膨起範圍擴大、接近邊緣，應評估是否更換。</li><li><strong>敷料邊緣：</strong> 如果人工皮翹起、鬆脫或有滲液流出，就需要更換。</li><li><strong>傷口狀況：</strong> 如果疼痛、紅腫或分泌物明顯增加，不應只換上一片新的人工皮，應尋求醫療評估。</li></ul>
-<p>人工皮並不是貼越久越好，也不是換得越勤越好。頻繁撕除可能拉扯正在癒合的新生組織。</p>
-          </section>
-          <section>
-            <h2>人工皮為什麼會變白、鼓起來？</h2>
-            <p>人工皮的親水性膠體吸收傷口滲液後，會變成白色或淡黃色的軟凝膠，外觀就是中間變白、鼓起。這是它正在吸收滲液，不代表傷口已經好了，也不代表一定化膿。</p>
-            <p>這層凝膠能讓傷口維持濕潤，也能減少更換時對傷口的拉扯；外層則能防水、隔開外來髒污。</p>
-<p>所以判斷的重點不是「有沒有變白」，而是白色範圍有沒有接近邊緣、邊緣還密不密合，以及傷口有沒有越來越痛、越來越紅腫。</p>
-          </section>
-          <section>
-            <h2>人工皮什麼時候不用貼？</h2>
-            <p><strong>當傷口已經完全長出新皮膚，表面閉合、沒有持續滲液，也沒有需要敷料保護的開放性傷口時，通常就可以停止使用人工皮。</strong></p>
-            <p>可以觀察以下變化：</p>
-<ol><li>傷口表面已經閉合，不再看到濕潤、開放的傷口。</li><li>不再有明顯組織液滲出。</li><li>新長出的皮膚逐漸完整，傷口持續穩定癒合。</li></ol>
-<p>需要注意，<strong>沒有滲液不代表一定已經癒合。</strong> 如果傷口仍然破皮、尚未閉合，不應只因為傷口表面乾燥就停止照護，應評估是否需要改用其他類型的敷料。</p>
-<p>停止貼人工皮後，新生皮膚仍可能呈現粉紅色或紅色，並不一定代表傷口沒有癒合。這時可以注意減少摩擦、適度保濕，傷口完全閉合後再考慮疤痕照護。</p>
-          </section>
-          <section>
-            <h2>哪些傷口不適合自行貼人工皮？</h2>
-            <p>人工皮不是所有傷口都適用。下列情況建議先由醫護人員評估：</p>
-            <ul><li>已經感染、流膿或紅腫持續擴大的傷口。</li><li>深層、範圍較大或有壞死組織的傷口。</li><li>動物或人咬傷、深刺傷等感染風險較高的傷口。</li><li>滲液非常多、人工皮無法有效吸收的傷口。</li><li>糖尿病足部傷口、循環不良或長期不癒合的傷口。</li><li>傷口周圍皮膚脆弱、破損或不平整。</li></ul>
-<p>貼上後若出現本文開頭列出的就醫警訊，請停止使用並立即就醫。</p>
-          </section>
-          <section>
-            <h2>人工皮怎麼貼才正確？</h2>
-            <p>先洗手，用生理食鹽水沖洗傷口，擦乾周圍皮膚；選四周比傷口大 2～3 公分的尺寸，平整貼上、輕壓邊緣，不要拉緊。除非產品指示或醫護人員另有建議，不要自行在人工皮下塗藥膏。六個步驟的圖解看<a href="../cards/hydrocolloid_apply_steps.html" target="_blank" rel="noopener">人工皮怎麼貼</a>。</p>
-          </section>
-<section><h2>常見問題</h2>
-<h3>人工皮貼了三天還沒變白，要換嗎？</h3><p>不一定。人工皮是否變白與滲液量、敷料種類有關。應同時觀察傷口狀況、敷料是否密合及產品規定的使用時間。不要只依顏色判斷。</p>
-<h3>不想貼人工皮，傷口蓋紗布或讓它透氣可以嗎？</h3><p>可以不用人工皮，但傷口還沒閉合前最好還是蓋起來。人工皮只是保護小傷口的其中一種選擇，不是一定要經過的步驟；滲液變少或不方便貼人工皮時，可以改用不沾黏的紗布或 OK繃覆蓋，依滲液和髒污的狀況更換。傷口完全不蓋、讓它風乾結痂，比較容易被摩擦、弄髒；維持適度濕潤，通常比較有利於傷口癒合。</p>
-<h3>除痣、雷射或手術後的傷口，可以自己貼人工皮嗎？要貼多久？</h3><p>請照診所或醫師給的照護說明。這類傷口要不要貼、什麼時候開始貼、貼多久，都由處理的醫師決定；有些會先用其他敷料或藥膏，之後才改用人工皮，也有些不需要。不要因為網路說「貼越久越好」就自己延長時間。傷口顏色、疤痕或痣又長出來的問題，請回診問醫師。</p>
-</section>
-<section><h2>藥師提醒</h2>
-<p><strong>人工皮要不要換，不能只看貼了幾天；要不要繼續貼，則要看傷口是否已經閉合。</strong></p>
+            <p>親水性膠體吸收滲液後，會變成白色或淡黃色的軟凝膠。這層凝膠能維持傷口濕潤，也能減少更換時對傷口的拉扯；外層則能防水、隔開外來髒污。</p>
+<p>單看凝膠的顏色，無法判斷傷口是否感染，要留意的是下方的就醫警訊。</p>
 <p>本篇適用於一般小範圍、乾淨、表淺傷口的居家照護。特殊傷口、術後傷口及慢性傷口，請依醫護人員指示處理。</p>
-</section>
-<section class="card-references"><h2>參考資料（資料查核：2027-01-01）</h2><ul><li><a href="https://www.fda.gov.tw/TC/newsContent.aspx?cid=5049&amp;id=22439" target="_blank" rel="noopener noreferrer">衛生福利部食品藥物管理署｜人工皮貼越久越好，是真的嗎？</a></li><li><a href="https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&amp;id=26140" target="_blank" rel="noopener noreferrer">衛生福利部食品藥物管理署｜聽說若有傷口或是其他皮膚問題，只要貼個人工皮就可以痊癒，這是真的嗎？</a></li><li><a href="https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=5717" target="_blank" rel="noopener noreferrer">中國醫藥大學附設醫院｜急診—人工皮使用方法</a></li><li><a href="https://www.duoderm.com.tw/duoderm-use/" target="_blank" rel="noopener noreferrer">康威多愛膚：人工皮使用方式</a></li><li><a href="https://www.commonhealth.com.tw/article/88873" target="_blank" rel="noopener noreferrer">康健雜誌：人工皮多久換一次？哪些傷口可以用？（諮詢林口長庚皮膚部王芳穎醫師）</a></li><li><a href="https://www.healthywa.wa.gov.au/Articles/A_E/Caring-for-your-hydrocolloid-dressing" target="_blank" rel="noopener noreferrer">西澳州政府 HealthyWA：Caring for your hydrocolloid dressing（燒燙傷病人用）</a></li></ul></section>
-          </div>
-        </details>
+          </section>
+          <section><span class="guide-anchor" id="how-often"></span><span class="guide-anchor" id="turned-white"></span><span class="guide-anchor" id="edge-lifts"></span><span class="guide-anchor" id="soaks-fast"></span><h2>更換時機一覽</h2>
+            <p>食藥署的一般說明是可貼約 2～3 天，再依滲液狀況更換，最長不要超過 7 天。產品說明或醫護人員另有指示時，照指示做。</p>
+            <div class="table-wrap"><table><thead><tr><th>觀察情況</th><th>照護原則</th></tr></thead><tbody><tr><td>只有中央變白、膨起，邊緣密合、沒有漏液</td><td>沒有就醫警訊時，不用馬上換，通常也不用特地撕下來檢查</td></tr><tr><td>整片變白，或膨起範圍接近邊緣</td><td>換一片新的</td></tr><tr><td>邊緣翹起、鬆脫或進水</td><td>換一片新的，不要只壓回去繼續用</td></tr><tr><td>漏液或弄髒</td><td>提早更換</td></tr><tr><td>經常翹起</td><td>檢查周圍皮膚是否擦乾、底下有沒有塗藥膏、四周是否比傷口大 2～3 公分</td></tr><tr><td>每次都在幾小時內吸飽、漏液</td><td>請勿反覆貼新片，請醫護人員評估適合的敷料</td></tr></tbody></table></div>
+            <p>頻繁撕除可能拉扯正在癒合的新生組織，不是換得越勤越好。</p>
+          </section>
+          <section><span class="guide-anchor" id="when-stop"></span><h2>停止使用的時機</h2>
+            <p>傷口同時符合下列三點，通常就可以停止使用：</p>
+            <ul><li>整面已長出完整的新皮膚</li><li>表面閉合，沒有破口</li><li>不再滲出組織液</li></ul>
+<p><strong>沒有滲液不代表已經癒合。</strong> 仍有破口時還需適當保護，選哪種敷料要看傷口狀況。</p>
+<p>新皮呈粉紅色或紅色很常見，不代表還要繼續貼。減少摩擦、適度保濕，傷口完全閉合後再考慮疤痕照護。</p>
+          </section>
+          <section class="guide-notice"><h2>不適合自行使用的傷口與就醫警訊</h2>
+            <p>下列傷口請先由醫護人員評估：</p>
+            <ul><li>已經感染、流膿或紅腫持續擴大的傷口。</li><li>深層、範圍較大或有壞死組織的傷口。</li><li>動物或人咬傷、深刺傷等感染風險較高的傷口。</li><li>滲液非常多、人工皮無法有效吸收的傷口。</li><li>糖尿病足部傷口、循環不良或長期不癒合的傷口。</li><li>傷口周圍皮膚脆弱、破損或不平整。</li></ul>
+<p><strong>貼上後若疼痛加劇、紅腫擴大、滲液突然增加或變色、流膿、出現異味或發燒，請停止使用並立即就醫，不要只換一片繼續貼。</strong></p>
+          </section>
+          <section><h2>操作圖解</h2>
+            <p>第一次貼，看<a href="../cards/hydrocolloid_apply_steps.html" target="_blank" rel="noopener">人工皮怎麼貼</a>；要換新片，看<a href="../cards/hydrocolloid_change_steps.html" target="_blank" rel="noopener">人工皮怎麼換</a>。除非產品指示或醫護人員另有建議，不要自行在人工皮下塗藥膏。</p>
+          </section>
+      <section class="interactive-faq">
+        <h2>其他常見問題</h2>
+        <details id="shower" name="interactive-faq"><summary>貼人工皮可以洗澡嗎？</summary><p>可以淋浴。人工皮外層防水，邊緣密合時可以正常洗澡，但不要泡澡、泡溫泉或游泳。洗完檢查一下，邊緣翹起或進水就換一片新的。手術傷口能不能碰水，請照醫師的指示。</p></details>
+        <details id="not-white" name="interactive-faq"><summary>人工皮貼了三天還沒變白，要換嗎？</summary><p>不一定。人工皮是否變白與滲液量、敷料種類有關。應同時觀察傷口狀況、敷料是否密合及產品規定的使用時間。不要只依顏色判斷。</p></details>
+        <details id="gauze" name="interactive-faq"><summary>不想貼人工皮，傷口蓋紗布或讓它透氣可以嗎？</summary><p>可以不用人工皮，但傷口還沒閉合前最好還是蓋起來。人工皮只是保護小傷口的其中一種選擇，不是一定要經過的步驟；滲液變少或不方便貼人工皮時，可以改用不沾黏的紗布或 OK繃覆蓋，依滲液和髒污的狀況更換。傷口完全不蓋、讓它風乾結痂，比較容易被摩擦、弄髒；維持適度濕潤，通常比較有利於傷口癒合。</p></details>
+        <details id="after-procedure" name="interactive-faq"><summary>除痣、雷射或手術後的傷口，可以自己貼人工皮嗎？要貼多久？</summary><p>請照診所或醫師給的照護說明。這類傷口要不要貼、什麼時候開始貼、貼多久，都由處理的醫師決定；有些會先用其他敷料或藥膏，之後才改用人工皮，也有些不需要。不要因為網路說「貼越久越好」就自己延長時間。傷口顏色、疤痕或痣又長出來的問題，請回診問醫師。</p></details>
+      </section>
+
+<section class="card-references"><h2>審閱資訊與參考資料</h2><p>資料查核：2027-01-01 ｜ 本次修訂：AI 協助整理既有衛教文字</p><ul><li><a href="https://www.fda.gov.tw/TC/newsContent.aspx?cid=5049&amp;id=22439" target="_blank" rel="noopener noreferrer">衛生福利部食品藥物管理署｜人工皮貼越久越好，是真的嗎？</a></li><li><a href="https://www.fda.gov.tw/tc/newsContent.aspx?cid=5049&amp;id=26140" target="_blank" rel="noopener noreferrer">衛生福利部食品藥物管理署｜聽說若有傷口或是其他皮膚問題，只要貼個人工皮就可以痊癒，這是真的嗎？</a></li><li><a href="https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=5717" target="_blank" rel="noopener noreferrer">中國醫藥大學附設醫院｜急診—人工皮使用方法</a></li><li><a href="https://www.duoderm.com.tw/duoderm-use/" target="_blank" rel="noopener noreferrer">康威多愛膚：人工皮使用方式</a></li><li><a href="https://www.commonhealth.com.tw/article/88873" target="_blank" rel="noopener noreferrer">康健雜誌：人工皮多久換一次？哪些傷口可以用？（諮詢林口長庚皮膚部王芳穎醫師）</a></li><li><a href="https://www.healthywa.wa.gov.au/Articles/A_E/Caring-for-your-hydrocolloid-dressing" target="_blank" rel="noopener noreferrer">西澳州政府 HealthyWA：Caring for your hydrocolloid dressing（燒燙傷病人用）</a></li></ul></section>
+        </div>
       </article>
       <div class="section-title">同系列圖卡</div>
       <ol class="related-list" aria-label="同系列圖卡">
@@ -932,28 +921,14 @@
     (function () {
       const panel = document.querySelector('.interactive-faq');
       const rows = Array.from(panel.querySelectorAll('details'));
-      const heading = panel.querySelector('h2');
-      panel.classList.add('enhanced');
       function enter() {
-        const key = location.hash.slice(1);
-        const selected = rows.find(row => row.id === key);
-        for (const row of rows) {
-          row.open = false;
-          panel.append(row);
-        }
+        const selected = rows.find(row => row.id === location.hash.slice(1));
         if (selected) {
-          heading.after(selected);
           selected.open = true;
-          window.scrollTo(0, 0);
+          selected.scrollIntoView();
         }
       }
       enter();
-      // Page restoration can scroll back to the old question position after reload.
-      window.addEventListener('pageshow', function (event) {
-        if (!event.persisted && rows.some(row => row.id === location.hash.slice(1))) {
-          requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo(0, 0)));
-        }
-      });
       window.addEventListener('hashchange', enter);
       let trackedOpen = false;
       for (const row of rows) {
