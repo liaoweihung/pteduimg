@@ -86,7 +86,19 @@ def _expected(record, problems):
     if not record.get("sections"):
         problems.append("資料缺少段落")
     article = record.get("article") or {}
-    result = _wrap("p", ["=" + str(record.get("summary") or "")], " class=card-summary")
+    result = []
+    items = record.get("interactiveFaq")
+    if items:
+        result += _wrap("h2", ["=參考問題"])
+        for item in items if isinstance(items, list) else []:
+            if not isinstance(item, dict):
+                problems.append("參考問題項目格式錯誤")
+                continue
+            result += _wrap("details",
+                            _wrap("summary", ["=" + _squash(item.get("question"))]) +
+                            _wrap("p", ["=" + _squash(item.get("answer"))]),
+                            f' id={item.get("id")} name=interactive-faq')
+    result += _wrap("p", ["=" + str(record.get("summary") or "")], " class=card-summary")
     result += _blocks(article.get("intro"))
     for number, section in enumerate(record.get("sections") or [], 1):
         if not isinstance(section, dict):
@@ -126,17 +138,17 @@ def _expected(record, problems):
 
 
 class _Body(HTMLParser):
-    """Collect the tokens inside article.card-text-content > details > div.card-text-body."""
+    """Collect interactive questions and the article body in document order."""
 
     def __init__(self, source):
         super().__init__(convert_charrefs=True)
         self.path, self.tokens = [], []
-        self.articles = self.bodies = 0
+        self.articles = self.bodies = self.panels = 0
         self.feed(source)
         self.close()
 
     def _inside(self):
-        return "#body" in self.path
+        return "#body" in self.path or "#panel" in self.path
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -145,6 +157,9 @@ class _Body(HTMLParser):
         if self._inside():
             kept = {k: v for k, v in attrs.items() if not (tag == "a" and k in {"target", "rel"})}
             self.tokens.append(f"<{tag}{''.join(f' {k}={v}' for k, v in sorted(kept.items()))}>")
+        elif tag == "section" and "interactive-faq" in classes:
+            self.panels += 1
+            mark = "#panel"
         elif tag == "article" and "card-text-content" in classes:
             self.articles += 1
             mark = "#article"
@@ -159,7 +174,7 @@ class _Body(HTMLParser):
     def handle_endtag(self, tag):
         if tag in VOID or not self.path:
             return
-        names = {"#article": "article", "#details": "details", "#body": "div"}
+        names = {"#article": "article", "#details": "details", "#body": "div", "#panel": "section"}
         if names.get(self.path[-1], self.path[-1]) != tag:
             if self._inside():
                 self.tokens.append(f"</{tag}>")
@@ -209,6 +224,8 @@ def text_problems(record, page_html):
     problems = []
     expected = _tidy(_expected(record, problems))
     page = _Body(page_html)
+    if page.panels != int(bool(record.get("interactiveFaq"))):
+        problems.append("參考問題區塊數量與資料不符")
     if page.articles != 1 or page.bodies != 1:
         return problems + ["網頁沒有唯一的文字版區塊"]
     actual = _tidy(page.tokens)

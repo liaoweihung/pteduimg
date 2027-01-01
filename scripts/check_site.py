@@ -13,9 +13,12 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit
 from publish_scheduled_cards import parse_datetime
 from site_footer import sync_footer
+from card_text_check import text_problems
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from build import interactive_faq_items
 _TEXT_CACHE: dict[Path, str] | None = None
 _JSON_CACHE: dict[Path, object] | None = None
 
@@ -250,6 +253,12 @@ def check_static_card_text_content(cards: dict, failures: list[str], now: dt.dat
         ]
         if not all(required):
             content_errors.append(rel(page))
+        if record.get("interactiveFaq") or 'class="interactive-faq"' in page_html:
+            try:
+                interactive_faq_items(record)
+            except ValueError:
+                continue  # Reported by check_card_content_fields, including unpublished records.
+            content_errors.extend(f"{rel(page)}: {error}" for error in text_problems(record, page_html))
 
     unexpected_text_pages: list[str] = []
     checked_images: set[str] = set()
@@ -284,7 +293,7 @@ def check_static_card_text_content(cards: dict, failures: list[str], now: dt.dat
 CARD_CONTENT_FIELDS = {
     # rendered by build.py
     "cardId", "image", "url", "title", "seoTitle", "summary", "metaDescription", "altText",
-    "keywords", "sections", "faq", "references", "related_links", "relatedTitle", "article",
+    "keywords", "sections", "faq", "interactiveFaq", "references", "related_links", "relatedTitle", "article",
     "updatedAt", "imageUpdatedAt", "sourceCheckedAt", "publishedAt", "revisionCredit", "author",
     "reviewStatus", "showEditorialDetails", "expandText", "showFooter", "topic_hub",
     # management / provenance only (not rendered)
@@ -300,6 +309,10 @@ def check_card_content_fields(failures: list[str]) -> None:
         if not isinstance(record, dict):
             continue
         image = record.get("image", "?")
+        try:
+            interactive_faq_items(record)
+        except ValueError as error:
+            failures.append(str(error))
         unknown += [f"{image}: {key}" for key in record if key not in CARD_CONTENT_FIELDS]
         for section in record.get("sections") or []:
             if isinstance(section, dict):

@@ -416,6 +416,108 @@ def render_json_ld(seo, headline, card_content=None):
     return json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/")
 
 
+def interactive_faq_items(record):
+    """Validate opt-in rows before writing any pages, including incremental renders."""
+    items = record.get("interactiveFaq", [])
+    label = f"{record.get('image', '?')}: interactiveFaq"
+    if not isinstance(items, list):
+        raise ValueError(f"{label} must be a list")
+    if not items:
+        return []
+
+    def question_key(text):
+        return re.sub(r"[\s?？]+", "", text).casefold()
+
+    questions = {question_key(item["question"]) for item in record.get("faq") or []}
+    ids = {"favorite-button", "favorite-toast", "qr-modal", "qr-canvas", "share-modal", "next-questions-heading"}
+    for index, item in enumerate(items):
+        where = f"{label}[{index}]"
+        if not isinstance(item, dict) or set(item) != {"id", "question", "answer"}:
+            raise ValueError(f"{where} requires id, question, answer")
+        for field, value in item.items():
+            if not isinstance(value, str) or not value.strip():
+                raise ValueError(f"{where}.{field} must be non-empty text")
+        anchor = item["id"]
+        if not re.fullmatch(r"[a-z][a-z0-9_-]*", anchor) or anchor in ids:
+            raise ValueError(f"{where}: invalid, duplicate or reserved id {anchor!r}")
+        key = question_key(item["question"])
+        if not key or key in questions:
+            raise ValueError(f"{where}: empty or duplicate question (including faq)")
+        ids.add(anchor)
+        questions.add(key)
+    return items
+
+
+INTERACTIVE_FAQ_STYLES = """
+    .interactive-faq { margin:0 0 18px; overflow-wrap:anywhere; }
+    .interactive-faq h2 { margin:0 0 6px; font-size:1.1rem; }
+    .interactive-faq details { border-bottom:1px solid var(--line); scroll-margin-top:var(--top-h, 64px); }
+    .interactive-faq summary {
+      display:flex; align-items:center; justify-content:space-between; gap:8px;
+      min-height:48px; padding:10px 8px; cursor:pointer; font-weight:600; list-style:none;
+    }
+    .interactive-faq summary::-webkit-details-marker { display:none; }
+    .interactive-faq summary::after { content:"＋"; color:var(--brand); }
+    .interactive-faq details[open] { border-radius:10px; background:#eaf7f6; }
+    .interactive-faq details[open] summary { color:#006e74; }
+    .interactive-faq details[open] summary::after { content:"−"; }
+    .interactive-faq p { margin:0; padding:0 8px 12px; line-height:1.65; }
+    .interactive-faq.enhanced details { scroll-margin-top:100vh; }
+"""
+
+
+INTERACTIVE_FAQ_SCRIPT = """
+  <script>
+    (function () {
+      const panel = document.querySelector('.interactive-faq');
+      const rows = Array.from(panel.querySelectorAll('details'));
+      const heading = panel.querySelector('h2');
+      panel.classList.add('enhanced');
+      function enter() {
+        const key = location.hash.slice(1);
+        const selected = rows.find(row => row.id === key);
+        for (const row of rows) {
+          row.open = false;
+          panel.append(row);
+        }
+        if (selected) {
+          heading.after(selected);
+          selected.open = true;
+          window.scrollTo(0, 0);
+        }
+      }
+      enter();
+      // Page restoration can scroll back to the old question position after reload.
+      window.addEventListener('pageshow', function (event) {
+        if (!event.persisted && rows.some(row => row.id === location.hash.slice(1))) {
+          requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo(0, 0)));
+        }
+      });
+      window.addEventListener('hashchange', enter);
+      for (const row of rows) {
+        row.querySelector('summary').addEventListener('click', function () {
+          // Native summary toggles after click. Update the link without reordering.
+          const url = row.open ? location.href.split('#')[0] : '#' + row.id;
+          try { history.replaceState(history.state, '', url); } catch (_) {}
+        });
+      }
+    })();
+  </script>
+"""
+
+
+def render_interactive_faq(items):
+    if not items:
+        return ""
+    rows = "".join(
+        f'        <details id="{esc(item["id"])}" name="interactive-faq">'
+        f'<summary>{esc(item["question"])}</summary><p>{esc(item["answer"])}</p></details>\n'
+        for item in items
+    )
+    return ('      <section class="interactive-faq">\n        <h2>參考問題</h2>\n'
+            + rows + '      </section>\n')
+
+
 def render_faq_json_ld(faq_items):
     if not faq_items or not isinstance(faq_items, list):
         return ""
@@ -1044,7 +1146,8 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
     page_url = seo["canonical"]
     image_url = seo["og_image"]
     json_ld = render_json_ld(seo, h1, card_content)
-    faq_json_ld = render_faq_json_ld((card_content or {}).get("faq"))
+    interactive = interactive_faq_items(card_content or {})
+    faq_json_ld = render_faq_json_ld(interactive + ((card_content or {}).get("faq") or []))
     faq_json_ld_script = f"""  <script type="application/ld+json">
 {faq_json_ld}
   </script>
@@ -1614,7 +1717,7 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
       .page-arrow {{ width:46px; height:46px; }}
       .info {{ padding:14px 16px 36px; }}
     }}
-{topic_nav_styles}{mobile_nav_styles}  </style>
+{topic_nav_styles}{mobile_nav_styles}{INTERACTIVE_FAQ_STYLES if interactive else ""}  </style>
 </head>
 <body>
   <main>
@@ -1630,7 +1733,7 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
       <a class="page-arrow" href="{esc(next_url)}" aria-label="下一張">›</a>
     </nav>
     <section class="info">
-{info_heading}
+{render_interactive_faq(interactive)}{info_heading}
 {label_links_html}{question_nav}      <div class="section-title">同系列圖卡</div>
       <ol class="related-list" aria-label="同系列圖卡">
         {related_cards}
@@ -1658,7 +1761,7 @@ def render_card_page(card_id, card, step, step_index, seo, card_content=None, se
     </div>
     <div id="favorite-toast" class="favorite-toast" role="status" aria-live="polite"></div>
   </main>
-  <script>
+{INTERACTIVE_FAQ_SCRIPT if interactive else ""}  <script>
     (function () {{
       var stage = document.querySelector('.image-stage');
       var img = stage && stage.querySelector('.hero-img');
@@ -1905,6 +2008,8 @@ def render_all_cards_page(cards, seo_index):
 
 def generate_card_pages(cards, seo_index, card_content_index, only_image_ids=None, render_only=False):
     validate_question_links(cards)
+    for record in card_content_index.values():
+        interactive_faq_items(record)
     if not render_only:
         CARDS_DIR.mkdir(exist_ok=True)
     if only_image_ids is None and not render_only:
