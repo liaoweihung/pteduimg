@@ -7,11 +7,10 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-mono-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-mono-192.png">
   <link rel="canonical" href="https://rxaid.tw/ped-dose-calculator.html">
-  <title>兒科藥水劑量查詢｜小孩藥水一次喝幾 mL？依年齡、體重對照仿單｜藥局衛教助手</title>
-  <meta name="description" content="小孩的感冒、退燒、化痰、過敏、腸胃藥水一次喝幾 mL？輸入年齡或體重，對照安佳熱、依普芬、舒痰液、勝克敏液等常見兒科藥水的仿單用量，並連到藥品圖卡。實際用量以藥袋為準。">
-  <meta name="keywords" content="兒童藥水劑量,小孩藥水一次喝多少,兒科藥水,退燒藥水劑量,安佳熱劑量,依普芬劑量,感冒藥水,化痰藥水,體重換算藥量,兒童用藥">
+  <title>兒科藥水劑量查詢：小孩藥水一次喝幾 mL？依年齡、體重查｜藥局衛教助手</title>
+  <meta name="description" content="輸入孩子的年齡或體重，查安佳熱、依普芬、息咳寧、舒痰液、勝克敏液等台灣常見兒科藥水一次喝幾 mL、多久一次、幾歲以下不能喝。附成分濃度、食藥署許可證字號與圖卡，實際用量以藥袋為準。">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="兒科藥水劑量查詢">
+  <meta property="og:title" content="兒科藥水劑量查詢：小孩藥水一次喝幾 mL？">
   <meta property="og:description" content="輸入年齡或體重，對照常見兒科藥水的仿單用量。實際用量以藥袋為準。">
   <meta property="og:url" content="https://rxaid.tw/ped-dose-calculator.html">
   <meta property="og:image" content="https://rxaid.tw/assets/brand/og/ped-dose-calculator.png">
@@ -20,7 +19,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://rxaid.tw/assets/brand/og/ped-dose-calculator.png">
   <meta property="og:locale" content="zh_TW">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "兒科藥水劑量查詢", "url": "https://rxaid.tw/ped-dose-calculator.html", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "inLanguage": "zh-TW", "isAccessibleForFree": true, "description": "依年齡或體重對照常見兒科藥水的仿單用量，可用藥名、成分或症狀查詢，並連到對應的藥品衛教圖卡。", "dateModified": "2026-11-24", "author": {"@type": "Person", "@id": "https://rxaid.tw/author.html#person"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "醫藥計算器", "item": "https://rxaid.tw/calc.html"}, {"@type": "ListItem", "position": 2, "name": "兒科藥水劑量查詢", "item": "https://rxaid.tw/ped-dose-calculator.html"}]}]}</script>
+<!-- PED-LD:START 由 tests/ped-dose/build-static.cjs 產生，勿手改 -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://rxaid.tw/ped-dose-calculator.html#app","name":"兒科藥水劑量查詢","url":"https://rxaid.tw/ped-dose-calculator.html","applicationCategory":"HealthApplication","operatingSystem":"Web","inLanguage":"zh-TW","isAccessibleForFree":true,"description":"依年齡或體重對照 32 款台灣常見兒科藥水的仿單用量，可用藥名、成分或症狀查詢，並連到對應的藥品衛教圖卡。","dateModified":"2027-01-01","author":{"@type":"Person","@id":"https://rxaid.tw/author.html#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"醫藥計算器","item":"https://rxaid.tw/calc.html"},{"@type":"ListItem","position":2,"name":"兒科藥水劑量查詢","item":"https://rxaid.tw/ped-dose-calculator.html"}]}]}</script>
+<!-- PED-LD:END -->
   <script>
     const GA_MEASUREMENT_ID = 'G-T5R33JYTC0';
     const urlParams = new URLSearchParams(window.location.search);
@@ -50,54 +51,256 @@
     }
   </script>
   <link rel="stylesheet" href="./css/base.css?v=7">
-  <link rel="stylesheet" href="./css/ped-dose-calculator.css?v=7">
+  <link rel="stylesheet" href="./css/ped-dose-calculator.css?v=8">
 </head>
 <body class="pdc-page">
   <header><img src="./assets/brand/logo-mono-black.png" alt="藥局衛教助手 Logo" class="header-logo" width="182" height="96"></header>
-  <main class="calculator-shell">
+  <main class="calculator-shell" id="calc-main" data-src="./data/ped-dose.json?v=a9f809a5b5">
     <h1 id="page-title" class="page-title">兒科藥水劑量查詢</h1>
-    <p class="page-sub">核對用，實際用量以醫師處方和藥袋為準。</p>
+    <p class="page-sub">填年齡或體重看一次幾 mL，以處方和藥袋為準。</p>
+    <noscript><p class="noscript-note">你的瀏覽器沒有開啟 JavaScript，無法計算；各藥水的仿單用量可以直接看下方清單。</p></noscript>
 
-    <section class="form-card" aria-labelledby="drug-title">
+    <section class="form-card" id="picker" aria-labelledby="drug-title">
       <h2 id="drug-title" class="sr-only">選擇藥水</h2>
-      <div class="by-tabs" role="tablist" aria-label="查詢方式">
-        <button type="button" class="by-tab" role="tab" data-by="symptom">依症狀</button>
-        <button type="button" class="by-tab" role="tab" data-by="ingredient">依成分</button>
-        <button type="button" class="by-tab" role="tab" data-by="name">依藥名</button>
+      <div class="by-tabs" role="group" aria-label="找藥方式">
+        <button type="button" class="by-tab is-active" aria-pressed="true" data-by="symptom">依症狀</button>
+        <button type="button" class="by-tab" aria-pressed="false" data-by="ingredient">依成分</button>
+        <button type="button" class="by-tab" aria-pressed="false" data-by="name">依藥名</button>
       </div>
-      <label class="field" id="by-field"><span id="by-label">症狀</span><select id="by-select"></select></label>
-      <label class="field" id="drug-field"><span>藥名</span><select id="drug-select"></select></label>
+      <label class="field" id="by-field"><span id="by-label">症狀</span><select id="by-select"><option value="">載入中…</option></select></label>
+      <label class="field" id="search-field" hidden><span>輸入藥名、英文名或成分</span><input id="drug-search" type="search" autocomplete="off" enterkeyhint="search" placeholder="例：安佳熱、Ibuprofen"></label>
+      <p class="sub-note" id="search-none" role="status" hidden>沒有收錄這個名稱。可能是濃度或資料還無法確認，請照藥袋給，或問藥師。</p>
+      <label class="field" id="drug-field" hidden><span>藥名</span><select id="drug-select"></select></label>
+      <p class="form-message" id="drug-msg" role="alert"></p>
+      <button type="button" class="ghost-btn" id="retry-btn" hidden>重新載入資料</button>
       <div class="field-grid three-col inputs no-month" id="age-grid">
-        <label class="field"><span>年齡（歲）</span><input id="age-y" type="number" inputmode="numeric" min="0" max="18" step="1" placeholder="歲"></label>
-        <label class="field" id="month-field" hidden><span>又幾個月</span><input id="age-m" type="number" inputmode="numeric" min="0" max="11" step="1" placeholder="月"></label>
-        <label class="field"><span>體重（公斤）</span><input id="weight" type="number" inputmode="decimal" min="2" max="100" step="0.1" placeholder="kg"></label>
+        <label class="field"><span>年齡（歲）</span><input id="age-y" type="number" inputmode="numeric" min="0" max="18" step="1" placeholder="未滿 1 歲填 0" aria-describedby="input-error"></label>
+        <label class="field" id="month-field" hidden><span>又幾個月</span><input id="age-m" type="number" inputmode="numeric" min="0" max="11" step="1" placeholder="月" aria-describedby="input-error"></label>
+        <label class="field"><span>體重（公斤）</span><input id="weight" type="number" inputmode="decimal" min="2" max="100" step="any" placeholder="例：15" aria-describedby="input-error"></label>
       </div>
       <p class="form-message" id="input-error" role="alert"></p>
-      <p class="form-message" id="drug-msg"></p>
+      <button type="button" class="ghost-btn" id="clear-btn" hidden>清除重填</button>
     </section>
 
-
-    <section class="result-card" id="dose-result" hidden aria-live="polite" aria-labelledby="result-title"></section>
+    <p class="sr-only" id="result-live" role="status" aria-live="polite"></p>
+    <section class="result-card" id="dose-result" hidden aria-labelledby="result-title"></section>
 
     <details class="form-card rx-card" id="rx-card" hidden>
       <summary id="rx-title">處方核對：換算 mg/kg <span class="rx-tag">藥師用</span></summary>
       <div class="field-grid two-col rx-inputs">
-        <label class="field"><span>處方每次（<span id="rx-unit">mL</span>）</span><input id="rx-dose" type="number" inputmode="decimal" min="0" step="0.1" placeholder="例：5"></label>
+        <label class="field"><span>處方每次（<span id="rx-unit">mL</span>）</span><input id="rx-dose" type="number" inputmode="decimal" min="0" step="any" placeholder="例：5"></label>
         <label class="field"><span>每日次數</span><input id="rx-times" type="number" inputmode="numeric" min="1" max="8" step="1" placeholder="例：3"></label>
       </div>
-      <div id="rx-out" aria-live="polite"></div>
+      <div id="rx-out"></div>
     </details>
 
+    <section class="medical-note" aria-labelledby="qa-title">
+      <h2 id="qa-title">給藥前常見的疑問</h2>
+      <h3>小孩不肯吃藥怎麼辦？</h3>
+      <p>讓孩子靠著大人半坐，用餵藥針筒從嘴角伸到臉頰內側，每次推 1～2 mL（小嬰兒 0.5～1 mL），吞下再推。不要平躺或捏鼻子灌藥，也不要把藥倒進整瓶奶裡。</p>
+      <p class="qa-links"><a href="./cards/child_medicine_feeding_01.html">不肯吃藥怎麼辦</a><a href="./cards/child_medicine_feeding_04.html">藥太苦怎麼辦</a><a href="./cards/child_medicine_feeding_06.html">吃藥後吐了要補嗎</a></p>
+      <h3>藥袋寫的和這裡不一樣，要照哪一個？</h3>
+      <p>照藥袋。醫師會依孩子的體重、病情另外開立劑量，和仿單表不同是常見的。有疑問先問開藥的醫師或藥師，不要自己改量。</p>
+      <h3>同成分、不同牌子的藥水，可以喝一樣的 mL 嗎？</h3>
+      <p>不一定，要先看濃度。例如安佳熱糖漿是 24 mg/mL，安佳熱滴劑是 100 mg/mL，同樣 1 mL 的藥量差約 4 倍。換藥時請照新藥袋的毫升數。</p>
+      <h3>哪些情況不要只查劑量，要直接就醫？</h3>
+      <p>未滿 3 個月的寶寶發燒、呼吸困難、精神明顯變差、一直吐或有脫水跡象，請直接就醫。</p>
+    </section>
+
+    <noscript>
+    <section class="medical-note" id="drug-index" aria-labelledby="index-title">
+      <h2 id="index-title">收錄的 <span id="drug-count">32</span> 款兒科藥水與用量</h2>
+      <p>點藥名看濃度、各年齡用量和次數。抗生素藥水需先泡製，請照藥袋，用法見<a href="./topics/pediatric-medicine.html">兒科用藥總整理</a>。</p>
+<!-- PED-LIST:START 由 tests/ped-dose/build-static.cjs 產生，勿手改 -->
+      <section class="idx-group"><h3>退燒止痛</h3>
+        <details class="idx-drug"><summary><strong>安佳熱糖漿</strong><small>Acetaminophen 24 mg/mL</small></summary>
+          <ul><li>12 歲以上及成人：每次 20～30 mL</li><li>6 歲以上未滿 12 歲：每次 10～15 mL</li><li>3 歲以上未滿 6 歲：每次 5～7.5 mL</li><li>3 歲以下：請洽醫師診治</li></ul>
+          <p>多久一次：需要時再吃；每 4～6 小時可再吃一次，24 小時內不超過 5 次。（依據：食藥署仿單）</p>
+          <p class="idx-links"><a href="./cards/antiphen.html">安佳熱糖漿圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>依普芬口服懸液劑</strong><small>Ibuprofen 20 mg/mL</small></summary>
+          <ul><li>仿單兒童用量適用 6 個月到 12 歲；6 個月以下的寶寶不要自行使用。</li><li>體溫 39°C 以下：每次 0.25 mL/kg</li><li>體溫 39°C 以上：每次 0.5 mL/kg</li><li>一天上限：2 mL/kg</li></ul>
+          <p>多久一次：每 6～8 小時一次，兩次之間至少隔 6 小時。（依據：食藥署仿單）</p>
+          <p class="idx-links"><a href="./cards/ibuprofen_sol.html">依普芬口服懸液劑圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>舒抑痛口服懸液</strong><small>Ibuprofen 20 mg/mL</small></summary>
+          <ul><li>仿單兒童用量為 6 個月至 12 歲；6 個月以下應先由醫師評估。</li><li>解熱：依體溫每次 0.25 或 0.5 mL/kg</li><li>止痛：每次 0.5 mL/kg</li><li>每日最高 2 mL/kg（40 mg/kg）</li></ul>
+          <p>多久一次：每 6～8 小時一次，不要自行縮短間隔。（依據：核准仿單）</p>
+          <p class="idx-links"><a href="./cards/idofen_suspension.html">舒抑痛口服懸液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>馬蓋先口服懸濁液</strong><small>Ibuprofen 20 mg/mL</small></summary>
+          <ul><li>11～15 歲／41～60 kg：每次 20 mL（400 mg）</li><li>8～10 歲／30～40 kg：每次 15 mL（300 mg）</li><li>5～7 歲／20～29 kg：每次 10 mL（200 mg）</li><li>2～4 歲／12～19 kg：每次 5 mL（100 mg）</li><li>未滿 2 歲：常規分齡用量從 2 歲開始；未滿 2 歲由醫師評估</li><li>每日 0.75～2 mL/kg（15～40 mg/kg）</li></ul>
+          <p>多久一次：通常每日 3 次。（依據：核准仿單第 3.1 節（年齡與體重並列）、核准仿單第 3.1 節）</p>
+          <p class="idx-links"><a href="./cards/macsafe_suspension.html">馬蓋先口服懸濁液圖卡</a></p>
+        </details>
+      </section>
+      <section class="idx-group"><h3>感冒綜合</h3>
+        <details class="idx-drug"><summary><strong>息咳寧糖漿</strong><small>dl-Methylephedrine 1 mg、Chlorpheniramine 0.1 mg、Guaifenesin 5 mg（每 mL）</small></summary>
+          <ul><li>成人及 12 歲以上：每次 20 mL</li><li>9 歲以上未滿 12 歲：每次 10 mL</li><li>6 歲以上未滿 9 歲：每次 6.7 mL</li><li>6 歲以下：先由醫師診治</li></ul>
+          <p>多久一次：仿單：一日 3 次。（依據：仿單自行使用參考量）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_secorine.html">息咳寧糖漿圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>安咳糖漿</strong><small>Dextromethorphan 1 mg、Guaifenesin 5 mg、Phenylephrine 1 mg、Chlorpheniramine 0.2 mg（每 mL）</small></summary>
+          <ul><li>12 歲以上：每次 10 mL</li><li>9～未滿 12 歲：每次 5 mL</li><li>6～未滿 9 歲：每次 3 mL</li><li>6 歲以下：請洽醫師診治，不宜自行使用</li></ul>
+          <p>多久一次：每日 3～4 次；不要服用超過 7 日。（依據：TFDA 仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_nocough_syrup.html">安咳糖漿圖卡</a></p>
+        </details>
+      </section>
+      <section class="idx-group"><h3>止咳化痰</h3>
+        <details class="idx-drug"><summary><strong>息咳液</strong><small>Dextromethorphan 1 mg、Guaifenesin 10 mg、Ipecac（每 mL）</small></summary>
+          <ul><li>成人：每次 10～20 mL</li><li>6～12 歲：每次 6～10 mL</li><li>2～6 歲：每次 2～6 mL</li><li>2 歲以下：仿單沒有列 2 歲以下用量，不可自行比例減量</li></ul>
+          <p>多久一次：仿單寫每 4 小時服用一次；表上是「每次」用量。（依據：食藥署仿單（2019-11-25 版））</p>
+          <p class="idx-links"><a href="./cards/ped_cold_sortuss.html">息咳液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>可克嗽糖漿</strong><small>Dextromethorphan 0.75 mg、dl-Methylephedrine 1 mg、Potassium Guaiacol Sulfonate 4.1667 mg（每 mL）</small></summary>
+          <ul><li>12 歲以上：每次 20 mL</li><li>9 至未滿 12 歲：每次 10 mL</li><li>6 至未滿 9 歲：每次 7 mL</li><li>6 歲以下：先由醫師診治</li></ul>
+          <p>多久一次：每日 3 次；不要服用超過 7 日。（依據：食藥署仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_koko_sou_syrup.html">可克嗽糖漿圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>生達鎮咳袪痰液</strong><small>桔梗流浸膏 0.2 mL/mL</small></summary>
+          <ul><li>成人：每次 5～15 mL</li><li>兒童：仿單只寫「兒童酌減」，請依醫師或藥師指示</li></ul>
+          <p>多久一次：每日 3 次。（依據：產品仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_cough_mixture.html">生達鎮咳袪痰液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>咳酚糖漿</strong><small>Guaifenesin 20 mg/mL</small></summary>
+          <ul><li>12 歲以上：每次 10 mL</li><li>6 至未滿 12 歲：每次 5 mL</li><li>3 至未滿 6 歲：每次 2.5 mL</li><li>未滿 3 歲：請先由醫師診治</li></ul>
+          <p>多久一次：每日 4～6 次，每次至少間隔 4 小時。（依據：本產品核准仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_guaphen_syrup.html">咳酚糖漿圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>舒痰液</strong><small>Ambroxol 3 mg/mL</small></summary>
+          <ul><li>12 歲以上：每次 10 mL，一天三次</li><li>6～12 歲：每次 5 mL，一天三次</li><li>2～6 歲：每次 2.5 mL，一天二至三次</li><li>2 歲以下：每次 2.5 mL，一天二次</li></ul>
+          <p>多久一次：次數依年齡（見表）。（依據：食藥署仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_soltan.html">舒痰液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>美舒咳液</strong><small>Ambroxol 3 mg/mL</small></summary>
+          <ul><li>10 歲以上：每次 10 mL，每日 3 次</li><li>5 至未滿 10 歲：每次 5 mL，每日 3 次</li><li>2 至未滿 5 歲：每次 2.5 mL，每日 3 次</li><li>未滿 2 歲：每次 2.5 mL，每日 2 次</li></ul>
+          <p>多久一次：次數依年齡（見表）。（依據：產品標示）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_musco_solution.html">美舒咳液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>莫喀糖漿</strong><small>Carbocisteine 20 mg/mL</small></summary>
+          <ul><li>一天總量 30 mg/kg（1.5 mL/kg），分三次</li><li>仿單用量依體重計算，沒有年齡分組表，也沒有寫明適用的最小年齡。</li></ul>
+          <p>多久一次：一天總量分三次服用。（依據：食藥署仿單（幼童及兒童））</p>
+          <p class="idx-links"><a href="./cards/ped_cold_muco.html">莫喀糖漿圖卡</a></p>
+        </details>
+      </section>
+      <section class="idx-group"><h3>鼻塞流鼻水</h3>
+        <details class="idx-drug"><summary><strong>鼻福糖漿</strong><small>Pseudoephedrine 6 mg、Triprolidine 0.25 mg（每 mL）</small></summary>
+          <ul><li>12 歲以上：每次 10 mL</li><li>6 至未滿 12 歲：每次 5 mL</li><li>2 至未滿 6 歲：每次 2.5 mL</li><li>6 個月至未滿 2 歲：每次 1.25 mL</li><li>未滿 6 個月：仿單沒有列 6 個月以下用量</li></ul>
+          <p>多久一次：成人及 12 歲以上每日 3 次；較小年齡組的次數依醫師處方。（依據：仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_peace_syrup.html">鼻福糖漿圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>亞涕液</strong><small>Pseudoephedrine HCl 6 mg、Triprolidine HCl 0.25 mg（每 mL）</small></summary>
+          <ul><li>12 歲以上及成人：每次 10 mL</li><li>6 歲以上、未滿 12 歲：每次 5 mL</li><li>未滿 6 歲：使用前請先詢問醫師，不要自行給藥</li></ul>
+          <p>多久一次：一天 3～4 次，每次間隔 4 小時以上。（依據：食藥署登載用法）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_triprolidine_pse.html">亞涕液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>通鼻液</strong><small>Pseudoephedrine HCl 6 mg、Triprolidine HCl 0.25 mg（每 mL）</small></summary>
+          <ul><li>12 歲以上及成人：每次 10 mL</li><li>6 至未滿 12 歲：每次 5 mL</li><li>2 至未滿 6 歲：每次 2.5 mL</li><li>6 個月至未滿 2 歲：每次 1.25 mL</li><li>未滿 6 個月：登載用法沒有列 6 個月以下用量</li></ul>
+          <p>多久一次：成人及 12 歲以上每日 3 次；較小年齡組的次數依醫師處方。（依據：食藥署登載用法）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_triprolidine_pse.html">通鼻液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>舒鼻適複方糖漿</strong><small>Pseudoephedrine HCl 6 mg、Triprolidine HCl 0.25 mg（每 mL）</small></summary>
+          <ul><li>12 歲以上：每次 10 mL</li><li>6 至未滿 12 歲：每次 5 mL</li><li>2 至未滿 6 歲：每次 2.5 mL</li><li>6 個月至未滿 2 歲：每次 1.25 mL</li><li>未滿 6 個月：仿單沒有列 6 個月以下用量</li></ul>
+          <p>多久一次：成人及 12 歲以上每日 3 次；較小年齡組的次數依醫師處方。（依據：仿單）</p>
+          <p class="idx-links"><a href="./cards/spiz_01.html">舒鼻適複方糖漿圖卡</a></p>
+        </details>
+      </section>
+      <section class="idx-group"><h3>過敏止癢</h3>
+        <details class="idx-drug"><summary><strong>希普利敏液</strong><small>Cyproheptadine 0.4 mg/mL</small></summary>
+          <ul><li>成人：每次 10 mL，每日 3 次；每日最多 80 mL</li><li>7～14 歲：每次 10 mL，每日 2～3 次；每日最多 40 mL</li><li>6～7 歲：參考表沒有列出 6～7 歲，請依藥袋或問藥師</li><li>2～6 歲：每次 5 mL，每日 2～3 次；每日最多 30 mL</li><li>2 歲以下：原則上不建議使用，只能依醫師指示；新生兒、早產兒不可使用</li><li>每日不超過 0.5 mg/kg</li></ul>
+          <p>多久一次：每日 2～3 次（成人每日 3 次）。（依據：圖卡：一般參考用量（口服）、圖卡）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_cypromin.html">希普利敏液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>勝克敏液</strong><small>Cetirizine 1 mg/mL</small></summary>
+          <ul><li>成人及 6 歲以上：每次 10 mL（10 mg），每日一次</li><li>3 歲至未滿 6 歲：每次 5 mL 每日一次，或早晚各 2.5 mL（每日總量 5 mL）</li><li>未滿 3 歲：沒有核准的常規分齡劑量，須由醫師評估</li></ul>
+          <p>多久一次：每日一次（3～6 歲也可早晚各一次）。（依據：台灣核准仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_cetirizine.html">勝克敏液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>舒安敏／喜驅敏內服液</strong><small>Levocetirizine 0.5 mg/mL</small></summary>
+          <ul><li>12 歲以上及成人：每次 10 mL（5 mg），每日一次</li><li>6 歲以上、未滿 12 歲：每次 5 mL（2.5 mg），每日一次</li><li>未滿 6 歲：核准適應症是 6 歲以上；未滿 6 歲須由醫師評估，照藥袋給</li></ul>
+          <p>多久一次：每日一次，傍晚服用。（依據：核准仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_levocetirizine.html">舒安敏／喜驅敏內服液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>敏達糖漿</strong><small>Loratadine 1 mg/mL</small></summary>
+          <ul><li>12 歲以上：每日 10 mL</li><li>2 至未滿 12 歲，體重超過 30 公斤：每日 10 mL</li><li>2 至未滿 12 歲，體重 30 公斤以下：每日 5 mL</li><li>未滿 2 歲：沒有供家長自行使用的常規劑量，須由醫師評估</li></ul>
+          <p>多久一次：每日一次。（依據：圖卡（產品資料））</p>
+          <p class="idx-links"><a href="./cards/ped_cold_mintapp_syrup.html">敏達糖漿圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>利達敏寧／宜敏靜／敏福／暢敏糖漿</strong><small>Loratadine 1 mg/mL</small></summary>
+          <ul><li>12 歲以上及成人：每日 10 mL</li><li>2 至未滿 12 歲，體重超過 30 公斤：每日 10 mL</li><li>2 至未滿 12 歲，體重 30 公斤以下：每日 5 mL</li><li>未滿 2 歲：安全性尚未建立，須由醫師評估</li></ul>
+          <p>多久一次：每日一次。（依據：核准仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_loratadine.html">利達敏寧／宜敏靜／敏福／暢敏糖漿圖卡</a></p>
+        </details>
+      </section>
+      <section class="idx-group"><h3>氣喘</h3>
+        <details class="idx-drug"><summary><strong>滅喘淨液</strong><small>Procaterol 5 μg/mL</small></summary>
+          <ul><li>6 歲以上兒童：每次 5 mL（成人每次 10 mL）</li><li>3～6 歲（仿單年齡參考量）：每次 4～5 mL</li><li>1～3 歲（仿單年齡參考量）：每次 3～4 mL</li><li>未滿 1 歲（仿單年齡參考量）：每次 2～3 mL</li><li>未滿 6 歲：每次 0.25 mL/kg（1.25 μg/kg），一日 2～3 次</li></ul>
+          <p>多久一次：6 歲以上：一日 1 次睡前，或早晨、睡前各 1 次；未滿 6 歲：一日 2～3 次。（依據：仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_asthma_meptin_liquid.html">滅喘淨液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>喘解液</strong><small>Procaterol 5 μg/mL</small></summary>
+          <ul><li>6 歲以上：每次 5 mL</li><li>未滿 6 歲：依體重計算（請輸入體重）</li></ul>
+          <p>多久一次：6 歲以上每日 1 次睡前或早晚各 1 次；未滿 6 歲每日 2～3 次。（依據：仿單參考用量）</p>
+          <p class="idx-links"><a href="./cards/ped_cold_exdila_liquid.html">喘解液圖卡</a></p>
+        </details>
+      </section>
+      <section class="idx-group"><h3>腸胃</h3>
+        <details class="idx-drug"><summary><strong>胃利空懸液</strong><small>Domperidone 1 mg/mL</small></summary>
+          <ul><li>12 歲以上且體重超過 35 公斤：每次 10 mL，每日最多 3 次</li><li>12 歲以下或體重低於 35 公斤：每次 0.25 mL/kg，每日最多 3 次</li></ul>
+          <p>多久一次：每日最多 3 次；飯前及睡前 15～30 分鐘。（依據：食藥署修訂用量（2014））</p>
+          <p class="idx-links"><a href="./cards/wempty_suspension.html">胃利空懸液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>吐必止懸浮液</strong><small>Domperidone 1 mg/mL</small></summary>
+          <ul><li>12 歲以上且體重超過 35 公斤：每次 10 mL，每日最多 3 次</li><li>12 歲以下或體重低於 35 公斤：每次 0.25 mL/kg，每日最多 3 次</li></ul>
+          <p>多久一次：每日最多 3 次；飯前及睡前 15～30 分鐘。（依據：食藥署登載用法）</p>
+          <p class="idx-links"><a href="./cards/ped_gi_domperidone.html">吐必止懸浮液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>瀉必寧（顆粒劑）</strong><small>Racecadotril 10 mg／包、30 mg／包</small></summary>
+          <ul><li>未滿 3 個月嬰兒不可使用。</li><li>每次 1.5 mg/kg，每日 3 次；每次最高 60 mg</li></ul>
+          <p>多久一次：每日規律服用 3 次；直到兩次正常大便，療程不超過 5 天。（依據：台灣核准仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_diarrhea_hidrasec.html">瀉必寧（顆粒劑）圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>高克痢懸乳液</strong><small>Kaolin 200 mg、Pectin 10 mg（每 mL）</small></summary>
+          <ul><li>12 歲以上及成人：每次 30 mL</li><li>6 歲以上、未滿 12 歲：每次 15 mL</li><li>3 歲以上、未滿 6 歲：每次 7.5 mL</li><li>未滿 3 歲：仿單沒有 3 歲以下劑量，請先就醫</li></ul>
+          <p>多久一次：拉肚子後才喝；每次至少間隔 4 小時，一天不超過 4 次；和其他口服藥隔 2 小時。（依據：仿單）</p>
+          <p class="idx-links"><a href="./cards/ped_gi_pecolin_suspension.html">高克痢懸乳液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>痢克停液</strong><small>Loperamide HCl 0.2 mg/mL</small></summary>
+          <ul><li>6 歲以上孩童：依體重試算（慢性腹瀉每次 5 mL，一天兩次）</li><li>2 歲以上、未滿 6 歲：依體重試算（須經醫師指示使用）</li><li>未滿 2 歲：未滿 2 歲禁用，請立即就醫</li><li>急性腹瀉初次劑量：0.08 mg/kg（0.4 mL/kg）</li><li>急性腹瀉如再腹瀉：加服 0.04 mg/kg（0.2 mL/kg）</li></ul>
+          <p>多久一次：急性腹瀉仿單記載每天 2～3 次；慢性腹瀉每次 5 mL 一天兩次（依症狀及醫囑調整）。未經醫師指示不可連續使用超過 2 天。（依據：台灣仿單＋國際安全警訊、台灣核准仿單（CTRA-033 20150716））</p>
+          <p class="idx-links"><a href="./cards/lecotin_solution.html">痢克停液圖卡</a></p>
+        </details>
+        <details class="idx-drug"><summary><strong>舒腹達（口服懸液用粉劑）</strong><small>Diosmectite 3 g／包</small></summary>
+          <ul><li>2 歲（含）以上兒童（成人急性腹瀉一般每日 3 包）：每日 2～3 包（全天總量），分 3 次</li><li>未滿 2 歲：未滿 2 歲應避免使用</li></ul>
+          <p>多久一次：每日總量分 3 次服用。（依據：核准仿單）</p>
+          <p class="idx-links"><a href="./cards/smecta_1.html">舒腹達（口服懸液用粉劑）圖卡</a></p>
+        </details>
+      </section>
+      <section class="idx-group"><h3>暈車</h3>
+        <details class="idx-drug"><summary><strong>人生旅安糖漿</strong><small>Dimenhydrinate（每瓶 16 mL）</small></summary>
+          <ul><li>12 歲以上及成人：每次 16 mL</li><li>6 歲以上、未滿 12 歲：每次 8 mL</li><li>未滿 6 歲：請洽醫師診治，不要自行使用</li></ul>
+          <p>多久一次：搭車前 30～60 分鐘喝；需要再喝時間隔 6 小時以上，24 小時內不超過 4 次。（依據：食藥署登載用法）</p>
+          <p class="idx-links"><a href="./cards/motion_sickness_meds_2.html">人生旅安糖漿圖卡</a></p>
+        </details>
+      </section>
+      <section class="idx-group"><h3>類固醇</h3>
+        <details class="idx-drug"><summary><strong>必爾生口服液</strong><small>Prednisolone 1 mg/mL（當量）</small></summary>
+          <ul><li>仿單兒童起始劑量是很寬的體重範圍，視疾病而定，沒有固定的每次毫升對照表，請照藥袋。</li></ul>
+          <p>多久一次：每日總量分 3～4 次（依疾病與處方）。</p>
+          <p class="idx-links"><a href="./cards/kidsolone_oral_solution.html">必爾生口服液圖卡</a></p>
+        </details>
+      </section>
+<!-- PED-LIST:END -->
+    </section>
+    </noscript>
 
     <details class="medical-note">
-      <summary>怎麼看、資料從哪裡來</summary>
-      <p>可以只填年齡或只填體重；有的藥仿單依年齡，有的依體重。數值只在你的瀏覽器內計算，不會上傳。</p>
-      <p>這裡的劑量整理自本站兒科藥水圖卡已寫出的內容（出處列在每支藥的最下方），依「那一款產品」的濃度計算；同成分不同品牌濃度可能不同，毫升數不能互相套用。</p>
-      <p>醫師可能依孩子的體重、病情另外開立劑量，所以藥袋的毫升數和仿單表不一樣是常見的。藥袋和這裡不同時，<strong>請照藥袋給</strong>；有疑問先問開藥的醫師或藥師，不要自己改量。</p>
-      <p>仿單沒有寫、但醫師開藥時常用的劑量，標為「醫師分享劑量」並列出分享者。仿單寫「由醫師診治」的年齡，醫師仍可能依體重開藥，這時藥袋上的量可以對照這一行。</p>
+      <summary>資料從哪裡來、有哪些限制</summary>
+      <p>劑量整理自食藥署登載的用法、核准仿單和本站兒科藥水圖卡，出處列在每支藥的查詢結果最下方。仿單查詢：<a href="https://mcp.fda.gov.tw/" target="_blank" rel="noopener">食藥署藥品仿單查詢平台</a>。</p>
+      <p>毫升數依「那一款產品」的濃度計算，不能套用到其他牌子。每支藥只顯示一個建議用量：有依年齡的用量就用年齡，沒有才依體重換算。仿單沒有寫、但醫師開藥時常用的劑量，只放在「處方核對」裡比對。</p>
       <p>「處方核對」可以輸入處方的每次用量和每日次數，換算 mg/kg 並和各項參考範圍比對，供藥師核對處方。</p>
-      <p>未滿 3 個月的寶寶發燒、呼吸困難、精神明顯變差、一直吐或有脫水跡象，請直接就醫。</p>
-      <p class="checked-date" id="data-date"></p>
+      <p>年齡、體重和處方數字只在你的瀏覽器內計算，不會上傳。</p>
+      <p class="checked-date" id="data-date">資料整理日期：2027-01-01</p>
     </details>
 
     <div class="back-row">
@@ -176,7 +379,8 @@
     <a href="./editorial-policy.html">編輯與資料來源政策</a>
   </p>
 </footer>
-  <script src="./js/ped-dose-calculator.js?v=6"></script>
+  <script src="./js/ped-dose-core.js?v=1"></script>
+  <script src="./js/ped-dose-calculator.js?v=7"></script>
   <script src="./js/favorites-core.js" defer></script>
   <script src="./js/favorite-button.js" defer></script>
 </body>

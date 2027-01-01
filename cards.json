@@ -2323,7 +2323,10 @@
         "ped_cold_nocough_syrup",
         "ped_cold_soltan",
         "ped_cold_muco",
-        "ped_cold_sortuss"
+        "ped_cold_sortuss",
+        "ped_cold_triprolidine_pse",
+        "ped_cold_levocetirizine",
+        "ped_cold_loratadine"
       ]
     },
     "departments": [
@@ -2558,7 +2561,8 @@
         "wempty_suspension",
         "ped_diarrhea_hidrasec",
         "ped_gi_pecolin_suspension",
-        "lecotin_solution"
+        "lecotin_solution",
+        "ped_gi_domperidone"
       ]
     },
     "departments": [
@@ -3353,6 +3357,13 @@
       "暈車貼片要提早多久貼？Scopolamine 耳後貼片用法、12 歲以下限制與注意事項"
     ],
     "showFooter": true,
+    "tool_link": {
+      "title": "算劑量",
+      "url": "../ped-dose-calculator.html?drug={page}",
+      "pages": [
+        "motion_sickness_meds_2"
+      ]
+    },
     "steps": [
       "img/motion_sickness_meds_1.webp",
       "img/motion_sickness_meds_2.webp",

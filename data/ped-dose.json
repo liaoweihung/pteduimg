@@ -1,6 +1,6 @@
 {
-  "_readme": "兒科藥水劑量查詢（ped-dose-calculator.html）的資料檔。劑量文字只取自站上已定稿的圖卡頁（card_content.json），不另找來源。年齡以「月」表示，from 含、to 不含。weight 規則 audience：public＝仿單換算，doctor＝醫師／醫院分享的仿單外劑量（兩種民眾版都顯示），pharmacist＝只在藥師版顯示。refs 取自圖卡頁的參考資料。needsMedicalReview 為 true 表示尚待藥師核對本檔數字。",
-  "updated": "2026-11-30",
+  "_readme": "兒科藥水劑量查詢（ped-dose-calculator.html）與日後單品頁內嵌版共用的資料檔，計算邏輯在 js/ped-dose-core.js。劑量取自食藥署許可證登載用法、核准仿單或站上已定稿的圖卡頁，不推算。年齡以「月」表示，from 含、to 不含。card＝圖卡頁 ID 與 id 不同時才填。license＝食藥署許可證字號。row.check＝用量文字無法直接解析時，供處方核對使用的數字。weight 規則 audience：public＝仿單或公告換算，doctor＝醫師分享的仿單外劑量，pharmacist＝只用於處方核對。改完資料執行 node tests/ped-dose/build-static.cjs 更新頁面靜態內容與快取版號。needsMedicalReview 為 true 表示尚待藥師核對。",
+  "updated": "2027-01-01",
   "needsMedicalReview": true,
   "drugs": [
     {
@@ -69,6 +69,7 @@
       ],
       "notes": [
         "仿單提醒第一次先用最小的建議量；有藥袋時，以藥袋寫的毫升數為準。",
+        "另有「安佳熱滴劑」100 mg/mL，濃度約是這瓶糖漿的 4 倍，毫升數不能互用。",
         "喝完一小時燒還沒全退是常見的，不要提早再喝。",
         "有苯酮尿症（含阿斯巴甜）不可使用；同時吃其他含 Acetaminophen 的藥先問醫師藥師。"
       ],
@@ -93,6 +94,9 @@
           "title": "NICE NG143 兒童發燒評估",
           "url": "https://www.nice.org.uk/guidance/ng143/chapter/recommendations"
         }
+      ],
+      "license": [
+        "衛署藥製字第040164號"
       ]
     },
     {
@@ -130,7 +134,8 @@
             0.25,
             0.25
           ],
-          "label": "體溫 39°C 以下：每次 0.25 mL/kg"
+          "label": "體溫 39°C 以下：每次 0.25 mL/kg",
+          "short": "體溫 39°C 以下"
         },
         {
           "audience": "public",
@@ -140,7 +145,8 @@
             0.5,
             0.5
           ],
-          "label": "體溫 39°C 以上：每次 0.5 mL/kg"
+          "label": "體溫 39°C 以上：每次 0.5 mL/kg",
+          "short": "體溫 39°C 以上"
         },
         {
           "audience": "public",
@@ -180,6 +186,9 @@
           "title": "成大醫院藥劑部 舒抑痛與依普芬品項替換公告",
           "url": "https://nckuhpharmacy.hosp.ncku.edu.tw/var/file/72/1072/img/745/116279717.pdf"
         }
+      ],
+      "license": [
+        "衛署藥製字第043152號"
       ]
     },
     {
@@ -218,7 +227,8 @@
             0.25,
             0.5
           ],
-          "label": "解熱：依體溫每次 0.25 或 0.5 mL/kg"
+          "label": "解熱：依體溫每次 0.25 或 0.5 mL/kg",
+          "short": "退燒（依體溫）"
         },
         {
           "audience": "public",
@@ -228,7 +238,8 @@
             0.5,
             0.5
           ],
-          "label": "止痛：每次 0.5 mL/kg"
+          "label": "止痛：每次 0.5 mL/kg",
+          "short": "止痛"
         },
         {
           "audience": "public",
@@ -259,6 +270,9 @@
           "title": "國立成功大學醫學院附設醫院藥劑部：舒抑痛與依普芬品項替換公告（2025-07-15）",
           "url": "https://nckuhpharmacy.hosp.ncku.edu.tw/var/file/72/1072/img/745/894667448.pdf"
         }
+      ],
+      "license": [
+        "衛署藥製字第045438號"
       ]
     },
     {
@@ -359,6 +373,9 @@
           "title": "衛生福利部食品藥物管理署：馬蓋先口服懸濁液20毫克/毫升核准仿單（衛署藥製字第034222號）",
           "url": "https://mcp.fda.gov.tw/im_detail_1/衛署藥製字第034222號"
         }
+      ],
+      "license": [
+        "衛署藥製字第034222號"
       ]
     },
     {
@@ -439,6 +456,9 @@
           "title": "傑登醫師（Dr. Jaden）〈綜合感冒糖漿－息咳寧〉，2023-12-19",
           "url": "https://www.drjadenhealth.com/l/secorine/"
         }
+      ],
+      "license": [
+        "衛署藥製字第040833號"
       ]
     },
     {
@@ -515,6 +535,9 @@
           "title": "衛生福利部中央健康保險署 呼吸系統急症",
           "url": "https://www.nhi.gov.tw/ch/cp-2794-a7c50-2951-1.html"
         }
+      ],
+      "license": [
+        "衛署藥製字第040706號"
       ]
     },
     {
@@ -577,6 +600,9 @@
           "title": "衛生福利部食品藥物管理署：「杏輝」安咳糖漿核准電子仿單（衛署藥製字第029634號）",
           "url": "https://mcp.fda.gov.tw/exportpdf/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC029634%E8%99%9F"
         }
+      ],
+      "license": [
+        "衛署藥製字第029634號"
       ]
     },
     {
@@ -634,6 +660,9 @@
           "title": "衛生福利部食品藥物管理署：可克嗽糖漿核准仿單（衛署藥製字第033192號）",
           "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC033192%E8%99%9F?export=opendata"
         }
+      ],
+      "license": [
+        "衛署藥製字第033192號"
       ]
     },
     {
@@ -706,6 +735,9 @@
           "title": "Dr. Jaden Health：鎮咳藥水－鎮咳祛痰液（2024-01-13）",
           "url": "https://www.drjadenhealth.com/l/cough-mixture/"
         }
+      ],
+      "license": [
+        "衛署藥製字第030862號"
       ]
     },
     {
@@ -767,6 +799,9 @@
           "title": "中國醫藥大學附設醫院：Guaifenesin 用藥指導",
           "url": "https://www.cmuh.cmu.edu.tw/HealthEdus/Detail?no=7097"
         }
+      ],
+      "license": [
+        "衛署藥製字第036094號"
       ]
     },
     {
@@ -850,6 +885,9 @@
           "title": "衛生福利部中央健康保險署 呼吸系統急症",
           "url": "https://www.nhi.gov.tw/ch/cp-2794-a7c50-2951-1.html"
         }
+      ],
+      "license": [
+        "衛署藥製字第043160號"
       ]
     },
     {
@@ -930,6 +968,9 @@
           "title": "耕莘醫院藥劑部：美舒咳液仿單",
           "url": "https://www.cth.org.tw/public/medi_news/57633e7140fd5a669e6cd9845d26299b.pdf"
         }
+      ],
+      "license": [
+        "衛署藥製字第041236號"
       ]
     },
     {
@@ -986,6 +1027,9 @@
           "title": "衛生福利部中央健康保險署 呼吸系統急症",
           "url": "https://www.nhi.gov.tw/ch/cp-2794-a7c50-2951-1.html"
         }
+      ],
+      "license": [
+        "衛署藥製字第030836號"
       ]
     },
     {
@@ -1034,7 +1078,7 @@
             "to": 24,
             "dose": "每次 1.25 mL",
             "label": "6 個月至未滿 2 歲",
-            "caution": "6 歲以下不可由家長自行依表給藥，應先由醫師評估。"
+            "caution": "2 歲以下幼兒曾有用藥後嚴重傷害的案例。不可由家長自行依表給藥，必須先由醫師評估。"
           },
           {
             "from": 0,
@@ -1046,6 +1090,7 @@
         ]
       },
       "notes": [
+        "仿單警語：曾有 2 歲以下幼兒服用第一代抗組織胺口服藥後，發生嚴重傷害（如中樞神經功能障礙）。6 歲以下應謹慎使用。",
         "有高血壓、心臟疾病或腎功能異常，先告知醫師。不要和其他含 Pseudoephedrine 或抗組織胺的感冒藥重複。"
       ],
       "refs": [
@@ -1056,6 +1101,141 @@
         {
           "title": "奇美醫院：鼻福糖漿仿單",
           "url": "https://www.chimei.org.tw/main/cmh_department/55500/Dinfo/data/23P168.pdf"
+        }
+      ],
+      "license": [
+        "衛署藥製字第027144號"
+      ]
+    },
+    {
+      "id": "ped_cold_triprolidine_pse",
+      "name": "亞涕液",
+      "aliases": [
+        "井田亞涕液",
+        "Triprolidine",
+        "Pseudoephedrine"
+      ],
+      "ingredient": "Pseudoephedrine HCl 6 mg、Triprolidine HCl 0.25 mg（每 mL）",
+      "group": "鼻塞流鼻水",
+      "rx": false,
+      "form": "液劑",
+      "uses": [
+        "鼻塞",
+        "流鼻水",
+        "打噴嚏",
+        "鼻炎",
+        "鼻癢"
+      ],
+      "image": "img/ped_cold_triprolidine_pse.webp",
+      "license": [
+        "衛署藥製字第036864號"
+      ],
+      "frequency": "一天 3～4 次，每次間隔 4 小時以上。",
+      "age": {
+        "source": "食藥署登載用法",
+        "rows": [
+          {
+            "from": 144,
+            "dose": "每次 10 mL",
+            "label": "12 歲以上及成人"
+          },
+          {
+            "from": 72,
+            "to": 144,
+            "dose": "每次 5 mL",
+            "label": "6 歲以上、未滿 12 歲"
+          },
+          {
+            "from": 0,
+            "to": 72,
+            "dose": "使用前請先詢問醫師，不要自行給藥",
+            "label": "未滿 6 歲",
+            "stop": true
+          }
+        ]
+      },
+      "notes": [
+        "和鼻福、舒鼻適、通鼻液是相同成分、相同濃度，不要重複給。",
+        "不要和其他含 Pseudoephedrine 或抗組織胺的感冒藥重複。",
+        "嚴重高血壓、末期腎病或透析、正在使用 MAOI（或停藥兩週內）不可使用。"
+      ],
+      "refs": [
+        {
+          "title": "食藥署藥品仿單查詢平台：\"井田\"亞涕液（衛署藥製字第036864號）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC036864%E8%99%9F"
+        }
+      ]
+    },
+    {
+      "id": "ped_cold_tongbi",
+      "card": "ped_cold_triprolidine_pse",
+      "name": "通鼻液",
+      "aliases": [
+        "晟德通鼻液",
+        "Triprolidine",
+        "Pseudoephedrine"
+      ],
+      "ingredient": "Pseudoephedrine HCl 6 mg、Triprolidine HCl 0.25 mg（每 mL）",
+      "group": "鼻塞流鼻水",
+      "rx": true,
+      "form": "液劑",
+      "uses": [
+        "鼻塞",
+        "流鼻水",
+        "鼻炎",
+        "感冒"
+      ],
+      "image": "img/ped_cold_triprolidine_pse.webp",
+      "license": [
+        "衛署藥製字第046676號"
+      ],
+      "frequency": "成人及 12 歲以上每日 3 次；較小年齡組的次數依醫師處方。",
+      "age": {
+        "source": "食藥署登載用法",
+        "rows": [
+          {
+            "from": 144,
+            "dose": "每次 10 mL",
+            "label": "12 歲以上及成人"
+          },
+          {
+            "from": 72,
+            "to": 144,
+            "dose": "每次 5 mL",
+            "label": "6 至未滿 12 歲"
+          },
+          {
+            "from": 24,
+            "to": 72,
+            "dose": "每次 2.5 mL",
+            "label": "2 至未滿 6 歲",
+            "caution": "6 歲以下不可由家長自行依表給藥，應先由醫師評估。"
+          },
+          {
+            "from": 6,
+            "to": 24,
+            "dose": "每次 1.25 mL",
+            "label": "6 個月至未滿 2 歲",
+            "caution": "2 歲以下幼兒曾有用藥後嚴重傷害的案例。不可由家長自行依表給藥，必須先由醫師評估。"
+          },
+          {
+            "from": 0,
+            "to": 6,
+            "dose": "登載用法沒有列 6 個月以下用量",
+            "label": "未滿 6 個月",
+            "stop": true
+          }
+        ]
+      },
+      "notes": [
+        "仿單警語：曾有 2 歲以下幼兒服用第一代抗組織胺口服藥後，發生嚴重傷害（如中樞神經功能障礙）。6 歲以下應謹慎使用。",
+        "和鼻福、舒鼻適、亞涕液是相同成分、相同濃度，不要重複給。",
+        "嚴重高血壓、末期腎病或透析、正在使用 MAOI（或停藥兩週內）不可使用。"
+      ],
+      "refs": [
+        {
+          "title": "食藥署藥品仿單查詢平台：\"晟德\" 通鼻液（衛署藥製字第046676號）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC046676%E8%99%9F"
         }
       ]
     },
@@ -1108,7 +1288,7 @@
             "to": 24,
             "dose": "每次 1.25 mL",
             "label": "6 個月至未滿 2 歲",
-            "caution": "6 歲以下不可由家長自行依表給藥，應先由醫師評估。"
+            "caution": "2 歲以下幼兒曾有用藥後嚴重傷害的案例。不可由家長自行依表給藥，必須先由醫師評估。"
           },
           {
             "from": 0,
@@ -1120,6 +1300,7 @@
         ]
       },
       "notes": [
+        "仿單警語：曾有 2 歲以下幼兒服用第一代抗組織胺口服藥後，發生嚴重傷害（如中樞神經功能障礙）。6 歲以下應謹慎使用。",
         "嚴重高血壓、末期腎病或透析患者及使用 MAOI（或停藥兩週內）禁用；有高血壓、心臟病或腎功能異常先告知醫師。不要和其他含 Pseudoephedrine 或抗組織胺的感冒藥重複。"
       ],
       "refs": [
@@ -1127,6 +1308,9 @@
           "title": "衛福部食藥署藥品仿單查詢平台：信東舒鼻適複方糖漿（衛署藥製字第042267號）",
           "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC042267%E8%99%9F"
         }
+      ],
+      "license": [
+        "衛署藥製字第042267號"
       ]
     },
     {
@@ -1232,6 +1416,9 @@
           "title": "「國嘉」喜普錠 4 毫克（Cyproheptadine）仿單（同成分禁忌與注意事項，衛署藥製字第040791號）",
           "url": "https://ksph.kcg.gov.tw/7/dfiles_pdf/Cyproh.pdf"
         }
+      ],
+      "license": [
+        "衛署藥製字第043588號"
       ]
     },
     {
@@ -1239,7 +1426,7 @@
       "name": "勝克敏液",
       "aliases": [
         "Cetirizine",
-        "驅異樂成分"
+        "勝克敏"
       ],
       "ingredient": "Cetirizine 1 mg/mL",
       "mgPerMl": 1,
@@ -1272,7 +1459,17 @@
             "from": 36,
             "to": 72,
             "dose": "每次 5 mL 每日一次，或早晚各 2.5 mL（每日總量 5 mL）",
-            "label": "3 歲至未滿 6 歲"
+            "label": "3 歲至未滿 6 歲",
+            "check": {
+              "perDose": [
+                2.5,
+                5
+              ],
+              "perDay": [
+                5,
+                5
+              ]
+            }
           },
           {
             "from": 0,
@@ -1303,6 +1500,91 @@
         {
           "title": "臺北醫學大學附設醫院：Cetirizine 勝克敏液藥品使用指導單（2022-11）",
           "url": "https://www.tmuh.org.tw/UploadFile/files/%E8%97%A5%E5%8A%91%E9%83%A8/%E7%94%A8%E8%97%A5%E8%AB%AE%E8%A9%A2%E4%B8%AD%E5%BF%83-%E8%A1%9B%E6%95%99%E5%96%AE%E5%BC%B5/202211/%E6%B0%B4%E5%8A%91/8013-Cetirizine%20%E5%8B%9D%E5%85%8B%E6%95%8F%E6%B6%B2(Cetirizine).pdf"
+        }
+      ],
+      "license": [
+        "衛署藥製字第044023號"
+      ]
+    },
+    {
+      "id": "ped_cold_levocetirizine",
+      "name": "舒安敏／喜驅敏內服液",
+      "aliases": [
+        "舒安敏",
+        "喜驅敏",
+        "勝涕敏",
+        "舒日敏",
+        "Levocetirizine",
+        "驅異樂成分"
+      ],
+      "ingredient": "Levocetirizine 0.5 mg/mL",
+      "mgPerMl": 0.5,
+      "group": "過敏止癢",
+      "rx": true,
+      "form": "內服液劑",
+      "uses": [
+        "過敏",
+        "過敏性鼻炎",
+        "鼻炎",
+        "流鼻水",
+        "打噴嚏",
+        "鼻癢",
+        "蕁麻疹",
+        "癢"
+      ],
+      "image": "img/ped_cold_levocetirizine.webp",
+      "license": [
+        "衛署藥製字第056767號",
+        "衛部藥製字第059368號"
+      ],
+      "frequency": "每日一次，傍晚服用。",
+      "age": {
+        "source": "核准仿單",
+        "rows": [
+          {
+            "from": 144,
+            "dose": "每次 10 mL（5 mg），每日一次",
+            "label": "12 歲以上及成人"
+          },
+          {
+            "from": 72,
+            "to": 144,
+            "dose": "每次 5 mL（2.5 mg），每日一次",
+            "label": "6 歲以上、未滿 12 歲",
+            "note": "每日不可超過 5 mL（2.5 mg）。",
+            "check": {
+              "perDose": [
+                5,
+                5
+              ],
+              "perDay": [
+                5,
+                5
+              ]
+            }
+          },
+          {
+            "from": 0,
+            "to": 72,
+            "dose": "核准適應症是 6 歲以上；未滿 6 歲須由醫師評估，照藥袋給",
+            "label": "未滿 6 歲",
+            "stop": true
+          }
+        ]
+      },
+      "notes": [
+        "瓶身寫 0.5 mg/mL，不代表要喝勝克敏液（1 mg/mL）的兩倍；兩種藥成分不同，換藥時照新藥袋的毫升數。",
+        "未滿 11 歲且腎功能受損的孩子不建議使用，先告訴醫師。",
+        "不要和其他抗組織胺藥水或綜合感冒藥重複。"
+      ],
+      "refs": [
+        {
+          "title": "食藥署藥品仿單查詢平台：\"晟德\"舒安敏內服液劑（衛署藥製字第056767號）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC056767%E8%99%9F"
+        },
+        {
+          "title": "食藥署藥品仿單查詢平台：喜驅敏內服液0.5毫克/毫升（衛部藥製字第059368號）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC059368%E8%99%9F"
         }
       ]
     },
@@ -1377,6 +1659,98 @@
           "title": "KingNet 國家網路醫藥：謝元富醫師答覆敏達糖漿與希普利敏的劑量差異",
           "url": "https://www.kingnet.com.tw/inquiry/single?accessKey=662f73e6d1e50d9f1aba1b6a8cde9727&inquiryId=193940"
         }
+      ],
+      "license": [
+        "衛署藥製字第021652號"
+      ]
+    },
+    {
+      "id": "ped_cold_loratadine",
+      "name": "利達敏寧／宜敏靜／敏福／暢敏糖漿",
+      "aliases": [
+        "利達敏寧",
+        "宜敏靜",
+        "敏福",
+        "暢敏",
+        "Loratadine",
+        "柔他定成分",
+        "樂雷塔定"
+      ],
+      "ingredient": "Loratadine 1 mg/mL",
+      "mgPerMl": 1,
+      "group": "過敏止癢",
+      "rx": true,
+      "form": "糖漿",
+      "uses": [
+        "過敏",
+        "過敏性鼻炎",
+        "流鼻水",
+        "鼻塞",
+        "鼻癢",
+        "眼癢"
+      ],
+      "image": "img/ped_cold_loratadine.webp",
+      "license": [
+        "衛署藥製字第044970號",
+        "衛署藥製字第046100號",
+        "衛署藥製字第044396號",
+        "衛署藥製字第046117號"
+      ],
+      "frequency": "每日一次。",
+      "age": {
+        "source": "核准仿單",
+        "rows": [
+          {
+            "from": 144,
+            "dose": "每日 10 mL",
+            "label": "12 歲以上及成人"
+          },
+          {
+            "from": 24,
+            "to": 144,
+            "kgFromExcl": 30,
+            "dose": "每日 10 mL",
+            "label": "2 至未滿 12 歲，體重超過 30 公斤"
+          },
+          {
+            "from": 24,
+            "to": 144,
+            "kgTo": 30,
+            "kgToIncl": true,
+            "dose": "每日 5 mL",
+            "label": "2 至未滿 12 歲，體重 30 公斤以下"
+          },
+          {
+            "from": 0,
+            "to": 24,
+            "dose": "安全性尚未建立，須由醫師評估",
+            "label": "未滿 2 歲",
+            "stop": true
+          }
+        ]
+      },
+      "notes": [
+        "和敏達糖漿是相同成分、相同濃度，不要重複給。",
+        "做皮膚過敏原測試前至少 48 小時先停藥，請先問開藥醫師。",
+        "嚴重肝功能不全須由醫師調整用量。"
+      ],
+      "refs": [
+        {
+          "title": "食藥署藥品仿單查詢平台：\"晟德\" 利達敏寧糖漿（衛署藥製字第044970號）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC044970%E8%99%9F"
+        },
+        {
+          "title": "食藥署藥品仿單查詢平台：\"生達\" 宜敏靜糖漿（衛署藥製字第046100號）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC046100%E8%99%9F"
+        },
+        {
+          "title": "食藥署藥品仿單查詢平台：敏福糖漿（衛署藥製字第044396號）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC044396%E8%99%9F"
+        },
+        {
+          "title": "食藥署藥品仿單查詢平台：暢敏糖漿（衛署藥製字第046117號）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC046117%E8%99%9F"
+        }
       ]
     },
     {
@@ -1437,7 +1811,8 @@
             0.25
           ],
           "ageTo": 72,
-          "label": "未滿 6 歲：每次 0.25 mL/kg（1.25 μg/kg），一日 2～3 次"
+          "label": "未滿 6 歲：每次 0.25 mL/kg（1.25 μg/kg），一日 2～3 次",
+          "prefer": true
         }
       ],
       "notes": [
@@ -1453,6 +1828,9 @@
           "title": "天主教耕莘醫院：Meptin Liquid 滅喘淨液藥品資訊（含保存與開封期限）",
           "url": "https://www.cth.org.tw/?aid=606&iid=1155&page_name=detail&pid=0"
         }
+      ],
+      "license": [
+        "衛署藥製字第043122號"
       ]
     },
     {
@@ -1516,6 +1894,9 @@
           "title": "中國醫藥大學附設醫院：Procaterol 用藥指導",
           "url": "https://cmuh.cmu.edu.tw/HealthEdus/Detail?no=5961"
         }
+      ],
+      "license": [
+        "衛署藥製字第044482號"
       ]
     },
     {
@@ -1585,6 +1966,83 @@
           "title": "衛生福利部食品藥物管理署：Domperidone 安全性及療效再評估結果、修訂用法用量（2014-11-12）",
           "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=11783"
         }
+      ],
+      "license": [
+        "衛署藥製字第046242號"
+      ]
+    },
+    {
+      "id": "ped_gi_domperidone",
+      "name": "吐必止懸浮液",
+      "aliases": [
+        "吐必止",
+        "生達吐必止",
+        "Domperidone",
+        "止吐"
+      ],
+      "ingredient": "Domperidone 1 mg/mL",
+      "mgPerMl": 1,
+      "group": "腸胃",
+      "rx": true,
+      "form": "懸液劑",
+      "uses": [
+        "嘔吐",
+        "噁心",
+        "想吐",
+        "止吐"
+      ],
+      "image": "img/ped_gi_domperidone.webp",
+      "license": [
+        "衛署藥製字第041481號"
+      ],
+      "frequency": "每日最多 3 次；飯前及睡前 15～30 分鐘。",
+      "age": {
+        "source": "食藥署登載用法",
+        "otherwise": "12 歲以下，或體重 35 公斤以下：依體重計算（請輸入體重）",
+        "rows": [
+          {
+            "from": 144,
+            "kgFromExcl": 35,
+            "dose": "每次 10 mL，每日最多 3 次",
+            "label": "12 歲以上且體重超過 35 公斤"
+          }
+        ]
+      },
+      "weight": [
+        {
+          "audience": "public",
+          "source": "食藥署登載用法",
+          "per": "dose",
+          "mlPerKg": [
+            0.25,
+            0.25
+          ],
+          "anyOf": [
+            {
+              "ageTo": 144
+            },
+            {
+              "kgTo": 35
+            }
+          ],
+          "label": "12 歲以下或體重低於 35 公斤：每次 0.25 mL/kg，每日最多 3 次"
+        }
+      ],
+      "notes": [
+        "和胃利空成分、濃度相同，不要重複給。",
+        "用最低有效量、最短天數，通常不超過 7 天。",
+        "恰好 35 公斤的分組沒有明確說明，請醫師確認。",
+        "持續嘔吐、喝不下水、尿量明顯減少或精神變差，儘速就醫。"
+      ],
+      "refs": [
+        {
+          "title": "食藥署藥品仿單查詢平台：\"生達\"吐必止懸浮液（衛署藥製字第041481號）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC041481%E8%99%9F"
+        },
+        {
+          "title": "衛生福利部食品藥物管理署：Domperidone 安全性及療效再評估結果、修訂用法用量（2014-11-12）",
+          "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=11783"
+        }
       ]
     },
     {
@@ -1645,6 +2103,10 @@
           "title": "衛生福利部中央健康保險署：Hidrasec 10 mg／30 mg 醫療科技評估報告",
           "url": "https://www.nhi.gov.tw/ch/dl-11816-0603144ebf0d4078ade610d25a0b1f99-1.pdf"
         }
+      ],
+      "license": [
+        "衛部藥輸字第026651號",
+        "衛部藥輸字第026652號"
       ]
     },
     {
@@ -1726,6 +2188,9 @@
           "title": "WHO：Diarrhoeal disease",
           "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease"
         }
+      ],
+      "license": [
+        "內衛藥製字第008873號"
       ]
     },
     {
@@ -1783,7 +2248,8 @@
             0.08,
             0.08
           ],
-          "label": "急性腹瀉初次劑量：0.08 mg/kg（0.4 mL/kg）"
+          "label": "急性腹瀉初次劑量：0.08 mg/kg（0.4 mL/kg）",
+          "short": "急性腹瀉第一次"
         },
         {
           "audience": "public",
@@ -1793,7 +2259,9 @@
             0.04,
             0.04
           ],
-          "label": "急性腹瀉如再腹瀉：加服 0.04 mg/kg（0.2 mL/kg）"
+          "label": "急性腹瀉如再腹瀉：加服 0.04 mg/kg（0.2 mL/kg）",
+          "short": "之後再腹瀉，加服",
+          "follow": true
         }
       ],
       "notes": [
@@ -1814,6 +2282,9 @@
           "title": "MedlinePlus：Loperamide 用法與用藥安全",
           "url": "https://medlineplus.gov/druginfo/meds/a682280.html"
         }
+      ],
+      "license": [
+        "衛署藥製字第043661號"
       ]
     },
     {
@@ -1864,6 +2335,65 @@
         {
           "title": "臺安醫院：舒腹達口服懸液用粉劑藥品資料（DIOC）",
           "url": "https://reg.tai-an.com.tw/tw/medicine_search/show.aspx?code=DIOC&page=7"
+        }
+      ],
+      "license": [
+        "衛署藥輸字第023349號"
+      ]
+    },
+    {
+      "id": "motion_sickness_meds_2",
+      "name": "人生旅安糖漿",
+      "aliases": [
+        "旅安",
+        "暈車糖漿",
+        "Dimenhydrinate"
+      ],
+      "ingredient": "Dimenhydrinate（每瓶 16 mL）",
+      "group": "暈車",
+      "rx": false,
+      "form": "糖漿",
+      "uses": [
+        "暈車",
+        "暈船",
+        "暈機"
+      ],
+      "image": "img/motion_sickness_meds_2.webp",
+      "license": [
+        "衛署藥製字第010587號"
+      ],
+      "frequency": "搭車前 30～60 分鐘喝；需要再喝時間隔 6 小時以上，24 小時內不超過 4 次。",
+      "age": {
+        "source": "食藥署登載用法",
+        "rows": [
+          {
+            "from": 144,
+            "dose": "每次 16 mL",
+            "label": "12 歲以上及成人"
+          },
+          {
+            "from": 72,
+            "to": 144,
+            "dose": "每次 8 mL",
+            "label": "6 歲以上、未滿 12 歲"
+          },
+          {
+            "from": 0,
+            "to": 72,
+            "dose": "請洽醫師診治，不要自行使用",
+            "label": "未滿 6 歲",
+            "stop": true
+          }
+        ]
+      },
+      "notes": [
+        "其他牌子的暈車糖漿濃度和瓶裝容量不同，不要套用這裡的毫升數。",
+        "不要和感冒、流鼻水或過敏藥水一起給，成分常重複。"
+      ],
+      "refs": [
+        {
+          "title": "食藥署藥品仿單查詢平台：\"人生\"旅安糖漿（衛署藥製字第010587號）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC010587%E8%99%9F"
         }
       ]
     },
@@ -1916,6 +2446,9 @@
           "title": "光田綜合醫院：必爾生口服液藥品資料（Kidsolone Oral Solution 1 mg/mL）",
           "url": "https://www.ktgh.com.tw/ktgh/Home/WesternMedDetail?CatID=65&NewsID=821&Ordid=26013"
         }
+      ],
+      "license": [
+        "衛署藥製字第046614號"
       ]
     }
   ]

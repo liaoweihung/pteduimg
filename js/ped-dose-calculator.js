@@ -1,8 +1,9 @@
 (function () {
   'use strict';
 
-  var DATA_URL = './data/ped-dose.json?v=20261124';
-  var GROUP_ORDER = ['退燒止痛', '感冒綜合', '止咳化痰', '鼻塞流鼻水', '過敏止癢', '氣喘', '腸胃', '類固醇'];
+  // 計算邏輯全部在 js/ped-dose-core.js；這支只處理畫面與操作。
+  var C = window.PedDoseCore;
+  var GROUP_ORDER = ['退燒止痛', '感冒綜合', '止咳化痰', '鼻塞流鼻水', '過敏止癢', '氣喘', '腸胃', '暈車', '類固醇'];
   var SYMPTOMS = [
     ['發燒／疼痛', ['發燒', '退燒', '疼痛', '頭痛', '牙痛', '喉嚨痛']],
     ['咳嗽', ['咳嗽', '止咳']],
@@ -11,500 +12,354 @@
     ['過敏／癢', ['過敏', '癢', '皮膚癢', '蕁麻疹', '眼癢', '鼻癢']],
     ['氣喘', ['氣喘', '喘', '喘鳴']],
     ['嘔吐', ['嘔吐', '噁心', '想吐']],
-    ['腹瀉', ['腹瀉', '拉肚子', '止瀉']]
+    ['腹瀉', ['腹瀉', '拉肚子', '止瀉']],
+    ['暈車', ['暈車', '暈船', '暈機']]
   ];
+  var MODES = ['symptom', 'ingredient', 'name'];
+  var BY_KEY = 'pedDoseBy';
 
-  var data = null;
   var drugs = [];
-  var mode = 'public';
   var selectedId = null;
-  
+  var by = 'symptom';
+
   function $(id) { return document.getElementById(id); }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  function fmt(n) { return String(Math.round(n * 100) / 100); }
-  function range(a, b, unit) {
-    return (Math.abs(a - b) < 0.005 ? fmt(a) : fmt(a) + '～' + fmt(b)) + ' ' + unit;
-  }
-  function inAge(age, from, to) { return age >= (from || 0) && (to == null || age < to); }
-  function ageLabel(m) {
-    var y = Math.floor(m / 12), r = m % 12;
-    if (y === 0) return r + ' 個月';
-    return y + ' 歲' + (r ? ' ' + r + ' 個月' : '');
-  }
+  function drugById(id) { return drugs.filter(function (d) { return d.id === id; })[0] || null; }
+
+  // ---------- 匿名統計：只送藥品 ID 與操作種類，不送年齡、體重、處方、計算結果或搜尋文字 ----------
+  var started = false, completed = {}, completeTimer = null;
   function track(name, params) {
-    if (typeof window.trackCalculatorEvent === 'function') window.trackCalculatorEvent(name, params);
+    if (typeof window.trackCalculatorEvent === 'function') window.trackCalculatorEvent(name, params || {});
+  }
+  function trackStart(entry) {
+    if (started) return;
+    started = true;
+    track('ped_dose_start', { entry: entry });
+  }
+  function trackComplete(id, hasDose) {
+    clearTimeout(completeTimer);
+    if (!hasDose || completed[id]) return;
+    completeTimer = setTimeout(function () { // 等使用者停止輸入，15 公斤不會先算成 1 公斤
+      if (selectedId !== id || completed[id]) return;
+      completed[id] = true;
+      track('ped_dose_complete', { drug_id: id });
+    }, 1000);
   }
 
-  // ---------- inputs ----------
-  // months only matter under 3 years: show the field when years is 0-2
-  function monthHidden() { return $('month-field').hidden; }
+  // ---------- 輸入 ----------
+  // 3 歲以上用不到月數
   function toggleMonth() {
     var ys = $('age-y').value.trim();
-    var show = ys !== '' && Number(ys) >= 0 && Number(ys) < 3;
+    var show = /^[0-2]$/.test(ys);
     $('month-field').hidden = !show;
     $('age-grid').classList.toggle('no-month', !show);
     if (!show) $('age-m').value = '';
   }
   function readInputs() {
-    var yEl = $('age-y'), mEl = $('age-m'), wEl = $('weight');
-    var errors = [];
-    [yEl, mEl, wEl].forEach(function (el) { el.removeAttribute('aria-invalid'); });
-    var ys = yEl.value.trim(), ms = mEl.value.trim(), ws = wEl.value.trim();
-    var age = null, kg = null;
-    if (ys !== '' || ms !== '') {
-      var y = ys === '' ? 0 : Number(ys), m = (ms === '' || monthHidden()) ? 0 : Number(ms);
-      if (!isFinite(y) || y < 0 || y > 18 || Math.floor(y) !== y) { errors.push('年齡請填 0～18 的整數歲。'); yEl.setAttribute('aria-invalid', 'true'); }
-      else if (!isFinite(m) || m < 0 || m > 11 || Math.floor(m) !== m) { errors.push('月數請填 0～11。'); mEl.setAttribute('aria-invalid', 'true'); }
-      else age = y * 12 + m;
-    }
-    if (ws !== '') {
-      var w = Number(ws);
-      if (!isFinite(w) || w < 2 || w > 100) { errors.push('體重請填 2～100 公斤。'); wEl.setAttribute('aria-invalid', 'true'); }
-      else kg = w;
-    }
-    $('input-error').textContent = errors.join(' ');
-    return { age: age, kg: kg };
-  }
-
-  // ---------- matching ----------
-  function kgCondition(row, kg) {
-    // returns true / false / null (unknown)
-    var has = row.kgFrom != null || row.kgFromExcl != null || row.kgTo != null;
-    if (!has) return true;
-    if (kg == null) return null;
-    if (row.kgFrom != null && kg < row.kgFrom) return false;
-    if (row.kgFromExcl != null && kg <= row.kgFromExcl) return false;
-    if (row.kgTo != null) {
-      if (row.kgToIncl ? kg > row.kgTo : kg >= row.kgTo) return false;
-    }
-    return true;
-  }
-
-  function matchRows(drug, age, kg) {
-    var table = drug.age;
-    if (!table) return [];
-    var hits = [];
-    table.rows.forEach(function (row) {
-      if (table.rowMatch === 'kgFirst' && kg != null && row.kgFrom != null) {
-        if (kgCondition(row, kg)) {
-          hits.push({ row: row, mismatch: age != null && !inAge(age, row.from, row.to) });
-        }
-        return;
-      }
-      if (table.rowMatch === 'kgFirst' && kg != null && row.kgFrom == null && age == null) return;
-      if (age == null) return;
-      if (!inAge(age, row.from, row.to)) return;
-      var kc = table.rowMatch === 'kgFirst' ? true : kgCondition(row, kg);
-      if (kc === false) return;
-      hits.push({ row: row, maybe: kc === null });
+    var els = { years: $('age-y'), months: $('age-m'), weight: $('weight') };
+    var input = C.parseInputs(
+      { years: els.years.value, months: els.months.value, weight: els.weight.value },
+      { years: els.years.validity.badInput, months: els.months.validity.badInput, weight: els.weight.validity.badInput });
+    var msgs = [];
+    Object.keys(els).forEach(function (k) {
+      if (input.errors[k]) { els[k].setAttribute('aria-invalid', 'true'); msgs.push(input.errors[k]); }
+      else els[k].removeAttribute('aria-invalid');
     });
-    return hits;
+    var text = msgs.join(' ');
+    if ($('input-error').textContent !== text) $('input-error').textContent = text;
+    $('clear-btn').hidden = !(selectedId || els.years.value || els.weight.value || els.years.validity.badInput || els.weight.validity.badInput);
+    return input;
   }
 
-  function condState(c, age, kg) {
-    var states = [];
-    if (c.ageFrom != null || c.ageTo != null) states.push(age == null ? null : inAge(age, c.ageFrom, c.ageTo));
-    if (c.kgTo != null) states.push(kg == null ? null : kg < c.kgTo);
-    if (states.indexOf(false) >= 0) return false;
-    if (states.indexOf(null) >= 0) return null;
-    return true;
-  }
-
-  function ruleApplies(rule, age, kg) {
-    var own = condState(rule, age, kg);
-    if (own === false) return false;
-    if (!rule.anyOf) return own;
-    var any = rule.anyOf.map(function (c) { return condState(c, age, kg); });
-    if (any.indexOf(true) >= 0) return own;
-    if (any.indexOf(null) >= 0) return null;
-    return false;
-  }
-
-  function numericRule(rule, drug, kg) {
-    var n = computeRule(rule, drug, kg);
-    return n.num;
-  }
-
-  function computeRule(rule, drug, kg) {
-    var lo, hi, unit = 'mL', capped = false;
-    if (rule.mlPerKg) { lo = kg * rule.mlPerKg[0]; hi = kg * rule.mlPerKg[1]; }
-    else if (rule.mgPerKg) {
-      lo = kg * rule.mgPerKg[0]; hi = kg * rule.mgPerKg[1];
-      if (drug.mgPerMl && drug.unit !== 'mg') { lo /= drug.mgPerMl; hi /= drug.mgPerMl; }
-      else unit = 'mg';
-    }
-    if (rule.maxDoseMl != null && unit === 'mL' && hi > rule.maxDoseMl) { hi = rule.maxDoseMl; lo = Math.min(lo, hi); capped = true; }
-    if (rule.maxDoseMg != null && unit === 'mg' && hi > rule.maxDoseMg) { hi = rule.maxDoseMg; lo = Math.min(lo, hi); capped = true; }
-
-    var main, extra = [];
-    if (rule.per === 'dose') main = '每次 ' + range(lo, hi, unit);
-    else if (rule.isMax && Math.abs(lo - hi) < 0.005) main = '一天最多 ' + range(lo, hi, unit);
-    else main = '一天總量 ' + range(lo, hi, unit);
-    if (rule.per === 'day' && rule.divide) {
-      main += '，分 ' + (rule.divide[0] === rule.divide[1] ? rule.divide[0] : rule.divide[0] + '～' + rule.divide[1]) + ' 次';
-      extra.push('每次約 ' + range(lo / rule.divide[1], hi / rule.divide[0], unit));
-    }
-    if (capped) extra.push('已達每次上限');
-    if (mode === 'pharmacist' && unit === 'mL') {
-      if (drug.mgPerMl) extra.push('＝ ' + range(lo * drug.mgPerMl, hi * drug.mgPerMl, 'mg') + (rule.per === 'day' ? '／天' : ''));
-      if (drug.mcgPerMl) extra.push('＝ ' + range(lo * drug.mcgPerMl, hi * drug.mcgPerMl, 'μg'));
-    }
-    return { main: main, extra: extra, num: { lo: lo, hi: hi, unit: unit, per: rule.per, isMax: !!rule.isMax, divide: rule.divide } };
-  }
-
-  // ---------- rendering ----------
+  // ---------- 結果 ----------
   function answer(cls, title, big, sub) {
     return '<div class="answer ' + cls + '"><h3>' + title + '</h3><p class="big">' + esc(big) + '</p>' +
-      (sub ? '<p class="sub">' + sub + '</p>' : '') + '</div>';
+      (sub && sub.length ? '<p class="sub">' + sub.join('<br>') + '</p>' : '') + '</div>';
+  }
+  function tag(t) { return '<span class="tag">' + esc(t) + '</span>'; }
+
+  function renderPrimary(p) {
+    if (!p) return '';
+    if (p.kind === 'needMonths') return answer('caution warn', '還差一項', '未滿 1 歲請再填月數，這支藥的用量會因月齡不同。');
+    if (p.kind === 'needWeight') return answer('caution warn', '還差一項', '請再填體重，這支藥的用量要看體重。');
+    if (p.kind === 'needAge') return answer('caution warn', '還差一項', '請再填年齡，才能確認用量。', p.text ? [esc(p.text)] : []);
+    var title = (p.basis ? tag(p.basis) : '') + esc(p.label), sub = p.sub.map(esc);
+    if (p.kind === 'over') {
+      return answer('caution warn', title, '換算後超過這支藥的成人每次量（' + C.fmt(p.adult) + ' mL），不要照體重換算，請問醫師或藥師。', sub);
+    }
+    return answer(p.kind === 'stop' ? 'stop' : p.caution ? 'caution' : '', title, p.big, sub);
+  }
+
+  // 從圖卡或清單連進來、已選好藥時收起搜尋欄，讓用量留在手機首屏；正在搜尋時不收
+  function syncSearchField() {
+    $('search-field').hidden = by !== 'name' || (!!selectedId && !$('drug-search').value);
   }
 
   function renderResult() {
-    var box = $('dose-result');
-    var drug = drugs.filter(function (d) { return d.id === selectedId; })[0];
-    if (!drug) { box.hidden = true; box.innerHTML = ''; return; }
-    var input = readInputs();
-    var age = input.age, kg = input.kg;
-    var cardUrl = './cards/' + drug.id + '.html';
+    syncSearchField();
+    var box = $('dose-result'), drug = drugById(selectedId), input = readInputs();
+    if (!drug) { box.hidden = true; box.innerHTML = ''; announce(''); renderRx(input); return; }
+    var card = C.cardUrl(drug);
     var badge = drug.rx === true ? '<span class="badge rx">處方藥</span>' : drug.rx === false ? '<span class="badge otc">指示藥</span>' : '';
-    var html = '<div class="result-head"><div style="flex:1;min-width:0">' +
-      '<h2 id="result-title">' + esc(drug.name) + badge + '</h2>' +
-      '<p class="result-meta">' + esc(drug.ingredient) + '・' + esc(drug.form) + '</p>' +
-      '</div><a class="card-thumb" href="' + cardUrl + '" data-track="card_thumb"><img src="./' + esc(drug.image) + '" alt="' + esc(drug.name) + ' 衛教圖卡" loading="lazy">看圖卡 ›</a></div>';
+    var html = '<div class="result-head"><div class="result-id"><h2 id="result-title">' + esc(drug.name) + badge + '</h2></div></div>';
 
-    var stopped = false;
-    var blocks = '';
-
-    if (age == null && kg == null) {
-      blocks += '<p class="prompt">輸入上方的年齡或體重，就會標出對應的用量。</p>';
-    }
-
-    if (drug.ageRange && age != null && !inAge(age, drug.ageRange.from, drug.ageRange.to)) {
-      stopped = true;
-      blocks += answer('stop', '年齡 ' + ageLabel(age), drug.ageRange.outside, '');
-    }
-
-    var hits = matchRows(drug, age, kg);
-    hits.forEach(function (h) {
-      var r = h.row;
-      if (r.stop) stopped = true;
-      var cls = r.stop ? 'stop' : (r.caution ? 'caution' : '');
-      var sub = [];
-      if (h.maybe) sub.push('這一列要看體重，填上體重會更準確。');
-      if (h.mismatch) sub.push('孩子的年齡和體重落在仿單不同組，請照藥袋或問醫師藥師。');
-      if (r.caution) sub.push(esc(r.caution));
-      if (r.note) sub.push(esc(r.note));
-      if (mode === 'pharmacist' && kg != null && !r.stop) { var eq = doseEquiv(drug, r.dose, kg); if (eq) sub.push(eq); }
-      blocks += answer(cls, '<span class="tag">' + esc(drug.age.source) + '</span>' + esc(r.label), r.dose, sub.join('<br>'));
-    });
-    if (drug.age && (age != null || kg != null) && hits.length === 0) {
-      blocks += answer('', '依年齡', drug.age.otherwise || '表上沒有對應的年齡組，請照藥袋或問藥師。', '');
-    }
-    if (drug.noAgeTable && (age != null || kg != null)) {
-      blocks += '<p class="prompt">' + esc(drug.noAgeTable) + '</p>';
-    }
-
-    var RANK = { public: 0, doctor: 1, pharmacist: 2 };
-    (drug.weight || []).slice().sort(function (a, b) { return RANK[a.audience] - RANK[b.audience]; }).forEach(function (rule) {
-      var isPharm = rule.audience === 'pharmacist';
-      var isDoctor = rule.audience === 'doctor';
-      if (isPharm && mode !== 'pharmacist') return;
-      if (stopped && !isDoctor && mode !== 'pharmacist') return;
-      var applies = ruleApplies(rule, age, kg);
-      if (applies === false) return;
-      var tagText = isPharm ? '藥師參考' : isDoctor ? '醫師分享劑量' : '依體重（仿單）';
-      var tag = '<span class="tag">' + tagText + '</span>' + esc(rule.label);
-      var sub = [];
-      var big;
-      if (kg == null) {
-        big = '輸入體重可以算出 ' + (drug.unit === 'mg' ? 'mg' : 'mL');
-      } else {
-        var c = computeRule(rule, drug, kg);
-        big = c.main;
-        sub = sub.concat(c.extra);
-      }
-      if (applies === null) sub.push('適用條件見上方說明，請確認孩子的年齡或體重符合。');
-      if (isDoctor) sub.push('仿單以外、醫師開藥時常用的參考量；請依醫師處方，藥袋不同時以藥袋為準。');
-      else if (stopped) sub.push('⚠ 此年齡仿單不建議自行使用，以上僅供藥師核對處方。');
-      sub.push((isDoctor ? '分享者：' : '依據：') + esc(rule.source));
-      blocks += answer(isPharm ? 'pharm' : isDoctor ? 'doctor' : '', tag, big, sub.join('<br>'));
-    });
-
-    html += blocks;
-    {
-      var same = sameIngredient(drug);
-      if (same.length) {
-        html += '<p class="same-ing"><strong>同成分：</strong>' + same.map(function (d) {
-          return '<button type="button" class="link-btn" data-goto="' + esc(d.id) + '">' + esc(d.name) + '（' + esc(d.ingredient) + '）</button>';
-        }).join('、') + '</p>';
-      }
-    }
+    var res = C.evaluate(drug, input), best = C.primary(drug, input, res);
+    if (!input.valid) html += '<p class="prompt">上方的年齡或體重有誤，修正後才會顯示用量。</p>';
+    html += '<div id="answers">' + renderPrimary(best) + '</div>';
+    if (drug.noAgeTable && input.valid && (input.age != null || input.kg != null)) html += '<p class="prompt">' + esc(drug.noAgeTable) + '</p>';
     if (drug.frequency) html += '<p class="freq"><strong>多久一次：</strong>' + esc(drug.frequency) + '</p>';
-
+    html += '<p class="bag-note">藥名、濃度或用量和藥袋不同時，請照藥袋給，有疑問先問醫師或藥師。</p>';
     if (drug.age && drug.age.rows.length > 1) {
-      var hitRows = hits.map(function (h) { return h.row; });
-      html += '<table class="dose-table"><caption>仿單用量表（' + esc(drug.age.source) + '）</caption><thead><tr><th scope="col">年齡／體重</th><th scope="col">用量</th></tr></thead><tbody>';
-      drug.age.rows.forEach(function (r) {
-        html += '<tr' + (hitRows.indexOf(r) >= 0 ? ' class="hit"' : '') + '><td>' + esc(r.label) + '</td><td>' + esc(r.dose) + '</td></tr>';
-      });
-      html += '</tbody></table>';
+      var hitRows = res.hits.map(function (h) { return h.row; });
+      html += '<table class="dose-table"><caption>用量表（' + esc(drug.age.source) + '）</caption><thead><tr><th scope="col">年齡／體重</th><th scope="col">用量</th></tr></thead><tbody>' +
+        drug.age.rows.map(function (r) {
+          var hit = hitRows.indexOf(r) >= 0;
+          return '<tr' + (hit ? ' class="hit"' : '') + '><td>' + esc(r.label) + (hit ? '<span class="sr-only">（符合輸入）</span>' : '') + '</td><td>' + esc(r.dose) + '</td></tr>';
+        }).join('') + '</tbody></table>';
     }
-
-    if (drug.notes && drug.notes.length) {
-      html += '<ul class="info-list">' + drug.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>';
+    html += '<p class="card-link-row"><a class="card-thumb" href="' + esc(card) + '" data-track="card_thumb"><img src="./' + esc(drug.image) + '" alt="' + esc(drug.name) + ' 衛教圖卡" width="68" height="121" loading="lazy"></a>' +
+      '<a class="card-link" href="' + esc(card) + '" data-track="card_button">看圖卡與完整說明 ›</a></p>';
+    // 次要資訊收合，主畫面留給用量
+    var same = C.sameIngredient(drug, drugs);
+    html += '<details class="ref-block more-block"><summary>成分與使用前注意</summary>' +
+      '<p class="result-meta">' + esc(drug.ingredient) + '・' + esc(drug.form) + '</p>';
+    if (drug.notes && drug.notes.length) html += '<ul class="info-list">' + drug.notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>';
+    if (same.length) {
+      html += '<p class="same-ing"><strong>同成分，不要重複給：</strong>' + same.map(function (d) {
+        return '<button type="button" class="link-btn" data-goto="' + esc(d.id) + '">' + esc(d.name) + '</button>';
+      }).join('、') + '</p>';
     }
-    html += '<p class="bag-note">藥袋寫的用量和這裡不同時，請照藥袋給；有疑問先問開藥的醫師或藥師。</p>';
-    html += '<p class="card-link-row"><a class="card-link" href="' + cardUrl + '" data-track="card_button">看「' + esc(drug.name) + '」圖卡與完整說明 ›</a></p>';
-    if (drug.refs && drug.refs.length) {
-      html += '<div class="ref-block"><h3>出處</h3><ul class="ref-list">' + drug.refs.map(function (r) {
+    html += '</details>';
+    html += '<details class="ref-block"><summary>出處與許可證字號</summary>' +
+      (drug.license ? '<p>' + drug.license.map(esc).join('、') + '</p>' : '') +
+      '<ul class="ref-list">' + (drug.refs || []).map(function (r) {
         return '<li><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.title) + '</a></li>';
-      }).join('') + '</ul></div>';
-    }
+      }).join('') + '</ul></details>';
 
     box.innerHTML = html;
     box.hidden = false;
-    renderRx();
+    var first = box.querySelector('#answers .answer');
+    announce(first ? drug.name + '：' + first.querySelector('.big').textContent : '');
+    trackComplete(drug.id, !!best && best.kind === 'dose');
+    renderRx(input);
+  }
+  // 報讀器只唸主要結果，不必每打一個字就重唸整張卡
+  var sayTimer = null;
+  function announce(text) {
+    clearTimeout(sayTimer);
+    sayTimer = setTimeout(function () { $('result-live').textContent = text; }, 700);
   }
 
-  // ---------- pharmacist: prescription check ----------
-  function baseIngredient(d) {
-    if (!d.mgPerMl && !d.mcgPerMl) return null;
-    if (/、/.test(d.ingredient)) return null;
-    return d.ingredient.split(' ')[0].toLowerCase();
-  }
-  function sameIngredient(drug) {
-    var key = baseIngredient(drug);
-    if (!key) return [];
-    return drugs.filter(function (d) { return d.id !== drug.id && baseIngredient(d) === key; });
-  }
-  function parseDose(text) {
-    // returns {per:'dose'|'day', lo, hi, dayMax}
-    var m = /([\d.]+)(?:\s*～\s*([\d.]+))?\s*mL/.exec(text);
-    if (!m) return null;
-    var before = text.slice(0, m.index);
-    var per = /每次/.test(before) || !/每日|每天/.test(before) ? 'dose' : 'day';
-    var out = { per: per, lo: Number(m[1]), hi: Number(m[2] || m[1]) };
-    var mx = /每日最多\s*([\d.]+)\s*mL/.exec(text);
-    if (mx) out.dayMax = Number(mx[1]);
-    return out;
-  }
-  function doseEquiv(drug, text, kg) {
-    var p = parseDose(text);
-    if (!p) return '';
-    var conc = drug.mgPerMl || drug.mcgPerMl;
-    if (!conc) return '';
-    var u = drug.mgPerMl ? 'mg' : 'μg';
-    return '≈ ' + range(p.lo * conc / kg, p.hi * conc / kg, u + '/kg') + (p.per === 'day' ? '／天' : '／次') + '（以 ' + fmt(kg) + ' kg 換算）';
-  }
-  function verdict(v, lo, hi, maxOnly) {
-    var t = 0.03;
-    if (!maxOnly && v < lo * (1 - t)) return ['low', '低於'];
-    if (v > hi * (1 + t)) return ['high', '高於'];
-    return ['ok', maxOnly ? '未超過' : '範圍內'];
-  }
-  function rxRow(label, v, lo, hi, unit, maxOnly, what) {
-    var vd = verdict(v, lo, hi, maxOnly);
-    return '<li class="rx-' + vd[0] + '"><span class="rx-mark">' + vd[1] + '</span><span>' + label +
-      '<small>' + what + ' ' + (maxOnly ? '上限 ' + fmt(hi) + ' ' + unit : range(lo, hi, unit)) + '；處方 ' + fmt(v) + ' ' + unit + '</small></span></li>';
-  }
-
-  function renderRx() {
-    var card = $('rx-card');
-    var drug = drugs.filter(function (d) { return d.id === selectedId; })[0];
-    if (!drug) { card.hidden = true; return; }
+  // ---------- 處方核對 ----------
+  var MARK = { low: '低於', high: '高於', ok: '範圍內' };
+  function renderRx(input) {
+    var card = $('rx-card'), out = $('rx-out'), drug = drugById(selectedId);
+    if (!drug) { card.hidden = true; out.innerHTML = ''; return; }
     card.hidden = false;
-    var unit = drug.unit === 'mg' ? 'mg' : (drug.form === '粉劑' ? '包' : 'mL');
-    $('rx-unit').textContent = unit;
-    var out = $('rx-out');
-    var input = readInputs();
-    var age = input.age, kg = input.kg;
-    var dose = parseFloat($('rx-dose').value), times = parseInt($('rx-times').value, 10);
-    if (!(dose > 0)) { out.innerHTML = '<p class="prompt">輸入處方每次的量（和每日次數），換算 mg/kg 並比對下方各項參考範圍。</p>'; return; }
-    var hasTimes = times > 0 && times <= 8;
-    var day = hasTimes ? dose * times : null;
-    var html = '<div class="rx-sum">';
-    var conc = unit === 'mL' ? (drug.mgPerMl || drug.mcgPerMl) : (unit === 'mg' ? 1 : null);
-    var cu = drug.mcgPerMl && unit === 'mL' ? 'μg' : 'mg';
-    if (conc) {
-      html += '<p><strong>每次</strong> ' + fmt(dose) + ' ' + unit + (unit === 'mL' ? ' ＝ ' + fmt(dose * conc) + ' ' + cu : '') +
-        (kg != null ? ' ＝ <b>' + fmt(dose * conc / kg) + ' ' + cu + '/kg</b>' : '') + '</p>';
-      if (hasTimes) html += '<p><strong>每天</strong> ' + fmt(day) + ' ' + unit + (unit === 'mL' ? ' ＝ ' + fmt(day * conc) + ' ' + cu : '') +
-        (kg != null ? ' ＝ <b>' + fmt(day * conc / kg) + ' ' + cu + '/kg/day</b>' : '') + '</p>';
-    } else {
-      html += '<p><strong>每次</strong> ' + fmt(dose) + ' ' + unit + (hasTimes ? '，每天 ' + fmt(day) + ' ' + unit : '') + '</p>';
+    input = input || readInputs();
+    var dEl = $('rx-dose'), tEl = $('rx-times');
+    var r = C.checkRx(drug, input, dEl.validity.badInput ? 'x' : dEl.value, tEl.validity.badInput ? 'x' : tEl.value);
+    $('rx-unit').textContent = r.unit;
+    if (r.error) { out.innerHTML = '<p class="form-message" role="alert">' + esc(r.error) + '</p>'; return; }
+    if (r.empty) { out.innerHTML = '<p class="prompt">輸入處方每次的量（和每日次數），換算 mg/kg 並比對各項參考範圍。</p>'; return; }
+    function line(head, v, mass, perKg, tail) {
+      return '<p><strong>' + head + '</strong> ' + C.fmt(v) + ' ' + r.unit +
+        (mass != null && r.unit === 'mL' ? ' ＝ ' + C.fmt(mass) + ' ' + r.massUnit : '') +
+        (perKg != null ? ' ＝ <b>' + C.fmt(perKg) + ' ' + r.massUnit + '/kg' + tail + '</b>' : '') + '</p>';
     }
-    if (kg == null) html += '<p class="sub-note">輸入體重才能換算 mg/kg 並比對體重劑量。</p>';
+    var html = '<div class="rx-sum">' + line('每次', r.dose, r.doseMass, r.dosePerKg, '');
+    if (r.day != null) html += line('每天', r.day, r.dayMass, r.dayPerKg, '/day');
+    if (input.kg == null) html += '<p class="sub-note">輸入體重才能換算 mg/kg 並比對體重劑量。</p>';
     html += '</div>';
-
-    var rows = [];
-    var TAG = { public: '仿單', doctor: '醫師分享', pharmacist: '藥師參考' };
-    matchRows(drug, age, kg).forEach(function (h) {
-      if (h.row.stop) return;
-      var pd = parseDose(h.row.dose);
-      if (!pd || unit !== 'mL') return;
-      var lbl = '仿單表：' + esc(h.row.label);
-      if (pd.per === 'dose') rows.push(rxRow(lbl, dose, pd.lo, pd.hi, 'mL', false, '每次'));
-      else if (hasTimes) rows.push(rxRow(lbl, day, pd.lo, pd.hi, 'mL', false, '每天'));
-      if (pd.dayMax && hasTimes) rows.push(rxRow(lbl + '（每日上限）', day, pd.dayMax, pd.dayMax, 'mL', true, '每天'));
-    });
-    if (kg != null) {
-      (drug.weight || []).forEach(function (rule) {
-        if (ruleApplies(rule, age, kg) === false) return;
-        var n = numericRule(rule, drug, kg);
-        if (n.unit !== unit) return;
-        var lbl = TAG[rule.audience] + '：' + esc(rule.label);
-        if (n.per === 'dose') rows.push(rxRow(lbl, dose, n.lo, n.hi, unit, false, '每次'));
-        else if (hasTimes) {
-          var maxOnly = n.isMax && Math.abs(n.lo - n.hi) < 0.005;
-          rows.push(rxRow(lbl, day, n.lo, n.hi, unit, maxOnly, '每天'));
-        }
-      });
-    }
-    if (rows.length) html += '<ul class="rx-list">' + rows.join('') + '</ul>';
-    else html += '<p class="sub-note">' + (hasTimes ? '這支藥在目前的年齡／體重下沒有可比對的數值範圍。' : '填上每日次數，可以比對每日總量。') + '</p>';
-    if (!hasTimes && rows.length) html += '<p class="sub-note">填上每日次數，可以再比對每日總量與上限。</p>';
+    if (r.rows.length) {
+      html += '<ul class="rx-list">' + r.rows.map(function (x) {
+        var unit = ' ' + r.unit;
+        return '<li class="rx-' + x.verdict + '"><span class="rx-mark">' + (x.maxOnly && x.verdict === 'ok' ? '未超過' : MARK[x.verdict]) + '</span><span>' + esc(x.label) +
+          '<small>' + x.what + ' ' + (x.maxOnly ? '上限 ' + C.fmt(x.hi) + unit : C.range(x.lo, x.hi, r.unit)) + '；處方 ' + C.fmt(x.value) + unit + '</small></span></li>';
+      }).join('') + '</ul>';
+    } else html += '<p class="sub-note">' + (r.times ? '這支藥在目前的年齡／體重下沒有可比對的數值範圍。' : '填上每日次數，可以比對每日總量。') + '</p>';
+    if (!r.times && r.rows.length) html += '<p class="sub-note">填上每日次數，可以再比對每日總量與上限。</p>';
     out.innerHTML = html;
   }
 
-  var BY_KEY = 'pedDoseBy';
-  var by = 'symptom';
-
-  function ingredientNames(d) {
-    return d.ingredient.split('、').map(function (part) {
-      return part.replace(/（.*?）/g, '').trim().split(/\s+[\d.]/)[0].trim();
-    }).filter(function (n) { return n && !/^[\d.]/.test(n); });
+  // ---------- 選藥 ----------
+  function bySymptom(i) {
+    var terms = SYMPTOMS[i][1];
+    return drugs.filter(function (d) { return (d.uses || []).some(function (u) { return terms.indexOf(u) >= 0; }); });
   }
-  function ingredientIndex() {
+  function byIngredient() {
     var map = {};
-    drugs.forEach(function (d) {
-      ingredientNames(d).forEach(function (n) { (map[n] = map[n] || []).push(d); });
-    });
+    drugs.forEach(function (d) { C.ingredientNames(d).forEach(function (n) { (map[n] = map[n] || []).push(d); }); });
     return map;
   }
-  function drugsFor(value) {
-    if (by === 'name') return drugs.slice();
-    if (value === '' || value == null) return [];
-    if (by === 'symptom') {
-      var terms = SYMPTOMS[Number(value)][1];
-      return drugs.filter(function (d) { return (d.uses || []).some(function (u) { return terms.indexOf(u) >= 0; }); });
-    }
-    return ingredientIndex()[value] || [];
+  function candidates() {
+    if (by === 'name') return C.search(drugs, $('drug-search').value);
+    var v = $('by-select').value;
+    if (v === '') return [];
+    return by === 'symptom' ? bySymptom(Number(v)) : byIngredient()[v] || [];
   }
 
-  function renderBySelect() {
-    Array.prototype.forEach.call(document.querySelectorAll('.by-tab'), function (t) {
-      var on = t.getAttribute('data-by') === by;
-      t.setAttribute('aria-selected', String(on));
+  function renderPicker() {
+    MODES.forEach(function (m) {
+      var t = document.querySelector('[data-by="' + m + '"]'), on = m === by;
+      t.setAttribute('aria-pressed', String(on));
       t.classList.toggle('is-active', on);
     });
-    var field = $('by-field'), sel = $('by-select');
-    if (by === 'name') { field.hidden = true; renderDrugSelect(); return; }
-    field.hidden = false;
+    syncSearchField();
+    $('by-field').hidden = by === 'name';
     if (by === 'symptom') {
       $('by-label').textContent = '症狀';
-      sel.innerHTML = '<option value="">請選擇症狀</option>' + SYMPTOMS.map(function (sy, i) {
-        return '<option value="' + i + '">' + esc(sy[0]) + '（' + drugsForSym(i) + '）</option>';
+      $('by-select').innerHTML = '<option value="">請選擇症狀</option>' + SYMPTOMS.map(function (s, i) {
+        return '<option value="' + i + '">' + esc(s[0]) + '（' + bySymptom(i).length + '）</option>';
       }).join('');
-    } else {
+    } else if (by === 'ingredient') {
+      var idx = byIngredient();
       $('by-label').textContent = '成分';
-      var idx = ingredientIndex();
-      var names = Object.keys(idx).sort(function (a, b) { return a.localeCompare(b, 'zh-Hant'); });
-      sel.innerHTML = '<option value="">請選擇成分</option>' + names.map(function (n) {
+      $('by-select').innerHTML = '<option value="">請選擇成分</option>' + Object.keys(idx).sort(function (a, b) { return a.localeCompare(b, 'zh-Hant'); }).map(function (n) {
         return '<option value="' + esc(n) + '">' + esc(n) + '（' + idx[n].length + '）</option>';
       }).join('');
     }
     renderDrugSelect();
   }
-  function drugsForSym(i) {
-    var terms = SYMPTOMS[i][1];
-    return drugs.filter(function (d) { return (d.uses || []).some(function (u) { return terms.indexOf(u) >= 0; }); }).length;
-  }
-
   function renderDrugSelect() {
-    var list = drugsFor($('by-select').value);
-    var field = $('drug-field'), sel = $('drug-select');
-    if (by !== 'name' && !list.length) { field.hidden = true; return; }
-    field.hidden = false;
+    var list = candidates(), field = $('drug-field'), sel = $('drug-select');
+    var noMatch = by === 'name' && !list.length;
+    $('search-none').hidden = !noMatch;
+    field.hidden = !list.length;
     var groups = {};
     list.forEach(function (d) { (groups[d.group] = groups[d.group] || []).push(d); });
     var order = GROUP_ORDER.concat(Object.keys(groups).filter(function (g) { return GROUP_ORDER.indexOf(g) < 0; }));
-    var html = '<option value="">請選擇藥水（' + list.length + ' 種）</option>';
-    order.forEach(function (g) {
-      if (!groups[g]) return;
-      html += '<optgroup label="' + esc(g) + '">' + groups[g].map(function (d) {
+    sel.innerHTML = '<option value="">請選擇藥水（' + list.length + ' 種）</option>' + order.filter(function (g) { return groups[g]; }).map(function (g) {
+      return '<optgroup label="' + esc(g) + '">' + groups[g].map(function (d) {
         return '<option value="' + esc(d.id) + '">' + esc(d.name) + '</option>';
       }).join('') + '</optgroup>';
-    });
-    sel.innerHTML = html;
+    }).join('');
     sel.value = list.some(function (d) { return d.id === selectedId; }) ? selectedId : '';
+    // 選單上已經看不到的藥，不能還留著它的用量
+    if (selectedId && sel.value !== selectedId) clearDrug();
   }
 
-  function setBy(v, keep) {
-    by = ['symptom', 'ingredient', 'name'].indexOf(v) >= 0 ? v : 'symptom';
-    try { localStorage.setItem(BY_KEY, by); } catch (e) {}
-    $('by-select').value = '';
-    renderBySelect();
-  }
-
-  function selectDrug(id, opts) {
-    if (id !== selectedId) { $('rx-dose').value = ''; $('rx-times').value = ''; }
-    selectedId = id;
-    renderResult();
-    if ($('drug-select').value !== id) { setBy('name'); $('drug-select').value = id; }
+  function setUrl(id) {
     try {
       var u = new URL(location.href);
-      u.searchParams.set('drug', id);
+      if (id) u.searchParams.set('drug', id); else u.searchParams.delete('drug');
       history.replaceState(null, '', u.toString());
     } catch (e) {}
-    if (opts && opts.scroll) $('dose-result').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    track('ped_dose_select', { drug_id: id, mode: mode, source: (opts && opts.source) || 'list' });
+  }
+  function clearDrug() {
+    if (!selectedId) return;
+    selectedId = null;
+    $('rx-dose').value = ''; $('rx-times').value = '';
+    setUrl(null);
+    renderResult();
+  }
+  function setBy(v) {
+    by = MODES.indexOf(v) >= 0 ? v : 'symptom';
+    try { localStorage.setItem(BY_KEY, by); } catch (e) {}
+    $('by-select').value = '';
+    $('drug-search').value = '';
+    renderPicker();
+  }
+  function selectDrug(id, source) {
+    var changed = id !== selectedId;
+    if (changed) { $('rx-dose').value = ''; $('rx-times').value = ''; }
+    selectedId = id;
+    if (!candidates().some(function (d) { return d.id === id; })) { by = 'name'; $('drug-search').value = ''; renderPicker(); }
+    $('drug-select').value = id;
+    $('drug-msg').textContent = '';
+    setUrl(id);
+    renderResult();
+    if (changed) track('ped_dose_select', { drug_id: id, source: source });
+  }
+  function smooth() {
+    return window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  }
+  function goto(id, source) {
+    trackStart('list');
+    selectDrug(id, source);
+    $('picker').scrollIntoView({ behavior: smooth(), block: 'start' });
+  }
+
+  // ---------- 載入 ----------
+  function load(retry) {
+    $('drug-msg').textContent = '';
+    $('retry-btn').hidden = true;
+    $('picker').setAttribute('aria-busy', 'true');
+    return fetch($('calc-main').getAttribute('data-src'), retry ? { cache: 'reload' } : {}).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (json) {
+      if (!json || !Array.isArray(json.drugs) || !json.drugs.length) throw new Error('empty');
+      drugs = json.drugs;
+      $('data-date').textContent = '資料整理日期：' + (json.updated || '');
+      var saved = null;
+      try { saved = localStorage.getItem(BY_KEY); } catch (e) {}
+      setBy(saved || 'symptom');
+      var want = new URLSearchParams(location.search).get('drug');
+      if (want && drugById(want)) selectDrug(want, 'link');
+      else if (want) {
+        setUrl(null);
+        $('drug-msg').textContent = '這個連結的藥品目前沒有收錄劑量查詢，請用下面的選單找藥，或照藥袋給。';
+      }
+      document.documentElement.classList.add('pdc-ready');
+    }).catch(function () {
+      drugs = []; selectedId = null;
+      renderResult();
+      $('by-select').innerHTML = '<option value="">資料尚未載入</option>';
+      $('drug-field').hidden = true;
+      $('drug-msg').textContent = '藥品資料載入失敗。請確認網路後重試，這段時間請照藥袋給藥。';
+      $('retry-btn').hidden = false;
+      track('ped_dose_load_error');
+    }).then(function () { $('picker').removeAttribute('aria-busy'); });
   }
 
   function init() {
     document.querySelector('.by-tabs').addEventListener('click', function (e) {
       var t = e.target.closest('[data-by]');
-      if (t) { setBy(t.getAttribute('data-by')); track('ped_dose_by', { by: by }); }
+      if (!t || !drugs.length) return;
+      setBy(t.getAttribute('data-by'));
+      track('ped_dose_by', { by: by });
     });
     $('by-select').addEventListener('change', function () {
       renderDrugSelect();
-      if (this.value !== '') track('ped_dose_filter', { by: by, value: this.value });
+      if (this.value !== '') { trackStart('picker'); track('ped_dose_filter', { by: by, value: this.value }); }
     });
+    $('drug-search').addEventListener('input', function () { trackStart('picker'); renderDrugSelect(); });
     $('drug-select').addEventListener('change', function () {
-      if (this.value) selectDrug(this.value, { source: by });
+      if (!this.value) { clearDrug(); return; }
+      trackStart('picker');
+      selectDrug(this.value, by);
     });
-    ['rx-dose', 'rx-times'].forEach(function (id) { $(id).addEventListener('input', renderRx); });
-    $('age-y').addEventListener('input', toggleMonth);
-    ['age-y', 'age-m', 'weight'].forEach(function (id) { $(id).addEventListener('input', renderResult); });
-    $('dose-result').addEventListener('click', function (e) {
+    ['age-y', 'age-m', 'weight'].forEach(function (id) {
+      $(id).addEventListener('input', function () {
+        if (id === 'age-y') toggleMonth();
+        trackStart(selectedId ? 'link' : 'picker');
+        renderResult();
+      });
+    });
+    ['rx-dose', 'rx-times'].forEach(function (id) { $(id).addEventListener('input', function () { renderRx(); }); });
+    $('clear-btn').addEventListener('click', function () {
+      $('age-y').value = ''; $('age-m').value = ''; $('weight').value = '';
+      toggleMonth();
+      $('by-select').value = ''; $('drug-search').value = '';
+      selectedId = selectedId || '-'; // 讓 clearDrug 一定重畫
+      clearDrug();
+      renderDrugSelect();
+      (by === 'name' ? $('drug-search') : $('by-select')).focus();
+    });
+    $('retry-btn').addEventListener('click', function () { load(true); });
+    document.addEventListener('click', function (e) {
       var g = e.target.closest('[data-goto]');
-      if (g) { selectDrug(g.getAttribute('data-goto'), { source: 'same_ingredient' }); return; }
-      var a = e.target.closest('[data-track]');
+      if (g) { if (drugById(g.getAttribute('data-goto'))) goto(g.getAttribute('data-goto'), 'same_ingredient'); return; }
+      var a = e.target.closest('#dose-result [data-track]');
       if (a) track('ped_dose_card_click', { drug_id: selectedId, link: a.getAttribute('data-track') });
     });
-
-    var params = new URLSearchParams(location.search);
-
-    fetch(DATA_URL).then(function (r) {
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      return r.json();
-    }).then(function (json) {
-      data = json;
-      drugs = json.drugs || [];
-      $('data-date').textContent = '資料整理日期：' + (json.updated || '');
-      var savedBy = null;
-      try { savedBy = localStorage.getItem(BY_KEY); } catch (e) {}
-      setBy(savedBy || 'symptom');
-      var want = params.get('drug');
-      if (want && drugs.some(function (d) { return d.id === want; })) {
-        selectedId = want;
-        selectDrug(want, { source: 'link' });
-      }
-    }).catch(function () {
-      $('drug-msg').textContent = '藥品資料載入失敗，請重新整理頁面。';
-    });
+    toggleMonth();
+    load(false);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

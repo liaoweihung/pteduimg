@@ -463,6 +463,41 @@
       line-height:1.4;
     }
     .card-text-body section p { margin:0; }
+    .info-header {
+      display:flex;
+      align-items:flex-start;
+      justify-content:space-between;
+      gap:12px;
+      margin:0 0 10px;
+    }
+    .info-title {
+      min-width:0;
+    }
+    .info-header .meta {
+      margin:0;
+    }
+    .calculator-link {
+      flex:0 0 auto;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      min-height:34px;
+      border:1px solid var(--line);
+      border-radius:8px;
+      background:#fff;
+      color:var(--brand);
+      font-size:.9rem;
+      font-weight:700;
+      text-decoration:none;
+      padding:7px 12px;
+      box-shadow:0 1px 5px rgba(15,23,42,.06);
+      white-space:nowrap;
+    }
+    .calculator-link:hover,
+    .calculator-link:focus-visible {
+      border-color:rgba(0,123,131,.35);
+      background:rgba(0,123,131,.06);
+    }
     .share-row {
       display:flex;
       gap:8px;
@@ -734,8 +769,13 @@
     </nav>
     <section class="info">
       <article class="card-text-content">
-        <h1>兒童暈車糖漿怎麼喝？分齡用量、6 歲以下限制與不能一起吃的藥</h1>
-        <p class="meta">民眾疾病衛教 · 2/3</p>
+        <div class="info-header">
+          <div class="info-title">
+            <h1>兒童暈車糖漿怎麼喝？分齡用量、6 歲以下限制與不能一起吃的藥</h1>
+            <p class="meta">民眾疾病衛教 · 2/3</p>
+          </div>
+          <a class="calculator-link" href="../ped-dose-calculator.html?drug=motion_sickness_meds_2">算劑量</a>
+        </div>
         <p class="meta">內容更新：2026-12-02 ｜ 本次修訂：藥師提供內容並審定，AI 協助仿單核對、圖卡繪製與網頁文字撰寫</p>
         <details class="card-text-details" open>
           <summary>文字版重點</summary>
