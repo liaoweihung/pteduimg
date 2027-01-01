@@ -1,5 +1,16 @@
 [
   {
+    "request_id": "CR-2027-010",
+    "completed_at": "2027-01-02",
+    "request_type": "系列追加圖卡",
+    "series_id": "oral_antibiotics_adult",
+    "series_title": "成人常用口服抗生素：怎麼吃、要注意什麼",
+    "card_count": 2,
+    "first_page_id": "abx_amoxicillin",
+    "first_step_index": 5,
+    "first_image": "img/abx_amoxicillin.webp"
+  },
+  {
     "request_id": "CR-2027-009",
     "completed_at": "2027-01-02",
     "request_type": "新增系列",

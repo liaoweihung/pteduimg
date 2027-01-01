@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：676
+- 成功加入文字頁數：678
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -681,3 +681,5 @@
 | oral_antibiotics_adult | Cephalexin 是什麼抗生素？500mg 怎麼吃、副作用與盤尼西林過敏 | https://rxaid.tw/cards/abx_cephalexin.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | oral_antibiotics_adult | Levofloxacin 是什麼抗生素？副作用、牛奶、胃藥間隔與肌腱痛警訊（可樂必妥同成分） | https://rxaid.tw/cards/abx_levofloxacin.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | oral_antibiotics_adult | Ciprofloxacin 500mg 怎麼吃？牛奶、鈣片間隔、副作用與肌腱痛警訊 | https://rxaid.tw/cards/abx_ciprofloxacin.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_antibiotics_adult | Amoxicillin 是什麼抗生素？500mg 怎麼吃、吃幾天、副作用與過敏警訊 | https://rxaid.tw/cards/abx_amoxicillin.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_antibiotics_adult | 安滅菌 Augmentin／諾快寧 Curam 怎麼吃？625、1000mg 差異、剝半、副作用與拉肚子 | https://rxaid.tw/cards/abx_amoxicillin_clavulanate.html | 是 | 是 | 是 | 是 | 是 | 無 |

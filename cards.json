@@ -7247,7 +7247,18 @@
       "img/abx_zithromax_tablet.webp",
       "img/abx_cephalexin.webp",
       "img/abx_levofloxacin.webp",
-      "img/abx_ciprofloxacin.webp"
+      "img/abx_ciprofloxacin.webp",
+      "img/abx_amoxicillin.webp",
+      "img/abx_amoxicillin_clavulanate.webp"
+    ],
+    "favorite_keys": [
+      "oral_antibiotics_adult-0",
+      "oral_antibiotics_adult-1",
+      "oral_antibiotics_adult-2",
+      "oral_antibiotics_adult-3",
+      "oral_antibiotics_adult-4",
+      "oral_antibiotics_adult-abx_amoxicillin",
+      "oral_antibiotics_adult-abx_amoxicillin_clavulanate"
     ]
   }
 }
