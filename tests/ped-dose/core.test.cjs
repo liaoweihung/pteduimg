@@ -47,7 +47,7 @@ const CASES = [
   ['ped_cold_cetirizine', '2', '11', '', ['X']], ['ped_cold_cetirizine', '3', '', '', ['每次 5 mL 每日一次，或早晚各 2.5 mL（每日總量 5 mL）']], ['ped_cold_cetirizine', '6', '', '', ['每次 10 mL（10 mg），每日一次']],
   ['ped_cold_levocetirizine', '5', '', '', ['X']], ['ped_cold_levocetirizine', '6', '', '', ['每次 5 mL（2.5 mg），每日一次']], ['ped_cold_levocetirizine', '11', '', '', ['每次 5 mL（2.5 mg），每日一次']], ['ped_cold_levocetirizine', '12', '', '', ['每次 10 mL（5 mg），每日一次']],
   ...['ped_cold_mintapp_syrup', 'ped_cold_loratadine'].flatMap(id => [[id, '1', '11', '12', ['X']], [id, '2', '', '12', ['每日 5 mL']], [id, '8', '', '30', ['每日 5 mL']], [id, '8', '', '30.1', ['每日 10 mL']], [id, '12', '', '29', ['每日 10 mL']]]),
-  ['ped_asthma_meptin_liquid', '0', '11', '', ['每次 2～3 mL', '?kg']], ['ped_asthma_meptin_liquid', '1', '', '10', ['每次 3～4 mL', '每次 2.5 mL']], ['ped_asthma_meptin_liquid', '3', '', '14', ['每次 4～5 mL', '每次 3.5 mL']], ['ped_asthma_meptin_liquid', '6', '', '20', ['每次 5 mL（成人每次 10 mL）']],
+  ['ped_asthma_meptin_liquid', '0', '11', '', ['依體重計算（請輸入體重）', '?kg']], ['ped_asthma_meptin_liquid', '1', '', '10', ['依體重計算（請輸入體重）', '每次 2.5 mL']], ['ped_asthma_meptin_liquid', '3', '', '14', ['依體重計算（請輸入體重）', '每次 3.5 mL']], ['ped_asthma_meptin_liquid', '6', '', '20', ['每次 5 mL（成人每次 10 mL）']],
   ['ped_cold_exdila_liquid', '5', '', '18', ['依體重計算（請輸入體重）', '每次 4.5 mL']], ['ped_cold_exdila_liquid', '6', '', '20', ['每次 5 mL']],
   ...['wempty_suspension', 'ped_gi_domperidone'].flatMap(id => [[id, '3', '', '14', ['每次 3.5 mL']], [id, '10', '', '40', ['每次 10 mL']], [id, '10', '', '50', ['OVER']], [id, '13', '', '34', ['每次 8.5 mL']], [id, '12', '', '36', ['每次 10 mL，每日最多 3 次']], [id, '12', '', '35', ['none']], [id, '5', '', '', ['none', '?kg']]]),
   ['ped_diarrhea_hidrasec', '0', '2', '5', ['X']], ['ped_diarrhea_hidrasec', '0', '3', '6', ['每次 9 mg']], ['ped_diarrhea_hidrasec', '13', '', '45', ['每次 60 mg']],
@@ -172,7 +172,8 @@ test('單一建議用量：代表案例', () => {
     ['ibuprofen_sol', '4', '16', 'dose', '每次 4～8 mL'],
     ['idofen_suspension', '4', '16', 'dose', '每次 4～8 mL'],
     ['ped_asthma_meptin_liquid', '4', '16', 'dose', '每次 4 mL'],
-    ['ped_asthma_meptin_liquid', '4', '', 'dose', '每次 4～5 mL'],
+    ['ped_asthma_meptin_liquid', '4', '12', 'dose', '每次 3 mL'],
+    ['ped_asthma_meptin_liquid', '6', '', 'dose', '每次 5 mL（成人每次 10 mL）'],
     ['ped_cold_exdila_liquid', '4', '16', 'dose', '每次 4 mL'],
     ['lecotin_solution', '4', '16', 'dose', '第一次 6.4 mL'],
     ['smecta_1', '4', '', 'dose', '每日 2～3 包（全天總量），分 3 次'],
@@ -180,7 +181,15 @@ test('單一建議用量：代表案例', () => {
   ];
   for (const [id, y, w, kind, big] of cases) { const r = p(id, y, w); assert.deepEqual([r.kind, r.big], [kind, big], `${id} ${y} ${w}`); }
   assert.deepEqual(p('ibuprofen_sol', '4', '16').sub, ['體溫 39°C 以下：每次 4 mL', '體溫 39°C 以上：每次 8 mL', '一天最多 32 mL。']);
-  assert.deepEqual(p('ped_cold_cypromin', '4', '16').sub, ['照體重換算，一天最多 20 mL，以較少的為準。']);
+  const cyp = p('ped_cold_cypromin', '4', '16').sub;
+  assert.match(cyp[0], /氣喘.*禁用.*6 歲以下應謹慎/);
+  assert.equal(cyp[1], '每 8～12 小時一次。');
+  assert.match(cyp[2], /^照體重換算，一天最多 20 mL，以較少的為準。.*成人用法/);
+  assert.match(p('ped_cold_cypromin', '8', '').sub[0], /氣喘.*禁用/);
+  assert.equal(p('ped_cold_cypromin', '1', '10').kind, 'stop');
+  assert.equal(p('ped_asthma_meptin_liquid', '4', '').kind, 'needWeight'); // 仿單未滿 6 歲只依體重
+  // 仿單第 3.1.1 節體重對照表
+  for (const [kg, ml] of [[4, 1], [6, 1.5], [8, 2], [10, 2.5], [12, 3], [14, 3.5], [16, 4], [18, 4.5], [20, 5]]) assert.equal(p('ped_asthma_meptin_liquid', '3', String(kg)).big, `每次 ${ml} mL`);
   assert.deepEqual(p('lecotin_solution', '4', '16').sub, ['之後再腹瀉，加服：每次 3.2 mL', '2 歲以上、未滿 6 歲：須經醫師指示使用。']);
   assert.equal(p('wempty_suspension', '10', '50').kind, 'over');
   assert.equal(p('ibuprofen_sol', '', '16').kind, 'needAge');

@@ -23,7 +23,8 @@ function drugItem(d) {
   if (d.ageRange) rows.push(`<li>${esc(d.ageRange.outside)}</li>`);
   // 與畫面一致：有年齡用量就不再列體重速算；醫師分享劑量只在處方核對
   const byAge = (d.age && d.age.rows || []).some(r => !r.stop && !/^依體重/.test(r.dose));
-  const shown = (d.weight || []).filter(r => r.audience === 'public' && (r.isMax || r.prefer || !byAge || r.anyOf));
+  const byWeight = (d.age && d.age.rows || []).some(r => /^依體重/.test(r.dose));
+  const shown = (d.weight || []).filter(r => r.audience === 'public' && (r.isMax || byWeight || !byAge || r.anyOf));
   shown
     .forEach(r => rows.push(`<li>${esc(r.label)}</li>`));
   if (d.noAgeTable) rows.push(`<li>${esc(d.noAgeTable)}</li>`);

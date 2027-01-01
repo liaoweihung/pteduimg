@@ -219,7 +219,7 @@
   }
 
   /*
-   * 畫面只給一個建議用量：有年齡用量就用年齡，沒有才用體重（rule.prefer 例外）。
+   * 畫面只給一個建議用量：有年齡用量就用年齡，沒有才用體重。
    * 每日上限與警示併在同一則；醫師分享劑量、圖卡速算只留在處方核對。
    * kind: dose | text | stop | over | needAge | needWeight | needMonths
    */
@@ -240,16 +240,15 @@
     var doses = weights.filter(function (b) { return !b.rule.isMax; });
     var maxes = weights.filter(function (b) { return b.rule.isMax && b.calc; });
     var b0 = rows[0], row = b0 && b0.row, byWeight = row && /^依體重/.test(row.dose);
-    var prefer = doses.some(function (b) { return b.rule.prefer && b.calc; });
 
-    if (row && !byWeight && !prefer) {
+    if (row && !byWeight) {
       var sub = [], own = rowDose(row);
       if (b0.hit.mismatch) sub.push('孩子的年齡和體重落在仿單不同組，請照藥袋或問醫師藥師。');
       if (row.caution) sub.push(row.caution);
       if (row.note) sub.push(row.note);
       maxes.forEach(function (m) {
         // 體重算出的上限比年齡組的每日上限低時才需要提醒
-        if (!(own && own.dayMax != null && m.calc.hi >= own.dayMax)) sub.push('照體重換算，' + m.calc.main + (own && own.dayMax != null ? '，以較少的為準' : '') + '。');
+        if (!(own && own.dayMax != null && m.calc.hi >= own.dayMax)) sub.push('照體重換算，' + m.calc.main + (own && own.dayMax != null ? '，以較少的為準' : '') + '。' + (m.rule.remark || ''));
       });
       return { kind: own || /\d 包/.test(row.dose) ? 'dose' : 'text', caution: !!row.caution, basis: drug.age.source, label: row.label, big: row.dose, sub: sub };
     }
