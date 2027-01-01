@@ -7091,5 +7091,38 @@
     "steps": [
       "img/lipid_livalo_pitavastatin.webp"
     ]
+  },
+  "oral_antibiotics_adult": {
+    "title": "成人常用口服抗生素：怎麼吃、要注意什麼",
+    "category": "public_education",
+    "topics": [
+      "infectious_diseases",
+      "medication_basics"
+    ],
+    "departments": [
+      "infectious_disease",
+      "family_medicine",
+      "urology",
+      "pharmacy_general"
+    ],
+    "order": 140,
+    "hidden": false,
+    "icon": "💊",
+    "tags": [
+      "抗生素",
+      "口服抗生素",
+      "泌尿道感染",
+      "尿道炎",
+      "膀胱炎",
+      "處方藥"
+    ],
+    "showFooter": true,
+    "steps": [
+      "img/abx_doxycycline.webp",
+      "img/abx_zithromax_tablet.webp",
+      "img/abx_cephalexin.webp",
+      "img/abx_levofloxacin.webp",
+      "img/abx_ciprofloxacin.webp"
+    ]
   }
 }

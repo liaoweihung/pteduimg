@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v36041a9edfe5c954b1770860';
+const CACHE_NAME = 'pwa-cache-v0366bacdf1c915bba3a9f75b';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -106,6 +106,11 @@ const urlsToCache = [
   "./img/Wash_hands_five_steps.webp",
   "./img/Wet_Wrap.webp",
   "./img/ZithromaxPOS.webp",
+  "./img/abx_cephalexin.webp",
+  "./img/abx_ciprofloxacin.webp",
+  "./img/abx_doxycycline.webp",
+  "./img/abx_levofloxacin.webp",
+  "./img/abx_zithromax_tablet.webp",
   "./img/acne_dailycare.webp",
   "./img/acne_face_wash_01.webp",
   "./img/acne_face_wash_02.webp",
@@ -1591,6 +1596,11 @@ const urlsToCache = [
   "./cards/tcm_zhongjiangtang_guide.html",
   "./cards/tcm_yigansan_guide.html",
   "./cards/lipid_livalo_pitavastatin.html",
+  "./cards/abx_doxycycline.html",
+  "./cards/abx_zithromax_tablet.html",
+  "./cards/abx_cephalexin.html",
+  "./cards/abx_levofloxacin.html",
+  "./cards/abx_ciprofloxacin.html",
   "./cards/acne.html",
   "./cards/comedo_dailycare.html",
   "./cards/acne_dailycare_2.html",
@@ -1689,6 +1699,11 @@ const imageVersions = {
   "./img/Wash_hands_five_steps.webp": "ddb7770948d189bbaeffed147b3ddde0c0e53ac7f33f094c013ff4ee1efac5da",
   "./img/Wet_Wrap.webp": "9c1f12b8c924769bcfec82b6e32fed0bdd6b3d09b1b5eee3181e1949ad3b3ad4",
   "./img/ZithromaxPOS.webp": "1d6728eaa2518541f155af431d26c67dbb6dea7fea9da0d3b07596b606b989ec",
+  "./img/abx_cephalexin.webp": "e8687aa00189e03ee28d6cb0708dd267dbf619df4bad542d05232a6319f41e07",
+  "./img/abx_ciprofloxacin.webp": "bd3dbb99109a42e6f05d2ee68a51d2b5b93248f6ade54719eda72c6ca595799f",
+  "./img/abx_doxycycline.webp": "a66236a33c4b204f6ff0ab0afedbe637c03fa0bd7abf0e6d8bab03c1272619a7",
+  "./img/abx_levofloxacin.webp": "ff1186077f53936033375cf29f9313bfee54244e6ab8a667a914c2c88033fcb1",
+  "./img/abx_zithromax_tablet.webp": "dce9996998a05327d6bf660b22ab03e2534959a43b1855214a714b855a5dcba6",
   "./img/acne_dailycare.webp": "bd5e03369de9cc7fe44411a8b1d721109803297d5c3f635828d165169560e70b",
   "./img/acne_face_wash_01.webp": "f4c1a44d9963fd732cc3d47e5063dc6f120269888f7bfc4563340c5e428d4c6b",
   "./img/acne_face_wash_02.webp": "f765fafab88b835946b5951054efca5a6f30ead5e6a045bcd13ae8dfec3b579b",

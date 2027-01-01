@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：671
+- 成功加入文字頁數：676
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -676,3 +676,8 @@
 | tcm_women_mood | 中將湯怎麼喝？一包分 3 次沖泡與煎煮、成分、適應症與禁忌 | https://rxaid.tw/cards/tcm_zhongjiangtang_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | tcm_women_mood | 抑肝散可以取代安眠藥嗎？成分、適應症與低血鉀風險 | https://rxaid.tw/cards/tcm_yigansan_guide.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | lipid_lowering_meds | 力清之（Livalo）怎麼吃？膜衣錠與口溶錠用法、副作用與用藥須知 | https://rxaid.tw/cards/lipid_livalo_pitavastatin.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_antibiotics_adult | Doxycycline 是什麼藥？牛奶、口服 A 酸能一起吃嗎？副作用與吃法 | https://rxaid.tw/cards/abx_doxycycline.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_antibiotics_adult | 日舒錠 250 毫克怎麼吃？要吃幾天、副作用與飯前飯後（Azithromycin） | https://rxaid.tw/cards/abx_zithromax_tablet.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_antibiotics_adult | Cephalexin 是什麼抗生素？500mg 怎麼吃、副作用與盤尼西林過敏 | https://rxaid.tw/cards/abx_cephalexin.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_antibiotics_adult | Levofloxacin 是什麼抗生素？副作用、牛奶、胃藥間隔與肌腱痛警訊（可樂必妥同成分） | https://rxaid.tw/cards/abx_levofloxacin.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| oral_antibiotics_adult | Ciprofloxacin 500mg 怎麼吃？牛奶、鈣片間隔、副作用與肌腱痛警訊 | https://rxaid.tw/cards/abx_ciprofloxacin.html | 是 | 是 | 是 | 是 | 是 | 無 |
