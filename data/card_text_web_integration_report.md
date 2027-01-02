@@ -1,6 +1,6 @@
 # 圖卡文字網頁整合報告
 
-- 成功加入文字頁數：678
+- 成功加入文字頁數：682
 - 失敗頁數：0
 
 | cardId | title | URL | title 完成 | meta description 完成 | h1 完成 | alt 完成 | HTML text 完成 | 錯誤 |
@@ -683,3 +683,7 @@
 | oral_antibiotics_adult | Ciprofloxacin 500mg 怎麼吃？牛奶、鈣片間隔、副作用與肌腱痛警訊 | https://rxaid.tw/cards/abx_ciprofloxacin.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | oral_antibiotics_adult | Amoxicillin 是什麼抗生素？500mg 怎麼吃、吃幾天、副作用與過敏警訊 | https://rxaid.tw/cards/abx_amoxicillin.html | 是 | 是 | 是 | 是 | 是 | 無 |
 | oral_antibiotics_adult | 安滅菌 Augmentin／諾快寧 Curam 怎麼吃？625、1000mg 差異、剝半、副作用與拉肚子 | https://rxaid.tw/cards/abx_amoxicillin_clavulanate.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| lipid_lowering_meds | 冠脂妥（Crestor）怎麼吃？胃藥間隔、肌肉痠痛、健身、Q10 與換藥整理 | https://rxaid.tw/cards/lipid_crestor_rosuvastatin.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| lipid_lowering_meds | 立普妥（Lipitor）怎麼吃？柚子橘子、肌肉痠痛、血糖、忘記吃與併用藥整理 | https://rxaid.tw/cards/lipid_lipitor_atorvastatin.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| lipid_lowering_meds | 優泰脂（Atozet）怎麼吃？雙效成分、10/10 與 10/20 差別、整粒吞服與防重複用藥 | https://rxaid.tw/cards/lipid_atozet_ezetimibe_atorvastatin.html | 是 | 是 | 是 | 是 | 是 | 無 |
+| lipid_lowering_meds | 維妥力（Vytorin 10/20）怎麼吃？晚上吃、忘記吃、交互作用禁忌與睡眠疑問整理 | https://rxaid.tw/cards/lipid_vytorin_ezetimibe_simvastatin.html | 是 | 是 | 是 | 是 | 是 | 無 |

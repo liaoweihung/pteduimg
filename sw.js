@@ -1,5 +1,5 @@
 // Generated cache names and inventories. Only the shell is preloaded.
-const CACHE_NAME = 'pwa-cache-v0c59bdb929986c87c595ba62';
+const CACHE_NAME = 'pwa-cache-v6de84ed6e64a6ff770106eca';
 const RUNTIME_CACHE = 'pwa-runtime-v1';
 
 const urlsToCache = [
@@ -536,7 +536,11 @@ const urlsToCache = [
   "./img/laxative_saline.webp",
   "./img/laxative_stimulant.webp",
   "./img/lecotin_solution.webp",
+  "./img/lipid_atozet_ezetimibe_atorvastatin.webp",
+  "./img/lipid_crestor_rosuvastatin.webp",
+  "./img/lipid_lipitor_atorvastatin.webp",
   "./img/lipid_livalo_pitavastatin.webp",
+  "./img/lipid_vytorin_ezetimibe_simvastatin.webp",
   "./img/liquid_medicine_storage_01.webp",
   "./img/liquid_medicine_storage_02.webp",
   "./img/low_dose_aspirin_bokey_espin.webp",
@@ -1598,6 +1602,10 @@ const urlsToCache = [
   "./cards/tcm_zhongjiangtang_guide.html",
   "./cards/tcm_yigansan_guide.html",
   "./cards/lipid_livalo_pitavastatin.html",
+  "./cards/lipid_crestor_rosuvastatin.html",
+  "./cards/lipid_lipitor_atorvastatin.html",
+  "./cards/lipid_atozet_ezetimibe_atorvastatin.html",
+  "./cards/lipid_vytorin_ezetimibe_simvastatin.html",
   "./cards/abx_doxycycline.html",
   "./cards/abx_zithromax_tablet.html",
   "./cards/abx_cephalexin.html",
@@ -2133,7 +2141,11 @@ const imageVersions = {
   "./img/laxative_saline.webp": "5d46fa0f3071ede728e7cad56054083ca2114f172fbb695f2d18d5927c692f5b",
   "./img/laxative_stimulant.webp": "9b56819a7566cb2d480d542c4955b687151377e0bfa24368f293b40839373df4",
   "./img/lecotin_solution.webp": "02e6ca64fca690359c5b8f45a507e1651cf23e5bbcfb1338a299af3ad9521cf5",
+  "./img/lipid_atozet_ezetimibe_atorvastatin.webp": "4335d7b2b2aa3dd248a5978a807d4067393767542700153a26e9c4f1bf1ab709",
+  "./img/lipid_crestor_rosuvastatin.webp": "a8b5341cda1af1f3b4394421acc5b311bea63e7c39aad553cfc859b20f9e19c6",
+  "./img/lipid_lipitor_atorvastatin.webp": "b10af8ef2a73db5b9d9dacae78ec7a63d52b7ab596f3aa1e1e489930e68a08a9",
   "./img/lipid_livalo_pitavastatin.webp": "ea41b2614b220c2495eb7b53c496ba0e42c904cfc4003d018a3afd7500dc588e",
+  "./img/lipid_vytorin_ezetimibe_simvastatin.webp": "04e41c6c3172b3997c61149c05fe920379410d55266af5549cac71d6f41a9df0",
   "./img/liquid_medicine_storage_01.webp": "537c21f6043c16d5b136c5d337fd7ea224ed05f93bc1b719e828322b6fe3b949",
   "./img/liquid_medicine_storage_02.webp": "f07a4dc76261ad71ecff5dddf23895f24567113e3b7b1fa2718aef59708d7d91",
   "./img/low_dose_aspirin_bokey_espin.webp": "29a35b8d3c4f9192cf93a8159bd5acc9ba53fc5b3791f48835191d43251e17c2",

@@ -865,3 +865,7 @@ REL-01cab5950142689e,series:oral_antibiotics_adult,has_card,page:abx_levofloxaci
 REL-724dc829c8cde499,series:oral_antibiotics_adult,has_card,page:abx_ciprofloxacin,source_observed,series_membership,cards.json,CR-2027-009
 REL-130332498d4b7b1b,series:oral_antibiotics_adult,has_card,page:abx_amoxicillin,source_observed,series_membership,cards.json,CR-2027-010
 REL-4d82b40e9ce9f9a8,series:oral_antibiotics_adult,has_card,page:abx_amoxicillin_clavulanate,source_observed,series_membership,cards.json,CR-2027-010
+REL-39d9b8938ce3c325,series:lipid_lowering_meds,has_card,page:lipid_crestor_rosuvastatin,source_observed,series_membership,cards.json,CR-2027-013
+REL-ef5a8545b47f0587,series:lipid_lowering_meds,has_card,page:lipid_lipitor_atorvastatin,source_observed,series_membership,cards.json,CR-2027-013
+REL-e18835c6e0288e67,series:lipid_lowering_meds,has_card,page:lipid_atozet_ezetimibe_atorvastatin,source_observed,series_membership,cards.json,CR-2027-013
+REL-a15213395a8f6ae2,series:lipid_lowering_meds,has_card,page:lipid_vytorin_ezetimibe_simvastatin,source_observed,series_membership,cards.json,CR-2027-013

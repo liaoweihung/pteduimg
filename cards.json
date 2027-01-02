@@ -7214,7 +7214,18 @@
     ],
     "showFooter": true,
     "steps": [
-      "img/lipid_livalo_pitavastatin.webp"
+      "img/lipid_livalo_pitavastatin.webp",
+      "img/lipid_crestor_rosuvastatin.webp",
+      "img/lipid_lipitor_atorvastatin.webp",
+      "img/lipid_atozet_ezetimibe_atorvastatin.webp",
+      "img/lipid_vytorin_ezetimibe_simvastatin.webp"
+    ],
+    "favorite_keys": [
+      "lipid_lowering_meds-0",
+      "lipid_lowering_meds-lipid_crestor_rosuvastatin",
+      "lipid_lowering_meds-lipid_lipitor_atorvastatin",
+      "lipid_lowering_meds-lipid_atozet_ezetimibe_atorvastatin",
+      "lipid_lowering_meds-lipid_vytorin_ezetimibe_simvastatin"
     ]
   },
   "oral_antibiotics_adult": {
