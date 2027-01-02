@@ -27,6 +27,8 @@ function drugItem(d) {
   const shown = (d.weight || []).filter(r => r.audience === 'public' && (r.isMax || byWeight || !byAge || r.anyOf));
   shown
     .forEach(r => rows.push(`<li>${esc(r.label)}</li>`));
+  const hv = shown.filter(r => r.heavy).map(r => r.heavy);
+  if (hv.length) rows.push(`<li>體重超過 ${hv[0].kgOver} 公斤：${d.weight.some(r => r.follow) ? `第一次 ${hv[0].doseMl} mL，之後加服每次 ${hv[1].doseMl} mL` : `每次 ${hv[0].doseMl} mL`}（${esc(hv[0].note)}）</li>`);
   if (d.noAgeTable) rows.push(`<li>${esc(d.noAgeTable)}</li>`);
   const src = [...new Set([d.age && d.age.source, ...shown.map(r => r.source)].filter(Boolean))].join('、');
   return `        <details class="idx-drug"><summary><strong>${esc(d.name)}</strong><small>${esc(d.ingredient)}</small></summary>

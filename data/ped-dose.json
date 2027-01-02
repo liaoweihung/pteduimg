@@ -1,6 +1,6 @@
 {
   "_readme": "兒科藥水劑量查詢（ped-dose-calculator.html）與日後單品頁內嵌版共用的資料檔，計算邏輯在 js/ped-dose-core.js。劑量取自食藥署許可證登載用法、核准仿單或站上已定稿的圖卡頁，不推算。年齡以「月」表示，from 含、to 不含。card＝圖卡頁 ID 與 id 不同時才填。license＝食藥署許可證字號。row.check＝用量文字無法直接解析時，供處方核對使用的數字。weight 規則 audience：public＝仿單或公告換算，doctor＝醫師分享的仿單外劑量，pharmacist＝只用於處方核對。改完資料執行 node tests/ped-dose/build-static.cjs 更新頁面靜態內容與快取版號。needsMedicalReview 為 true 表示尚待藥師核對。",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "needsMedicalReview": true,
   "drugs": [
     {
@@ -135,7 +135,13 @@
             0.25
           ],
           "label": "體溫 39°C 以下：每次 0.25 mL/kg",
-          "short": "體溫 39°C 以下"
+          "short": "體溫 39°C 以下",
+          "heavy": {
+            "kgOver": 40,
+            "doseMl": 20,
+            "note": "體重偏高，直接服用成人劑量",
+            "basis": "成人劑量（仿單）"
+          }
         },
         {
           "audience": "public",
@@ -146,7 +152,13 @@
             0.5
           ],
           "label": "體溫 39°C 以上：每次 0.5 mL/kg",
-          "short": "體溫 39°C 以上"
+          "short": "體溫 39°C 以上",
+          "heavy": {
+            "kgOver": 40,
+            "doseMl": 20,
+            "note": "體重偏高，直接服用成人劑量",
+            "basis": "成人劑量（仿單）"
+          }
         },
         {
           "audience": "public",
@@ -157,7 +169,8 @@
             2
           ],
           "label": "一天上限：2 mL/kg",
-          "isMax": true
+          "isMax": true,
+          "maxDoseMl": 120
         }
       ],
       "notes": [
@@ -228,7 +241,13 @@
             0.5
           ],
           "label": "解熱：依體溫每次 0.25 或 0.5 mL/kg",
-          "short": "退燒（依體溫）"
+          "short": "退燒（依體溫）",
+          "heavy": {
+            "kgOver": 40,
+            "doseMl": 20,
+            "note": "體重偏高，直接服用成人劑量",
+            "basis": "成人劑量（仿單）"
+          }
         },
         {
           "audience": "public",
@@ -239,7 +258,13 @@
             0.5
           ],
           "label": "止痛：每次 0.5 mL/kg",
-          "short": "止痛"
+          "short": "止痛",
+          "heavy": {
+            "kgOver": 40,
+            "doseMl": 20,
+            "note": "體重偏高，直接服用成人劑量",
+            "basis": "成人劑量（仿單）"
+          }
         },
         {
           "audience": "public",
@@ -250,7 +275,8 @@
             2
           ],
           "label": "每日最高 2 mL/kg（40 mg/kg）",
-          "isMax": true
+          "isMax": true,
+          "maxDoseMl": 120
         }
       ],
       "notes": [
@@ -1005,7 +1031,14 @@
             3,
             3
           ],
-          "label": "一天總量 30 mg/kg（1.5 mL/kg），分三次"
+          "label": "一天總量 30 mg/kg（1.5 mL/kg），分三次",
+          "heavy": {
+            "kgOver": 50,
+            "doseMl": 25,
+            "note": "體重偏高，直接服用成人劑量",
+            "basis": "成人劑量（同成分藥品仿單）",
+            "remark": "莫喀仿單沒有寫成人用量，這裡採用同成分、同濃度的丹寧糖漿與咳舒坦糖漿仿單。"
+          }
         }
       ],
       "noAgeTable": "仿單用量依體重計算，沒有年齡分組表，也沒有寫明適用的最小年齡。",
@@ -1026,6 +1059,14 @@
         {
           "title": "衛生福利部中央健康保險署 呼吸系統急症",
           "url": "https://www.nhi.gov.tw/ch/cp-2794-a7c50-2951-1.html"
+        },
+        {
+          "title": "食藥署藥品仿單查詢平台：「晟德」丹寧糖漿（衛署藥製字第048290號；成人用量依據）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC048290%E8%99%9F"
+        },
+        {
+          "title": "食藥署藥品仿單查詢平台：「生達」咳舒坦糖漿（衛署藥製字第025309號；成人用量依據）",
+          "url": "https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E7%BD%B2%E8%97%A5%E8%A3%BD%E5%AD%97%E7%AC%AC025309%E8%99%9F"
         }
       ],
       "license": [
@@ -1805,7 +1846,13 @@
             0.25
           ],
           "ageTo": 72,
-          "label": "未滿 6 歲：每次 0.25 mL/kg（1.25 μg/kg），一日 2～3 次"
+          "label": "未滿 6 歲：每次 0.25 mL/kg（1.25 μg/kg），一日 2～3 次",
+          "heavy": {
+            "kgOver": 20,
+            "doseMl": 5,
+            "note": "體重偏高，服用六歲以下建議劑量上限",
+            "basis": "仿單"
+          }
         }
       ],
       "notes": [
@@ -1875,7 +1922,13 @@
             0.25
           ],
           "ageTo": 72,
-          "label": "未滿 6 歲：每次 0.25 mL/kg，每日 2～3 次"
+          "label": "未滿 6 歲：每次 0.25 mL/kg，每日 2～3 次",
+          "heavy": {
+            "kgOver": 20,
+            "doseMl": 5,
+            "note": "體重偏高，服用六歲以下建議劑量上限",
+            "basis": "仿單"
+          }
         }
       ],
       "notes": [
@@ -2245,7 +2298,13 @@
             0.08
           ],
           "label": "急性腹瀉初次劑量：0.08 mg/kg（0.4 mL/kg）",
-          "short": "急性腹瀉第一次"
+          "short": "急性腹瀉第一次",
+          "heavy": {
+            "kgOver": 50,
+            "doseMl": 20,
+            "note": "體重偏高，直接服用成人劑量",
+            "basis": "成人劑量（仿單）"
+          }
         },
         {
           "audience": "public",
@@ -2257,7 +2316,13 @@
           ],
           "label": "急性腹瀉如再腹瀉：加服 0.04 mg/kg（0.2 mL/kg）",
           "short": "之後再腹瀉，加服",
-          "follow": true
+          "follow": true,
+          "heavy": {
+            "kgOver": 50,
+            "doseMl": 10,
+            "note": "體重偏高，直接服用成人劑量",
+            "basis": "成人劑量（仿單）"
+          }
         }
       ],
       "notes": [

@@ -98,8 +98,10 @@
   }
 
   // ---------- 體重劑量 ----------
+  // heavy：體重超過 kgOver 就不再照公斤數換算，改用 doseMl（每次的固定量）
+  function isHeavy(rule, kg) { return !!rule.heavy && kg != null && kg > rule.heavy.kgOver; }
   function computeRule(rule, drug, kg) {
-    var lo, hi, unit = 'mL', capped = false;
+    var lo, hi, unit = 'mL', capped = false, heavy = null, rxLo = null;
     if (rule.fixedMl) { lo = rule.fixedMl[0]; hi = rule.fixedMl[1]; }
     else if (rule.mlPerKg) { lo = kg * rule.mlPerKg[0]; hi = kg * rule.mlPerKg[1]; }
     else {
@@ -109,7 +111,13 @@
     }
     var max = unit === 'mL' ? rule.maxDoseMl : rule.maxDoseMg;
     if (max != null && hi > max) { hi = max; lo = Math.min(lo, hi); capped = true; }
-    var out = { lo: lo, hi: hi, unit: unit, per: rule.per, isMax: !!rule.isMax, divide: rule.divide || null, capped: capped };
+    if (isHeavy(rule, kg)) {
+      heavy = rule.heavy;
+      hi = heavy.doseMl * (rule.per === 'day' && rule.divide ? rule.divide[0] : 1);
+      rxLo = Math.min(lo, hi); // 處方核對：低於固定量但符合公斤數公式的處方不算過低
+      lo = hi;
+    }
+    var out = { lo: lo, hi: hi, heavy: heavy, rxLo: rxLo, unit: unit, per: rule.per, isMax: !!rule.isMax, divide: rule.divide || null, capped: capped };
     if (rule.per === 'dose') out.main = '每次 ' + range(lo, hi, unit);
     else if (rule.isMax && Math.abs(lo - hi) < EPS) out.main = '一天最多 ' + range(lo, hi, unit);
     else out.main = '一天總量 ' + range(lo, hi, unit);
@@ -180,7 +188,10 @@
       res.blocks.push({ kind: 'needMonths' });
       return res;
     }
-    if (drug.ageRange && age != null && !inAge(age, drug.ageRange.from, drug.ageRange.to)) {
+    // 超過兒童年齡上限、但體重已改用成人劑量的，不算停用
+    var adultByKg = drug.ageRange && drug.ageRange.to != null && age != null && age >= drug.ageRange.to &&
+      (drug.weight || []).some(function (r) { return isHeavy(r, kg); });
+    if (drug.ageRange && age != null && !adultByKg && !inAge(age, drug.ageRange.from, drug.ageRange.to)) {
       res.stopped = true;
       res.blocks.push({ kind: 'stop', age: age, text: drug.ageRange.outside });
     }
@@ -257,20 +268,25 @@
       if (doses.some(function (b) { return !b.calc; })) return { kind: 'needWeight' };
       var over = doses.filter(function (b) { return b.calc.overAdult; })[0];
       if (over) return { kind: 'over', basis: over.basis, label: over.rule.label, adult: over.calc.overAdult, sub: [] };
-      var first = doses.filter(function (b) { return !b.rule.follow; }), notes = [], c0 = first[0].calc, big = c0.main;
+      var first = doses.filter(function (b) { return !b.rule.follow; }), notes = [], c0 = first[0].calc, big = c0.main, hv = c0.heavy;
+      if (hv) {
+        if (c0.each) big = '每次 ' + range(hv.doseMl, hv.doseMl, 'mL') + '，一天 ' + c0.divide[0] + ' 次';
+        notes.push(hv.note);
+        if (hv.remark) notes.push(hv.remark);
+      }
       if (first.length > 1) {
         big = '每次 ' + range(Math.min.apply(null, first.map(function (b) { return b.calc.lo; })),
           Math.max.apply(null, first.map(function (b) { return b.calc.hi; })), c0.unit);
       }
       // 後續加服量不同時，大字要寫「第一次」，避免被當成每次都喝這個量
       if (first.length < doses.length) big = big.replace('每次', '第一次');
-      if (doses.length > 1) doses.forEach(function (b) { if (first.length > 1 || b.rule.follow) notes.push(b.rule.short + '：' + b.calc.main); });
-      if (c0.each) notes.push('每次約 ' + range(c0.each.lo, c0.each.hi, c0.unit));
+      if (doses.length > 1) doses.forEach(function (b) { if ((first.length > 1 && !hv) || b.rule.follow) notes.push(b.rule.short + '：' + b.calc.main); });
+      if (c0.each && !hv) notes.push('每次約 ' + range(c0.each.lo, c0.each.hi, c0.unit));
       if (c0.capped) notes.push('已達每次上限');
       maxes.forEach(function (m) { notes.push(m.calc.main + '。'); });
       var extra = byWeight && /（(.+)）$/.exec(row.dose);
       if (extra && extra[1] !== '請輸入體重') notes.push(row.label + '：' + extra[1] + '。');
-      return { kind: 'dose', basis: first[0].basis, label: doses.length > 1 ? '體重 ' + fmt(input.kg) + ' 公斤' : first[0].rule.label, big: big, sub: notes };
+      return { kind: 'dose', caution: !!hv, basis: hv ? hv.basis : first[0].basis, label: doses.length > 1 || hv ? '體重 ' + fmt(input.kg) + ' 公斤' : first[0].rule.label, big: big, sub: notes };
     }
     var none = of('none')[0];
     if (none) return { kind: 'text', label: '依年齡', big: none.text, sub: [] };
@@ -328,8 +344,9 @@
       var c = computeRule(rule, drug, kg);
       if (c.unit !== out.unit) return;
       var label = basis(rule) + '：' + rule.label;
-      if (c.per === 'dose') add(label, '每次', dose, c.lo, c.hi);
-      else if (times) add(label, '每天', day, c.lo, c.hi, c.isMax && Math.abs(c.lo - c.hi) < EPS);
+      var lo = c.heavy ? c.rxLo : c.lo;
+      if (c.per === 'dose') add(label, '每次', dose, lo, c.hi);
+      else if (times) add(label, '每天', day, lo, c.hi, c.isMax && Math.abs(c.lo - c.hi) < EPS);
     });
     return out;
   }

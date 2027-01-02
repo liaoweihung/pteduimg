@@ -207,3 +207,32 @@ test('單一建議用量：停用年齡絕不給毫升數，也不出現醫師�
     if (r && r.kind === 'dose') assert.ok(!/醫師分享|速算/.test(JSON.stringify(r)), at);
   }
 });
+
+// 藥師 2027-01-02 指定的界線與文字；成人量取自各仿單（莫喀取自同成分、同濃度的 048290、025309）
+test('體重偏高：改用固定劑量並顯示指定文字', () => {
+  const p = (id, y, w) => C.primary(D[id], inp(y, '', w));
+  const A = '體重偏高，直接服用成人劑量', B = '體重偏高，服用六歲以下建議劑量上限';
+  const cases = [
+    // 剛好在界線上仍照公斤數，超過才改
+    ['lecotin_solution', '11', '50', '第一次 20 mL', null], ['lecotin_solution', '11', '50.1', '第一次 20 mL', A], ['lecotin_solution', '15', '90', '第一次 20 mL', A],
+    ['ped_asthma_meptin_liquid', '5', '20', '每次 5 mL', null], ['ped_asthma_meptin_liquid', '5', '25', '每次 5 mL', B],
+    ['ped_cold_exdila_liquid', '5', '20', '每次 5 mL', null], ['ped_cold_exdila_liquid', '5', '25', '每次 5 mL', B],
+    ['ibuprofen_sol', '11', '40', '每次 10～20 mL', null], ['ibuprofen_sol', '11', '45', '每次 20 mL', A], ['ibuprofen_sol', '14', '50', '每次 20 mL', A],
+    ['idofen_suspension', '11', '40', '每次 10～20 mL', null], ['idofen_suspension', '11', '45', '每次 20 mL', A],
+    ['ped_cold_muco', '11', '50', '一天總量 75 mL，分 3 次', null], ['ped_cold_muco', '15', '60', '每次 25 mL，一天 3 次', A]
+  ];
+  for (const [id, y, w, big, note] of cases) {
+    const r = p(id, y, w), at = `${id} ${y} 歲 ${w} kg`;
+    assert.deepEqual([r.kind, r.big], ['dose', big], at);
+    if (note) assert.equal(r.sub[0], note, at); else assert.ok(!r.sub.join('').includes('體重偏高'), at);
+  }
+  assert.equal(p('lecotin_solution', '11', '60').sub[1], '之後再腹瀉，加服：每次 10 mL');
+  assert.deepEqual(p('ibuprofen_sol', '11', '45').sub, [A, '一天最多 90 mL。']);
+  assert.deepEqual(p('ibuprofen_sol', '11', '70').sub, [A, '一天最多 120 mL。']); // 仿單每日 2400 mg
+  assert.equal(p('ibuprofen_sol', '12', '40').kind, 'stop');
+  assert.equal(p('ibuprofen_sol', '', '45').kind, 'needAge');
+  assert.ok(!/體重偏高/.test(JSON.stringify(p('ped_asthma_meptin_liquid', '6', '30'))));
+  const v = (id, y, w, d, t) => C.checkRx(D[id], inp(y, '', w), d, t).rows.map(x => x.verdict);
+  assert.deepEqual(v('ibuprofen_sol', '11', '45', '11.25', '3'), ['ok', 'low', 'ok']); // 符合 39°C 以下、低於 39°C 以上
+  assert.deepEqual(v('lecotin_solution', '15', '60', '24', ''), ['high', 'high', 'high']);
+});
